@@ -1,0 +1,127 @@
+# The Chupacabra overhaul. Built by kit/build_kit.py
+HM_CBR_take_pack = {
+	hidden_effect = {
+		clr_country_flag = HM_CBR_path_ranch
+		clr_country_flag = HM_CBR_path_moon
+		set_country_flag = HM_CBR_path_pack
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CBR_rule_ranch_idea
+		}
+		remove_ideas = HM_CBR_rule_ranch_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CBR_rule_moon_idea
+		}
+		remove_ideas = HM_CBR_rule_moon_idea
+	}
+
+	add_ideas = HM_CBR_rule_pack_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_CBR_thirst
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_CBR_party_ThePack
+		name = HM_CBR_party_ThePack
+	}
+
+}
+
+HM_CBR_take_ranch = {
+	hidden_effect = {
+		clr_country_flag = HM_CBR_path_pack
+		clr_country_flag = HM_CBR_path_moon
+		set_country_flag = HM_CBR_path_ranch
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CBR_rule_pack_idea
+		}
+		remove_ideas = HM_CBR_rule_pack_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CBR_rule_moon_idea
+		}
+		remove_ideas = HM_CBR_rule_moon_idea
+	}
+
+	add_ideas = HM_CBR_rule_ranch_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_CBR_brand
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_CBR_party_TheRunt
+		name = HM_CBR_party_TheRunt
+	}
+
+}
+
+HM_CBR_take_moon = {
+	hidden_effect = {
+		clr_country_flag = HM_CBR_path_pack
+		clr_country_flag = HM_CBR_path_ranch
+		set_country_flag = HM_CBR_path_moon
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CBR_rule_pack_idea
+		}
+		remove_ideas = HM_CBR_rule_pack_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CBR_rule_ranch_idea
+		}
+		remove_ideas = HM_CBR_rule_ranch_idea
+	}
+
+	add_ideas = HM_CBR_rule_moon_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_CBR_moon
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_CBR_party_TheRedMoon
+		name = HM_CBR_party_TheRedMoon
+	}
+
+}
+

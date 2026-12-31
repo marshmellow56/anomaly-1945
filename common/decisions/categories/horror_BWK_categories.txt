@@ -1,0 +1,29 @@
+# The Billiwhack Monster overhaul. Built by kit/build_kit.py
+HM_BWK_lab_category = {
+	scripted_gui = HM_BWK_lab_ui
+	icon = GFX_decision_category_generic_crisis
+	priority = 95
+	allowed = {
+		original_tag = BWK
+	}
+
+	visible = {
+		has_country_flag = HM_BWK_started
+	}
+
+}
+
+HM_BWK_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = BWK
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

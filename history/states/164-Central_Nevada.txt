@@ -1,0 +1,26 @@
+state={
+	id=164
+	name="STATE_164"
+	resources={
+		tungsten=8
+		steel=4
+	}
+
+	history={
+		owner = CSN
+		add_core_of = CSN
+		victory_points = { 2240 3 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		468 2240 2655 2924 5482 7536 7625 7637 7650 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

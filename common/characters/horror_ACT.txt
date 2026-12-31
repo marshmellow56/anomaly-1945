@@ -1,0 +1,332 @@
+# Alabama-Coushatta overhaul. Built by kit/build_kit.py
+characters = {
+	HM_ACT_josiah = {
+		name = HM_ACT_josiah
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ACT_josiah_political_advisor
+			allowed = {
+				original_tag = ACT
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ACT_ada = {
+		name = HM_ACT_ada
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_07
+				small = GFX_portrait_generic_southamerica_female_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_07
+				small = GFX_portrait_generic_southamerica_female_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_07
+				small = GFX_portrait_generic_southamerica_female_07_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_ACT_ada_political_advisor
+			allowed = {
+				original_tag = ACT
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ACT_emmett = {
+		name = HM_ACT_emmett
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_ACT_wade = {
+		name = HM_ACT_wade
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_ACT_wade_army_chief
+			ledger = army
+			allowed = {
+				original_tag = ACT
+			}
+			traits = { army_chief_defensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { defensive_doctrine }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_ACT_teacher = {
+		name = HM_ACT_teacher
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_06
+				small = GFX_portrait_generic_europe_female_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_06
+				small = GFX_portrait_generic_europe_female_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_06
+				small = GFX_portrait_generic_europe_female_06_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_ACT_teacher_theorist
+			ledger = army
+			allowed = {
+				original_tag = ACT
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ACT_m_timber = {
+		name = HM_ACT_m_timber
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ACT_m_timber_political_advisor
+			allowed = {
+				original_tag = ACT
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ACT_m_nurse = {
+		name = HM_ACT_m_nurse
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_04
+				small = GFX_portrait_generic_southamerica_female_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_04
+				small = GFX_portrait_generic_southamerica_female_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_04
+				small = GFX_portrait_generic_southamerica_female_04_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ACT_m_nurse_political_advisor
+			allowed = {
+				original_tag = ACT
+			}
+			traits = { compassionate_gentleman }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ACT_m_elder = {
+		name = HM_ACT_m_elder
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_ACT_m_elder_theorist
+			ledger = army
+			allowed = {
+				original_tag = ACT
+			}
+			traits = { guerilla_warfare_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ACT_m_track = {
+		name = HM_ACT_m_track
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_ACT_m_track_high_command
+			ledger = army
+			allowed = {
+				original_tag = ACT
+			}
+			traits = { army_commando_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ACT_m_paper = {
+		name = HM_ACT_m_paper
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ACT_m_paper_political_advisor
+			allowed = {
+				original_tag = ACT
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

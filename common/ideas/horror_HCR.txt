@@ -1,0 +1,370 @@
+# Harney County Rangers overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_HCR_prob1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.35
+				conscription_factor = -0.2
+				research_speed_factor = -0.2
+			}
+		}
+		HM_HCR_prob1b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.175
+				conscription_factor = -0.1
+				research_speed_factor = -0.1
+			}
+		}
+		HM_HCR_prob2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.25
+				training_time_factor = 0.2
+				experience_gain_army_factor = -0.2
+			}
+		}
+		HM_HCR_prob2b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.125
+				training_time_factor = 0.1
+				experience_gain_army_factor = -0.1
+			}
+		}
+		HM_HCR_rule_a_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.2
+				required_garrison_factor = -0.25
+				army_attack_factor = 0.06
+				compliance_growth = -0.2
+			}
+		}
+		HM_HCR_rule_b_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+				army_defence_factor = 0.06
+				political_power_factor = 0.08
+				compliance_growth = -0.1
+			}
+		}
+		HM_HCR_rule_c_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				local_resources_factor = 0.15
+				production_speed_buildings_factor = 0.1
+				stability_factor = -0.03
+			}
+		}
+		HM_HCR_m1_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.12
+				army_speed_factor = 0.05
+			}
+		}
+		HM_HCR_m2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.12
+				out_of_supply_factor = -0.15
+			}
+		}
+		HM_HCR_m3_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.12
+				army_speed_factor = 0.08
+			}
+		}
+		HM_HCR_m4_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.12
+				breakthrough_factor = 0.1
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_HCR_a2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.12
+				war_support_factor = 0.06
+			}
+		}
+		HM_HCR_a3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				breakthrough_factor = 0.08
+				conscription_factor = 0.12
+			}
+		}
+		HM_HCR_b2_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				command_power_gain_mult = 0.15
+				political_power_factor = 0.08
+			}
+		}
+		HM_HCR_b3_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				experience_gain_army_factor = 0.1
+			}
+		}
+		HM_HCR_c2_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.25
+				local_resources_factor = 0.1
+			}
+		}
+		HM_HCR_c3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_HCR_union_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_capture_factor = 0.2
+				enemy_attrition = 0.08
+				army_morale_factor = 0.08
+			}
+		}
+		HM_HCR_n1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.08
+			}
+		}
+		HM_HCR_n2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				experience_gain_army_factor = 0.1
+			}
+		}
+		HM_HCR_n3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_speed_factor = 0.06
+				army_core_attack_factor = 0.08
+			}
+		}
+		HM_HCR_n4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.1
+				army_morale_factor = 0.08
+			}
+		}
+		HM_HCR_s1_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				supply_consumption_factor = -0.12
+			}
+		}
+		HM_HCR_s2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		HM_HCR_s3_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				heat_attrition_factor = -0.15
+			}
+		}
+	}
+
+}
+

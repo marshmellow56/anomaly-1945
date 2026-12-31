@@ -1,0 +1,812 @@
+# horror: pictures of the anomalous research, units, parts and doctrine. Built by dec24/anom
+spriteTypes = {
+	spriteType = {
+		name = "GFX_anomalous_enhancements_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_enhancements_1.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_enhancements_2_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_enhancements_2.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_enhancements_3_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_enhancements_3.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_creatures_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_creatures_1.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_creatures_2_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_creatures_2.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_creatures_3_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_creatures_3.dds"
+	}
+	spriteType = {
+		name = "GFX_fast_anomalous_creatures_medium"
+		texturefile = "gfx/interface/technologies/horror_fast_anomalous_creatures_1.dds"
+	}
+	spriteType = {
+		name = "GFX_fast_anomaly_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/horror_fast_anomalous_creatures_1.dds"
+	}
+	spriteType = {
+		name = "GFX_fast_anomalous_creatures_2_medium"
+		texturefile = "gfx/interface/technologies/horror_fast_anomalous_creatures_2.dds"
+	}
+	spriteType = {
+		name = "GFX_fast_anomaly_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/horror_fast_anomalous_creatures_2.dds"
+	}
+	spriteType = {
+		name = "GFX_fast_anomalous_creatures_3_medium"
+		texturefile = "gfx/interface/technologies/horror_fast_anomalous_creatures_3.dds"
+	}
+	spriteType = {
+		name = "GFX_fast_anomaly_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/horror_fast_anomalous_creatures_3.dds"
+	}
+	spriteType = {
+		name = "GFX_large_anomalous_creatures_medium"
+		texturefile = "gfx/interface/technologies/horror_large_anomalous_creatures_1.dds"
+	}
+	spriteType = {
+		name = "GFX_large_anomaly_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/horror_large_anomalous_creatures_1.dds"
+	}
+	spriteType = {
+		name = "GFX_large_anomalous_creatures_2_medium"
+		texturefile = "gfx/interface/technologies/horror_large_anomalous_creatures_2.dds"
+	}
+	spriteType = {
+		name = "GFX_large_anomaly_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/horror_large_anomalous_creatures_2.dds"
+	}
+	spriteType = {
+		name = "GFX_large_anomalous_creatures_3_medium"
+		texturefile = "gfx/interface/technologies/horror_large_anomalous_creatures_3.dds"
+	}
+	spriteType = {
+		name = "GFX_large_anomaly_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/horror_large_anomalous_creatures_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aerial_anomalies_medium"
+		texturefile = "gfx/interface/technologies/horror_aerial_anomalies_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aerial_anomaly_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/horror_aerial_anomalies_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aerial_anomalies_2_medium"
+		texturefile = "gfx/interface/technologies/horror_aerial_anomalies_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aerial_anomaly_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/horror_aerial_anomalies_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aerial_anomalies_3_medium"
+		texturefile = "gfx/interface/technologies/horror_aerial_anomalies_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aerial_anomaly_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/horror_aerial_anomalies_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aquatic_anomalies_medium"
+		texturefile = "gfx/interface/technologies/horror_aquatic_anomalies_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aquatic_anomalies_2_medium"
+		texturefile = "gfx/interface/technologies/horror_aquatic_anomalies_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aquatic_anomalies_3_medium"
+		texturefile = "gfx/interface/technologies/horror_aquatic_anomalies_3.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_hull_light_1_medium"
+		texturefile = "gfx/interface/technologies/horror_hull_light_1.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_hull_light_2_medium"
+		texturefile = "gfx/interface/technologies/horror_hull_light_2.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_hull_light_3_medium"
+		texturefile = "gfx/interface/technologies/horror_hull_light_3.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_hull_submarine_1_medium"
+		texturefile = "gfx/interface/technologies/horror_hull_submarine_1.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_hull_submarine_2_medium"
+		texturefile = "gfx/interface/technologies/horror_hull_submarine_2.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_hull_submarine_3_medium"
+		texturefile = "gfx/interface/technologies/horror_hull_submarine_3.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_hull_heavy_1_medium"
+		texturefile = "gfx/interface/technologies/horror_hull_heavy_1.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_hull_heavy_2_medium"
+		texturefile = "gfx/interface/technologies/horror_hull_heavy_2.dds"
+	}
+	spriteType = {
+		name = "GFX_infernal_creatures_medium"
+		texturefile = "gfx/interface/technologies/horror_infernal_creatures_1.dds"
+	}
+	spriteType = {
+		name = "GFX_infernal_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/horror_infernal_creatures_1.dds"
+	}
+	spriteType = {
+		name = "GFX_infernal_creatures_2_medium"
+		texturefile = "gfx/interface/technologies/horror_infernal_creatures_2.dds"
+	}
+	spriteType = {
+		name = "GFX_infernal_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/horror_infernal_creatures_2.dds"
+	}
+	spriteType = {
+		name = "GFX_infernal_creatures_3_medium"
+		texturefile = "gfx/interface/technologies/horror_infernal_creatures_3.dds"
+	}
+	spriteType = {
+		name = "GFX_infernal_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/horror_infernal_creatures_3.dds"
+	}
+	spriteType = {
+		name = "GFX_oni_creatures_medium"
+		texturefile = "gfx/interface/technologies/horror_oni_creatures_1.dds"
+	}
+	spriteType = {
+		name = "GFX_oni_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/horror_oni_creatures_1.dds"
+	}
+	spriteType = {
+		name = "GFX_oni_creatures_2_medium"
+		texturefile = "gfx/interface/technologies/horror_oni_creatures_2.dds"
+	}
+	spriteType = {
+		name = "GFX_oni_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/horror_oni_creatures_2.dds"
+	}
+	spriteType = {
+		name = "GFX_oni_creatures_3_medium"
+		texturefile = "gfx/interface/technologies/horror_oni_creatures_3.dds"
+	}
+	spriteType = {
+		name = "GFX_oni_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/horror_oni_creatures_3.dds"
+	}
+	spriteType = {
+		name = "GFX_living_weapon_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/horror_living_weapons_1.dds"
+	}
+	spriteType = {
+		name = "GFX_living_weapon_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/horror_living_weapons_2.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_containment_medium"
+		texturefile = "gfx/interface/technologies/horror_containment.dds"
+	}
+	spriteType = {
+		name = "GFX_archetype_fast_anomaly_equipment_medium"
+		texturefile = "gfx/interface/archetypes/horror_fast_anomaly.dds"
+	}
+	spriteType = {
+		name = "GFX_archetype_large_anomaly_equipment_medium"
+		texturefile = "gfx/interface/archetypes/horror_large_anomaly.dds"
+	}
+	spriteType = {
+		name = "GFX_archetype_aerial_anomaly_equipment_medium"
+		texturefile = "gfx/interface/archetypes/horror_aerial_anomaly.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_weapons_1.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_weapons_1.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_infantry_weapons_2_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_weapons_2.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_weapons_2.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_infantry_weapons_3_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_weapons_3.dds"
+	}
+	spriteType = {
+		name = "GFX_anomalous_infantry_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/horror_anomalous_weapons_3.dds"
+	}
+	spriteType = {
+		name = "GFX_living_armor_light_medium"
+		texturefile = "gfx/interface/technologies/horror_living_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_living_light_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/horror_living_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_living_light_tank_equipment_medium"
+		texturefile = "gfx/interface/technologies/horror_living_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_living_armor_medium_medium"
+		texturefile = "gfx/interface/technologies/horror_living_medium_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_living_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/horror_living_medium_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_living_medium_tank_equipment_medium"
+		texturefile = "gfx/interface/technologies/horror_living_medium_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_living_armor_heavy_medium"
+		texturefile = "gfx/interface/technologies/horror_living_heavy_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_living_heavy_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/horror_living_heavy_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_living_heavy_tank_equipment_medium"
+		texturefile = "gfx/interface/technologies/horror_living_heavy_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_infantry_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_anomalous_infantry.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_infantry_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_anomalous_infantry.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_infantry_icon_small"
+		texturefile = "gfx/texticons/horror_anomalous_infantry.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_infantry_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_anomalous_infantry.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_anomalous_infantry_icon_small"
+		texturefile = "gfx/texticons/horror_nato_anomalous_infantry.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_special_forces_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_anomalous_special_forces.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_special_forces_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_anomalous_special_forces.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_special_forces_icon_small"
+		texturefile = "gfx/texticons/horror_anomalous_special_forces.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_special_forces_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_anomalous_special_forces.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_anomalous_special_forces_icon_small"
+		texturefile = "gfx/texticons/horror_nato_anomalous_special_forces.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_creature_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_anomalous_creature.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_creature_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_anomalous_creature.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_creature_icon_small"
+		texturefile = "gfx/texticons/horror_anomalous_creature.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_anomalous_creature_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_anomalous_creature.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_anomalous_creature_icon_small"
+		texturefile = "gfx/texticons/horror_nato_anomalous_creature.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_fast_anomalous_creature_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_fast_anomalous_creature.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fast_anomalous_creature_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_fast_anomalous_creature.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fast_anomalous_creature_icon_small"
+		texturefile = "gfx/texticons/horror_fast_anomalous_creature.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_fast_anomalous_creature_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_fast_anomalous_creature.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_fast_anomalous_creature_icon_small"
+		texturefile = "gfx/texticons/horror_nato_fast_anomalous_creature.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_large_anomalous_creature_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_large_anomalous_creature.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_large_anomalous_creature_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_large_anomalous_creature.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_large_anomalous_creature_icon_small"
+		texturefile = "gfx/texticons/horror_large_anomalous_creature.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_large_anomalous_creature_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_large_anomalous_creature.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_large_anomalous_creature_icon_small"
+		texturefile = "gfx/texticons/horror_nato_large_anomalous_creature.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_aerial_anomaly_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_aerial_anomaly.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_aerial_anomaly_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_aerial_anomaly.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_aerial_anomaly_icon_small"
+		texturefile = "gfx/texticons/horror_aerial_anomaly.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_aerial_anomaly_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_aerial_anomaly.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_aerial_anomaly_icon_small"
+		texturefile = "gfx/texticons/horror_nato_aerial_anomaly.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_infernal_creature_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_infernal_creature.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_infernal_creature_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_infernal_creature.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_infernal_creature_icon_small"
+		texturefile = "gfx/texticons/horror_infernal_creature.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_infernal_creature_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_infernal_creature.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_infernal_creature_icon_small"
+		texturefile = "gfx/texticons/horror_nato_infernal_creature.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_oni_creature_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_oni_creature.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_oni_creature_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_oni_creature.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_oni_creature_icon_small"
+		texturefile = "gfx/texticons/horror_oni_creature.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_oni_creature_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_oni_creature.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_oni_creature_icon_small"
+		texturefile = "gfx/texticons/horror_nato_oni_creature.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_bio_hound_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_bio_hound.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_bio_hound_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_bio_hound.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_bio_hound_icon_small"
+		texturefile = "gfx/texticons/horror_bio_hound.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_bio_hound_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_bio_hound.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_bio_hound_icon_small"
+		texturefile = "gfx/texticons/horror_nato_bio_hound.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_bio_walker_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_bio_walker.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_bio_walker_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_bio_walker.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_bio_walker_icon_small"
+		texturefile = "gfx/texticons/horror_bio_walker.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_bio_walker_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_bio_walker.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_bio_walker_icon_small"
+		texturefile = "gfx/texticons/horror_nato_bio_walker.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_bio_giant_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_bio_giant.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_bio_giant_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_bio_giant.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_bio_giant_icon_small"
+		texturefile = "gfx/texticons/horror_bio_giant.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_bio_giant_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_bio_giant.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_bio_giant_icon_small"
+		texturefile = "gfx/texticons/horror_nato_bio_giant.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_bureau_agent_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/horror_bureau_agent.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_bureau_agent_icon_medium_white"
+		texturefile = "gfx/interface/counters/divisions_small/horror_bureau_agent.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_bureau_agent_icon_small"
+		texturefile = "gfx/texticons/horror_bureau_agent.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_bureau_agent_icon_small_texticon"
+		texturefile = "gfx/texticons/horror_bureau_agent.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_bureau_agent_icon_small"
+		texturefile = "gfx/texticons/horror_nato_bureau_agent.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_tank_living_steel_armor"
+		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/horror_living_steel_armor.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_tank_artifact_engine"
+		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/horror_artifact_engine.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_tank_ward_plates"
+		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/horror_ward_plates.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_tank_dread_siren"
+		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/horror_dread_siren.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_tank_mending_hull"
+		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/horror_mending_hull.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_anomaly_swim_light"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/horror_swim_light.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_anomaly_swim_sub"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/horror_swim_sub.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_anomaly_swim_heavy"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/horror_swim_heavy.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_anomaly_jaws"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/horror_jaws.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_anomaly_great_jaws"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/horror_great_jaws.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_anomaly_tendrils"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/horror_tendrils.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_anomaly_tendrils_sub"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/horror_tendrils_sub.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_anomaly_spines"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/horror_spines.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_anomaly_lure"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/horror_lure.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_anomaly_carapace"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/horror_carapace.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_anomalous_creature_warfare_medium"
+		texturefile = "gfx/interface/doctrines/icons/horror_anomalous_creature_warfare.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_creature_swarm_medium"
+		texturefile = "gfx/interface/doctrines/icons/horror_creature_swarm.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_creature_ambush_medium"
+		texturefile = "gfx/interface/doctrines/icons/horror_creature_ambush.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_creature_first_blood_medium"
+		texturefile = "gfx/interface/doctrines/icons/horror_creature_first_blood.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_creature_running_hunt_medium"
+		texturefile = "gfx/interface/doctrines/icons/horror_creature_running_hunt.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_creature_circle_medium"
+		texturefile = "gfx/interface/doctrines/icons/horror_creature_circle.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_creature_rams_medium"
+		texturefile = "gfx/interface/doctrines/icons/horror_creature_rams.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_creature_walls_medium"
+		texturefile = "gfx/interface/doctrines/icons/horror_creature_walls.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_creature_terror_medium"
+		texturefile = "gfx/interface/doctrines/icons/horror_creature_terror.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_creature_lairs_medium"
+		texturefile = "gfx/interface/doctrines/icons/horror_creature_lairs.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_anomalous_enhancements"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_anomalous_enhancements.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_living_armor"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_living_armor.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_flying_anomaly_training"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_flying_anomaly_training.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_water_anomaly_training"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_water_anomaly_training.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_u731_shells"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_u731_shells.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_u731_suits"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_u731_suits.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_u731_spray"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_u731_spray.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_u731_strain"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_u731_strain.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_u731_fleas"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_u731_fleas.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_u731_hounds"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_u731_hounds.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_u731_walkers"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_u731_walkers.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_u731_tall"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_u731_tall.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_u731_vessel"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_u731_vessel.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_hoover_files"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_hoover_files.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_hoover_agents"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_hoover_agents.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_hoover_voice"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_hoover_voice.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_hoover_double"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_hoover_double.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_hoover_hand"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_hoover_hand.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_HM_captured_anomaly"
+		texturefile = "gfx/interface/ideas/horror_captured_anomaly.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_HM_capture"
+		texturefile = "gfx/interface/decisions/horror_capture.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_HM_containment"
+		texturefile = "gfx/interface/decisions/horror_containment_category.dds"
+	}
+	spriteType = {
+		name = "GFX_doctrine_milestone_creature_pack"
+		texturefile = "gfx/interface/doctrines/window/horror_milestone_pack.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_doctrine_milestone_creature_hunt"
+		texturefile = "gfx/interface/doctrines/window/horror_milestone_hunt.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_doctrine_milestone_creature_giants"
+		texturefile = "gfx/interface/doctrines/window/horror_milestone_giants.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_doctrine_milestone_creature_dread"
+		texturefile = "gfx/interface/doctrines/window/horror_milestone_dread.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_anomalous_folder_tab"
+		texturefile = "gfx/interface/techtree/horror_anomalous_tab.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_anomalous_techtree_bg"
+		texturefile = "gfx/interface/techtree/horror_anomalous_bg.dds"
+	}
+}

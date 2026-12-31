@@ -1,0 +1,821 @@
+# The California Liberation Army overhaul. Built by kit/build_kit.py
+characters = {
+	HM_CLA_bridges = {
+		name = HM_CLA_bridges
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CLA_bridges
+				small = GFX_portrait_HM_CLA_bridges_small
+			}
+			army = {
+				large = GFX_portrait_HM_CLA_bridges
+				small = GFX_portrait_HM_CLA_bridges_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CLA_bridges
+				small = GFX_portrait_HM_CLA_bridges_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_sinclair = {
+		name = HM_CLA_sinclair
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CLA_sinclair
+				small = GFX_portrait_HM_CLA_sinclair_small
+			}
+			army = {
+				large = GFX_portrait_HM_CLA_sinclair
+				small = GFX_portrait_HM_CLA_sinclair_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CLA_sinclair
+				small = GFX_portrait_HM_CLA_sinclair_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_schneiderman = {
+		name = HM_CLA_schneiderman
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CLA_schneiderman
+				small = GFX_portrait_HM_CLA_schneiderman_small
+			}
+			army = {
+				large = GFX_portrait_HM_CLA_schneiderman
+				small = GFX_portrait_HM_CLA_schneiderman_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CLA_schneiderman
+				small = GFX_portrait_HM_CLA_schneiderman_small
+			}
+		}
+	}
+
+	HM_CLA_morales = {
+		name = HM_CLA_morales
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_01
+				small = GFX_portrait_generic_southamerica_female_01_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_01
+				small = GFX_portrait_generic_southamerica_female_01_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_01
+				small = GFX_portrait_generic_southamerica_female_01_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_bass = {
+		name = HM_CLA_bass
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CLA_bass
+				small = GFX_portrait_HM_CLA_bass_small
+			}
+			army = {
+				large = GFX_portrait_HM_CLA_bass
+				small = GFX_portrait_HM_CLA_bass_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CLA_bass
+				small = GFX_portrait_HM_CLA_bass_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_douglas = {
+		name = HM_CLA_douglas
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CLA_douglas
+				small = GFX_portrait_HM_CLA_douglas_small
+			}
+			army = {
+				large = GFX_portrait_HM_CLA_douglas
+				small = GFX_portrait_HM_CLA_douglas_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CLA_douglas
+				small = GFX_portrait_HM_CLA_douglas_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_chandler = {
+		name = HM_CLA_chandler
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CLA_chandler
+				small = GFX_portrait_HM_CLA_chandler_small
+			}
+			army = {
+				large = GFX_portrait_HM_CLA_chandler
+				small = GFX_portrait_HM_CLA_chandler_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CLA_chandler
+				small = GFX_portrait_HM_CLA_chandler_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_haskins = {
+		name = HM_CLA_haskins
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CLA_garrison = {
+		name = HM_CLA_garrison
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { urban_assault_specialist }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_CLA_strand = {
+		name = HM_CLA_strand
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_weiss = {
+		name = HM_CLA_weiss
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_hale = {
+		name = HM_CLA_hale
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_norton = {
+		name = HM_CLA_norton
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_mcpherson = {
+		name = HM_CLA_mcpherson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CLA_mcpherson
+				small = GFX_portrait_HM_CLA_mcpherson_small
+			}
+			army = {
+				large = GFX_portrait_HM_CLA_mcpherson
+				small = GFX_portrait_HM_CLA_mcpherson_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CLA_mcpherson
+				small = GFX_portrait_HM_CLA_mcpherson_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_parsons = {
+		name = HM_CLA_parsons
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CLA_parsons
+				small = GFX_portrait_HM_CLA_parsons_small
+			}
+			army = {
+				large = GFX_portrait_HM_CLA_parsons
+				small = GFX_portrait_HM_CLA_parsons_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CLA_parsons
+				small = GFX_portrait_HM_CLA_parsons_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CLA_carlson = {
+		name = HM_CLA_carlson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CLA_carlson
+				small = GFX_portrait_HM_CLA_carlson_small
+			}
+			army = {
+				large = GFX_portrait_HM_CLA_carlson
+				small = GFX_portrait_HM_CLA_carlson_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CLA_carlson
+				small = GFX_portrait_HM_CLA_carlson_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CLA_carlson_high_command
+			ledger = army
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CLA_vonkarman = {
+		name = HM_CLA_vonkarman
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CLA_vonkarman
+				small = GFX_portrait_HM_CLA_vonkarman_small
+			}
+			army = {
+				large = GFX_portrait_HM_CLA_vonkarman
+				small = GFX_portrait_HM_CLA_vonkarman_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CLA_vonkarman
+				small = GFX_portrait_HM_CLA_vonkarman_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_CLA_vonkarman_political_advisor
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_ruiz = {
+		name = HM_CLA_ruiz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_CLA_ruiz_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { navy_chief_commerce_raiding_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { blockade_runner }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CLA_m_rosen = {
+		name = HM_CLA_m_rosen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_07
+				small = GFX_portrait_generic_europe_female_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_07
+				small = GFX_portrait_generic_europe_female_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_07
+				small = GFX_portrait_generic_europe_female_07_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CLA_m_rosen_political_advisor
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_m_delgado = {
+		name = HM_CLA_m_delgado
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CLA_m_delgado_political_advisor
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { communist_revolutionary }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_m_whitaker = {
+		name = HM_CLA_m_whitaker
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_02
+				small = GFX_portrait_generic_africa_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_02
+				small = GFX_portrait_generic_africa_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_02
+				small = GFX_portrait_generic_africa_male_02_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CLA_m_whitaker_political_advisor
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_m_feld = {
+		name = HM_CLA_m_feld
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CLA_m_feld_political_advisor
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_m_okada = {
+		name = HM_CLA_m_okada
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_asia_female_03
+				small = GFX_portrait_generic_asia_female_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_asia_female_03
+				small = GFX_portrait_generic_asia_female_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_asia_female_03
+				small = GFX_portrait_generic_asia_female_03_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CLA_m_okada_political_advisor
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { compassionate_gentleman }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_m_lenz = {
+		name = HM_CLA_m_lenz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_CLA_m_lenz_theorist
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { rocket_scientist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_m_barca = {
+		name = HM_CLA_m_barca
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_05
+				small = GFX_portrait_generic_southamerica_female_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_05
+				small = GFX_portrait_generic_southamerica_female_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_05
+				small = GFX_portrait_generic_southamerica_female_05_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_CLA_m_barca_theorist
+			ledger = army
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { mass_assault_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_m_boyd = {
+		name = HM_CLA_m_boyd
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_CLA_m_boyd_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { army_chief_offensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_m_sato = {
+		name = HM_CLA_m_sato
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_CLA_m_sato_air_chief
+			ledger = air
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { air_chief_all_weather_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_m_ochoa = {
+		name = HM_CLA_m_ochoa
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CLA_m_ochoa_high_command
+			ledger = army
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { army_regrouping_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CLA_m_tully = {
+		name = HM_CLA_m_tully
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_navy_3
+				small = GFX_Portrait_USA_Generic_navy_3_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_navy_3
+				small = GFX_Portrait_USA_Generic_navy_3_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_navy_3
+				small = GFX_Portrait_USA_Generic_navy_3_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CLA_m_tully_high_command
+			ledger = navy
+			allowed = {
+				original_tag = CLA
+			}
+			traits = { navy_submarine_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

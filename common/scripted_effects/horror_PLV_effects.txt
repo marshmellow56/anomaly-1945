@@ -1,0 +1,234 @@
+# Pleasant Valley overhaul. Built by kit/build_kit.py
+HM_PLV_take_mayor = {
+	hidden_effect = {
+		clr_country_flag = HM_PLV_path_hoa
+		clr_country_flag = HM_PLV_path_dev
+		clr_country_flag = HM_PLV_path_wake
+		set_country_flag = HM_PLV_path_mayor
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_hoa_idea
+		}
+		remove_ideas = HM_PLV_rule_hoa_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_dev_idea
+		}
+		remove_ideas = HM_PLV_rule_dev_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_wake_idea
+		}
+		remove_ideas = HM_PLV_rule_wake_idea
+	}
+
+	add_ideas = HM_PLV_rule_mayor_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_PLV_town
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_PLV_party_TheMayorofPleasantValley
+		name = HM_PLV_party_TheMayorofPleasantValley
+	}
+
+}
+
+HM_PLV_take_hoa = {
+	hidden_effect = {
+		clr_country_flag = HM_PLV_path_mayor
+		clr_country_flag = HM_PLV_path_dev
+		clr_country_flag = HM_PLV_path_wake
+		set_country_flag = HM_PLV_path_hoa
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_mayor_idea
+		}
+		remove_ideas = HM_PLV_rule_mayor_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_dev_idea
+		}
+		remove_ideas = HM_PLV_rule_dev_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_wake_idea
+		}
+		remove_ideas = HM_PLV_rule_wake_idea
+	}
+
+	add_ideas = HM_PLV_rule_hoa_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_PLV_hoa
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_PLV_party_HomeownersAssociation
+		name = HM_PLV_party_HomeownersAssociation
+	}
+
+	HM_PLV_dorothy = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = anomalous_rule
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+
+HM_PLV_take_dev = {
+	hidden_effect = {
+		clr_country_flag = HM_PLV_path_mayor
+		clr_country_flag = HM_PLV_path_hoa
+		clr_country_flag = HM_PLV_path_wake
+		set_country_flag = HM_PLV_path_dev
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_mayor_idea
+		}
+		remove_ideas = HM_PLV_rule_mayor_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_hoa_idea
+		}
+		remove_ideas = HM_PLV_rule_hoa_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_wake_idea
+		}
+		remove_ideas = HM_PLV_rule_wake_idea
+	}
+
+	add_ideas = HM_PLV_rule_dev_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_PLV_estates
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_PLV_party_GreenlawnDevelopmentCompany
+		name = HM_PLV_party_GreenlawnDevelopmentCompany
+	}
+
+	HM_PLV_greene = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = anomalous_rule
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+
+HM_PLV_take_wake = {
+	hidden_effect = {
+		clr_country_flag = HM_PLV_path_mayor
+		clr_country_flag = HM_PLV_path_hoa
+		clr_country_flag = HM_PLV_path_dev
+		set_country_flag = HM_PLV_path_wake
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_mayor_idea
+		}
+		remove_ideas = HM_PLV_rule_mayor_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_hoa_idea
+		}
+		remove_ideas = HM_PLV_rule_hoa_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PLV_rule_dev_idea
+		}
+		remove_ideas = HM_PLV_rule_dev_idea
+	}
+
+	add_ideas = HM_PLV_rule_wake_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_PLV_awake
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_PLV_party_TheBadgers
+		name = HM_PLV_party_TheBadgers
+	}
+
+	HM_PLV_coach = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = anomalous_rule
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+

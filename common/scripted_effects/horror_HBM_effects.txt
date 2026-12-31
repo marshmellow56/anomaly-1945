@@ -1,0 +1,67 @@
+# The Houston Batman overhaul. Built by kit/build_kit.py
+HM_HBM_take_flock = {
+	hidden_effect = {
+		clr_country_flag = HM_HBM_path_hunt
+		set_country_flag = HM_HBM_path_flock
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_HBM_rule_hunt_idea
+		}
+		remove_ideas = HM_HBM_rule_hunt_idea
+	}
+
+	add_ideas = HM_HBM_rule_flock_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_HBM_party_TheRooftopPeople
+		name = HM_HBM_party_TheRooftopPeople
+	}
+
+}
+
+HM_HBM_take_hunt = {
+	hidden_effect = {
+		clr_country_flag = HM_HBM_path_flock
+		set_country_flag = HM_HBM_path_hunt
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_HBM_rule_flock_idea
+		}
+		remove_ideas = HM_HBM_rule_flock_idea
+	}
+
+	add_ideas = HM_HBM_rule_hunt_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_HBM_party_TheManinthePecanTree
+		name = HM_HBM_party_TheManinthePecanTree
+	}
+
+}
+

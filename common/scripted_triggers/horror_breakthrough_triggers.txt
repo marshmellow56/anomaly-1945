@@ -1,0 +1,18 @@
+# horror: who may buy an occult breakthrough. Built by dec27/breakthrough.py
+HM_can_seek_breakthrough = {
+	OR = {
+		has_country_flag = HM_breakthrough_branch
+		AND = {
+			OR = {
+				has_country_flag = HM_breakthrough_state
+				# Colorado holds its state from the start
+				original_tag = RMG
+				has_completed_focus = HM_KWS_pol_core
+			}
+			OR = {
+				has_facility_specialization = specialization_occult
+				NOT = { has_dlc = "Gotterdammerung" }
+			}
+		}
+	}
+}

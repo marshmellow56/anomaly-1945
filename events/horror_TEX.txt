@@ -1,0 +1,1097 @@
+# The Second Republic of Texas overhaul. Built by kit/build_kit.py
+add_namespace = hm_tex
+country_event = {
+	id = hm_tex.10
+	title = hm_tex.10.t
+	desc = hm_tex.10.d
+	picture = GFX_report_event_generic_parliament
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.10.a
+		trigger = {
+			has_country_flag = HM_TEX_run_lbj
+		}
+		set_country_flag = HM_TEX_elected
+		HM_TEX_take_lbj = yes
+		hidden_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						HM_TEX_votes < 70
+					}
+				}
+				country_event = {
+					id = hm_tex.12
+					days = 6
+				}
+			}
+		}
+	}
+
+	option = {
+		name = hm_tex.10.b
+		trigger = {
+			has_country_flag = HM_TEX_run_coke
+		}
+		set_country_flag = HM_TEX_elected
+		HM_TEX_take_coke = yes
+		hidden_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						HM_TEX_votes < 70
+					}
+				}
+				country_event = {
+					id = hm_tex.12
+					days = 6
+				}
+			}
+		}
+	}
+
+	option = {
+		name = hm_tex.10.c
+		trigger = {
+			has_country_flag = HM_TEX_run_hobby
+		}
+		set_country_flag = HM_TEX_elected
+		HM_TEX_take_hobby = yes
+		hidden_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						HM_TEX_votes < 70
+					}
+				}
+				country_event = {
+					id = hm_tex.12
+					days = 6
+				}
+			}
+		}
+	}
+
+	option = {
+		name = hm_tex.10.e
+		trigger = {
+			has_country_flag = HM_TEX_run_rai
+		}
+		set_country_flag = HM_TEX_elected
+		HM_TEX_take_rai = yes
+		hidden_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						HM_TEX_votes < 70
+					}
+				}
+				country_event = {
+					id = hm_tex.12
+					days = 6
+				}
+			}
+		}
+	}
+
+	option = {
+		name = hm_tex.10.f
+		trigger = {
+			has_country_flag = HM_TEX_run_dies
+		}
+		set_country_flag = HM_TEX_elected
+		HM_TEX_take_dies = yes
+		hidden_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						HM_TEX_votes < 70
+					}
+				}
+				country_event = {
+					id = hm_tex.12
+					days = 6
+				}
+			}
+		}
+	}
+
+	option = {
+		name = hm_tex.10.g
+		trigger = {
+			has_country_flag = HM_TEX_run_hal
+		}
+		set_country_flag = HM_TEX_elected
+		HM_TEX_take_hal = yes
+		hidden_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						HM_TEX_votes < 70
+					}
+				}
+				country_event = {
+					id = hm_tex.12
+					days = 6
+				}
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_tex.12
+	title = hm_tex.12.t
+	desc = hm_tex.12.d
+	picture = GFX_report_event_generic_read_write
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.12.a
+		ai_chance = {
+			base = 35
+		}
+		custom_effect_tooltip = HM_TEX_ranger_up14_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 14
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = 0.02
+	}
+
+	option = {
+		name = hm_tex.12.b
+		ai_chance = {
+			base = 45
+		}
+		add_political_power = -70
+	}
+
+	option = {
+		name = hm_tex.12.c
+		ai_chance = {
+			base = 20
+		}
+		add_timed_idea = {
+			idea = HM_TEX_t_doubt_idea
+			days = 240
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_tex.14
+	title = hm_tex.14.t
+	desc = hm_tex.14.d
+	picture = GFX_report_event_generic_rally
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.14.a
+		ai_chance = {
+			base = 45
+		}
+		add_political_power = -40
+		custom_effect_tooltip = HM_TEX_votes_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_votes = 8
+			}
+			clamp_variable = {
+				var = HM_TEX_votes
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_tex.14.b
+		ai_chance = {
+			base = 35
+		}
+		custom_effect_tooltip = HM_TEX_votes_up12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_votes = 12
+			}
+			clamp_variable = {
+				var = HM_TEX_votes
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.03
+	}
+
+	option = {
+		name = hm_tex.14.c
+		ai_chance = {
+			base = 20
+		}
+		custom_effect_tooltip = HM_TEX_votes_up3_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_votes = 3
+			}
+			clamp_variable = {
+				var = HM_TEX_votes
+				min = 0
+				max = 100
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment_1
+			amount = 200
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_tex.15
+	title = hm_tex.15.t
+	desc = hm_tex.15.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.15.a
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = HM_TEX_ranger_up6_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 6
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_TEX_votes_up6_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_votes = 6
+			}
+			clamp_variable = {
+				var = HM_TEX_votes
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_tex.15.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_TEX_votes_down4_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_votes = -4
+			}
+			clamp_variable = {
+				var = HM_TEX_votes
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = 0.02
+	}
+
+	option = {
+		name = hm_tex.15.c
+		ai_chance = {
+			base = 10
+		}
+		custom_effect_tooltip = HM_TEX_votes_up6_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_votes = 6
+			}
+			clamp_variable = {
+				var = HM_TEX_votes
+				min = 0
+				max = 100
+			}
+		}
+		add_manpower = -300
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_tex.16
+	title = hm_tex.16.t
+	desc = hm_tex.16.d
+	picture = GFX_report_event_generic_calm_farmers
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.16.a
+		ai_chance = {
+			base = 55
+		}
+		add_manpower = 3000
+		add_stability = 0.04
+		add_tech_bonus = {
+			name = HM_TEX_research
+			bonus = 1.0
+			uses = 1
+			category = industry
+			category = electronics
+		}
+	}
+
+	option = {
+		name = hm_tex.16.b
+		ai_chance = {
+			base = 25
+			modifier = {
+				factor = 0
+				NOT = {
+					country_exists = GXT
+				}
+			}
+		}
+		army_experience = 20
+		add_manpower = 4000
+		add_stability = -0.03
+	}
+
+	option = {
+		name = hm_tex.16.c
+		ai_chance = {
+			base = 20
+		}
+		add_political_power = -30
+		add_war_support = 0.04
+	}
+
+}
+
+country_event = {
+	id = hm_tex.17
+	title = hm_tex.17.t
+	desc = hm_tex.17.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.17.a
+		ai_chance = {
+			base = 45
+		}
+		custom_effect_tooltip = HM_TEX_ranger_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 8
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = 0.04
+	}
+
+	option = {
+		name = hm_tex.17.b
+		trigger = {
+			has_completed_focus = HM_TEX_d_root
+		}
+		ai_chance = {
+			base = 35
+		}
+		HM_sp_breakthrough = yes
+		if = {
+			limit = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			add_tech_bonus = {
+				name = HM_TEX_research
+				bonus = 0.5
+				uses = 1
+				category = cat_anomalous
+			}
+		}
+		army_experience = 15
+	}
+
+	option = {
+		name = hm_tex.17.c
+		ai_chance = {
+			base = 20
+		}
+		add_stability = -0.03
+		add_political_power = 30
+	}
+
+}
+
+country_event = {
+	id = hm_tex.18
+	title = hm_tex.18.t
+	desc = hm_tex.18.d
+	picture = GFX_report_event_generic_conference
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.18.a
+		ai_chance = {
+			base = 1
+		}
+		add_political_power = 25
+	}
+
+}
+
+country_event = {
+	id = hm_tex.19
+	title = hm_tex.19.t
+	desc = hm_tex.19.d
+	picture = GFX_report_event_generic_conference
+	fire_only_once = no
+	is_triggered_only = yes
+	hidden = yes
+	immediate = {
+		clr_country_flag = HM_TEX_billed
+		if = {
+			limit = {
+				has_country_flag = HM_TEX_path_dies
+				check_variable = {
+					HM_TEX_klan > 49
+				}
+				NOT = {
+					check_variable = {
+						HM_TEX_pulpit > HM_TEX_klan
+					}
+				}
+			}
+			country_event = {
+				id = hm_tex.20
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = HM_TEX_path_dies
+				check_variable = {
+					HM_TEX_pulpit > 49
+				}
+			}
+			country_event = {
+				id = hm_tex.21
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = HM_TEX_path_rai
+				check_variable = {
+					HM_TEX_reds > 49
+				}
+			}
+			random_list = {
+				60 = {
+					country_event = {
+						id = hm_tex.22
+					}
+				}
+				40 = {
+					country_event = {
+						id = hm_tex.24
+					}
+				}
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_tex.20
+	title = hm_tex.20.t
+	desc = hm_tex.20.d
+	picture = GFX_report_event_generic_rally2
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.20.a
+		ai_chance = {
+			base = 70
+		}
+		HM_TEX_take_klan = yes
+	}
+
+	option = {
+		name = hm_tex.20.b
+		trigger = {
+			check_variable = {
+				HM_TEX_ranger > 34
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+		custom_effect_tooltip = HM_TEX_klan_down45_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_klan = -45
+			}
+			clamp_variable = {
+				var = HM_TEX_klan
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_TEX_ranger_up30_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 30
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.15
+		add_manpower = -4000
+	}
+
+}
+
+country_event = {
+	id = hm_tex.21
+	title = hm_tex.21.t
+	desc = hm_tex.21.d
+	picture = GFX_report_event_german_speech
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.21.a
+		ai_chance = {
+			base = 70
+		}
+		HM_TEX_take_fund = yes
+	}
+
+	option = {
+		name = hm_tex.21.b
+		trigger = {
+			check_variable = {
+				HM_TEX_ranger > 34
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+		custom_effect_tooltip = HM_TEX_pulpit_down45_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_pulpit = -45
+			}
+			clamp_variable = {
+				var = HM_TEX_pulpit
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_TEX_ranger_up30_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 30
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.15
+		add_manpower = -4000
+	}
+
+}
+
+country_event = {
+	id = hm_tex.22
+	title = hm_tex.22.t
+	desc = hm_tex.22.d
+	picture = GFX_report_event_generic_strike
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.22.a
+		ai_chance = {
+			base = 70
+		}
+		HM_TEX_take_red = yes
+	}
+
+	option = {
+		name = hm_tex.22.b
+		trigger = {
+			has_stability > 0.40
+		}
+		ai_chance = {
+			base = 30
+		}
+		custom_effect_tooltip = HM_TEX_reds_down45_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_reds = -45
+			}
+			clamp_variable = {
+				var = HM_TEX_reds
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_TEX_ranger_up20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 20
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.12
+	}
+
+}
+
+country_event = {
+	id = hm_tex.24
+	title = hm_tex.24.t
+	desc = hm_tex.24.d
+	picture = GFX_report_event_generic_handshake
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.24.a
+		ai_chance = {
+			base = 1
+		}
+		custom_effect_tooltip = HM_TEX_reds_down12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_reds = -12
+			}
+			clamp_variable = {
+				var = HM_TEX_reds
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = 0.03
+	}
+
+}
+
+country_event = {
+	id = hm_tex.11
+	title = hm_tex.11.t
+	desc = hm_tex.11.d
+	picture = GFX_report_event_generic_stock_traders
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.11.a
+		ai_chance = {
+			base = 60
+		}
+		HM_TEX_take_baron = yes
+		custom_effect_tooltip = HM_TEX_grip_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_grip = 10
+			}
+			clamp_variable = {
+				var = HM_TEX_grip
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_tex.11.b
+		ai_chance = {
+			base = 40
+		}
+		HM_TEX_take_baron = yes
+		custom_effect_tooltip = HM_TEX_grip_down12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_grip = -12
+			}
+			clamp_variable = {
+				var = HM_TEX_grip
+				min = 0
+				max = 100
+			}
+		}
+		add_popularity = {
+			ideology = anarchist
+			popularity = 0.12
+		}
+		add_manpower = 5000
+	}
+
+}
+
+country_event = {
+	id = hm_tex.13
+	title = hm_tex.13.t
+	desc = hm_tex.13.d
+	picture = GFX_report_event_generic_riot
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.13.a
+		ai_chance = {
+			base = 75
+		}
+		HM_TEX_take_anar = yes
+	}
+
+	option = {
+		name = hm_tex.13.b
+		trigger = {
+			has_political_power > 100
+			NOT = {
+				has_country_flag = HM_TEX_paid
+			}
+		}
+		ai_chance = {
+			base = 25
+		}
+		set_country_flag = HM_TEX_paid
+		custom_effect_tooltip = HM_TEX_grip_up28_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_grip = 28
+			}
+			clamp_variable = {
+				var = HM_TEX_grip
+				min = 0
+				max = 100
+			}
+		}
+		add_political_power = -120
+		random_owned_controlled_state = {
+			limit = {
+				industrial_complex > 1
+			}
+			remove_building = {
+				type = industrial_complex
+				level = 2
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_tex.30
+	title = hm_tex.30.t
+	desc = hm_tex.30.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.30.a
+		ai_chance = {
+			base = 65
+		}
+		country_event = {
+			id = hm_tex.31
+			days = 1
+		}
+	}
+
+	option = {
+		name = hm_tex.30.b
+		trigger = {
+			has_country_flag = HM_TEX_armed
+		}
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_TEX_ranger_down70_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = -70
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.10
+		add_manpower = -6000
+		army_experience = 25
+	}
+
+	option = {
+		name = hm_tex.30.c
+		trigger = {
+			has_stability > 0.55
+			NOT = {
+				has_country_flag = HM_TEX_armed
+			}
+		}
+		ai_chance = {
+			base = 15
+		}
+		custom_effect_tooltip = HM_TEX_ranger_down45_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = -45
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.18
+		add_manpower = -9000
+	}
+
+}
+
+country_event = {
+	id = hm_tex.31
+	title = hm_tex.31.t
+	desc = hm_tex.31.d
+	picture = GFX_report_event_generic_conference
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.31.a
+		ai_chance = {
+			base = 55
+		}
+		HM_TEX_take_rang = yes
+		hidden_effect = {
+			set_variable = {
+				HM_TEX_ranger = 50
+			}
+		}
+	}
+
+	option = {
+		name = hm_tex.31.b
+		ai_chance = {
+			base = 45
+		}
+		HM_TEX_take_guided = yes
+		hidden_effect = {
+			set_variable = {
+				HM_TEX_ranger = 50
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_tex.221
+	title = hm_tex.221.t
+	desc = hm_tex.221.d
+	picture = GFX_report_event_generic_peaceful_annexation
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.221.a
+		ai_chance = {
+			base = 55
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_tex.221.b
+		ai_chance = {
+			base = 45
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_tex.230
+	title = hm_tex.230.t
+	desc = hm_tex.230.d
+	picture = GFX_report_event_generic_handshake
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.230.a
+		ai_chance = {
+			base = 65
+			modifier = {
+				factor = 0
+				is_in_faction = yes
+			}
+		}
+		if = {
+			limit = {
+				is_in_faction = yes
+			}
+			leave_faction = yes
+		}
+		FROM = {
+			add_to_faction = ROOT
+		}
+	}
+
+	option = {
+		name = hm_tex.230.b
+		ai_chance = {
+			base = 35
+		}
+		add_political_power = 25
+	}
+
+}
+
+country_event = {
+	id = hm_tex.231
+	title = hm_tex.231.t
+	desc = hm_tex.231.d
+	picture = GFX_report_event_generic_parliament
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.231.a
+		ai_chance = {
+			base = 60
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+		}
+		FROM = {
+			annex_country = {
+				target = ROOT
+				transfer_troops = yes
+			}
+		}
+	}
+
+	option = {
+		name = hm_tex.231.b
+		ai_chance = {
+			base = 40
+		}
+		add_stability = 0.05
+	}
+
+}
+
+country_event = {
+	id = hm_tex.202
+	title = hm_tex.202.t
+	desc = hm_tex.202.d
+	picture = GFX_report_event_generic_parliament
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_tex.203
+	title = hm_tex.203.t
+	desc = hm_tex.203.d
+	picture = GFX_report_event_generic_conference
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tex.203.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

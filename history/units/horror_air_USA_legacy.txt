@@ -1,0 +1,25 @@
+air_wings = {
+	37 = {
+		fighter_equipment_1 = { owner = "USA" amount = 75 }
+		CAS_equipment_1 = { owner = "USA" amount = 30 }
+		tac_bomber_equipment_1 = { owner = "USA" amount = 25 }
+		nav_bomber_equipment_1 = { owner = "USA" amount = 60 }
+		cv_fighter_equipment_1 = { owner = "USA" amount = 60 }
+		cv_nav_bomber_equipment_1 = { owner = "USA" amount = 60 }
+	}
+	43 = {
+		fighter_equipment_1 = { owner = "USA" amount = 75 }
+		CAS_equipment_1 = { owner = "USA" amount = 30 }
+		tac_bomber_equipment_1 = { owner = "USA" amount = 25 }
+	}
+	48 = {
+		fighter_equipment_1 = { owner = "USA" amount = 75 }
+		CAS_equipment_1 = { owner = "USA" amount = 30 }
+		tac_bomber_equipment_1 = { owner = "USA" amount = 25 }
+	}
+	51 = {
+		fighter_equipment_1 = { owner = "USA" amount = 75 }
+		CAS_equipment_1 = { owner = "USA" amount = 30 }
+		tac_bomber_equipment_1 = { owner = "USA" amount = 25 }
+	}
+}

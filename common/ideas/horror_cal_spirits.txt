@@ -1,0 +1,139 @@
+# Focus spirits of the small California nations. Built by cal/build_cal.py
+ideas = {
+	country = {
+		HM_KWS_path_a_spirit = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.10
+				army_org_factor = 0.05
+			}
+		}
+
+		HM_KWS_path_b_spirit = {
+			picture = generic_agrarian_society
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.10
+				consumer_goods_factor = -0.03
+			}
+		}
+
+		HM_KWS_path_c_spirit = {
+			picture = generic_deal_with_the_devil
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.10
+				war_support_factor = 0.10
+			}
+		}
+
+		HM_KWS_eco_build_spirit = {
+			picture = generic_build_infrastructure
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.10
+			}
+		}
+
+		HM_KWS_eco_prod_spirit = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.10
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+
+		HM_KWS_army_plan_spirit = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				planning_speed = 0.10
+				max_planning = 0.10
+				training_time_army_factor = -0.10
+			}
+		}
+
+		HM_KWS_army_man_spirit = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription = 0.01
+			}
+		}
+
+		HM_KWS_army_elite_spirit = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 0.05
+				land_night_attack = 0.10
+			}
+		}
+
+		HM_KWS_army_cap_spirit = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_org_factor = 0.05
+			}
+		}
+	}
+}

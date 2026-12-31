@@ -1,0 +1,26 @@
+state={
+	id=176
+	name="STATE_176"
+	resources={
+		coal=4
+		oil=1
+	}
+
+	history={
+		owner = BRG
+		add_core_of = BRG
+		victory_points = { 6842 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		207 642 1112 2531 6842 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

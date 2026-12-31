@@ -1,0 +1,4601 @@
+# Colorado Command overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_RMG_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = RMG
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_RMG_ex_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 1180
+	}
+
+	focus = {
+		id = HM_RMG_ex_root
+		icon = GFX_focus_generic_mountain_fortification
+		x = 17
+		y = 0
+		cost = 3
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 1000
+		}
+		completion_reward = {
+			set_country_flag = HM_RMG_stage2
+			country_event = {
+				id = hm_rmg.202
+				days = 1
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_template_TenthMountainDivision
+					}
+				}
+				set_country_flag = HM_RMG_template_TenthMountainDivision
+				division_template = {
+					name = "Tenth Mountain Division"
+					regiments = {
+						mountaineers = {
+							x = 0
+							y = 0
+						}
+						mountaineers = {
+							x = 0
+							y = 1
+						}
+						mountaineers = {
+							x = 0
+							y = 2
+						}
+						mountaineers = {
+							x = 1
+							y = 0
+						}
+						mountaineers = {
+							x = 1
+							y = 1
+						}
+						mountaineers = {
+							x = 1
+							y = 2
+						}
+						mountaineers = {
+							x = 2
+							y = 0
+						}
+						mountaineers = {
+							x = 2
+							y = 1
+						}
+						mountaineers = {
+							x = 2
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						artillery = {
+							x = 0
+							y = 1
+						}
+						recon = {
+							x = 0
+							y = 2
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Tenth Mountain Division\" division_template = \"Tenth Mountain Division\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 68
+				}
+				add_state_core = 68
+			}
+			if = {
+				limit = {
+					owns_state = 102
+				}
+				add_state_core = 102
+			}
+			if = {
+				limit = {
+					owns_state = 175
+				}
+				add_state_core = 175
+			}
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HM_RMG_wc_root
+		icon = GFX_goal_generic_alliance
+		prerequisite = {
+			focus = HM_RMG_ex_root
+		}
+		x = 17
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			add_political_power = 60
+			custom_effect_tooltip = HM_RMG_rep_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_rep = 10
+				}
+				clamp_variable = {
+					var = HM_RMG_rep
+					min = 0
+					max = 100
+				}
+			}
+			add_ideas = HM_RMG_wc_root_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_wc_WYG
+		icon = GFX_focus_generic_treaty
+		prerequisite = {
+			focus = HM_RMG_wc_root
+		}
+		x = 13
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			country_exists = WYG
+			WYG = {
+				is_subject = no
+				NOT = {
+					has_war_with = ROOT
+				}
+				HM_compact_government = yes
+				HM_compact_won_WYG = yes
+			}
+		}
+		ai_will_do = {
+			factor = 200
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_wc_WYG_tt
+			hidden_effect = {
+				WYG = {
+					if = {
+						limit = {
+							NOT = {
+								is_in_faction_with = ROOT
+							}
+						}
+						country_event = {
+							id = hm_rmg.230
+							days = 1
+						}
+					}
+				}
+			}
+			add_fuel = 15000
+		}
+	}
+
+	focus = {
+		id = HM_RMG_wc_NBG
+		icon = GFX_focus_generic_farmland
+		prerequisite = {
+			focus = HM_RMG_wc_root
+		}
+		x = 15
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		available = {
+			country_exists = NBG
+			NBG = {
+				is_subject = no
+				NOT = {
+					has_war_with = ROOT
+				}
+				HM_compact_government = yes
+				HM_compact_won_NBG = yes
+			}
+		}
+		ai_will_do = {
+			factor = 200
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_wc_NBG_tt
+			hidden_effect = {
+				NBG = {
+					if = {
+						limit = {
+							NOT = {
+								is_in_faction_with = ROOT
+							}
+						}
+						country_event = {
+							id = hm_rmg.230
+							days = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_wc_OKG
+		icon = GFX_focus_generic_arms_trade
+		prerequisite = {
+			focus = HM_RMG_wc_root
+		}
+		x = 17
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			country_exists = OKG
+			OKG = {
+				is_subject = no
+				NOT = {
+					has_war_with = ROOT
+				}
+				HM_compact_government = yes
+				HM_compact_won_OKG = yes
+			}
+		}
+		ai_will_do = {
+			factor = 200
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_wc_OKG_tt
+			hidden_effect = {
+				OKG = {
+					if = {
+						limit = {
+							NOT = {
+								is_in_faction_with = ROOT
+							}
+						}
+						country_event = {
+							id = hm_rmg.230
+							days = 1
+						}
+					}
+				}
+			}
+			add_fuel = 25000
+		}
+	}
+
+	focus = {
+		id = HM_RMG_wc_NMX
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = {
+			focus = HM_RMG_wc_root
+		}
+		x = 19
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		available = {
+			country_exists = NMX
+			NMX = {
+				is_subject = no
+				NOT = {
+					has_war_with = ROOT
+				}
+				HM_compact_government = yes
+				HM_compact_won_NMX = yes
+			}
+		}
+		ai_will_do = {
+			factor = 200
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_wc_NMX_tt
+			hidden_effect = {
+				NMX = {
+					if = {
+						limit = {
+							NOT = {
+								is_in_faction_with = ROOT
+							}
+						}
+						country_event = {
+							id = hm_rmg.230
+							days = 1
+						}
+					}
+				}
+			}
+			add_tech_bonus = {
+				name = HM_RMG_research
+				bonus = 1.0
+				uses = 1
+				category = nuclear
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_wc_AZG
+		icon = GFX_focus_generic_conference
+		prerequisite = {
+			focus = HM_RMG_wc_root
+		}
+		x = 21
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		available = {
+			country_exists = AZG
+			AZG = {
+				is_subject = no
+				NOT = {
+					has_war_with = ROOT
+				}
+				HM_compact_government = yes
+				HM_compact_won_AZG = yes
+			}
+		}
+		ai_will_do = {
+			factor = 200
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_wc_AZG_tt
+			hidden_effect = {
+				AZG = {
+					if = {
+						limit = {
+							NOT = {
+								is_in_faction_with = ROOT
+							}
+						}
+						country_event = {
+							id = hm_rmg.230
+							days = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_resource = {
+					type = steel
+					amount = 6
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_wc_rail
+		icon = GFX_focus_generic_railroad
+		prerequisite = {
+			focus = HM_RMG_wc_WYG
+			focus = HM_RMG_wc_NBG
+			focus = HM_RMG_wc_OKG
+			focus = HM_RMG_wc_NMX
+			focus = HM_RMG_wc_AZG
+		}
+		x = 15
+		y = 3
+		cost = 6
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_wcrail_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						owns_state = 68
+						country_exists = WYG
+						WYG = {
+							is_in_faction_with = ROOT
+							owns_state = 49
+						}
+					}
+					build_railway = {
+						level = 2
+						start_state = 68
+						target_state = 49
+						build_only_on_allied = yes
+					}
+				}
+				if = {
+					limit = {
+						owns_state = 68
+						country_exists = NBG
+						NBG = {
+							is_in_faction_with = ROOT
+							owns_state = 57
+						}
+					}
+					build_railway = {
+						level = 2
+						start_state = 68
+						target_state = 57
+						build_only_on_allied = yes
+					}
+				}
+				if = {
+					limit = {
+						owns_state = 68
+						country_exists = NMX
+						NMX = {
+							is_in_faction_with = ROOT
+							owns_state = 44
+						}
+					}
+					build_railway = {
+						level = 2
+						start_state = 68
+						target_state = 44
+						build_only_on_allied = yes
+					}
+				}
+			}
+			add_ideas = HM_RMG_wc_rail_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_wc_arms
+		icon = GFX_focus_generic_mass_production
+		prerequisite = {
+			focus = HM_RMG_wc_WYG
+			focus = HM_RMG_wc_NBG
+			focus = HM_RMG_wc_OKG
+			focus = HM_RMG_wc_NMX
+			focus = HM_RMG_wc_AZG
+		}
+		x = 19
+		y = 3
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_wcarms_tt
+			hidden_effect = {
+				every_other_country = {
+					limit = {
+						is_in_faction_with = ROOT
+						HM_compact_state = yes
+					}
+					add_equipment_to_stockpile = {
+						type = infantry_equipment_1
+						amount = 1500
+						producer = ROOT
+					}
+					add_equipment_to_stockpile = {
+						type = artillery_equipment_1
+						amount = 80
+						producer = ROOT
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_RMG_wc_arms_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_wc_cap
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_RMG_wc_rail
+		}
+		prerequisite = {
+			focus = HM_RMG_wc_arms
+		}
+		x = 17
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_av_wc3_tt
+				count_triggers = {
+					amount = 3
+					AND = {
+						country_exists = WYG
+						WYG = {
+							is_in_faction_with = ROOT
+						}
+					}
+					AND = {
+						country_exists = NBG
+						NBG = {
+							is_in_faction_with = ROOT
+						}
+					}
+					AND = {
+						country_exists = OKG
+						OKG = {
+							is_in_faction_with = ROOT
+						}
+					}
+					AND = {
+						country_exists = NMX
+						NMX = {
+							is_in_faction_with = ROOT
+						}
+					}
+					AND = {
+						country_exists = AZG
+						AZG = {
+							is_in_faction_with = ROOT
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_wc_staff_idea
+			custom_effect_tooltip = HM_RMG_wcstaff_tt
+			hidden_effect = {
+				every_other_country = {
+					limit = {
+						is_in_faction_with = ROOT
+						HM_compact_state = yes
+					}
+					add_ideas = HM_RMG_wc_staff_idea
+				}
+			}
+			add_command_power = 30
+		}
+	}
+
+	focus = {
+		id = HM_RMG_mr_root
+		icon = GFX_focus_generic_conference
+		prerequisite = {
+			focus = HM_RMG_ex_root
+		}
+		x = 30
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_rep_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_rep = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_rep
+					min = 0
+					max = 100
+				}
+			}
+			add_ideas = HM_RMG_mr_root_idea
+			set_country_flag = HM_RMG_desk
+		}
+	}
+
+	focus = {
+		id = HM_RMG_mr_wire
+		icon = GFX_focus_generic_radio_communication
+		prerequisite = {
+			focus = HM_RMG_mr_root
+		}
+		x = 30
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 25
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_rep_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_rep = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_rep
+					min = 0
+					max = 100
+				}
+			}
+			add_tech_bonus = {
+				name = HM_RMG_research
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = radar_station
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = radar_station
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_cg_root
+		icon = GFX_goal_generic_political_pressure
+		x = 45
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			add_political_power = 60
+			if = {
+				limit = {
+					has_idea = HM_RMG_brass_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_RMG_brass_idea
+					add_idea = HM_RMG_brassb_idea
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_st_1
+		icon = GFX_focus_generic_military_dictatorship
+		prerequisite = {
+			focus = HM_RMG_cg_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_co_1
+			focus = HM_RMG_fa_1
+			focus = HM_RMG_un_1
+		}
+		x = 40
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_RMG_take_staff = yes
+			add_command_power = 25
+		}
+	}
+
+	focus = {
+		id = HM_RMG_st_2
+		icon = GFX_focus_generic_self_management
+		prerequisite = {
+			focus = HM_RMG_st_1
+		}
+		x = 40
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_brass_idea
+				}
+				remove_ideas = HM_RMG_brass_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_brassb_idea
+				}
+				remove_ideas = HM_RMG_brassb_idea
+			}
+			add_ideas = HM_RMG_st_2_idea
+			HM_RMG_brandt = {
+				add_field_marshal_role = {
+					traits = { trickster }
+					skill = 4
+					attack_skill = 4
+					defense_skill = 3
+					planning_skill = 4
+					logistics_skill = 3
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_st_3
+		icon = GFX_focus_generic_military_academy
+		prerequisite = {
+			focus = HM_RMG_st_2
+		}
+		x = 40
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_st_3_idea
+			add_doctrine_cost_reduction = { name = HM_doc_defensive_postures cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_defensive_postures bonus = 0.25 days = 365 sub_doctrine = defensive_postures }
+			army_experience = 30
+		}
+	}
+
+	focus = {
+		id = HM_RMG_co_1
+		icon = GFX_focus_generic_election
+		prerequisite = {
+			focus = HM_RMG_cg_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_st_1
+			focus = HM_RMG_fa_1
+			focus = HM_RMG_un_1
+		}
+		x = 43
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 25
+		}
+		completion_reward = {
+			HM_RMG_take_states = yes
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_RMG_co_2
+		icon = GFX_focus_generic_vote
+		prerequisite = {
+			focus = HM_RMG_co_1
+		}
+		x = 43
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_brass_idea
+				}
+				remove_ideas = HM_RMG_brass_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_brassb_idea
+				}
+				remove_ideas = HM_RMG_brassb_idea
+			}
+			add_popularity = {
+				ideology = progressive
+				popularity = 0.10
+			}
+			add_manpower = 8000
+			add_ideas = HM_RMG_co_2_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_co_3
+		icon = GFX_focus_generic_happy_cheer
+		prerequisite = {
+			focus = HM_RMG_co_2
+		}
+		x = 43
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_RMG_co_3_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_fa_1
+		icon = GFX_goal_support_democracy
+		prerequisite = {
+			focus = HM_RMG_cg_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_st_1
+			focus = HM_RMG_co_1
+			focus = HM_RMG_un_1
+		}
+		x = 46
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 25
+		}
+		completion_reward = {
+			HM_RMG_take_faith = yes
+			add_war_support = 0.06
+		}
+	}
+
+	focus = {
+		id = HM_RMG_fa_2
+		icon = GFX_goal_generic_alliance
+		prerequisite = {
+			focus = HM_RMG_fa_1
+		}
+		x = 46
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		available = {
+			is_subject = no
+			country_exists = USA
+			NOT = {
+				has_war_with = USA
+			}
+			NOT = {
+				is_in_faction_with = USA
+			}
+			USA = {
+				OR = {
+					is_in_faction = no
+					is_faction_leader = yes
+				}
+				OR = {
+					has_government = conservative
+					has_government = democratic
+					has_government = progressive
+					has_government = democratic_socialist
+					has_government = authoritarian_democracy
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_goallies_tt
+			hidden_effect = {
+				HM_join_the_allies = yes
+			}
+			add_tech_bonus = {
+				name = HM_RMG_research
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_brass_idea
+				}
+				remove_ideas = HM_RMG_brass_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_brassb_idea
+				}
+				remove_ideas = HM_RMG_brassb_idea
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_fa_3
+		icon = GFX_focus_generic_reinforcing_the_supply_network
+		prerequisite = {
+			focus = HM_RMG_fa_2
+		}
+		x = 46
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 500
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 200
+			}
+			add_ideas = HM_RMG_fa_3_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_un_1
+		icon = GFX_focus_generic_expropriate_industrialist
+		prerequisite = {
+			focus = HM_RMG_cg_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_st_1
+			focus = HM_RMG_co_1
+			focus = HM_RMG_fa_1
+		}
+		x = 49
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_trust_least50_req
+				NOT = {
+					check_variable = {
+						HM_RMG_trust < 50
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			HM_RMG_take_under = yes
+			custom_effect_tooltip = HM_RMG_trust_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_trust = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_trust
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_template_LanternBattalion
+					}
+				}
+				set_country_flag = HM_RMG_template_LanternBattalion
+				division_template = {
+					name = "Lantern Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Lantern Battalion\" division_template = \"Lantern Battalion\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_un_2
+		icon = GFX_focus_generic_mine_warfare
+		prerequisite = {
+			focus = HM_RMG_un_1
+		}
+		x = 49
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_brass_idea
+				}
+				remove_ideas = HM_RMG_brass_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_brassb_idea
+				}
+				remove_ideas = HM_RMG_brassb_idea
+			}
+			custom_effect_tooltip = HM_RMG_noise_down30_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = -30
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+			add_ideas = HM_RMG_un_2_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_un_3
+		icon = GFX_focus_generic_population_growth
+		prerequisite = {
+			focus = HM_RMG_un_2
+		}
+		x = 49
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_manpower = 40000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_template_LanternBattalion
+					}
+				}
+				set_country_flag = HM_RMG_template_LanternBattalion
+				division_template = {
+					name = "Lantern Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Lantern Battalion\" division_template = \"Lantern Battalion\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Lantern Battalion\" division_template = \"Lantern Battalion\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_RMG_un_3_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_cg_mantle
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_RMG_st_3
+			focus = HM_RMG_co_3
+			focus = HM_RMG_fa_3
+			focus = HM_RMG_un_3
+		}
+		x = 45
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 30
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_cg_mantle_idea
+			add_research_slot = 1
+			add_political_power = 80
+		}
+	}
+
+	focus = {
+		id = HM_RMG_hu_root
+		icon = GFX_goal_generic_special_forces
+		x = 54
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_hunters_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_template_AnomalyHunters
+					}
+				}
+				set_country_flag = HM_RMG_template_AnomalyHunters
+				division_template = {
+					name = "Anomaly Hunters"
+					regiments = {
+						mountaineers = {
+							x = 0
+							y = 0
+						}
+						mountaineers = {
+							x = 0
+							y = 1
+						}
+						mountaineers = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						recon = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Anomaly Hunters\" division_template = \"Anomaly Hunters\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_hu_fire
+		icon = GFX_focus_generic_sabotage
+		prerequisite = {
+			focus = HM_RMG_hu_root
+		}
+		x = 53
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 300
+			}
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1.0
+				uses = 2
+				category = cat_special_forces_generic
+			}
+			add_ideas = HM_RMG_hu_fire_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_hu_book
+		icon = GFX_focus_generic_education
+		prerequisite = {
+			focus = HM_RMG_hu_root
+		}
+		x = 55
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_rep_up20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_rep = 20
+				}
+				clamp_variable = {
+					var = HM_RMG_rep
+					min = 0
+					max = 100
+				}
+			}
+			add_ideas = HM_RMG_hu_book_idea
+			add_tech_bonus = {
+				name = HM_RMG_research
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_hu_zoo
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_RMG_hu_fire
+			focus = HM_RMG_hu_book
+		}
+		x = 54
+		y = 2
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_hunters_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_RMG_hunters_idea
+					add_idea = HM_RMG_hunters2_idea
+				}
+			}
+			else = {
+				add_ideas = HM_RMG_hunters2_idea
+			}
+			add_ideas = HM_RMG_hu_zoo_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_template_AnomalyHunters
+					}
+				}
+				set_country_flag = HM_RMG_template_AnomalyHunters
+				division_template = {
+					name = "Anomaly Hunters"
+					regiments = {
+						mountaineers = {
+							x = 0
+							y = 0
+						}
+						mountaineers = {
+							x = 0
+							y = 1
+						}
+						mountaineers = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						recon = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Anomaly Hunters\" division_template = \"Anomaly Hunters\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_root
+		icon = GFX_goal_generic_production
+		x = 67
+		y = 0
+		cost = 1
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 100
+		}
+		completion_reward = {
+			set_country_flag = HM_RMG_complex
+			set_variable = {
+				HM_RMG_depth = 1
+			}
+			add_dynamic_modifier = {
+				modifier = HM_RMG_complex
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_complex_tt
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_armory
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = {
+			focus = HM_RMG_e_root
+		}
+		x = 59
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_kind_armory_tt
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 200
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_workshop
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = {
+			focus = HM_RMG_e_root
+		}
+		x = 61
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_kind_workshop_tt
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_breach
+		icon = GFX_focus_generic_mountain_fortification
+		prerequisite = {
+			focus = HM_RMG_e_root
+		}
+		x = 63
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_kind_breach_tt
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_tunnel
+		icon = GFX_focus_generic_railroad
+		prerequisite = {
+			focus = HM_RMG_e_root
+		}
+		x = 65
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_kind_tunnel_tt
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_doors_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_RMG_doors_idea
+					add_idea = HM_RMG_doorsb_idea
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_barracks
+		icon = GFX_focus_generic_manpower
+		prerequisite = {
+			focus = HM_RMG_e_root
+		}
+		x = 69
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_kind_barracks_tt
+			add_manpower = 15000
+			if = {
+				limit = {
+					has_idea = HM_RMG_full_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_RMG_full_idea
+					add_idea = HM_RMG_fullb_idea
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_lab
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = {
+			focus = HM_RMG_e_root
+		}
+		x = 71
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_kind_lab_tt
+			add_tech_bonus = {
+				name = HM_RMG_research
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_hangar
+		icon = GFX_focus_generic_air_bases
+		prerequisite = {
+			focus = HM_RMG_e_root
+		}
+		x = 73
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_kind_hangar_tt
+			add_tech_bonus = {
+				name = HM_RMG_air
+				bonus = 1.0
+				uses = 1
+				category = light_fighter
+				category = cas_bomber
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_vault
+		icon = GFX_focus_generic_stockpile_currency
+		prerequisite = {
+			focus = HM_RMG_e_root
+		}
+		x = 75
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_kind_vault_tt
+			add_fuel = 8000
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 400
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_dig
+		icon = GFX_focus_generic_mineral_prospecting
+		prerequisite = {
+			focus = HM_RMG_e_root
+		}
+		x = 67
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_dig_tt
+			add_tech_bonus = {
+				name = HM_RMG_industry
+				bonus = 1.0
+				uses = 1
+				category = excavation_tech
+			}
+			custom_effect_tooltip = HM_RMG_carts_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 10
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_template_TunnelBrigade
+					}
+				}
+				set_country_flag = HM_RMG_template_TunnelBrigade
+				division_template = {
+					name = "Tunnel Brigade"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Tunnel Brigade\" division_template = \"Tunnel Brigade\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_climax
+		icon = GFX_focus_generic_steel_mill
+		prerequisite = {
+			focus = HM_RMG_e_armory
+			focus = HM_RMG_e_workshop
+		}
+		x = 62
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_resource = {
+					type = tungsten
+					amount = 14
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_RMG_e_climax_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_hydro
+		icon = GFX_focus_generic_agricultural_subsidies
+		prerequisite = {
+			focus = HM_RMG_e_barracks
+			focus = HM_RMG_e_lab
+		}
+		x = 72
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_full_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_RMG_full_idea
+					add_idea = HM_RMG_fullb_idea
+				}
+			}
+			add_manpower = 10000
+			add_ideas = HM_RMG_e_hydro_idea
+			custom_effect_tooltip = HM_RMG_trust_up8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_trust = 8
+				}
+				clamp_variable = {
+					var = HM_RMG_trust
+					min = 0
+					max = 100
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_loud
+		icon = GFX_focus_generic_industry_3
+		prerequisite = {
+			focus = HM_RMG_e_dig
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_e_soft
+		}
+		x = 65
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = HM_RMG_industry
+				bonus = 1.0
+				uses = 2
+				category = excavation_tech
+			}
+			custom_effect_tooltip = HM_RMG_carts_up25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 25
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_RMG_noise_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+			add_ideas = HM_RMG_e_loud_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_soft
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_RMG_e_dig
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_e_loud
+		}
+		x = 69
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 14
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_trust_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_trust = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_trust
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_RMG_noise_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = -20
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+			add_ideas = HM_RMG_e_soft_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_ore
+		icon = GFX_focus_generic_coal_mining
+		prerequisite = {
+			focus = HM_RMG_e_climax
+		}
+		x = 63
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 14
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_carts_up20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 20
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			add_ideas = HM_RMG_e_ore_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_cure
+		icon = GFX_focus_generic_land_reclamation
+		prerequisite = {
+			focus = HM_RMG_e_hydro
+		}
+		x = 71
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 14
+		}
+		completion_reward = {
+			add_manpower = 12000
+			add_ideas = HM_RMG_e_cure_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_rail
+		icon = GFX_focus_generic_railroad
+		prerequisite = {
+			focus = HM_RMG_e_loud
+			focus = HM_RMG_e_soft
+		}
+		x = 67
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_doors_idea
+				}
+				remove_ideas = HM_RMG_doors_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_doorsb_idea
+				}
+				remove_ideas = HM_RMG_doorsb_idea
+			}
+			if = {
+				limit = {
+					owns_state = 68
+					owns_state = 49
+				}
+				build_railway = {
+					level = 3
+					start_state = 68
+					target_state = 49
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 68
+					owns_state = 63
+				}
+				build_railway = {
+					level = 3
+					start_state = 68
+					target_state = 63
+					build_only_on_allied = yes
+				}
+			}
+			add_ideas = HM_RMG_e_rail_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_mole
+		icon = GFX_focus_generic_concessions
+		prerequisite = {
+			focus = HM_RMG_e_rail
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_e_seal
+		}
+		x = 66
+		y = 5
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_mole_men_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_RMG_mole_men_idea
+					add_idea = HM_RMG_mole_men2_idea
+				}
+			}
+			else = {
+				add_ideas = HM_RMG_mole_men2_idea
+			}
+			custom_effect_tooltip = HM_RMG_trust_up20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_trust = 20
+				}
+				clamp_variable = {
+					var = HM_RMG_trust
+					min = 0
+					max = 100
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_seal
+		icon = GFX_focus_generic_defensive_reorganization
+		prerequisite = {
+			focus = HM_RMG_e_rail
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_e_mole
+		}
+		x = 69
+		y = 5
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_mole_men_idea
+				}
+				remove_ideas = HM_RMG_mole_men_idea
+			}
+			custom_effect_tooltip = HM_RMG_seal_tt
+			hidden_effect = {
+				set_variable = {
+					HM_RMG_trust = 0
+				}
+			}
+			add_ideas = HM_RMG_e_seal_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = HM_RMG_noise_down30_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = -30
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_below
+		icon = GFX_focus_generic_expropriate_industrialist
+		prerequisite = {
+			focus = HM_RMG_e_mole
+		}
+		x = 65
+		y = 6
+		cost = 6
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_below_tt
+			custom_effect_tooltip = HM_RMG_trust_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_trust = 10
+				}
+				clamp_variable = {
+					var = HM_RMG_trust
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_template_LanternBattalion
+					}
+				}
+				set_country_flag = HM_RMG_template_LanternBattalion
+				division_template = {
+					name = "Lantern Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Lantern Battalion\" division_template = \"Lantern Battalion\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_ceil
+		icon = GFX_focus_generic_air_defense
+		prerequisite = {
+			focus = HM_RMG_e_seal
+		}
+		x = 69
+		y = 6
+		cost = 6
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_e_ceil_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = anti_air_building
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = anti_air_building
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = HM_RMG_research
+				bonus = 1.0
+				uses = 1
+				category = nuclear
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_e_cap
+		icon = GFX_goal_generic_production2
+		prerequisite = {
+			focus = HM_RMG_e_below
+			focus = HM_RMG_e_ceil
+		}
+		prerequisite = {
+			focus = HM_RMG_e_ore
+			focus = HM_RMG_e_cure
+		}
+		x = 67
+		y = 7
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_full_idea
+				}
+				remove_ideas = HM_RMG_full_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_fullb_idea
+				}
+				remove_ideas = HM_RMG_fullb_idea
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 68
+				}
+				68 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = synthetic_refinery
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			add_ideas = HM_RMG_e_cap_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_m_root
+		icon = GFX_goal_generic_construct_military
+		x = 100
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_AIR_XP FOCUS_FILTER_NAVY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			army_experience = 25
+			air_experience = 15
+			navy_experience = 15
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_root
+		icon = GFX_focus_generic_army_doctrines_2
+		prerequisite = {
+			focus = HM_RMG_m_root
+		}
+		x = 85
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			army_experience = 25
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_mob
+		icon = GFX_focus_generic_tank_assault
+		prerequisite = {
+			focus = HM_RMG_land_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_land_fire
+			focus = HM_RMG_land_plan
+			focus = HM_RMG_land_mass
+		}
+		x = 82
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = new_mobile_warfare
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_new_mobile_warfare cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_new_mobile_warfare bonus = 0.25 days = 365 grand_doctrine = new_mobile_warfare }
+			}
+			else = {
+				army_experience = 50
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_mob_2
+		icon = GFX_focus_generic_mechanized
+		prerequisite = {
+			focus = HM_RMG_land_mob
+		}
+		x = 82
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_mobile_infantry cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_mobile_infantry bonus = 0.25 days = 365 sub_doctrine = mobile_infantry }
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_mob_3
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = {
+			focus = HM_RMG_land_mob_2
+		}
+		x = 82
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_mission_type_tactics cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_mission_type_tactics bonus = 0.25 days = 365 sub_doctrine = mission_type_tactics }
+			add_mastery_bonus = {
+				bonus = 0.25
+				days = 365
+				name = HM_RMG_land_mob
+				folder = land
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_mob_4
+		icon = GFX_focus_generic_purchase_mechanized_equipment
+		prerequisite = {
+			focus = HM_RMG_land_mob_3
+		}
+		x = 82
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.0
+				uses = 2
+				category = armor
+				category = motorized_equipment
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_mob_5
+		icon = GFX_goal_generic_build_tank
+		prerequisite = {
+			focus = HM_RMG_land_mob_4
+		}
+		x = 82
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_doc_mob_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_fire
+		icon = GFX_focus_generic_battleship_guns
+		prerequisite = {
+			focus = HM_RMG_land_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_land_mob
+			focus = HM_RMG_land_plan
+			focus = HM_RMG_land_mass
+		}
+		x = 84
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = superior_firepower
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_superior_firepower cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_superior_firepower bonus = 0.25 days = 365 grand_doctrine = superior_firepower }
+			}
+			else = {
+				army_experience = 50
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_fire_2
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = {
+			focus = HM_RMG_land_fire
+		}
+		x = 84
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_fire_concentration cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_fire_concentration bonus = 0.25 days = 365 sub_doctrine = fire_concentration }
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_fire_3
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = {
+			focus = HM_RMG_land_fire_2
+		}
+		x = 84
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_armored_infantry_support cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_armored_infantry_support bonus = 0.25 days = 365 sub_doctrine = armored_infantry_support }
+			add_mastery_bonus = {
+				bonus = 0.25
+				days = 365
+				name = HM_RMG_land_fire
+				folder = land
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_fire_4
+		icon = GFX_focus_generic_self_propelled_gun
+		prerequisite = {
+			focus = HM_RMG_land_fire_3
+		}
+		x = 84
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1.0
+				uses = 2
+				category = artillery
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 300
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_fire_5
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = {
+			focus = HM_RMG_land_fire_4
+		}
+		x = 84
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_doc_fire_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_plan
+		icon = GFX_focus_generic_advanced_military_studies
+		prerequisite = {
+			focus = HM_RMG_land_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_land_mob
+			focus = HM_RMG_land_fire
+			focus = HM_RMG_land_mass
+		}
+		x = 86
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = grand_battleplan
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_grand_battleplan cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_grand_battleplan bonus = 0.25 days = 365 grand_doctrine = grand_battleplan }
+			}
+			else = {
+				army_experience = 50
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_plan_2
+		icon = GFX_focus_generic_defensive_reorganization
+		prerequisite = {
+			focus = HM_RMG_land_plan
+		}
+		x = 86
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_defensive_postures cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_defensive_postures bonus = 0.25 days = 365 sub_doctrine = defensive_postures }
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_plan_3
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_RMG_land_plan_2
+		}
+		x = 86
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_grand_assault cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_grand_assault bonus = 0.25 days = 365 sub_doctrine = grand_assault }
+			add_mastery_bonus = {
+				bonus = 0.25
+				days = 365
+				name = HM_RMG_land_plan
+				folder = land
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_plan_4
+		icon = GFX_goal_generic_defence
+		prerequisite = {
+			focus = HM_RMG_land_plan_3
+		}
+		x = 86
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1.0
+				uses = 2
+				category = support_tech
+				category = engineers_tech
+				category = cat_fortification
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 300
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_plan_5
+		icon = GFX_goal_generic_position_armies
+		prerequisite = {
+			focus = HM_RMG_land_plan_4
+		}
+		x = 86
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_doc_plan_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_mass
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_RMG_land_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_land_mob
+			focus = HM_RMG_land_fire
+			focus = HM_RMG_land_plan
+		}
+		x = 88
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = mass_assault
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_mass_assault cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_mass_assault bonus = 0.25 days = 365 grand_doctrine = mass_assault }
+			}
+			else = {
+				army_experience = 50
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_mass_2
+		icon = GFX_focus_generic_manpower
+		prerequisite = {
+			focus = HM_RMG_land_mass
+		}
+		x = 88
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_large_unit_tactics cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_large_unit_tactics bonus = 0.25 days = 365 sub_doctrine = large_unit_tactics }
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_mass_3
+		icon = GFX_goal_generic_cavalry
+		prerequisite = {
+			focus = HM_RMG_land_mass_2
+		}
+		x = 88
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_infiltration_tactics cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_infiltration_tactics bonus = 0.25 days = 365 sub_doctrine = infiltration_tactics }
+			add_mastery_bonus = {
+				bonus = 0.25
+				days = 365
+				name = HM_RMG_land_mass
+				folder = land
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_mass_4
+		icon = GFX_goal_generic_small_arms
+		prerequisite = {
+			focus = HM_RMG_land_mass_3
+		}
+		x = 88
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.0
+				uses = 2
+				category = infantry_weapons
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 4000
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_land_mass_5
+		icon = GFX_goal_generic_attack_allies
+		prerequisite = {
+			focus = HM_RMG_land_mass_4
+		}
+		x = 88
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_doc_mass_idea
+			add_manpower = 30000
+		}
+	}
+
+	focus = {
+		id = HM_RMG_arm_guns
+		icon = GFX_goal_generic_small_arms
+		prerequisite = {
+			focus = HM_RMG_land_root
+		}
+		x = 79
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_arm_stock
+		icon = GFX_focus_generic_money_for_equipment
+		prerequisite = {
+			focus = HM_RMG_arm_guns
+		}
+		x = 78
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 4000
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 300
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 300
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_arm_tank
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = {
+			focus = HM_RMG_arm_guns
+		}
+		x = 80
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.0
+				uses = 1
+				category = armor
+				category = artillery
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_arm_shadow
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = {
+			focus = HM_RMG_arm_stock
+		}
+		prerequisite = {
+			focus = HM_RMG_arm_tank
+		}
+		x = 79
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = anti_tank_equipment_1
+				amount = 300
+			}
+			add_equipment_to_stockpile = {
+				type = anti_air_equipment_1
+				amount = 300
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_arm_men
+		icon = GFX_focus_generic_manpower
+		prerequisite = {
+			focus = HM_RMG_land_root
+		}
+		x = 91
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_arm_draft_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_arm_supply
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = {
+			focus = HM_RMG_arm_men
+		}
+		x = 90
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_arm_supply_idea
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 500
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_arm_forts
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = {
+			focus = HM_RMG_arm_men
+		}
+		x = 92
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_RMG_fort1
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_RMG_fort1
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_RMG_fort1
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_RMG_fort1
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_arm_deep
+		icon = GFX_focus_generic_mountain_fortification
+		prerequisite = {
+			focus = HM_RMG_arm_supply
+		}
+		prerequisite = {
+			focus = HM_RMG_arm_forts
+		}
+		x = 91
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_RMG_fort2
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_RMG_fort2
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_RMG_fort2
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_RMG_fort2
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = anti_air_building
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_arm_cap
+		icon = GFX_focus_generic_mountain_troops
+		prerequisite = {
+			focus = HM_RMG_land_mob_5
+			focus = HM_RMG_land_fire_5
+			focus = HM_RMG_land_plan_5
+			focus = HM_RMG_land_mass_5
+		}
+		prerequisite = {
+			focus = HM_RMG_arm_shadow
+			focus = HM_RMG_arm_deep
+		}
+		x = 85
+		y = 7
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_arm_reborn_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_root
+		icon = GFX_goal_generic_special_forces
+		prerequisite = {
+			focus = HM_RMG_land_root
+		}
+		x = 101
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		allow_branch = {
+			OR = {
+				has_dlc = "No Compromise, No Surrender"
+				has_dlc = "Arms Against Tyranny"
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_many
+		icon = GFX_focus_generic_commonwealth_build_infantry
+		prerequisite = {
+			focus = HM_RMG_sf_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_sf_few
+		}
+		x = 99
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = special_forces_quantity
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_special_forces_quantity cost_reduction = 0.5 uses = 1 category = special_forces_doctrine } add_mastery_bonus = { name = HM_doc_special_forces_quantity bonus = 0.25 days = 365 grand_doctrine = special_forces_quantity }
+			}
+			else = {
+				army_experience = 50
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_few
+		icon = GFX_focus_generic_swooping_falcon
+		prerequisite = {
+			focus = HM_RMG_sf_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_sf_many
+		}
+		x = 103
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = special_forces_quality
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_special_forces_quality cost_reduction = 0.5 uses = 1 category = special_forces_doctrine } add_mastery_bonus = { name = HM_doc_special_forces_quality bonus = 0.25 days = 365 grand_doctrine = special_forces_quality }
+			}
+			else = {
+				army_experience = 50
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_marines_1
+		icon = GFX_goal_generic_amphibious_assault
+		prerequisite = {
+			focus = HM_RMG_sf_many
+			focus = HM_RMG_sf_few
+		}
+		x = 95
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_sf_main_tt
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_sf_main
+					}
+				}
+				set_country_flag = HM_RMG_sf_main
+				add_doctrine_cost_reduction = { name = HM_doc_marines_1 cost_reduction = 0.5 uses = 1 category = special_forces_doctrine } add_mastery_bonus = { name = HM_doc_marines_1 bonus = 0.25 days = 365 sub_doctrine = marines_1 }
+			}
+			else = {
+				army_experience = 35
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_marines_2
+		icon = GFX_focus_generic_naval_invasion
+		prerequisite = {
+			focus = HM_RMG_sf_marines_1
+		}
+		x = 95
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1.0
+				uses = 2
+				technology = marines2
+				technology = marines3
+			}
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_marines_3
+		icon = GFX_focus_generic_naval_invasion_tank
+		prerequisite = {
+			focus = HM_RMG_sf_marines_2
+		}
+		x = 95
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_sf_marines_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_paras_1
+		icon = GFX_focus_generic_paratrooper
+		prerequisite = {
+			focus = HM_RMG_sf_many
+			focus = HM_RMG_sf_few
+		}
+		x = 99
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_sf_main_tt
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_sf_main
+					}
+				}
+				set_country_flag = HM_RMG_sf_main
+				add_doctrine_cost_reduction = { name = HM_doc_paratroopers_1 cost_reduction = 0.5 uses = 1 category = special_forces_doctrine } add_mastery_bonus = { name = HM_doc_paratroopers_1 bonus = 0.25 days = 365 sub_doctrine = paratroopers_1 }
+			}
+			else = {
+				army_experience = 35
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_paras_2
+		icon = GFX_focus_generic_pilot_training
+		prerequisite = {
+			focus = HM_RMG_sf_paras_1
+		}
+		x = 99
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1.0
+				uses = 2
+				technology = paratroopers2
+				technology = paratroopers3
+			}
+			army_experience = 15
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_paras_3
+		icon = GFX_focus_generic_air_partners
+		prerequisite = {
+			focus = HM_RMG_sf_paras_2
+		}
+		x = 99
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_sf_paras_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_mount_1
+		icon = GFX_focus_generic_mountain_troops
+		prerequisite = {
+			focus = HM_RMG_sf_many
+			focus = HM_RMG_sf_few
+		}
+		x = 103
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_RMG_sf_main_tt
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_sf_main
+					}
+				}
+				set_country_flag = HM_RMG_sf_main
+				add_doctrine_cost_reduction = { name = HM_doc_mountaineers_1 cost_reduction = 0.5 uses = 1 category = special_forces_doctrine } add_mastery_bonus = { name = HM_doc_mountaineers_1 bonus = 0.25 days = 365 sub_doctrine = mountaineers_1 }
+			}
+			else = {
+				army_experience = 35
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_mount_2
+		icon = GFX_focus_generic_mountain_training
+		prerequisite = {
+			focus = HM_RMG_sf_mount_1
+		}
+		x = 103
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1.0
+				uses = 2
+				technology = tech_mountaineers2
+				technology = tech_mountaineers3
+			}
+			army_experience = 15
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_RMG_fort0
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_RMG_fort0
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_mount_3
+		icon = GFX_focus_generic_winter_warfare
+		prerequisite = {
+			focus = HM_RMG_sf_mount_2
+		}
+		x = 103
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_sf_mount_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_range_1
+		icon = GFX_focus_generic_forest_brothers
+		prerequisite = {
+			focus = HM_RMG_sf_many
+			focus = HM_RMG_sf_few
+		}
+		x = 107
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		allow_branch = {
+			has_dlc = "No Compromise, No Surrender"
+			OR = { has_dlc = "No Compromise, No Surrender" has_dlc = "Arms Against Tyranny" } # branches above
+		}
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+					NOT = {
+						has_tech = rangers_tech
+					}
+				}
+				set_technology = {
+					rangers_tech = 1
+				}
+			}
+			custom_effect_tooltip = HM_RMG_sf_main_tt
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RMG_sf_main
+					}
+				}
+				set_country_flag = HM_RMG_sf_main
+				add_doctrine_cost_reduction = { name = HM_doc_rangers_1 cost_reduction = 0.5 uses = 1 category = special_forces_doctrine } add_mastery_bonus = { name = HM_doc_rangers_1 bonus = 0.25 days = 365 sub_doctrine = rangers_1 }
+			}
+			else = {
+				army_experience = 35
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_range_2
+		icon = GFX_focus_generic_jungle_training
+		prerequisite = {
+			focus = HM_RMG_sf_range_1
+		}
+		x = 107
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		allow_branch = {
+			has_dlc = "No Compromise, No Surrender"
+			OR = { has_dlc = "No Compromise, No Surrender" has_dlc = "Arms Against Tyranny" } # branches above
+		}
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1.0
+				uses = 2
+				technology = rangers_tech2
+				technology = rangers_tech3
+			}
+			army_experience = 15
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_range_3
+		icon = GFX_focus_generic_nighttime_bombing
+		prerequisite = {
+			focus = HM_RMG_sf_range_2
+		}
+		x = 107
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		allow_branch = {
+			has_dlc = "No Compromise, No Surrender"
+			OR = { has_dlc = "No Compromise, No Surrender" has_dlc = "Arms Against Tyranny" } # branches above
+		}
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_sf_range_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_sf_all
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = {
+			focus = HM_RMG_sf_marines_3
+			focus = HM_RMG_sf_paras_3
+			focus = HM_RMG_sf_mount_3
+			focus = HM_RMG_sf_range_3
+		}
+		x = 101
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_sf_all_idea
+			add_command_power = 25
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_root
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = {
+			focus = HM_RMG_m_root
+		}
+		x = 116
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			air_experience = 25
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_strat
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = {
+			focus = HM_RMG_airdoc_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_airdoc_batt
+			focus = HM_RMG_airdoc_oper
+		}
+		x = 114
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = new_strategic_destruction
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_new_strategic_destruction cost_reduction = 0.5 uses = 1 category = air_doctrine } add_mastery_bonus = { name = HM_doc_new_strategic_destruction bonus = 0.25 days = 365 grand_doctrine = new_strategic_destruction }
+			}
+			else = {
+				air_experience = 50
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_strat_2
+		icon = GFX_focus_generic_daytime_bombing
+		prerequisite = {
+			focus = HM_RMG_airdoc_strat
+		}
+		x = 114
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_air_subdoctrine_flying_fortresses cost_reduction = 0.5 uses = 1 category = air_doctrine } add_mastery_bonus = { name = HM_doc_air_subdoctrine_flying_fortresses bonus = 0.25 days = 365 sub_doctrine = air_subdoctrine_flying_fortresses }
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_strat_3
+		icon = GFX_focus_generic_long_range_aircraft
+		prerequisite = {
+			focus = HM_RMG_airdoc_strat_2
+		}
+		x = 114
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_air_subdoctrine_escort_fighter cost_reduction = 0.5 uses = 1 category = air_doctrine } add_mastery_bonus = { name = HM_doc_air_subdoctrine_escort_fighter bonus = 0.25 days = 365 sub_doctrine = air_subdoctrine_escort_fighter }
+			add_mastery_bonus = {
+				bonus = 0.25
+				days = 365
+				name = HM_RMG_airdoc_strat
+				folder = air
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_strat_4
+		icon = GFX_focus_generic_aircraft_production
+		prerequisite = {
+			focus = HM_RMG_airdoc_strat_3
+		}
+		x = 114
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = air_bonus
+				bonus = 1.0
+				uses = 2
+				category = heavy_air
+				category = cat_strategic_bomber
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_strat_5
+		icon = GFX_focus_generic_nighttime_bombing
+		prerequisite = {
+			focus = HM_RMG_airdoc_strat_4
+		}
+		x = 114
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_air_strat_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_batt
+		icon = GFX_focus_generic_cas_aircraft
+		prerequisite = {
+			focus = HM_RMG_airdoc_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_airdoc_strat
+			focus = HM_RMG_airdoc_oper
+		}
+		x = 116
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = new_battlefield_support
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_new_battlefield_support cost_reduction = 0.5 uses = 1 category = air_doctrine } add_mastery_bonus = { name = HM_doc_new_battlefield_support bonus = 0.25 days = 365 grand_doctrine = new_battlefield_support }
+			}
+			else = {
+				air_experience = 50
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_batt_2
+		icon = GFX_focus_generic_tank_air_support
+		prerequisite = {
+			focus = HM_RMG_airdoc_batt
+		}
+		x = 116
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_air_subdoctrine_flying_artillery cost_reduction = 0.5 uses = 1 category = air_doctrine } add_mastery_bonus = { name = HM_doc_air_subdoctrine_flying_artillery bonus = 0.25 days = 365 sub_doctrine = air_subdoctrine_flying_artillery }
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_batt_3
+		icon = GFX_goal_generic_CAS
+		prerequisite = {
+			focus = HM_RMG_airdoc_batt_2
+		}
+		x = 116
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_air_subdoctrine_operational_air_support cost_reduction = 0.5 uses = 1 category = air_doctrine } add_mastery_bonus = { name = HM_doc_air_subdoctrine_operational_air_support bonus = 0.25 days = 365 sub_doctrine = air_subdoctrine_operational_air_support }
+			add_mastery_bonus = {
+				bonus = 0.25
+				days = 365
+				name = HM_RMG_airdoc_batt
+				folder = air
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_batt_4
+		icon = GFX_focus_generic_armored_air_support
+		prerequisite = {
+			focus = HM_RMG_airdoc_batt_3
+		}
+		x = 116
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = air_bonus
+				bonus = 1.0
+				uses = 2
+				category = cas_bomber
+				category = medium_air
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_batt_5
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = {
+			focus = HM_RMG_airdoc_batt_4
+		}
+		x = 116
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_air_batt_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_oper
+		icon = GFX_focus_generic_multi_role_aircraft
+		prerequisite = {
+			focus = HM_RMG_airdoc_root
+		}
+		mutually_exclusive = {
+			focus = HM_RMG_airdoc_strat
+			focus = HM_RMG_airdoc_batt
+		}
+		x = 118
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = new_operational_integrity
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_new_operational_integrity cost_reduction = 0.5 uses = 1 category = air_doctrine } add_mastery_bonus = { name = HM_doc_new_operational_integrity bonus = 0.25 days = 365 grand_doctrine = new_operational_integrity }
+			}
+			else = {
+				air_experience = 50
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_oper_2
+		icon = GFX_focus_generic_pilot_training
+		prerequisite = {
+			focus = HM_RMG_airdoc_oper
+		}
+		x = 118
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_air_subdoctrine_dogfighting_mastery cost_reduction = 0.5 uses = 1 category = air_doctrine } add_mastery_bonus = { name = HM_doc_air_subdoctrine_dogfighting_mastery bonus = 0.25 days = 365 sub_doctrine = air_subdoctrine_dogfighting_mastery }
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_oper_3
+		icon = GFX_focus_generic_swooping_falcon
+		prerequisite = {
+			focus = HM_RMG_airdoc_oper_2
+		}
+		x = 118
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_air_subdoctrine_theater_interdiction cost_reduction = 0.5 uses = 1 category = air_doctrine } add_mastery_bonus = { name = HM_doc_air_subdoctrine_theater_interdiction bonus = 0.25 days = 365 sub_doctrine = air_subdoctrine_theater_interdiction }
+			add_mastery_bonus = {
+				bonus = 0.25
+				days = 365
+				name = HM_RMG_airdoc_oper
+				folder = air
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_oper_4
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = {
+			focus = HM_RMG_airdoc_oper_3
+		}
+		x = 118
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1.0
+				uses = 2
+				category = light_fighter
+				category = light_air
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_airdoc_oper_5
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = {
+			focus = HM_RMG_airdoc_oper_4
+		}
+		x = 118
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_air_oper_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_af_plants
+		icon = GFX_goal_generic_air_production
+		prerequisite = {
+			focus = HM_RMG_airdoc_root
+		}
+		x = 111
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_af_crews
+		icon = GFX_focus_generic_flight_instructors
+		prerequisite = {
+			focus = HM_RMG_af_plants
+		}
+		x = 110
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_af_crews_idea
+		}
+	}
+
+	focus = {
+		id = HM_RMG_af_jets
+		icon = GFX_focus_generic_jet_planes
+		prerequisite = {
+			focus = HM_RMG_af_plants
+		}
+		x = 112
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = jet_rocket_bonus
+				bonus = 1.0
+				uses = 2
+				category = jet_technology
+				category = cat_air_engine
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_af_reserve
+		icon = GFX_goal_generic_build_airforce
+		prerequisite = {
+			focus = HM_RMG_af_crews
+		}
+		prerequisite = {
+			focus = HM_RMG_af_jets
+		}
+		x = 111
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "By Blood Alone"
+				}
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					amount = 80
+					variant_name = "Fighter"
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_1
+					amount = 80
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_af_base
+		icon = GFX_focus_generic_air_bases
+		prerequisite = {
+			focus = HM_RMG_airdoc_root
+		}
+		x = 121
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_af_watch
+		icon = GFX_focus_generic_air_defense
+		prerequisite = {
+			focus = HM_RMG_af_base
+		}
+		x = 120
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = radar_station
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = radar_station
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = anti_air_building
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_af_fuel
+		icon = GFX_focus_generic_stockpile_fuel
+		prerequisite = {
+			focus = HM_RMG_af_base
+		}
+		x = 122
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_fuel = 10000
+		}
+	}
+
+	focus = {
+		id = HM_RMG_af_hard
+		icon = GFX_focus_generic_long_range_aircraft
+		prerequisite = {
+			focus = HM_RMG_af_watch
+		}
+		prerequisite = {
+			focus = HM_RMG_af_fuel
+		}
+		x = 121
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_RMG_af_cap
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = {
+			focus = HM_RMG_airdoc_strat_5
+			focus = HM_RMG_airdoc_batt_5
+			focus = HM_RMG_airdoc_oper_5
+		}
+		prerequisite = {
+			focus = HM_RMG_af_reserve
+			focus = HM_RMG_af_hard
+		}
+		x = 116
+		y = 7
+		cost = 10
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_RMG_af_cap_idea
+		}
+	}
+
+}
+

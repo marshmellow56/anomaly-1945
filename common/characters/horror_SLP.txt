@@ -1,0 +1,2 @@
+# The Sleeper of St. Helens overhaul. Built by kit/build_kit.py
+characters = { }

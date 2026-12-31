@@ -1,0 +1,809 @@
+# The Reichskommissariat overhaul. Built by kit/build_kit.py
+HM_RSA_coast_category = {
+	HM_RSA_sweep = {
+		icon = GFX_decision_generic_military
+		cost = 40
+		fire_only_once = no
+		days_remove = 30
+		days_re_enable = 60
+		visible = {
+			NOT = {
+				has_country_flag = HM_RSA_coast_quiet
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_RSA_partisans_down12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_partisans = -12
+				}
+				clamp_variable = {
+					var = HM_RSA_partisans
+					min = 0
+					max = 100
+				}
+				HM_RSA_bars = yes
+			}
+			army_experience = 5
+			add_manpower = -1500
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_RSA_partisans < 35
+				}
+			}
+			modifier = {
+				factor = 8
+				check_variable = {
+					HM_RSA_partisans > 65
+				}
+			}
+		}
+	}
+
+	HM_RSA_bread = {
+		icon = GFX_decision_generic_civil_support
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 75
+		visible = {
+			NOT = {
+				has_country_flag = HM_RSA_coast_quiet
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_RSA_d_bread_idea
+				days = 60
+			}
+			custom_effect_tooltip = HM_RSA_partisans_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_partisans = -8
+				}
+				clamp_variable = {
+					var = HM_RSA_partisans
+					min = 0
+					max = 100
+				}
+				HM_RSA_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_RSA_partisans < 35
+				}
+			}
+			modifier = {
+				factor = 8
+				check_variable = {
+					HM_RSA_partisans > 65
+				}
+			}
+		}
+	}
+
+	HM_RSA_ssjob = {
+		icon = GFX_decision_generic_arrest
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 90
+		visible = {
+			NOT = {
+				has_country_flag = HM_RSA_coast_quiet
+			}
+			NOT = {
+				has_country_flag = HM_RSA_ss_broken
+			}
+			NOT = {
+				has_country_flag = HM_RSA_ss_rule
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_partisans_down25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_partisans = -25
+				}
+				clamp_variable = {
+					var = HM_RSA_partisans
+					min = 0
+					max = 100
+				}
+				HM_RSA_bars = yes
+			}
+			custom_effect_tooltip = HM_RSA_ss_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_ss = 15
+				}
+				clamp_variable = {
+					var = HM_RSA_ss
+					min = 0
+					max = 100
+				}
+				HM_RSA_bars = yes
+			}
+			add_stability = -0.05
+		}
+		ai_will_do = {
+			factor = 0.3
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_RSA_ss > 40
+				}
+			}
+		}
+	}
+
+	HM_RSA_audit = {
+		icon = GFX_decision_generic_speech
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			NOT = {
+				has_country_flag = HM_RSA_ss_broken
+			}
+			NOT = {
+				has_country_flag = HM_RSA_ss_rule
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_ss_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_ss = -10
+				}
+				clamp_variable = {
+					var = HM_RSA_ss
+					min = 0
+					max = 100
+				}
+				HM_RSA_bars = yes
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 400
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_RSA_ss < 35
+				}
+			}
+			modifier = {
+				factor = 8
+				check_variable = {
+					HM_RSA_ss > 65
+				}
+			}
+		}
+	}
+
+	HM_RSA_transfer = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		visible = {
+			NOT = {
+				has_country_flag = HM_RSA_ss_broken
+			}
+			NOT = {
+				has_country_flag = HM_RSA_ss_rule
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_ss_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_ss = -20
+				}
+				clamp_variable = {
+					var = HM_RSA_ss
+					min = 0
+					max = 100
+				}
+				HM_RSA_bars = yes
+			}
+			add_command_power = -15
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_RSA_ss < 35
+				}
+			}
+			modifier = {
+				factor = 8
+				check_variable = {
+					HM_RSA_ss > 65
+				}
+			}
+		}
+	}
+
+}
+
+HM_RSA_council_category = {
+	HM_RSA_parade_a = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = HM_RSA_phase1
+		}
+		available = { }
+		complete_effect = {
+			add_power_balance_value = {
+				id = HM_RSA_balance
+				value = -0.10
+			}
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_service = -10
+				}
+				clamp_variable = {
+					var = HM_RSA_service
+					min = -100
+					max = 100
+				}
+			}
+			army_experience = 5
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	HM_RSA_parade_n = {
+		icon = GFX_decision_generic_naval
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = HM_RSA_phase1
+		}
+		available = { }
+		complete_effect = {
+			add_power_balance_value = {
+				id = HM_RSA_balance
+				value = 0.10
+			}
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_service = 10
+				}
+				clamp_variable = {
+					var = HM_RSA_service
+					min = -100
+					max = 100
+				}
+			}
+			navy_experience = 5
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+}
+
+HM_RSA_division_category = {
+	HM_RSA_exped = {
+		icon = GFX_decision_generic_research
+		cost = 30
+		fire_only_once = no
+		days_remove = 45
+		days_re_enable = 15
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_RSA_expedition_tt
+			hidden_effect = {
+				random_list = {
+					70 = {
+						add_to_variable = {
+							HM_RSA_artifacts = 1
+						}
+					}
+					30 = {
+						add_manpower = -800
+						add_war_support = -0.01
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_RSA_vaultraid = {
+		icon = GFX_decision_generic_operation
+		cost = 60
+		fire_only_once = no
+		days_remove = 60
+		days_re_enable = 120
+		visible = { }
+		available = {
+			has_completed_focus = HM_RSA_dv_catalog
+		}
+		complete_effect = {
+			army_experience = 5
+		}
+		remove_effect = {
+			custom_effect_tooltip = HM_RSA_art_up1_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_artifacts = 1
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	HM_RSA_study = {
+		icon = GFX_decision_generic_research
+		cost = 25
+		fire_only_once = no
+		days_remove = 60
+		days_re_enable = 10
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RSA_have1_tt
+				check_variable = {
+					HM_RSA_artifacts > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_art_down_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_artifacts = -1
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = HM_RSA_study_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_studied = 1
+				}
+				random_list = {
+					30 = {
+						add_tech_bonus = {
+							name = HM_RSA_artifact
+							bonus = 1.0
+							uses = 1
+							category = industry
+						}
+					}
+					25 = {
+						add_tech_bonus = {
+							name = HM_RSA_artifact
+							bonus = 1.0
+							uses = 1
+							category = electronics
+						}
+					}
+					20 = {
+						add_tech_bonus = {
+							name = HM_RSA_artifact
+							bonus = 1.0
+							uses = 1
+							category = rocketry
+						}
+					}
+					15 = {
+						add_tech_bonus = {
+							name = HM_RSA_artifact
+							bonus = 1.0
+							uses = 1
+							category = nuclear
+						}
+					}
+					10 = {
+						add_research_slot = 1
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	HM_RSA_use_ward = {
+		icon = GFX_decision_generic_operation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RSA_have1_tt
+				check_variable = {
+					HM_RSA_artifacts > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_art_down_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_artifacts = -1
+				}
+			}
+			add_timed_idea = {
+				idea = HM_RSA_relic_ward_idea
+				days = 120
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+		}
+	}
+
+	HM_RSA_use_storm = {
+		icon = GFX_decision_generic_operation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RSA_have1_tt
+				check_variable = {
+					HM_RSA_artifacts > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_art_down_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_artifacts = -1
+				}
+			}
+			add_timed_idea = {
+				idea = HM_RSA_relic_storm_idea
+				days = 120
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+		}
+	}
+
+	HM_RSA_use_forge = {
+		icon = GFX_decision_generic_operation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RSA_have1_tt
+				check_variable = {
+					HM_RSA_artifacts > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_art_down_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_artifacts = -1
+				}
+			}
+			add_timed_idea = {
+				idea = HM_RSA_relic_forge_idea
+				days = 120
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+		}
+	}
+
+	HM_RSA_sellss = {
+		icon = GFX_decision_generic_speech
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 90
+		visible = {
+			NOT = {
+				has_country_flag = HM_RSA_ss_broken
+			}
+			NOT = {
+				has_country_flag = HM_RSA_ss_rule
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RSA_have1_tt
+				check_variable = {
+					HM_RSA_artifacts > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_art_down_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_artifacts = -1
+				}
+			}
+			custom_effect_tooltip = HM_RSA_ss_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_ss = 12
+				}
+				clamp_variable = {
+					var = HM_RSA_ss
+					min = 0
+					max = 100
+				}
+				HM_RSA_bars = yes
+			}
+			add_political_power = 100
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RSA_template_SSKampfgruppe
+					}
+				}
+				set_country_flag = HM_RSA_template_SSKampfgruppe
+				division_template = {
+					name = "SS-Kampfgruppe"
+					regiments = {
+						motorized = {
+							x = 0
+							y = 0
+						}
+						motorized = {
+							x = 0
+							y = 1
+						}
+						motorized = {
+							x = 0
+							y = 2
+						}
+						motorized = {
+							x = 1
+							y = 0
+						}
+						motorized = {
+							x = 1
+							y = 1
+						}
+						motorized = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						artillery = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st SS-Kampfgruppe\" division_template = \"SS-Kampfgruppe\" start_experience_factor = 0.8"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0.2
+		}
+	}
+
+}
+
+HM_RSA_test_category = {
+	HM_RSA_test_command = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_RSA_phase1
+		}
+		available = { }
+		complete_effect = {
+			country_event = {
+				id = hm_rsa.10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RSA_test_ss = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_ss_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_ss = 100
+				}
+				clamp_variable = {
+					var = HM_RSA_ss
+					min = 0
+					max = 100
+				}
+				HM_RSA_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RSA_test_partisans = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_partisans_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_partisans = 100
+				}
+				clamp_variable = {
+					var = HM_RSA_partisans
+					min = 0
+					max = 100
+				}
+				HM_RSA_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RSA_test_quiet = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					has_idea = HM_RSA_partisan_war_idea
+				}
+				remove_ideas = HM_RSA_partisan_war_idea
+			}
+			set_country_flag = HM_RSA_coast_quiet
+			if = {
+				limit = {
+					has_idea = HM_RSA_ss_shadow_idea
+				}
+				remove_ideas = HM_RSA_ss_shadow_idea
+			}
+			set_country_flag = HM_RSA_ss_broken
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RSA_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RSA_phase3
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_RSA_enter_phase3 = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RSA_test_relics = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RSA_art_up3_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_artifacts = 3
+				}
+			}
+			custom_effect_tooltip = HM_RSA_art_up2_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RSA_artifacts = 2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RSA_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

@@ -1,0 +1,29 @@
+state={
+	id=154
+	name="STATE_154"
+	resources={
+		coal=6
+		oil=1
+	}
+
+	history={
+		owner = CHC
+		add_core_of = CHC
+		victory_points = { 1474 3 }
+		victory_points = { 1203 2 }
+		victory_points = { 8063 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		300 1203 1474 1895 2522 3669 4079 5471 5843 7934 7950 7958 7976 7999 8025 8026 8043 8044 8063 8064 
+	}
+	manpower=330000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

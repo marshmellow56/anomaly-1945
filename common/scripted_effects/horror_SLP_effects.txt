@@ -1,0 +1,67 @@
+# The Sleeper of St. Helens overhaul. Built by kit/build_kit.py
+HM_SLP_take_sleep = {
+	hidden_effect = {
+		clr_country_flag = HM_SLP_path_wake
+		set_country_flag = HM_SLP_path_sleep
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SLP_rule_wake_idea
+		}
+		remove_ideas = HM_SLP_rule_wake_idea
+	}
+
+	add_ideas = HM_SLP_rule_sleep_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_SLP_party_TheSleeper
+		name = HM_SLP_party_TheSleeper
+	}
+
+}
+
+HM_SLP_take_wake = {
+	hidden_effect = {
+		clr_country_flag = HM_SLP_path_sleep
+		set_country_flag = HM_SLP_path_wake
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SLP_rule_sleep_idea
+		}
+		remove_ideas = HM_SLP_rule_sleep_idea
+	}
+
+	add_ideas = HM_SLP_rule_wake_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_SLP_party_TheSleeper
+		name = HM_SLP_party_TheSleeper
+	}
+
+}
+

@@ -1,0 +1,128 @@
+# The Committee for Self-Defense overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_CSD_block_committees_idea = {
+			picture = generic_local_self_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				conscription_factor = 0.05
+				political_power_factor = -0.05
+			}
+		}
+		HM_CSD_siege_miami_idea = {
+			picture = generic_communist_army
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.10
+				war_support_factor = 0.05
+			}
+		}
+		HM_CSD_p_red_idea = {
+			picture = generic_communist_army
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.08 # spirits
+				amphibious_invasion_defence = 0.2 # spirits
+				consumer_goods_factor = -0.04 # spirits
+				war_support_factor = 0.10
+				political_power_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+		HM_CSD_free_state_idea = {
+			picture = citizen_militia_1
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		HM_CSD_se_build_idea = {
+			picture = generic_build_infrastructure
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		HM_CSD_se_prod_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.10
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		HM_CSD_irr_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+				training_time_factor = -0.20
+				army_defence_factor = 0.05
+				supply_consumption_factor = -0.10
+				attrition = -0.05
+			}
+		}
+		HM_CSD_mass_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recruitable_population_factor = 0.10
+				land_reinforce_rate = 0.04
+				army_org_factor = 0.05
+			}
+		}
+	}
+
+}
+

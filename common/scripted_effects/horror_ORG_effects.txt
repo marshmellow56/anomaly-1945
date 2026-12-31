@@ -1,0 +1,219 @@
+# Oregon State Government overhaul. Built by kit/build_kit.py
+HM_ORG_take_oregon = {
+	hidden_effect = {
+		clr_country_flag = HM_ORG_path_timber
+		clr_country_flag = HM_ORG_path_guard
+		clr_country_flag = HM_ORG_path_country
+		set_country_flag = HM_ORG_path_oregon
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_timber_idea
+		}
+		remove_ideas = HM_ORG_rule_timber_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_guard_idea
+		}
+		remove_ideas = HM_ORG_rule_guard_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_country_idea
+		}
+		remove_ideas = HM_ORG_rule_country_idea
+	}
+
+	add_ideas = HM_ORG_rule_oregon_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_ORG_party_TheOregonSystem
+		name = HM_ORG_party_TheOregonSystem
+	}
+
+	promote_character = {
+		character = HM_ORG_morse
+		ideology = progressivism
+	}
+
+}
+
+HM_ORG_take_timber = {
+	hidden_effect = {
+		clr_country_flag = HM_ORG_path_oregon
+		clr_country_flag = HM_ORG_path_guard
+		clr_country_flag = HM_ORG_path_country
+		set_country_flag = HM_ORG_path_timber
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_oregon_idea
+		}
+		remove_ideas = HM_ORG_rule_oregon_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_guard_idea
+		}
+		remove_ideas = HM_ORG_rule_guard_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_country_idea
+		}
+		remove_ideas = HM_ORG_rule_country_idea
+	}
+
+	add_ideas = HM_ORG_rule_timber_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_ORG_party_TheTimberInterests
+		name = HM_ORG_party_TheTimberInterests
+	}
+
+	promote_character = {
+		character = HM_ORG_snell
+		ideology = conservatism
+	}
+
+}
+
+HM_ORG_take_guard = {
+	hidden_effect = {
+		clr_country_flag = HM_ORG_path_oregon
+		clr_country_flag = HM_ORG_path_timber
+		clr_country_flag = HM_ORG_path_country
+		set_country_flag = HM_ORG_path_guard
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_oregon_idea
+		}
+		remove_ideas = HM_ORG_rule_oregon_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_timber_idea
+		}
+		remove_ideas = HM_ORG_rule_timber_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_country_idea
+		}
+		remove_ideas = HM_ORG_rule_country_idea
+	}
+
+	add_ideas = HM_ORG_rule_guard_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_ORG_guard
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_ORG_party_StateDefenseCouncil
+		name = HM_ORG_party_StateDefenseCouncil
+	}
+
+	promote_character = {
+		character = HM_ORG_hale
+		ideology = guided_democracy
+	}
+
+}
+
+HM_ORG_take_country = {
+	hidden_effect = {
+		clr_country_flag = HM_ORG_path_oregon
+		clr_country_flag = HM_ORG_path_timber
+		clr_country_flag = HM_ORG_path_guard
+		set_country_flag = HM_ORG_path_country
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_oregon_idea
+		}
+		remove_ideas = HM_ORG_rule_oregon_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_timber_idea
+		}
+		remove_ideas = HM_ORG_rule_timber_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ORG_rule_guard_idea
+		}
+		remove_ideas = HM_ORG_rule_guard_idea
+	}
+
+	add_ideas = HM_ORG_rule_country_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_ORG_country
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_ORG_party_TheChampoegMeeting
+		name = HM_ORG_party_TheChampoegMeeting
+	}
+
+	promote_character = {
+		character = HM_ORG_applegate
+		ideology = libertarianism
+	}
+
+}
+

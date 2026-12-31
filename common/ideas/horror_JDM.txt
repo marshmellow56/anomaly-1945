@@ -1,0 +1,414 @@
+# Eastern Oregon Militia overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_JDM_prob1_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = -0.25
+				local_resources_factor = -0.2
+				production_speed_buildings_factor = -0.2
+			}
+		}
+		HM_JDM_prob1b_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = -0.125
+				local_resources_factor = -0.1
+				production_speed_buildings_factor = -0.1
+			}
+		}
+		HM_JDM_prob2_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.12
+				experience_gain_army_factor = -0.25
+				coordination_bonus = -0.1
+			}
+		}
+		HM_JDM_prob2b_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.06
+				experience_gain_army_factor = -0.125
+				coordination_bonus = -0.05
+			}
+		}
+		HM_JDM_rule_a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				consumer_goods_factor = -0.04
+				defensive_war_stability_factor = 0.2
+				research_speed_factor = -0.04
+			}
+		}
+		HM_JDM_rule_b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+				enemy_attrition = 0.08
+				required_garrison_factor = -0.2
+				command_power_gain_mult = -0.1
+			}
+		}
+		HM_JDM_rule_c_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				command_power_gain_mult = 0.15
+				required_garrison_factor = -0.2
+				war_support_factor = 0.08
+				research_speed_factor = -0.04
+			}
+		}
+		HM_JDM_s1_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.1
+			}
+		}
+		HM_JDM_s2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.15
+				max_dig_in_factor = 0.1
+			}
+		}
+		HM_JDM_s3_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				sickness_chance = -0.25
+				casualty_trickleback = 0.15
+			}
+		}
+		HM_JDM_a2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				political_power_factor = 0.06
+			}
+		}
+		HM_JDM_a4_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_JDM_a3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				consumer_goods_factor = -0.04
+				defensive_war_stability_factor = 0.2
+			}
+		}
+		HM_JDM_b2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				political_power_factor = -0.05
+				stability_factor = 0.06
+			}
+		}
+		HM_JDM_b4_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				enemy_attrition = 0.08
+				max_dig_in_factor = 0.1
+			}
+		}
+		HM_JDM_b3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.3
+				army_morale_factor = 0.1
+				recon_factor = 0.1
+			}
+		}
+		HM_JDM_c2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				compliance_growth = 0.15
+			}
+		}
+		HM_JDM_c4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+				training_time_factor = -0.1
+			}
+		}
+		HM_JDM_c3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				compliance_growth = 0.2
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_JDM_union_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				army_defence_factor = 0.08
+				experience_gain_army_factor = 0.15
+			}
+		}
+		HM_JDM_m1_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.15
+				out_of_supply_factor = -0.1
+			}
+		}
+		HM_JDM_m2_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.12
+				attrition = -0.1
+			}
+		}
+		HM_JDM_m3_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.2
+				enemy_local_supplies = -0.1
+			}
+		}
+		HM_JDM_m4_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.1
+				enemy_attrition = 0.08
+			}
+		}
+		HM_JDM_n1_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_JDM_n2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.12
+			}
+		}
+		HM_JDM_n3_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.15
+				army_org_regain = 0.1
+			}
+		}
+		HM_JDM_n4_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				out_of_supply_factor = -0.2
+				no_supply_grace = 48
+				supply_node_range = 0.1
+			}
+		}
+	}
+
+}
+

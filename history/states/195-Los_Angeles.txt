@@ -1,0 +1,35 @@
+state={
+	id=195
+	name="STATE_195"
+	resources={
+		oil=24
+		rubber=8
+		steel=4
+		aluminium=4
+	}
+
+	history={
+		owner = CLA
+		add_core_of = CLA
+		victory_points = { 2783 30 }
+		victory_points = { 8000 5 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 3
+			dockyard = 1
+			air_base = 3
+			anti_air_building = 1
+			2783 = {
+				naval_base = 7
+			}
+		}
+	}
+
+	provinces={
+		2783 8000 
+	}
+	manpower=2400000
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

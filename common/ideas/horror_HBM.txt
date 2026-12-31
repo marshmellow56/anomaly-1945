@@ -1,0 +1,230 @@
+# The Houston Batman overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_HBM_day_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.15
+				army_speed_factor = -0.15
+				planning_speed = -0.25
+				army_org_factor = -0.1
+			}
+		}
+		HM_HBM_dayb_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.075
+				army_speed_factor = -0.075
+				planning_speed = -0.125
+				army_org_factor = -0.05
+			}
+		}
+		HM_HBM_dark_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.3
+				production_speed_buildings_factor = -0.25
+				stability_factor = -0.1
+				trade_opinion_factor = -0.2
+			}
+		}
+		HM_HBM_darkb_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.15
+				production_speed_buildings_factor = -0.125
+				stability_factor = -0.05
+				trade_opinion_factor = -0.1
+			}
+		}
+		HM_HBM_rule_flock_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.4
+				conscription_factor = 0.2
+				max_dig_in_factor = 0.15
+				required_garrison_factor = -0.2
+			}
+		}
+		HM_HBM_rule_hunt_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.25
+				army_attack_factor = 0.1
+				army_intel_to_others = -30
+				initiative_factor = 0.1
+			}
+		}
+		HM_HBM_p_sew_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.1
+				army_morale_factor = 0.1
+			}
+		}
+		HM_HBM_p_gla_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.2
+				recon_factor = 0.2
+				encryption_factor = 0.15
+			}
+		}
+		HM_HBM_p_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.08
+				land_night_attack = 0.12
+				defensive_war_stability_factor = 0.2
+			}
+		}
+		HM_HBM_e_ship_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.2
+			}
+		}
+		HM_HBM_e_tool_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+			}
+		}
+		HM_HBM_e_cap_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				fuel_gain_factor = 0.15
+			}
+		}
+		HM_HBM_m_dark_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.2
+				initiative_factor = 0.1
+				enemy_army_bonus_air_superiority_factor = -0.15
+			}
+		}
+		HM_HBM_m_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				breakthrough_factor = 0.1
+				army_org_factor = 0.08
+			}
+		}
+		HM_HBM_c_gul_idea = {
+			picture = generic_naval_invasion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				amphibious_invasion = 0.15
+			}
+		}
+	}
+
+}
+

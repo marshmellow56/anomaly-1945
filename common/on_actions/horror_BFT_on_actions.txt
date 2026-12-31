@@ -1,0 +1,27 @@
+# Bigfoot overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = BFT
+				}
+				BFT = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_BFT_started
+							}
+						}
+						set_country_flag = HM_BFT_started
+						set_variable = {
+							HM_BFT_woods = 10
+						}
+					}
+				}
+			}
+		}
+	}
+
+}
+

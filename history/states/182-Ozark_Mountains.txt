@@ -1,0 +1,27 @@
+state={
+	id=182
+	name="STATE_182"
+	resources={
+		coal=1
+		steel=1
+	}
+
+	history={
+		owner = OHB
+		add_core_of = OHB
+		victory_points = { 633 3 }
+		victory_points = { 7840 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		427 633 1310 2076 2456 5278 5440 5732 5931 7840 7868 
+	}
+	manpower=200000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

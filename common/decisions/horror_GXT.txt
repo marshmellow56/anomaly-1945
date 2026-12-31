@@ -1,0 +1,636 @@
+# The German Expeditionary Force in Texas overhaul. Built by kit/build_kit.py
+HM_GXT_boat_category = {
+	HM_GXT_s_run = {
+		icon = GFX_decision_generic_naval
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 30
+		visible = { }
+		available = {
+			owns_state = 145
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_GXT_boats_up14_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_GXT_boats = 14
+				}
+				clamp_variable = {
+					var = HM_GXT_boats
+					min = 0
+					max = 100
+				}
+			}
+			navy_experience = 4
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_GXT_s_guns = {
+		icon = GFX_decision_generic_factory
+		cost = 5
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_GXT_boats_least16_req
+				NOT = {
+					check_variable = {
+						HM_GXT_boats < 16
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_GXT_boats_down16_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_GXT_boats = -16
+				}
+				clamp_variable = {
+					var = HM_GXT_boats
+					min = 0
+					max = 100
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1800
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 70
+			}
+			add_equipment_to_stockpile = {
+				type = anti_tank_equipment_1
+				amount = 40
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_GXT_s_men = {
+		icon = GFX_decision_generic_army_support
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 80
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_GXT_boats_least28_req
+				NOT = {
+					check_variable = {
+						HM_GXT_boats < 28
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_GXT_boats_down28_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_GXT_boats = -28
+				}
+				clamp_variable = {
+					var = HM_GXT_boats
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 7000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_GXT_template_GrenadierDivisionTexas
+					}
+				}
+				set_country_flag = HM_GXT_template_GrenadierDivisionTexas
+				division_template = {
+					name = "Grenadier Division Texas"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 2
+							y = 0
+						}
+						infantry = {
+							x = 2
+							y = 1
+						}
+						infantry = {
+							x = 2
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						artillery = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_GXT_s_off = {
+		icon = GFX_decision_generic_operation
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_GXT_boats_least25_req
+				NOT = {
+					check_variable = {
+						HM_GXT_boats < 25
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_GXT_boats_down25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_GXT_boats = -25
+				}
+				clamp_variable = {
+					var = HM_GXT_boats
+					min = 0
+					max = 100
+				}
+			}
+			add_timed_idea = {
+				idea = HM_GXT_t_off_idea
+				days = 80
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 8
+				has_war = yes
+			}
+		}
+	}
+
+	HM_GXT_s_beer = {
+		icon = GFX_decision_generic_welfare
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 90
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_GXT_boats_least6_req
+				NOT = {
+					check_variable = {
+						HM_GXT_boats < 6
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_GXT_boats_down6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_GXT_boats = -6
+				}
+				clamp_variable = {
+					var = HM_GXT_boats
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.05
+			add_manpower = 1500
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_GXT_s_spy = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 20
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_GXT_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_GXT_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_GXT_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 30
+		days_re_enable = 110
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			FROM = {
+				add_stability = -0.05
+				add_political_power = -30
+			}
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_GXT_s_join = {
+		icon = GFX_decision_generic_form_nation
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_GXT_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_GXT_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_GXT_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_GXT_boats_least10_req
+				NOT = {
+					check_variable = {
+						HM_GXT_boats < 10
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_GXT_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_GXT_boats_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_GXT_boats = -10
+				}
+				clamp_variable = {
+					var = HM_GXT_boats
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				country_event = {
+					id = hm_gxt.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_GXT_s_war = {
+		icon = GFX_decision_generic_tank
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_GXT_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_GXT_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_GXT_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 90
+		visible = { }
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_GXT_boats_least8_req
+				NOT = {
+					check_variable = {
+						HM_GXT_boats < 8
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_GXT_boats_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_GXT_boats = -8
+				}
+				clamp_variable = {
+					var = HM_GXT_boats
+					min = 0
+					max = 100
+				}
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+}
+
+HM_GXT_test_category = {
+	HM_GXT_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_GXT_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_GXT_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_GXT_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_GXT_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_GXT_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_GXT_test_path_reich = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_GXT_path_reich
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_GXT_take_reich = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_GXT_test_path_corps = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_GXT_path_corps
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_GXT_take_corps = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_GXT_test_path_free = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_GXT_path_free
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_GXT_take_free = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_GXT_test_boats = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_GXT_boats_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_GXT_boats = 100
+				}
+				clamp_variable = {
+					var = HM_GXT_boats
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_GXT_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

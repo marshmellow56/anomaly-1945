@@ -1,0 +1,24 @@
+state={
+	id=105
+	name="STATE_105"
+
+	history={
+		owner = YVM
+		add_core_of = YVM
+		victory_points = { 13 3 }
+		victory_points = { 130 5 }
+		victory_points = { 2363 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		13 130 1769 2186 2363 3225 6785 6836 
+	}
+	manpower=145000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

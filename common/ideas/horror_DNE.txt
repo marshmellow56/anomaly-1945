@@ -1,0 +1,462 @@
+# Navajo Nation overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_DNE_prob1_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.25
+				production_speed_buildings_factor = -0.3
+				planning_speed = -0.1
+			}
+		}
+		HM_DNE_prob1b_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.125
+				production_speed_buildings_factor = -0.15
+				planning_speed = -0.05
+			}
+		}
+		HM_DNE_prob2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.3
+				sickness_chance = 0.25
+				conscription_factor = -0.1
+			}
+		}
+		HM_DNE_prob2b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.15
+				sickness_chance = 0.125
+				conscription_factor = -0.05
+			}
+		}
+		HM_DNE_rule_a_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				compliance_growth = 0.2
+				monthly_population = 0.2
+				justify_war_goal_time = 0.15
+			}
+		}
+		HM_DNE_rule_b_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				army_defence_factor = 0.08
+				required_garrison_factor = -0.15
+			}
+		}
+		HM_DNE_rule_c_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				monthly_population = 0.2
+				consumer_goods_factor = -0.04
+				trade_opinion_factor = -0.15
+			}
+		}
+		HM_DNE_rule_d_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+				army_defence_factor = 0.06
+				political_power_factor = 0.08
+				compliance_growth = -0.1
+			}
+		}
+		HM_DNE_rule_e_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.12
+				enemy_army_bonus_air_superiority_factor = -0.15
+				army_attack_against_major_factor = 0.08
+				research_speed_factor = -0.06
+			}
+		}
+		HM_DNE_a2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				opinion_gain_monthly_factor = 0.2
+				compliance_growth = 0.15
+			}
+		}
+		HM_DNE_a3_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.2
+				army_morale_factor = 0.1
+				compliance_growth = 0.2
+			}
+		}
+		HM_DNE_b2_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.12
+				stability_factor = 0.05
+			}
+		}
+		HM_DNE_b3_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				recon_factor = 0.2
+				breakthrough_factor = 0.08
+			}
+		}
+		HM_DNE_c2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_DNE_c3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				stability_factor = 0.08
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_DNE_d2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.25
+				initiative_factor = 0.1
+			}
+		}
+		HM_DNE_d3_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.12
+				breakthrough_factor = 0.1
+				army_defence_factor = 0.08
+			}
+		}
+		HM_DNE_e2_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.15
+				foreign_subversive_activites = -0.25
+			}
+		}
+		HM_DNE_e3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 120
+				army_attack_against_major_factor = 0.1
+				army_attack_factor = 0.08
+			}
+		}
+		HM_DNE_union_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.15
+				monthly_population = 0.3
+				stability_factor = 0.06
+			}
+		}
+		HM_DNE_s1_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				encryption_factor = 0.4
+				coordination_bonus = 0.1
+				initiative_factor = 0.08
+			}
+		}
+		HM_DNE_s2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				monthly_population = 0.2
+				stability_factor = 0.06
+			}
+		}
+		HM_DNE_s3_idea = {
+			picture = generic_rocket_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				nuclear_production_factor = 0.15
+				local_resources_factor = 0.1
+			}
+		}
+		HM_DNE_m1_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				encryption_factor = 0.25
+				coordination_bonus = 0.06
+			}
+		}
+		HM_DNE_m2_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				planning_speed = 0.15
+			}
+		}
+		HM_DNE_m3_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.15
+				initiative_factor = 0.1
+			}
+		}
+		HM_DNE_m4_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				coordination_bonus = 0.1
+				army_intel_to_others = -25
+				max_planning_factor = 0.12
+			}
+		}
+		HM_DNE_n1_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_DNE_n2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.12
+			}
+		}
+		HM_DNE_n3_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.1
+				monthly_population = 0.15
+			}
+		}
+		HM_DNE_n4_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				stability_factor = 0.06
+				supply_consumption_factor = -0.08
+			}
+		}
+	}
+
+}
+

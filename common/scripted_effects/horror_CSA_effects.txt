@@ -1,0 +1,3451 @@
+# The Confederate overhaul. Built by csa/build_csa.py
+HM_CSA_tick = {
+	add_to_variable = {
+		HM_CSA_ticks = 1
+	}
+
+	set_temp_variable = {
+		step = HM_CSA_ticks
+	}
+
+	divide_temp_variable = {
+		step = 4
+	}
+
+	add_to_temp_variable = {
+		step = 3
+	}
+
+	clamp_temp_variable = {
+		var = step
+		max = 8
+	}
+
+	round_temp_variable = step
+	add_to_variable = {
+		HM_CSA_army = step
+	}
+
+	add_to_variable = {
+		HM_CSA_people = step
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_impatient
+		}
+		add_to_variable = {
+			HM_CSA_army = 2
+		}
+	}
+
+	clamp_variable = {
+		var = HM_CSA_army
+		min = 0
+		max = 100
+	}
+
+	clamp_variable = {
+		var = HM_CSA_people
+		min = 0
+		max = 100
+	}
+
+	random_list = {
+		10 = {
+			country_event = {
+				id = hm_csa.21
+			}
+		}
+		10 = {
+			country_event = {
+				id = hm_csa.22
+			}
+		}
+		10 = {
+			country_event = {
+				id = hm_csa.23
+			}
+		}
+		10 = {
+			modifier = {
+				factor = 0
+				has_completed_focus = HM_CSA_g_masters
+			}
+			country_event = {
+				id = hm_csa.24
+			}
+		}
+	}
+
+}
+
+HM_CSA_leave_war_stage = {
+	clr_country_flag = HM_CSA_phase1
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_CSA_phase3
+			}
+		}
+		set_country_flag = HM_CSA_phase2
+	}
+
+	if = {
+		limit = {
+			has_active_mission = HM_CSA_war_tick
+		}
+		remove_mission = HM_CSA_war_tick
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_campaign
+			has_active_mission = HM_CSA_campaign
+		}
+		remove_mission = HM_CSA_campaign
+	}
+
+	clr_country_flag = HM_CSA_campaign
+	clr_country_flag = HM_CSA_pending_army
+	clr_country_flag = HM_CSA_pending_people
+	clr_country_flag = HM_CSA_pending_reich
+	if = {
+		limit = {
+			has_idea = HM_CSA_impatient
+		}
+		remove_ideas = HM_CSA_impatient
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_offensive_idea
+		}
+		remove_ideas = HM_CSA_offensive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_atlanta_idea
+		}
+		remove_ideas = HM_CSA_atlanta_idea
+	}
+
+}
+
+HM_CSA_takeover_emergency = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_emergency
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_emergency_idea
+	set_popularities = {
+		authoritarian_democracy = 45
+		conservative = 15
+		fascism = 12
+		democratic = 10
+		monarchy = 5
+		neutrality = 5
+		national_socialist = 3
+		progressive = 3
+		communism = 2
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	add_political_power = 100
+	load_focus_tree = {
+		tree = HM_CSA_emergency_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_conservative = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_conservative
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_conservative_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.1
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	load_focus_tree = {
+		tree = HM_CSA_conservative_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_liberal = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_liberal
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_liberal_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.1
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	load_focus_tree = {
+		tree = HM_CSA_liberal_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_progressive = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_progressive
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_progressive_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.1
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	load_focus_tree = {
+		tree = HM_CSA_progressive_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_socdem = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_socdem
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_socdem_idea
+	add_popularity = {
+		ideology = democratic_socialist
+		popularity = 0.1
+	}
+
+	set_politics = {
+		ruling_party = democratic_socialist
+		elections_allowed = yes
+	}
+
+	load_focus_tree = {
+		tree = HM_CSA_socdem_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_army = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_army
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_army_idea
+	set_popularities = {
+		neutrality = 45
+		authoritarian_democracy = 20
+		fascism = 15
+		conservative = 10
+		democratic = 5
+		national_socialist = 3
+		communism = 2
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	add_war_support = 0.10
+	army_experience = 25
+	add_command_power = 50
+	load_focus_tree = {
+		tree = HM_CSA_army_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_klan = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_klan
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_klan_idea
+	set_popularities = {
+		fascism = 55
+		authoritarian_democracy = 12
+		national_socialist = 10
+		conservative = 10
+		democratic = 4
+		occult = 4
+		fundamentalist = 3
+		communism = 2
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_invisible
+		}
+		remove_ideas = HM_CSA_invisible
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_invisible_reined_idea
+		}
+		remove_ideas = HM_CSA_invisible_reined_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_riders_idea
+		}
+		remove_ideas = HM_CSA_riders_idea
+	}
+
+	add_war_support = 0.05
+	load_focus_tree = {
+		tree = HM_CSA_klan_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_nazi = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_nazi
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_nazi_idea
+	set_popularities = {
+		national_socialist = 50
+		fascism = 20
+		authoritarian_democracy = 10
+		conservative = 8
+		communism = 6
+		occult = 4
+		democratic = 2
+	}
+
+	set_politics = {
+		ruling_party = national_socialist
+		elections_allowed = no
+	}
+
+	if = {
+		limit = {
+			country_exists = RSA
+			NOT = {
+				has_war_with = RSA
+			}
+		}
+		RSA = {
+			puppet = {
+				target = ROOT
+				end_wars = no
+				end_civil_wars = no
+			}
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = HM_faction_template_axis
+					name = HM_axis_faction
+					icon = GFX_faction_logo_axis
+				}
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+				}
+				add_to_faction = ROOT
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_axis_collab
+		}
+		remove_ideas = HM_CSA_axis_collab
+	}
+
+	set_variable = {
+		HM_CSA_partisans = 20
+	}
+
+	load_focus_tree = {
+		tree = HM_CSA_nazi_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_red = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_red
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_red_idea
+	set_popularities = {
+		communism = 50
+		anarchist = 12
+		democratic_socialist = 12
+		progressive = 8
+		national_socialist = 8
+		democratic = 5
+		conservative = 5
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	if = {
+		limit = {
+			is_subject_of = RSA
+		}
+		RSA = {
+			end_puppet = ROOT
+		}
+	}
+
+	if = {
+		limit = {
+			is_in_faction = yes
+		}
+		leave_faction = yes
+	}
+
+	if = {
+		limit = {
+			country_exists = RSA
+			NOT = {
+				has_war_with = RSA
+			}
+		}
+		if = { limit = { HM_ai_war_date = yes } # conquest lock
+		create_wargoal = {
+			type = annex_everything
+			target = RSA
+		}
+		} # conquest lock
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_jim_crow
+		}
+		remove_ideas = HM_CSA_jim_crow
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_jim_crow_eased_idea
+		}
+		remove_ideas = HM_CSA_jim_crow_eased_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_axis_collab
+		}
+		remove_ideas = HM_CSA_axis_collab
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_red_scare
+		}
+		remove_ideas = HM_CSA_red_scare
+	}
+
+	set_variable = {
+		HM_CSA_anarchy = 20
+	}
+
+	add_manpower = 30000
+	load_focus_tree = {
+		tree = HM_CSA_red_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_anarchy = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_anarchy
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_anarchy_idea
+	set_popularities = {
+		anarchist = 50
+		communism = 20
+		democratic_socialist = 15
+		progressive = 8
+		democratic = 7
+	}
+
+	set_politics = {
+		ruling_party = anarchist
+		elections_allowed = no
+	}
+
+	add_manpower = 20000
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	load_focus_tree = {
+		tree = HM_CSA_anarchy_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_gold = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_gold
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_gold_idea
+	set_popularities = {
+		monarchy = 45
+		authoritarian_democracy = 20
+		conservative = 15
+		fascism = 10
+		democratic = 5
+		national_socialist = 3
+		communism = 2
+	}
+
+	set_politics = {
+		ruling_party = monarchy
+		elections_allowed = no
+	}
+
+	add_political_power = 150
+	load_focus_tree = {
+		tree = HM_CSA_gold_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_baal = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_baal
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_baal_idea
+	set_popularities = {
+		occult = 50
+		fascism = 20
+		fundamentalist = 8
+		anomalous = 7
+		national_socialist = 5
+		authoritarian_democracy = 5
+		conservative = 5
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	load_focus_tree = {
+		tree = HM_CSA_baal_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_pillar = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_lib
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_pillar
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_pillar_idea
+	set_popularities = {
+		fundamentalist = 50
+		fascism = 15
+		conservative = 15
+		authoritarian_democracy = 10
+		democratic = 6
+		occult = 4
+	}
+
+	set_politics = {
+		ruling_party = fundamentalist
+		elections_allowed = no
+	}
+
+	add_stability = 0.10
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	load_focus_tree = {
+		tree = HM_CSA_pillar_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_lib = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_devil
+		set_country_flag = HM_CSA_path_lib
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_lib_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.1
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	load_focus_tree = {
+		tree = HM_CSA_lib_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_takeover_devil = {
+	hidden_effect = {
+		HM_CSA_leave_war_stage = yes
+		clr_country_flag = HM_CSA_turning
+		clr_country_flag = HM_CSA_path_emergency
+		clr_country_flag = HM_CSA_path_conservative
+		clr_country_flag = HM_CSA_path_liberal
+		clr_country_flag = HM_CSA_path_progressive
+		clr_country_flag = HM_CSA_path_socdem
+		clr_country_flag = HM_CSA_path_army
+		clr_country_flag = HM_CSA_path_klan
+		clr_country_flag = HM_CSA_path_nazi
+		clr_country_flag = HM_CSA_path_red
+		clr_country_flag = HM_CSA_path_anarchy
+		clr_country_flag = HM_CSA_path_gold
+		clr_country_flag = HM_CSA_path_baal
+		clr_country_flag = HM_CSA_path_pillar
+		clr_country_flag = HM_CSA_path_lib
+		set_country_flag = HM_CSA_path_devil
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_emergency_idea
+		}
+		remove_ideas = HM_CSA_rule_emergency_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_conservative_idea
+		}
+		remove_ideas = HM_CSA_rule_conservative_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_liberal_idea
+		}
+		remove_ideas = HM_CSA_rule_liberal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_progressive_idea
+		}
+		remove_ideas = HM_CSA_rule_progressive_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_socdem_idea
+		}
+		remove_ideas = HM_CSA_rule_socdem_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_army_idea
+		}
+		remove_ideas = HM_CSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_klan_idea
+		}
+		remove_ideas = HM_CSA_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_nazi_idea
+		}
+		remove_ideas = HM_CSA_rule_nazi_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_red_idea
+		}
+		remove_ideas = HM_CSA_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_anarchy_idea
+		}
+		remove_ideas = HM_CSA_rule_anarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_gold_idea
+		}
+		remove_ideas = HM_CSA_rule_gold_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_baal_idea
+		}
+		remove_ideas = HM_CSA_rule_baal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_pillar_idea
+		}
+		remove_ideas = HM_CSA_rule_pillar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_lib_idea
+		}
+		remove_ideas = HM_CSA_rule_lib_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_rule_devil_idea
+		}
+		remove_ideas = HM_CSA_rule_devil_idea
+	}
+
+	add_ideas = HM_CSA_rule_devil_idea
+	set_popularities = {
+		anomalous = 60
+		occult = 10
+		fascism = 10
+		authoritarian_democracy = 8
+		fundamentalist = 7
+		conservative = 5
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	if = {
+		limit = {
+			is_subject = yes
+		}
+		overlord = {
+			end_puppet = ROOT
+		}
+	}
+
+	if = {
+		limit = {
+			is_in_faction = yes
+		}
+		leave_faction = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_jim_crow
+		}
+		remove_ideas = HM_CSA_jim_crow
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_jim_crow_eased_idea
+		}
+		remove_ideas = HM_CSA_jim_crow_eased_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_invisible
+		}
+		remove_ideas = HM_CSA_invisible
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_invisible_reined_idea
+		}
+		remove_ideas = HM_CSA_invisible_reined_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_riders_idea
+		}
+		remove_ideas = HM_CSA_riders_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_red_scare
+		}
+		remove_ideas = HM_CSA_red_scare
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_axis_collab
+		}
+		remove_ideas = HM_CSA_axis_collab
+	}
+
+	add_manpower = 40000
+	army_experience = 50
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_CSA_dv_party_conservative
+		name = HM_CSA_dv_party_conservative
+	}
+
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_CSA_dv_party_democratic
+		name = HM_CSA_dv_party_democratic
+	}
+
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_CSA_dv_party_progressive
+		name = HM_CSA_dv_party_progressive
+	}
+
+	set_party_name = {
+		ideology = democratic_socialist
+		long_name = HM_CSA_dv_party_democratic_socialist
+		name = HM_CSA_dv_party_democratic_socialist
+	}
+
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_CSA_dv_party_authoritarian_democracy
+		name = HM_CSA_dv_party_authoritarian_democracy
+	}
+
+	set_party_name = {
+		ideology = fascism
+		long_name = HM_CSA_dv_party_fascism
+		name = HM_CSA_dv_party_fascism
+	}
+
+	set_party_name = {
+		ideology = national_socialist
+		long_name = HM_CSA_dv_party_national_socialist
+		name = HM_CSA_dv_party_national_socialist
+	}
+
+	set_party_name = {
+		ideology = communism
+		long_name = HM_CSA_dv_party_communism
+		name = HM_CSA_dv_party_communism
+	}
+
+	set_party_name = {
+		ideology = anarchist
+		long_name = HM_CSA_dv_party_anarchist
+		name = HM_CSA_dv_party_anarchist
+	}
+
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_CSA_dv_party_libertarian
+		name = HM_CSA_dv_party_libertarian
+	}
+
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_CSA_dv_party_neutrality
+		name = HM_CSA_dv_party_neutrality
+	}
+
+	set_party_name = {
+		ideology = monarchy
+		long_name = HM_CSA_dv_party_monarchy
+		name = HM_CSA_dv_party_monarchy
+	}
+
+	set_party_name = {
+		ideology = fundamentalist
+		long_name = HM_CSA_dv_party_fundamentalist
+		name = HM_CSA_dv_party_fundamentalist
+	}
+
+	set_party_name = {
+		ideology = occult
+		long_name = HM_CSA_dv_party_occult
+		name = HM_CSA_dv_party_occult
+	}
+
+	set_cosmetic_tag = HM_CSA_brimstone
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_CSA_devil_cast
+			}
+		}
+		set_country_flag = HM_CSA_devil_cast
+		add_field_marshal_role = {
+			character = HM_CSA_flauros
+			traits = { aggressive_assaulter harsh_leader }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		add_corps_commander_role = {
+			character = HM_CSA_berith
+			traits = { cavalry_officer career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		add_corps_commander_role = {
+			character = HM_CSA_amon
+			traits = { trait_cautious career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		add_corps_commander_role = {
+			character = HM_CSA_abigor
+			traits = { cavalry_leader trait_reckless }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		add_corps_commander_role = {
+			character = HM_CSA_alocer
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		add_corps_commander_role = {
+			character = HM_CSA_furfur
+			traits = { trait_reckless }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		add_corps_commander_role = {
+			character = HM_CSA_malphas
+			traits = { trait_engineer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 4
+		}
+		add_corps_commander_role = {
+			character = HM_CSA_behemoth
+			traits = { panzer_leader armor_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+
+	load_focus_tree = {
+		tree = HM_CSA_devil_focus
+		keep_completed = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase3
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+
+}
+
+HM_CSA_devil_peace = {
+	set_global_flag = HM_black_belt_won
+	if = {
+		limit = {
+			country_exists = BLA
+			has_war_with = BLA
+		}
+		BLA = {
+			white_peace = {
+				tag = ROOT
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			country_exists = BLA
+			country_exists = RSA
+			BLA = {
+				has_war_with = RSA
+			}
+		}
+		BLA = {
+			white_peace = {
+				tag = RSA
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			owns_state = 66
+		}
+		set_capital = {
+			state = 66
+		}
+		if = {
+			limit = {
+				country_exists = BLA
+			}
+			every_owned_state = {
+				limit = {
+					NOT = {
+						state = 66
+					}
+				}
+				BLA = {
+					transfer_state = PREV
+				}
+			}
+		}
+	}
+
+	else_if = {
+		limit = {
+			owns_state = 62
+		}
+		set_capital = {
+			state = 62
+		}
+		if = {
+			limit = {
+				country_exists = BLA
+			}
+			every_owned_state = {
+				limit = {
+					NOT = {
+						state = 62
+					}
+				}
+				BLA = {
+					transfer_state = PREV
+				}
+			}
+		}
+	}
+
+}
+
+HM_CSA_start_campaign = {
+	HM_CSA_leave_war_stage = yes
+	set_country_flag = HM_CSA_campaign
+	activate_mission = HM_CSA_campaign
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.1
+	}
+
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.08
+	}
+
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.05
+	}
+
+	add_popularity = {
+		ideology = democratic_socialist
+		popularity = 0.03
+	}
+
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = -0.15
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CSA_invisible_reined_idea
+		}
+		remove_ideas = HM_CSA_invisible_reined_idea
+	}
+
+}
+
+HM_CSA_count_votes = {
+	clr_country_flag = HM_CSA_campaign
+	set_temp_variable = {
+		c = party_popularity@conservative
+	}
+
+	set_temp_variable = {
+		l = party_popularity@democratic
+	}
+
+	set_temp_variable = {
+		p = party_popularity@progressive
+	}
+
+	set_temp_variable = {
+		s = party_popularity@democratic_socialist
+	}
+
+	if = {
+		limit = {
+			check_variable = {
+				c > l
+			}
+			check_variable = {
+				c > p
+			}
+			check_variable = {
+				c > s
+			}
+		}
+		HM_CSA_takeover_conservative = yes
+	}
+
+	else_if = {
+		limit = {
+			check_variable = {
+				l > p
+			}
+			check_variable = {
+				l > s
+			}
+		}
+		HM_CSA_takeover_liberal = yes
+	}
+
+	else_if = {
+		limit = {
+			check_variable = {
+				p > s
+			}
+		}
+		HM_CSA_takeover_progressive = yes
+	}
+
+	else = {
+		HM_CSA_takeover_socdem = yes
+	}
+
+	country_event = {
+		id = hm_csa.6
+	}
+
+}
+
+HM_CSA_open_polls = {
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase1
+		}
+		set_country_flag = HM_CSA_promised_vote
+	}
+
+	else_if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_CSA_campaign
+			}
+			NOT = {
+				OR = {
+					has_country_flag = HM_CSA_path_conservative
+					has_country_flag = HM_CSA_path_liberal
+					has_country_flag = HM_CSA_path_progressive
+					has_country_flag = HM_CSA_path_socdem
+				}
+			}
+		}
+		HM_CSA_count_votes = yes
+	}
+
+}
+
+HM_CSA_daily = {
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_phase1
+			NOT = {
+				has_country_flag = HM_CSA_turning
+			}
+		}
+		if = {
+			limit = {
+				country_exists = BLA
+				has_war_with = BLA
+				OR = {
+					BLA = {
+						controls_province = 3300
+					}
+					surrender_progress > 0.24
+				}
+			}
+			set_country_flag = HM_CSA_turning
+			country_event = {
+				id = hm_csa.5
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = HM_CSA_phase1
+				OR = {
+					NOT = {
+						country_exists = BLA
+					}
+					AND = {
+						NOT = {
+							has_war_with = BLA
+						}
+						date > 1945.2.1
+					}
+				}
+			}
+			set_country_flag = HM_CSA_turning
+			if = {
+				limit = {
+					has_country_flag = HM_CSA_pending_army
+				}
+				country_event = {
+					id = hm_csa.1
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = HM_CSA_pending_people
+				}
+				country_event = {
+					id = hm_csa.2
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = HM_CSA_pending_reich
+					NOT = {
+						has_war_with = RSA
+					}
+				}
+				country_event = {
+					id = hm_csa.3
+				}
+			}
+			else = {
+				country_event = {
+					id = hm_csa.4
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					OR = {
+						has_country_flag = HM_CSA_pending_army
+						has_country_flag = HM_CSA_pending_people
+						has_country_flag = HM_CSA_pending_reich
+					}
+				}
+				check_variable = {
+					HM_CSA_army > 99
+				}
+			}
+			set_country_flag = HM_CSA_pending_army
+			country_event = {
+				id = hm_csa.7
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					OR = {
+						has_country_flag = HM_CSA_pending_army
+						has_country_flag = HM_CSA_pending_people
+						has_country_flag = HM_CSA_pending_reich
+					}
+				}
+				check_variable = {
+					HM_CSA_people > 99
+				}
+			}
+			set_country_flag = HM_CSA_pending_people
+			country_event = {
+				id = hm_csa.8
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					OR = {
+						has_country_flag = HM_CSA_pending_army
+						has_country_flag = HM_CSA_pending_people
+						has_country_flag = HM_CSA_pending_reich
+					}
+				}
+				check_variable = {
+					HM_CSA_reich > 99
+				}
+				NOT = {
+					has_war_with = RSA
+				}
+			}
+			set_country_flag = HM_CSA_pending_reich
+			country_event = {
+				id = hm_csa.9
+			}
+		}
+	}
+
+	else_if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_CSA_turning
+			}
+			NOT = {
+				has_country_flag = HM_CSA_phase3
+			}
+			NOT = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			country_exists = BLA
+			has_war_with = BLA
+			OR = {
+				BLA = {
+					controls_province = 3300
+				}
+				surrender_progress > 0.24
+			}
+		}
+		set_country_flag = HM_CSA_turning
+		country_event = {
+			id = hm_csa.5
+		}
+	}
+
+	else_if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_CSA_turning
+			}
+			has_country_flag = HM_CSA_path_emergency
+			check_variable = {
+				HM_CSA_planters > 99
+			}
+		}
+		set_country_flag = HM_CSA_turning
+		country_event = {
+			id = hm_csa.40
+		}
+	}
+
+	else_if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_CSA_turning
+			}
+			has_country_flag = HM_CSA_path_klan
+			check_variable = {
+				HM_CSA_occult > 99
+			}
+		}
+		set_country_flag = HM_CSA_turning
+		country_event = {
+			id = hm_csa.41
+		}
+	}
+
+	else_if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_CSA_turning
+			}
+			has_country_flag = HM_CSA_path_nazi
+			check_variable = {
+				HM_CSA_partisans > 99
+			}
+		}
+		set_country_flag = HM_CSA_turning
+		country_event = {
+			id = hm_csa.42
+		}
+	}
+
+	else_if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_CSA_turning
+			}
+			has_country_flag = HM_CSA_path_red
+			check_variable = {
+				HM_CSA_anarchy > 99
+			}
+		}
+		set_country_flag = HM_CSA_turning
+		country_event = {
+			id = hm_csa.43
+		}
+	}
+
+}
+
+HM_CSA_weekly = {
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_path_nazi
+		}
+		add_to_variable = {
+			HM_CSA_partisans = 2
+		}
+		if = {
+			limit = {
+				has_idea = HM_CSA_resistance
+			}
+			add_to_variable = {
+				HM_CSA_partisans = 1
+			}
+		}
+		clamp_variable = {
+			var = HM_CSA_partisans
+			min = 0
+			max = 100
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_path_red
+		}
+		add_to_variable = {
+			HM_CSA_anarchy = 1
+		}
+		clamp_variable = {
+			var = HM_CSA_anarchy
+			min = 0
+			max = 100
+		}
+	}
+
+}
+
+HM_CSA_enter_phase3 = {
+	clr_country_flag = HM_CSA_phase2
+	set_country_flag = HM_CSA_phase3
+	mark_focus_tree_layout_dirty = yes
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_path_devil
+		}
+		country_event = {
+			id = hm_csa.84
+		}
+	}
+
+	else = {
+		country_event = {
+			id = hm_csa.50
+		}
+	}
+
+}
+
+HM_CSA_devil_weekly = {
+	if = {
+		limit = {
+			has_country_flag = HM_CSA_path_devil
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_CSA_bw_won_62
+				}
+				62 = {
+					is_owned_by = ROOT
+				}
+			}
+			set_country_flag = HM_CSA_bw_won_62
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_CSA_bw_won_90
+				}
+				90 = {
+					is_owned_by = ROOT
+				}
+			}
+			set_country_flag = HM_CSA_bw_won_90
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_CSA_bw_won_118
+				}
+				118 = {
+					is_owned_by = ROOT
+				}
+			}
+			set_country_flag = HM_CSA_bw_won_118
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_CSA_bw_won_120
+				}
+				120 = {
+					is_owned_by = ROOT
+				}
+			}
+			set_country_flag = HM_CSA_bw_won_120
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_CSA_bw_won_89
+				}
+				89 = {
+					is_owned_by = ROOT
+				}
+			}
+			set_country_flag = HM_CSA_bw_won_89
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_CSA_bw_won_119
+				}
+				119 = {
+					is_owned_by = ROOT
+				}
+			}
+			set_country_flag = HM_CSA_bw_won_119
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_CSA_bw_won_88
+				}
+				88 = {
+					is_owned_by = ROOT
+				}
+			}
+			set_country_flag = HM_CSA_bw_won_88
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_CSA_phase3
+				}
+				has_completed_focus = HM_CSA_dv_war
+				OR = {
+					NOT = {
+						country_exists = BLA
+					}
+					AND = {
+						has_war_with = BLA
+						BLA = {
+							has_capitulated = yes
+						}
+					}
+				}
+			}
+			HM_CSA_enter_phase3 = yes
+		}
+		if = {
+			limit = {
+				is_in_faction = yes
+				is_faction_leader = no
+			}
+			leave_faction = yes
+		}
+	}
+
+}
+

@@ -1,0 +1,5885 @@
+# The Archangel's Army overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_ARC_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = ARC
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_ARC_pol_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 2220
+	}
+
+	focus = {
+		id = HM_ARC_pol_root
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+
+	focus = {
+		id = HM_ARC_p_legion
+		icon = GFX_focus_ROM_a_nation_of_faith
+		prerequisite = {
+			focus = HM_ARC_pol_root
+		}
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = HM_ARC_p_heretics
+		icon = GFX_focus_generic_national_security
+		prerequisite = {
+			focus = HM_ARC_pol_root
+		}
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.03
+		}
+	}
+
+	focus = {
+		id = HM_ARC_p_sermon
+		icon = GFX_focus_generic_radio_communication
+		prerequisite = {
+			focus = HM_ARC_p_legion
+		}
+		x = 0
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_ARC_p_tithe
+		icon = GFX_focus_generic_manpower
+		prerequisite = {
+			focus = HM_ARC_p_heretics
+		}
+		x = 2
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_manpower = 10000
+		}
+	}
+
+	focus = {
+		id = HM_ARC_p_burn
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = {
+			focus = HM_ARC_p_sermon
+		}
+		prerequisite = {
+			focus = HM_ARC_p_tithe
+		}
+		x = 1
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_political_power = 100
+			add_stability = -0.02
+		}
+	}
+
+	focus = {
+		id = HM_ARC_p_cities
+		icon = GFX_focus_HUN_wherever_the_cross_points
+		prerequisite = {
+			focus = HM_ARC_p_burn
+		}
+		x = 0
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_manpower = 5000
+			add_stability = 0.03
+		}
+	}
+
+	focus = {
+		id = HM_ARC_p_road
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = {
+			focus = HM_ARC_p_burn
+		}
+		x = 2
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_p_host
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_ARC_p_cities
+		}
+		prerequisite = {
+			focus = HM_ARC_p_road
+		}
+		x = 1
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ARC_p_host_idea
+		}
+	}
+
+	focus = {
+		id = HM_ARC_ar_root
+		icon = GFX_focus_generic_the_giant_wakes
+		x = 9
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			add_war_support = 0.10
+			add_manpower = 10000
+		}
+	}
+
+	focus = {
+		id = HM_ARC_nw_claim
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = {
+			focus = HM_ARC_ar_root
+		}
+		x = 9
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 41
+					}
+				}
+				add_state_claim = 41
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 28
+					}
+				}
+				add_state_claim = 28
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 135
+					}
+				}
+				add_state_claim = 135
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 190
+					}
+				}
+				add_state_claim = 190
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 187
+					}
+				}
+				add_state_claim = 187
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 186
+					}
+				}
+				add_state_claim = 186
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 188
+					}
+				}
+				add_state_claim = 188
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 189
+					}
+				}
+				add_state_claim = 189
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 191
+					}
+				}
+				add_state_claim = 191
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 193
+					}
+				}
+				add_state_claim = 193
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 194
+					}
+				}
+				add_state_claim = 194
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 210
+					}
+				}
+				add_state_claim = 210
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 211
+					}
+				}
+				add_state_claim = 211
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 136
+					}
+				}
+				add_state_claim = 136
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 192
+					}
+				}
+				add_state_claim = 192
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 185
+					}
+				}
+				add_state_claim = 185
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 228
+					}
+				}
+				add_state_claim = 228
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 229
+					}
+				}
+				add_state_claim = 229
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 230
+					}
+				}
+				add_state_claim = 230
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 233
+					}
+				}
+				add_state_claim = 233
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 234
+					}
+				}
+				add_state_claim = 234
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 235
+					}
+				}
+				add_state_claim = 235
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 236
+					}
+				}
+				add_state_claim = 236
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 237
+					}
+				}
+				add_state_claim = 237
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 238
+					}
+				}
+				add_state_claim = 238
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 242
+					}
+				}
+				add_state_claim = 242
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 243
+					}
+				}
+				add_state_claim = 243
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 244
+					}
+				}
+				add_state_claim = 244
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 245
+					}
+				}
+				add_state_claim = 245
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 246
+					}
+				}
+				add_state_claim = 246
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 209
+					}
+				}
+				add_state_claim = 209
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 209
+					}
+				}
+				add_state_claim = 209
+			}
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = HM_ARC_nw_MTN
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ARC_nw_claim
+		}
+		x = 7
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			country_exists = MTN
+			NOT = {
+				has_war_with = MTN
+			}
+			NOT = {
+				MTN = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = MTN
+				}
+				has_war_with = MTN
+				MTN = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = MTN
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { MTN = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = MTN ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = MTN
+					NOT = {
+						has_war_with = MTN
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = MTN
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_nw_WAG
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ARC_nw_claim
+		}
+		x = 9
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			country_exists = WAG
+			NOT = {
+				has_war_with = WAG
+			}
+			NOT = {
+				WAG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = WAG
+				}
+				has_war_with = WAG
+				WAG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = WAG
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { WAG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = WAG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = WAG
+					NOT = {
+						has_war_with = WAG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = WAG
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_nw_ORG
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ARC_nw_claim
+		}
+		x = 11
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			country_exists = ORG
+			NOT = {
+				has_war_with = ORG
+			}
+			NOT = {
+				ORG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = ORG
+				}
+				has_war_with = ORG
+				ORG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = ORG
+		ai_will_do = {
+			factor = 0
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { ORG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = ORG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = ORG
+					NOT = {
+						has_war_with = ORG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ORG
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_nw_offer
+		icon = GFX_goal_generic_military_deal
+		prerequisite = {
+			focus = HM_ARC_nw_claim
+		}
+		x = 9
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_ARC_nw_offer_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						is_subject = no
+						NOT = {
+							has_war_with = ROOT
+						}
+						any_owned_state = {
+							OR = {
+								state = 41
+								state = 28
+								state = 135
+								state = 190
+								state = 187
+								state = 186
+								state = 188
+								state = 189
+								state = 191
+								state = 193
+								state = 194
+								state = 210
+								state = 211
+								state = 136
+								state = 192
+								state = 185
+								state = 228
+								state = 229
+								state = 230
+								state = 233
+								state = 234
+								state = 235
+								state = 236
+								state = 237
+								state = 238
+								state = 242
+								state = 243
+								state = 244
+								state = 245
+								state = 246
+								state = 209
+								state = 209
+							}
+						}
+					}
+					country_event = {
+						id = hm_arc.1
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_nw_core
+		icon = GFX_focus_generic_annex_country
+		prerequisite = {
+			focus = HM_ARC_nw_MTN
+			focus = HM_ARC_nw_WAG
+			focus = HM_ARC_nw_ORG
+		}
+		prerequisite = {
+			focus = HM_ARC_nw_offer
+		}
+		x = 9
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			if = { limit = { has_completed_focus = HM_ARC_nw_MTN } HM_dealt_MTN = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_ARC_nw_WAG } HM_dealt_WAG = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_ARC_nw_ORG } HM_dealt_ORG = yes } # conquest lock
+			HM_dealt_by_ARC_nw_offer = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_ARC_nw_core_own_tt
+				28 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				41 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				190 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			every_country = {
+				limit = {
+					is_subject_of = ROOT
+					any_owned_state = {
+						OR = {
+							state = 41
+							state = 28
+							state = 135
+							state = 190
+							state = 187
+							state = 186
+							state = 188
+							state = 189
+							state = 191
+							state = 193
+							state = 194
+							state = 210
+							state = 211
+							state = 136
+							state = 192
+							state = 185
+							state = 228
+							state = 229
+							state = 230
+							state = 233
+							state = 234
+							state = 235
+							state = 236
+							state = 237
+							state = 238
+							state = 242
+							state = 243
+							state = 244
+							state = 245
+							state = 246
+							state = 209
+							state = 209
+						}
+					}
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 41
+				}
+				add_state_core = 41
+			}
+			if = {
+				limit = {
+					owns_state = 28
+				}
+				add_state_core = 28
+			}
+			if = {
+				limit = {
+					owns_state = 135
+				}
+				add_state_core = 135
+			}
+			if = {
+				limit = {
+					owns_state = 190
+				}
+				add_state_core = 190
+			}
+			if = {
+				limit = {
+					owns_state = 187
+				}
+				add_state_core = 187
+			}
+			if = {
+				limit = {
+					owns_state = 186
+				}
+				add_state_core = 186
+			}
+			if = {
+				limit = {
+					owns_state = 188
+				}
+				add_state_core = 188
+			}
+			if = {
+				limit = {
+					owns_state = 189
+				}
+				add_state_core = 189
+			}
+			if = {
+				limit = {
+					owns_state = 191
+				}
+				add_state_core = 191
+			}
+			if = {
+				limit = {
+					owns_state = 193
+				}
+				add_state_core = 193
+			}
+			if = {
+				limit = {
+					owns_state = 194
+				}
+				add_state_core = 194
+			}
+			if = {
+				limit = {
+					owns_state = 210
+				}
+				add_state_core = 210
+			}
+			if = {
+				limit = {
+					owns_state = 211
+				}
+				add_state_core = 211
+			}
+			if = {
+				limit = {
+					owns_state = 136
+				}
+				add_state_core = 136
+			}
+			if = {
+				limit = {
+					owns_state = 192
+				}
+				add_state_core = 192
+			}
+			if = {
+				limit = {
+					owns_state = 185
+				}
+				add_state_core = 185
+			}
+			if = {
+				limit = {
+					owns_state = 228
+				}
+				add_state_core = 228
+			}
+			if = {
+				limit = {
+					owns_state = 229
+				}
+				add_state_core = 229
+			}
+			if = {
+				limit = {
+					owns_state = 230
+				}
+				add_state_core = 230
+			}
+			if = {
+				limit = {
+					owns_state = 233
+				}
+				add_state_core = 233
+			}
+			if = {
+				limit = {
+					owns_state = 234
+				}
+				add_state_core = 234
+			}
+			if = {
+				limit = {
+					owns_state = 235
+				}
+				add_state_core = 235
+			}
+			if = {
+				limit = {
+					owns_state = 236
+				}
+				add_state_core = 236
+			}
+			if = {
+				limit = {
+					owns_state = 237
+				}
+				add_state_core = 237
+			}
+			if = {
+				limit = {
+					owns_state = 238
+				}
+				add_state_core = 238
+			}
+			if = {
+				limit = {
+					owns_state = 242
+				}
+				add_state_core = 242
+			}
+			if = {
+				limit = {
+					owns_state = 243
+				}
+				add_state_core = 243
+			}
+			if = {
+				limit = {
+					owns_state = 244
+				}
+				add_state_core = 244
+			}
+			if = {
+				limit = {
+					owns_state = 245
+				}
+				add_state_core = 245
+			}
+			if = {
+				limit = {
+					owns_state = 246
+				}
+				add_state_core = 246
+			}
+			if = {
+				limit = {
+					owns_state = 209
+				}
+				add_state_core = 209
+			}
+			if = {
+				limit = {
+					owns_state = 209
+				}
+				add_state_core = 209
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_ar_home
+		icon = GFX_goal_generic_major_war
+		prerequisite = {
+			focus = HM_ARC_nw_MTN
+			focus = HM_ARC_nw_WAG
+		}
+		x = 7
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
+			if = { limit = { has_completed_focus = HM_ARC_nw_MTN } HM_dealt_MTN = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_ARC_nw_WAG } HM_dealt_WAG = yes } # conquest lock
+		} # conquest lock
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 28
+					}
+				}
+				add_state_claim = 28
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 105
+					}
+				}
+				add_state_claim = 105
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 135
+					}
+				}
+				add_state_claim = 135
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 185
+					}
+				}
+				add_state_claim = 185
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 186
+					}
+				}
+				add_state_claim = 186
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 187
+					}
+				}
+				add_state_claim = 187
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 188
+					}
+				}
+				add_state_claim = 188
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 189
+					}
+				}
+				add_state_claim = 189
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 190
+					}
+				}
+				add_state_claim = 190
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 232
+					}
+				}
+				add_state_claim = 232
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 228
+					}
+				}
+				add_state_claim = 228
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 229
+					}
+				}
+				add_state_claim = 229
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 230
+					}
+				}
+				add_state_claim = 230
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 231
+					}
+				}
+				add_state_claim = 231
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 238
+					}
+				}
+				add_state_claim = 238
+			}
+			custom_effect_tooltip = HM_ARC_ar_home_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						any_owned_state = {
+							OR = {
+								state = 28
+								state = 105
+								state = 135
+								state = 185
+								state = 186
+								state = 187
+								state = 188
+								state = 189
+								state = 190
+								state = 232
+								state = 228
+								state = 229
+								state = 230
+								state = 231
+								state = 238
+							}
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_ar_state
+		icon = GFX_focus_generic_annex_country
+		prerequisite = {
+			focus = HM_ARC_ar_home
+		}
+		x = 7
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_by_ARC_ar_home = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_ARC_ar_state_own_tt
+				28 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				105 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				135 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				185 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				186 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				187 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				188 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				189 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				190 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				232 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				228 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				229 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				230 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				231 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				238 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			every_country = {
+				limit = {
+					is_subject_of = ROOT
+					any_owned_state = {
+						OR = {
+							state = 28
+							state = 105
+							state = 135
+							state = 185
+							state = 186
+							state = 187
+							state = 188
+							state = 189
+							state = 190
+							state = 232
+							state = 228
+							state = 229
+							state = 230
+							state = 231
+							state = 238
+						}
+					}
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 28
+				}
+				add_state_core = 28
+			}
+			if = {
+				limit = {
+					owns_state = 105
+				}
+				add_state_core = 105
+			}
+			if = {
+				limit = {
+					owns_state = 135
+				}
+				add_state_core = 135
+			}
+			if = {
+				limit = {
+					owns_state = 185
+				}
+				add_state_core = 185
+			}
+			if = {
+				limit = {
+					owns_state = 186
+				}
+				add_state_core = 186
+			}
+			if = {
+				limit = {
+					owns_state = 187
+				}
+				add_state_core = 187
+			}
+			if = {
+				limit = {
+					owns_state = 188
+				}
+				add_state_core = 188
+			}
+			if = {
+				limit = {
+					owns_state = 189
+				}
+				add_state_core = 189
+			}
+			if = {
+				limit = {
+					owns_state = 190
+				}
+				add_state_core = 190
+			}
+			if = {
+				limit = {
+					owns_state = 232
+				}
+				add_state_core = 232
+			}
+			if = {
+				limit = {
+					owns_state = 228
+				}
+				add_state_core = 228
+			}
+			if = {
+				limit = {
+					owns_state = 229
+				}
+				add_state_core = 229
+			}
+			if = {
+				limit = {
+					owns_state = 230
+				}
+				add_state_core = 230
+			}
+			if = {
+				limit = {
+					owns_state = 231
+				}
+				add_state_core = 231
+			}
+			if = {
+				limit = {
+					owns_state = 238
+				}
+				add_state_core = 238
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_ca_claim
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = {
+			focus = HM_ARC_nw_core
+		}
+		x = 9
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 54
+					}
+				}
+				add_state_claim = 54
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 98
+					}
+				}
+				add_state_claim = 98
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 99
+					}
+				}
+				add_state_claim = 99
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 195
+					}
+				}
+				add_state_claim = 195
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 196
+					}
+				}
+				add_state_claim = 196
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 197
+					}
+				}
+				add_state_claim = 197
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 198
+					}
+				}
+				add_state_claim = 198
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 109
+					}
+				}
+				add_state_claim = 109
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 100
+					}
+				}
+				add_state_claim = 100
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 108
+					}
+				}
+				add_state_claim = 108
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 212
+					}
+				}
+				add_state_claim = 212
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 213
+					}
+				}
+				add_state_claim = 213
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 214
+					}
+				}
+				add_state_claim = 214
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 215
+					}
+				}
+				add_state_claim = 215
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 216
+					}
+				}
+				add_state_claim = 216
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 217
+					}
+				}
+				add_state_claim = 217
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 218
+					}
+				}
+				add_state_claim = 218
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 219
+					}
+				}
+				add_state_claim = 219
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 220
+					}
+				}
+				add_state_claim = 220
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 221
+					}
+				}
+				add_state_claim = 221
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 222
+					}
+				}
+				add_state_claim = 222
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 223
+					}
+				}
+				add_state_claim = 223
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 224
+					}
+				}
+				add_state_claim = 224
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 225
+					}
+				}
+				add_state_claim = 225
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 226
+					}
+				}
+				add_state_claim = 226
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 227
+					}
+				}
+				add_state_claim = 227
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 199
+					}
+				}
+				add_state_claim = 199
+			}
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = HM_ARC_ca_IPC
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ARC_ca_claim
+		}
+		x = 7
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			country_exists = IPC
+			NOT = {
+				has_war_with = IPC
+			}
+			NOT = {
+				IPC = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = IPC
+				}
+				has_war_with = IPC
+				IPC = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = IPC
+		ai_will_do = {
+			factor = 0
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { IPC = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = IPC ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = IPC
+					NOT = {
+						has_war_with = IPC
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = IPC
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_ca_CLA
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ARC_ca_claim
+		}
+		x = 9
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			country_exists = CLA
+			NOT = {
+				has_war_with = CLA
+			}
+			NOT = {
+				CLA = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = CLA
+				}
+				has_war_with = CLA
+				CLA = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = CLA
+		ai_will_do = {
+			factor = 0
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { CLA = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = CLA ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = CLA
+					NOT = {
+						has_war_with = CLA
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CLA
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_ca_CAG
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ARC_ca_claim
+		}
+		x = 11
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			country_exists = CAG
+			NOT = {
+				has_war_with = CAG
+			}
+			NOT = {
+				CAG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = CAG
+				}
+				has_war_with = CAG
+				CAG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = CAG
+		ai_will_do = {
+			factor = 0
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { CAG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = CAG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = CAG
+					NOT = {
+						has_war_with = CAG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CAG
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_ca_offer
+		icon = GFX_goal_generic_military_deal
+		prerequisite = {
+			focus = HM_ARC_ca_claim
+		}
+		x = 9
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_ARC_ca_offer_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						is_subject = no
+						NOT = {
+							has_war_with = ROOT
+						}
+						any_owned_state = {
+							OR = {
+								state = 54
+								state = 98
+								state = 99
+								state = 195
+								state = 196
+								state = 197
+								state = 198
+								state = 109
+								state = 100
+								state = 108
+								state = 212
+								state = 213
+								state = 214
+								state = 215
+								state = 216
+								state = 217
+								state = 218
+								state = 219
+								state = 220
+								state = 221
+								state = 222
+								state = 223
+								state = 224
+								state = 225
+								state = 226
+								state = 227
+								state = 199
+							}
+						}
+					}
+					country_event = {
+						id = hm_arc.1
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_ca_core
+		icon = GFX_focus_generic_annex_country
+		prerequisite = {
+			focus = HM_ARC_ca_IPC
+			focus = HM_ARC_ca_CLA
+			focus = HM_ARC_ca_CAG
+		}
+		prerequisite = {
+			focus = HM_ARC_ca_offer
+		}
+		x = 9
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			if = { limit = { has_completed_focus = HM_ARC_ca_IPC } HM_dealt_IPC = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_ARC_ca_CLA } HM_dealt_CLA = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_ARC_ca_CAG } HM_dealt_CAG = yes } # conquest lock
+			HM_dealt_by_ARC_ca_offer = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_ARC_ca_core_own_tt
+				54 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				98 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				195 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			every_country = {
+				limit = {
+					is_subject_of = ROOT
+					any_owned_state = {
+						OR = {
+							state = 54
+							state = 98
+							state = 99
+							state = 195
+							state = 196
+							state = 197
+							state = 198
+							state = 109
+							state = 100
+							state = 108
+							state = 212
+							state = 213
+							state = 214
+							state = 215
+							state = 216
+							state = 217
+							state = 218
+							state = 219
+							state = 220
+							state = 221
+							state = 222
+							state = 223
+							state = 224
+							state = 225
+							state = 226
+							state = 227
+							state = 199
+						}
+					}
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 54
+				}
+				add_state_core = 54
+			}
+			if = {
+				limit = {
+					owns_state = 98
+				}
+				add_state_core = 98
+			}
+			if = {
+				limit = {
+					owns_state = 99
+				}
+				add_state_core = 99
+			}
+			if = {
+				limit = {
+					owns_state = 195
+				}
+				add_state_core = 195
+			}
+			if = {
+				limit = {
+					owns_state = 196
+				}
+				add_state_core = 196
+			}
+			if = {
+				limit = {
+					owns_state = 197
+				}
+				add_state_core = 197
+			}
+			if = {
+				limit = {
+					owns_state = 198
+				}
+				add_state_core = 198
+			}
+			if = {
+				limit = {
+					owns_state = 109
+				}
+				add_state_core = 109
+			}
+			if = {
+				limit = {
+					owns_state = 100
+				}
+				add_state_core = 100
+			}
+			if = {
+				limit = {
+					owns_state = 108
+				}
+				add_state_core = 108
+			}
+			if = {
+				limit = {
+					owns_state = 212
+				}
+				add_state_core = 212
+			}
+			if = {
+				limit = {
+					owns_state = 213
+				}
+				add_state_core = 213
+			}
+			if = {
+				limit = {
+					owns_state = 214
+				}
+				add_state_core = 214
+			}
+			if = {
+				limit = {
+					owns_state = 215
+				}
+				add_state_core = 215
+			}
+			if = {
+				limit = {
+					owns_state = 216
+				}
+				add_state_core = 216
+			}
+			if = {
+				limit = {
+					owns_state = 217
+				}
+				add_state_core = 217
+			}
+			if = {
+				limit = {
+					owns_state = 218
+				}
+				add_state_core = 218
+			}
+			if = {
+				limit = {
+					owns_state = 219
+				}
+				add_state_core = 219
+			}
+			if = {
+				limit = {
+					owns_state = 220
+				}
+				add_state_core = 220
+			}
+			if = {
+				limit = {
+					owns_state = 221
+				}
+				add_state_core = 221
+			}
+			if = {
+				limit = {
+					owns_state = 222
+				}
+				add_state_core = 222
+			}
+			if = {
+				limit = {
+					owns_state = 223
+				}
+				add_state_core = 223
+			}
+			if = {
+				limit = {
+					owns_state = 224
+				}
+				add_state_core = 224
+			}
+			if = {
+				limit = {
+					owns_state = 225
+				}
+				add_state_core = 225
+			}
+			if = {
+				limit = {
+					owns_state = 226
+				}
+				add_state_core = 226
+			}
+			if = {
+				limit = {
+					owns_state = 227
+				}
+				add_state_core = 227
+			}
+			if = {
+				limit = {
+					owns_state = 199
+				}
+				add_state_core = 199
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_cr_claim
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = {
+			focus = HM_ARC_ca_core
+		}
+		x = 9
+		y = 9
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 24
+					}
+				}
+				add_state_claim = 24
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 29
+					}
+				}
+				add_state_claim = 29
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 31
+					}
+				}
+				add_state_claim = 31
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 32
+					}
+				}
+				add_state_claim = 32
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 33
+					}
+				}
+				add_state_claim = 33
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 38
+					}
+				}
+				add_state_claim = 38
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 44
+					}
+				}
+				add_state_claim = 44
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 46
+					}
+				}
+				add_state_claim = 46
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 47
+					}
+				}
+				add_state_claim = 47
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 49
+					}
+				}
+				add_state_claim = 49
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 52
+					}
+				}
+				add_state_claim = 52
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 56
+					}
+				}
+				add_state_claim = 56
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 57
+					}
+				}
+				add_state_claim = 57
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 59
+					}
+				}
+				add_state_claim = 59
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 61
+					}
+				}
+				add_state_claim = 61
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 63
+					}
+				}
+				add_state_claim = 63
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 67
+					}
+				}
+				add_state_claim = 67
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 68
+					}
+				}
+				add_state_claim = 68
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 70
+					}
+				}
+				add_state_claim = 70
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 96
+					}
+				}
+				add_state_claim = 96
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 102
+					}
+				}
+				add_state_claim = 102
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 103
+					}
+				}
+				add_state_claim = 103
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 104
+					}
+				}
+				add_state_claim = 104
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 110
+					}
+				}
+				add_state_claim = 110
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 111
+					}
+				}
+				add_state_claim = 111
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 112
+					}
+				}
+				add_state_claim = 112
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 113
+					}
+				}
+				add_state_claim = 113
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 114
+					}
+				}
+				add_state_claim = 114
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 115
+					}
+				}
+				add_state_claim = 115
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 116
+					}
+				}
+				add_state_claim = 116
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 129
+					}
+				}
+				add_state_claim = 129
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 130
+					}
+				}
+				add_state_claim = 130
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 131
+					}
+				}
+				add_state_claim = 131
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 132
+					}
+				}
+				add_state_claim = 132
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 133
+					}
+				}
+				add_state_claim = 133
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 134
+					}
+				}
+				add_state_claim = 134
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 137
+					}
+				}
+				add_state_claim = 137
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 138
+					}
+				}
+				add_state_claim = 138
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 139
+					}
+				}
+				add_state_claim = 139
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 143
+					}
+				}
+				add_state_claim = 143
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 144
+					}
+				}
+				add_state_claim = 144
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 145
+					}
+				}
+				add_state_claim = 145
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 146
+					}
+				}
+				add_state_claim = 146
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 147
+					}
+				}
+				add_state_claim = 147
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 148
+					}
+				}
+				add_state_claim = 148
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 149
+					}
+				}
+				add_state_claim = 149
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 150
+					}
+				}
+				add_state_claim = 150
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 151
+					}
+				}
+				add_state_claim = 151
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 152
+					}
+				}
+				add_state_claim = 152
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 153
+					}
+				}
+				add_state_claim = 153
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 154
+					}
+				}
+				add_state_claim = 154
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 155
+					}
+				}
+				add_state_claim = 155
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 156
+					}
+				}
+				add_state_claim = 156
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 157
+					}
+				}
+				add_state_claim = 157
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 158
+					}
+				}
+				add_state_claim = 158
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 159
+					}
+				}
+				add_state_claim = 159
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 160
+					}
+				}
+				add_state_claim = 160
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 161
+					}
+				}
+				add_state_claim = 161
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 162
+					}
+				}
+				add_state_claim = 162
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 163
+					}
+				}
+				add_state_claim = 163
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 164
+					}
+				}
+				add_state_claim = 164
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 165
+					}
+				}
+				add_state_claim = 165
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 166
+					}
+				}
+				add_state_claim = 166
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 167
+					}
+				}
+				add_state_claim = 167
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 168
+					}
+				}
+				add_state_claim = 168
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 169
+					}
+				}
+				add_state_claim = 169
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 170
+					}
+				}
+				add_state_claim = 170
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 171
+					}
+				}
+				add_state_claim = 171
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 172
+					}
+				}
+				add_state_claim = 172
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 173
+					}
+				}
+				add_state_claim = 173
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 174
+					}
+				}
+				add_state_claim = 174
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 175
+					}
+				}
+				add_state_claim = 175
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 176
+					}
+				}
+				add_state_claim = 176
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 177
+					}
+				}
+				add_state_claim = 177
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 178
+					}
+				}
+				add_state_claim = 178
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 179
+					}
+				}
+				add_state_claim = 179
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 180
+					}
+				}
+				add_state_claim = 180
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 181
+					}
+				}
+				add_state_claim = 181
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 182
+					}
+				}
+				add_state_claim = 182
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 183
+					}
+				}
+				add_state_claim = 183
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 200
+					}
+				}
+				add_state_claim = 200
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 201
+					}
+				}
+				add_state_claim = 201
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 202
+					}
+				}
+				add_state_claim = 202
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 203
+					}
+				}
+				add_state_claim = 203
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 204
+					}
+				}
+				add_state_claim = 204
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 205
+					}
+				}
+				add_state_claim = 205
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 206
+					}
+				}
+				add_state_claim = 206
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 207
+					}
+				}
+				add_state_claim = 207
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 208
+					}
+				}
+				add_state_claim = 208
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 239
+					}
+				}
+				add_state_claim = 239
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 240
+					}
+				}
+				add_state_claim = 240
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 241
+					}
+				}
+				add_state_claim = 241
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 247
+					}
+				}
+				add_state_claim = 247
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 248
+					}
+				}
+				add_state_claim = 248
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 249
+					}
+				}
+				add_state_claim = 249
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 250
+					}
+				}
+				add_state_claim = 250
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 251
+					}
+				}
+				add_state_claim = 251
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 252
+					}
+				}
+				add_state_claim = 252
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 253
+					}
+				}
+				add_state_claim = 253
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 254
+					}
+				}
+				add_state_claim = 254
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 255
+					}
+				}
+				add_state_claim = 255
+			}
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = HM_ARC_cr_RMG
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ARC_cr_claim
+		}
+		x = 7
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			country_exists = RMG
+			NOT = {
+				has_war_with = RMG
+			}
+			NOT = {
+				RMG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = RMG
+				}
+				has_war_with = RMG
+				RMG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = RMG
+		ai_will_do = {
+			factor = 0
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { RMG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = RMG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = RMG
+					NOT = {
+						has_war_with = RMG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = RMG
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_cr_DSR
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ARC_cr_claim
+		}
+		x = 9
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			country_exists = DSR
+			NOT = {
+				has_war_with = DSR
+			}
+			NOT = {
+				DSR = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = DSR
+				}
+				has_war_with = DSR
+				DSR = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = DSR
+		ai_will_do = {
+			factor = 0
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { DSR = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = DSR ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = DSR
+					NOT = {
+						has_war_with = DSR
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = DSR
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_cr_TEX
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ARC_cr_claim
+		}
+		x = 11
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			country_exists = TEX
+			NOT = {
+				has_war_with = TEX
+			}
+			NOT = {
+				TEX = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = TEX
+				}
+				has_war_with = TEX
+				TEX = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = TEX
+		ai_will_do = {
+			factor = 0
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { TEX = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = TEX ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = TEX
+					NOT = {
+						has_war_with = TEX
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = TEX
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_cr_all
+		icon = GFX_goal_generic_major_war
+		prerequisite = {
+			focus = HM_ARC_cr_RMG
+			focus = HM_ARC_cr_DSR
+			focus = HM_ARC_cr_TEX
+		}
+		x = 9
+		y = 11
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			if = { limit = { has_completed_focus = HM_ARC_cr_RMG } HM_dealt_RMG = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_ARC_cr_DSR } HM_dealt_DSR = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_ARC_cr_TEX } HM_dealt_TEX = yes } # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_ARC_cr_all_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						any_owned_state = {
+							OR = {
+								state = 24
+								state = 29
+								state = 31
+								state = 32
+								state = 33
+								state = 38
+								state = 44
+								state = 46
+								state = 47
+								state = 49
+								state = 52
+								state = 56
+								state = 57
+								state = 59
+								state = 61
+								state = 63
+								state = 67
+								state = 68
+								state = 70
+								state = 96
+								state = 102
+								state = 103
+								state = 104
+								state = 110
+								state = 111
+								state = 112
+								state = 113
+								state = 114
+								state = 115
+								state = 116
+								state = 129
+								state = 130
+								state = 131
+								state = 132
+								state = 133
+								state = 134
+								state = 137
+								state = 138
+								state = 139
+								state = 143
+								state = 144
+								state = 145
+								state = 146
+								state = 147
+								state = 148
+								state = 149
+								state = 150
+								state = 151
+								state = 152
+								state = 153
+								state = 154
+								state = 155
+								state = 156
+								state = 157
+								state = 158
+								state = 159
+								state = 160
+								state = 161
+								state = 162
+								state = 163
+								state = 164
+								state = 165
+								state = 166
+								state = 167
+								state = 168
+								state = 169
+								state = 170
+								state = 171
+								state = 172
+								state = 173
+								state = 174
+								state = 175
+								state = 176
+								state = 177
+								state = 178
+								state = 179
+								state = 180
+								state = 181
+								state = 182
+								state = 183
+								state = 200
+								state = 201
+								state = 202
+								state = 203
+								state = 204
+								state = 205
+								state = 206
+								state = 207
+								state = 208
+								state = 239
+								state = 240
+								state = 241
+								state = 247
+								state = 248
+								state = 249
+								state = 250
+								state = 251
+								state = 252
+								state = 253
+								state = 254
+								state = 255
+							}
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_cr_core
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_ARC_cr_all
+		}
+		x = 9
+		y = 12
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_by_ARC_cr_all = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_ARC_cr_core_own_tt
+				68 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				63 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				38 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			every_country = {
+				limit = {
+					is_subject_of = ROOT
+					any_owned_state = {
+						OR = {
+							state = 24
+							state = 29
+							state = 31
+							state = 32
+							state = 33
+							state = 38
+							state = 44
+							state = 46
+							state = 47
+							state = 49
+							state = 52
+							state = 56
+							state = 57
+							state = 59
+							state = 61
+							state = 63
+							state = 67
+							state = 68
+							state = 70
+							state = 96
+							state = 102
+							state = 103
+							state = 104
+							state = 110
+							state = 111
+							state = 112
+							state = 113
+							state = 114
+							state = 115
+							state = 116
+							state = 129
+							state = 130
+							state = 131
+							state = 132
+							state = 133
+							state = 134
+							state = 137
+							state = 138
+							state = 139
+							state = 143
+							state = 144
+							state = 145
+							state = 146
+							state = 147
+							state = 148
+							state = 149
+							state = 150
+							state = 151
+							state = 152
+							state = 153
+							state = 154
+							state = 155
+							state = 156
+							state = 157
+							state = 158
+							state = 159
+							state = 160
+							state = 161
+							state = 162
+							state = 163
+							state = 164
+							state = 165
+							state = 166
+							state = 167
+							state = 168
+							state = 169
+							state = 170
+							state = 171
+							state = 172
+							state = 173
+							state = 174
+							state = 175
+							state = 176
+							state = 177
+							state = 178
+							state = 179
+							state = 180
+							state = 181
+							state = 182
+							state = 183
+							state = 200
+							state = 201
+							state = 202
+							state = 203
+							state = 204
+							state = 205
+							state = 206
+							state = 207
+							state = 208
+							state = 239
+							state = 240
+							state = 241
+							state = 247
+							state = 248
+							state = 249
+							state = 250
+							state = 251
+							state = 252
+							state = 253
+							state = 254
+							state = 255
+						}
+					}
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 24
+				}
+				add_state_core = 24
+			}
+			if = {
+				limit = {
+					owns_state = 29
+				}
+				add_state_core = 29
+			}
+			if = {
+				limit = {
+					owns_state = 31
+				}
+				add_state_core = 31
+			}
+			if = {
+				limit = {
+					owns_state = 32
+				}
+				add_state_core = 32
+			}
+			if = {
+				limit = {
+					owns_state = 33
+				}
+				add_state_core = 33
+			}
+			if = {
+				limit = {
+					owns_state = 38
+				}
+				add_state_core = 38
+			}
+			if = {
+				limit = {
+					owns_state = 44
+				}
+				add_state_core = 44
+			}
+			if = {
+				limit = {
+					owns_state = 46
+				}
+				add_state_core = 46
+			}
+			if = {
+				limit = {
+					owns_state = 47
+				}
+				add_state_core = 47
+			}
+			if = {
+				limit = {
+					owns_state = 49
+				}
+				add_state_core = 49
+			}
+			if = {
+				limit = {
+					owns_state = 52
+				}
+				add_state_core = 52
+			}
+			if = {
+				limit = {
+					owns_state = 56
+				}
+				add_state_core = 56
+			}
+			if = {
+				limit = {
+					owns_state = 57
+				}
+				add_state_core = 57
+			}
+			if = {
+				limit = {
+					owns_state = 59
+				}
+				add_state_core = 59
+			}
+			if = {
+				limit = {
+					owns_state = 61
+				}
+				add_state_core = 61
+			}
+			if = {
+				limit = {
+					owns_state = 63
+				}
+				add_state_core = 63
+			}
+			if = {
+				limit = {
+					owns_state = 67
+				}
+				add_state_core = 67
+			}
+			if = {
+				limit = {
+					owns_state = 68
+				}
+				add_state_core = 68
+			}
+			if = {
+				limit = {
+					owns_state = 70
+				}
+				add_state_core = 70
+			}
+			if = {
+				limit = {
+					owns_state = 96
+				}
+				add_state_core = 96
+			}
+			if = {
+				limit = {
+					owns_state = 102
+				}
+				add_state_core = 102
+			}
+			if = {
+				limit = {
+					owns_state = 103
+				}
+				add_state_core = 103
+			}
+			if = {
+				limit = {
+					owns_state = 104
+				}
+				add_state_core = 104
+			}
+			if = {
+				limit = {
+					owns_state = 110
+				}
+				add_state_core = 110
+			}
+			if = {
+				limit = {
+					owns_state = 111
+				}
+				add_state_core = 111
+			}
+			if = {
+				limit = {
+					owns_state = 112
+				}
+				add_state_core = 112
+			}
+			if = {
+				limit = {
+					owns_state = 113
+				}
+				add_state_core = 113
+			}
+			if = {
+				limit = {
+					owns_state = 114
+				}
+				add_state_core = 114
+			}
+			if = {
+				limit = {
+					owns_state = 115
+				}
+				add_state_core = 115
+			}
+			if = {
+				limit = {
+					owns_state = 116
+				}
+				add_state_core = 116
+			}
+			if = {
+				limit = {
+					owns_state = 129
+				}
+				add_state_core = 129
+			}
+			if = {
+				limit = {
+					owns_state = 130
+				}
+				add_state_core = 130
+			}
+			if = {
+				limit = {
+					owns_state = 131
+				}
+				add_state_core = 131
+			}
+			if = {
+				limit = {
+					owns_state = 132
+				}
+				add_state_core = 132
+			}
+			if = {
+				limit = {
+					owns_state = 133
+				}
+				add_state_core = 133
+			}
+			if = {
+				limit = {
+					owns_state = 134
+				}
+				add_state_core = 134
+			}
+			if = {
+				limit = {
+					owns_state = 137
+				}
+				add_state_core = 137
+			}
+			if = {
+				limit = {
+					owns_state = 138
+				}
+				add_state_core = 138
+			}
+			if = {
+				limit = {
+					owns_state = 139
+				}
+				add_state_core = 139
+			}
+			if = {
+				limit = {
+					owns_state = 143
+				}
+				add_state_core = 143
+			}
+			if = {
+				limit = {
+					owns_state = 144
+				}
+				add_state_core = 144
+			}
+			if = {
+				limit = {
+					owns_state = 145
+				}
+				add_state_core = 145
+			}
+			if = {
+				limit = {
+					owns_state = 146
+				}
+				add_state_core = 146
+			}
+			if = {
+				limit = {
+					owns_state = 147
+				}
+				add_state_core = 147
+			}
+			if = {
+				limit = {
+					owns_state = 148
+				}
+				add_state_core = 148
+			}
+			if = {
+				limit = {
+					owns_state = 149
+				}
+				add_state_core = 149
+			}
+			if = {
+				limit = {
+					owns_state = 150
+				}
+				add_state_core = 150
+			}
+			if = {
+				limit = {
+					owns_state = 151
+				}
+				add_state_core = 151
+			}
+			if = {
+				limit = {
+					owns_state = 152
+				}
+				add_state_core = 152
+			}
+			if = {
+				limit = {
+					owns_state = 153
+				}
+				add_state_core = 153
+			}
+			if = {
+				limit = {
+					owns_state = 154
+				}
+				add_state_core = 154
+			}
+			if = {
+				limit = {
+					owns_state = 155
+				}
+				add_state_core = 155
+			}
+			if = {
+				limit = {
+					owns_state = 156
+				}
+				add_state_core = 156
+			}
+			if = {
+				limit = {
+					owns_state = 157
+				}
+				add_state_core = 157
+			}
+			if = {
+				limit = {
+					owns_state = 158
+				}
+				add_state_core = 158
+			}
+			if = {
+				limit = {
+					owns_state = 159
+				}
+				add_state_core = 159
+			}
+			if = {
+				limit = {
+					owns_state = 160
+				}
+				add_state_core = 160
+			}
+			if = {
+				limit = {
+					owns_state = 161
+				}
+				add_state_core = 161
+			}
+			if = {
+				limit = {
+					owns_state = 162
+				}
+				add_state_core = 162
+			}
+			if = {
+				limit = {
+					owns_state = 163
+				}
+				add_state_core = 163
+			}
+			if = {
+				limit = {
+					owns_state = 164
+				}
+				add_state_core = 164
+			}
+			if = {
+				limit = {
+					owns_state = 165
+				}
+				add_state_core = 165
+			}
+			if = {
+				limit = {
+					owns_state = 166
+				}
+				add_state_core = 166
+			}
+			if = {
+				limit = {
+					owns_state = 167
+				}
+				add_state_core = 167
+			}
+			if = {
+				limit = {
+					owns_state = 168
+				}
+				add_state_core = 168
+			}
+			if = {
+				limit = {
+					owns_state = 169
+				}
+				add_state_core = 169
+			}
+			if = {
+				limit = {
+					owns_state = 170
+				}
+				add_state_core = 170
+			}
+			if = {
+				limit = {
+					owns_state = 171
+				}
+				add_state_core = 171
+			}
+			if = {
+				limit = {
+					owns_state = 172
+				}
+				add_state_core = 172
+			}
+			if = {
+				limit = {
+					owns_state = 173
+				}
+				add_state_core = 173
+			}
+			if = {
+				limit = {
+					owns_state = 174
+				}
+				add_state_core = 174
+			}
+			if = {
+				limit = {
+					owns_state = 175
+				}
+				add_state_core = 175
+			}
+			if = {
+				limit = {
+					owns_state = 176
+				}
+				add_state_core = 176
+			}
+			if = {
+				limit = {
+					owns_state = 177
+				}
+				add_state_core = 177
+			}
+			if = {
+				limit = {
+					owns_state = 178
+				}
+				add_state_core = 178
+			}
+			if = {
+				limit = {
+					owns_state = 179
+				}
+				add_state_core = 179
+			}
+			if = {
+				limit = {
+					owns_state = 180
+				}
+				add_state_core = 180
+			}
+			if = {
+				limit = {
+					owns_state = 181
+				}
+				add_state_core = 181
+			}
+			if = {
+				limit = {
+					owns_state = 182
+				}
+				add_state_core = 182
+			}
+			if = {
+				limit = {
+					owns_state = 183
+				}
+				add_state_core = 183
+			}
+			if = {
+				limit = {
+					owns_state = 200
+				}
+				add_state_core = 200
+			}
+			if = {
+				limit = {
+					owns_state = 201
+				}
+				add_state_core = 201
+			}
+			if = {
+				limit = {
+					owns_state = 202
+				}
+				add_state_core = 202
+			}
+			if = {
+				limit = {
+					owns_state = 203
+				}
+				add_state_core = 203
+			}
+			if = {
+				limit = {
+					owns_state = 204
+				}
+				add_state_core = 204
+			}
+			if = {
+				limit = {
+					owns_state = 205
+				}
+				add_state_core = 205
+			}
+			if = {
+				limit = {
+					owns_state = 206
+				}
+				add_state_core = 206
+			}
+			if = {
+				limit = {
+					owns_state = 207
+				}
+				add_state_core = 207
+			}
+			if = {
+				limit = {
+					owns_state = 208
+				}
+				add_state_core = 208
+			}
+			if = {
+				limit = {
+					owns_state = 239
+				}
+				add_state_core = 239
+			}
+			if = {
+				limit = {
+					owns_state = 240
+				}
+				add_state_core = 240
+			}
+			if = {
+				limit = {
+					owns_state = 241
+				}
+				add_state_core = 241
+			}
+			if = {
+				limit = {
+					owns_state = 247
+				}
+				add_state_core = 247
+			}
+			if = {
+				limit = {
+					owns_state = 248
+				}
+				add_state_core = 248
+			}
+			if = {
+				limit = {
+					owns_state = 249
+				}
+				add_state_core = 249
+			}
+			if = {
+				limit = {
+					owns_state = 250
+				}
+				add_state_core = 250
+			}
+			if = {
+				limit = {
+					owns_state = 251
+				}
+				add_state_core = 251
+			}
+			if = {
+				limit = {
+					owns_state = 252
+				}
+				add_state_core = 252
+			}
+			if = {
+				limit = {
+					owns_state = 253
+				}
+				add_state_core = 253
+			}
+			if = {
+				limit = {
+					owns_state = 254
+				}
+				add_state_core = 254
+			}
+			if = {
+				limit = {
+					owns_state = 255
+				}
+				add_state_core = 255
+			}
+			add_ideas = HM_ARC_kingdom_idea
+			custom_effect_tooltip = HM_ARC_river_tt
+		}
+	}
+
+	focus = {
+		id = HM_ARC_cr_far
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = {
+			focus = HM_ARC_cr_core
+		}
+		x = 9
+		y = 13
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 2
+					}
+				}
+				add_state_claim = 2
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 97
+					}
+				}
+				add_state_claim = 97
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 6
+					}
+				}
+				add_state_claim = 6
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 17
+					}
+				}
+				add_state_claim = 17
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 8
+					}
+				}
+				add_state_claim = 8
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 18
+					}
+				}
+				add_state_claim = 18
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 20
+					}
+				}
+				add_state_claim = 20
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 19
+					}
+				}
+				add_state_claim = 19
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 106
+					}
+				}
+				add_state_claim = 106
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 21
+					}
+				}
+				add_state_claim = 21
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 256
+					}
+				}
+				add_state_claim = 256
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 257
+					}
+				}
+				add_state_claim = 257
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 258
+					}
+				}
+				add_state_claim = 258
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 259
+					}
+				}
+				add_state_claim = 259
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 260
+					}
+				}
+				add_state_claim = 260
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 261
+					}
+				}
+				add_state_claim = 261
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 262
+					}
+				}
+				add_state_claim = 262
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 263
+					}
+				}
+				add_state_claim = 263
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 72
+					}
+				}
+				add_state_claim = 72
+			}
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = HM_ARC_cr_far_war
+		icon = GFX_goal_generic_major_war
+		prerequisite = {
+			focus = HM_ARC_cr_far
+		}
+		x = 9
+		y = 14
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_ARC_cr_far_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						any_owned_state = {
+							OR = {
+								state = 2
+								state = 97
+								state = 6
+								state = 17
+								state = 8
+								state = 18
+								state = 20
+								state = 19
+								state = 106
+								state = 21
+								state = 256
+								state = 257
+								state = 258
+								state = 259
+								state = 260
+								state = 261
+								state = 262
+								state = 263
+								state = 72
+							}
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_cr_far_core
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_ARC_cr_far_war
+		}
+		x = 9
+		y = 15
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_by_ARC_cr_far_war = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_ARC_cr_far_core_own_tt
+				97 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				17 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				21 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			every_country = {
+				limit = {
+					is_subject_of = ROOT
+					any_owned_state = {
+						OR = {
+							state = 2
+							state = 97
+							state = 6
+							state = 17
+							state = 8
+							state = 18
+							state = 20
+							state = 19
+							state = 106
+							state = 21
+							state = 256
+							state = 257
+							state = 258
+							state = 259
+							state = 260
+							state = 261
+							state = 262
+							state = 263
+							state = 72
+						}
+					}
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 2
+				}
+				add_state_core = 2
+			}
+			if = {
+				limit = {
+					owns_state = 97
+				}
+				add_state_core = 97
+			}
+			if = {
+				limit = {
+					owns_state = 6
+				}
+				add_state_core = 6
+			}
+			if = {
+				limit = {
+					owns_state = 17
+				}
+				add_state_core = 17
+			}
+			if = {
+				limit = {
+					owns_state = 8
+				}
+				add_state_core = 8
+			}
+			if = {
+				limit = {
+					owns_state = 18
+				}
+				add_state_core = 18
+			}
+			if = {
+				limit = {
+					owns_state = 20
+				}
+				add_state_core = 20
+			}
+			if = {
+				limit = {
+					owns_state = 19
+				}
+				add_state_core = 19
+			}
+			if = {
+				limit = {
+					owns_state = 106
+				}
+				add_state_core = 106
+			}
+			if = {
+				limit = {
+					owns_state = 21
+				}
+				add_state_core = 21
+			}
+			if = {
+				limit = {
+					owns_state = 256
+				}
+				add_state_core = 256
+			}
+			if = {
+				limit = {
+					owns_state = 257
+				}
+				add_state_core = 257
+			}
+			if = {
+				limit = {
+					owns_state = 258
+				}
+				add_state_core = 258
+			}
+			if = {
+				limit = {
+					owns_state = 259
+				}
+				add_state_core = 259
+			}
+			if = {
+				limit = {
+					owns_state = 260
+				}
+				add_state_core = 260
+			}
+			if = {
+				limit = {
+					owns_state = 261
+				}
+				add_state_core = 261
+			}
+			if = {
+				limit = {
+					owns_state = 262
+				}
+				add_state_core = 262
+			}
+			if = {
+				limit = {
+					owns_state = 263
+				}
+				add_state_core = 263
+			}
+			if = {
+				limit = {
+					owns_state = 72
+				}
+				add_state_core = 72
+			}
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_ARC_fa_tent
+		icon = GFX_focus_ROM_a_nation_of_faith
+		prerequisite = {
+			focus = HM_ARC_ar_root
+		}
+		x = 5
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_manpower = 20000
+			add_popularity = {
+				ideology = fundamentalist
+				popularity = 0.05
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_fa_sword
+		icon = GFX_focus_HUN_wherever_the_cross_points
+		prerequisite = {
+			focus = HM_ARC_fa_tent
+		}
+		x = 5
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_ARC_swords_idea
+		}
+	}
+
+	focus = {
+		id = HM_ARC_fa_choir
+		icon = GFX_focus_CHI_weaponise_the_faithful
+		prerequisite = {
+			focus = HM_ARC_fa_sword
+		}
+		x = 5
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_ARC_choir_idea
+		}
+	}
+
+	focus = {
+		id = HM_ARC_fa_host
+		icon = GFX_focus_generic_mountain_troops
+		prerequisite = {
+			focus = HM_ARC_fa_choir
+		}
+		x = 5
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ARC_template_HeavenlyHost
+					}
+				}
+				set_country_flag = HM_ARC_template_HeavenlyHost
+				division_template = {
+					name = "Heavenly Host"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 2
+							y = 0
+						}
+						infantry = {
+							x = 2
+							y = 1
+						}
+						infantry = {
+							x = 2
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Heavenly Host\" division_template = \"Heavenly Host\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Heavenly Host\" division_template = \"Heavenly Host\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"3rd Heavenly Host\" division_template = \"Heavenly Host\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_jv_1
+		icon = GFX_focus_generic_nuclear_development
+		prerequisite = {
+			focus = HM_ARC_ar_root
+		}
+		x = 13
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_ARC_javelin_tt
+			add_tech_bonus = {
+				name = HM_ARC_research
+				bonus = 1.0
+				uses = 1
+				category = nuclear
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_jv_2
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = {
+			focus = HM_ARC_jv_1
+		}
+		x = 13
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_player_only_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { LAL = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = LAL ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			add_state_claim = 131
+			if = {
+				limit = {
+					country_exists = LAL
+					NOT = {
+						has_war_with = LAL
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = LAL
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_jv_3
+		icon = GFX_focus_research
+		prerequisite = {
+			focus = HM_ARC_jv_2
+		}
+		x = 13
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_LAL = yes # conquest lock
+			owns_state = 131
+		}
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = HM_ARC_research
+				bonus = 1.0
+				uses = 2
+				category = nuclear
+			}
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = HM_ARC_jv_4
+		icon = GFX_goal_generic_major_war
+		prerequisite = {
+			focus = HM_ARC_jv_3
+		}
+		x = 13
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		available = {
+			has_tech = nuclear_reactor
+		}
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_nuclear_bombs = 2
+			add_war_support = 0.10
+		}
+	}
+
+	focus = {
+		id = HM_ARC_e_root
+		icon = GFX_goal_generic_production
+		x = 20
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = HM_ARC_a1
+		icon = GFX_focus_generic_farmland
+		prerequisite = {
+			focus = HM_ARC_e_root
+		}
+		mutually_exclusive = {
+			focus = HM_ARC_b1
+		}
+		x = 16
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_ARC_a_eco1_idea
+		}
+	}
+
+	focus = {
+		id = HM_ARC_a2
+		icon = GFX_focus_generic_agricultural_subsidies
+		prerequisite = {
+			focus = HM_ARC_a1
+		}
+		x = 15
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_manpower = 15000
+		}
+	}
+
+	focus = {
+		id = HM_ARC_a3
+		icon = GFX_goal_generic_trade
+		prerequisite = {
+			focus = HM_ARC_a1
+		}
+		x = 17
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = HM_ARC_a4
+		icon = GFX_focus_generic_education
+		prerequisite = {
+			focus = HM_ARC_a2
+		}
+		x = 15
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = HM_ARC_research
+				bonus = 1.0
+				uses = 1
+				category = industry
+				category = electronics
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_a5
+		icon = GFX_focus_generic_land_reclamation
+		prerequisite = {
+			focus = HM_ARC_a3
+		}
+		x = 17
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_manpower = 25000
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_ARC_a6
+		icon = GFX_focus_generic_farmland
+		prerequisite = {
+			focus = HM_ARC_a4
+		}
+		prerequisite = {
+			focus = HM_ARC_a5
+		}
+		x = 16
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_ARC_a_eco1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_ARC_a_eco1_idea
+					add_idea = HM_ARC_a_eco2_idea
+				}
+			}
+			else = {
+				add_ideas = HM_ARC_a_eco2_idea
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_b1
+		icon = GFX_goal_generic_construct_military
+		prerequisite = {
+			focus = HM_ARC_e_root
+		}
+		mutually_exclusive = {
+			focus = HM_ARC_a1
+		}
+		x = 24
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = HM_ARC_b_eco1_idea
+		}
+	}
+
+	focus = {
+		id = HM_ARC_b2
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = {
+			focus = HM_ARC_b1
+		}
+		x = 23
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_b3
+		icon = GFX_focus_generic_money_for_equipment
+		prerequisite = {
+			focus = HM_ARC_b1
+		}
+		x = 25
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 300
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_b4
+		icon = GFX_focus_generic_manpower
+		prerequisite = {
+			focus = HM_ARC_b2
+		}
+		x = 23
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			add_manpower = 20000
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_b5
+		icon = GFX_focus_generic_stockpile_fuel
+		prerequisite = {
+			focus = HM_ARC_b3
+		}
+		x = 25
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_fuel = 15000
+		}
+	}
+
+	focus = {
+		id = HM_ARC_b6
+		icon = GFX_goal_generic_production2
+		prerequisite = {
+			focus = HM_ARC_b4
+		}
+		prerequisite = {
+			focus = HM_ARC_b5
+		}
+		x = 24
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_ARC_b_eco1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_ARC_b_eco1_idea
+					add_idea = HM_ARC_b_eco2_idea
+				}
+			}
+			else = {
+				add_ideas = HM_ARC_b_eco2_idea
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_e_infra
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = {
+			focus = HM_ARC_a1
+			focus = HM_ARC_b1
+		}
+		x = 20
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_e_power
+		icon = GFX_focus_generic_hydroelectric_energy
+		prerequisite = {
+			focus = HM_ARC_e_infra
+		}
+		x = 20
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = HM_ARC_e_labs
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = {
+			focus = HM_ARC_e_power
+		}
+		x = 20
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = HM_ARC_research
+				bonus = 1.0
+				uses = 2
+				category = electronics
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_e_cap
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_ARC_a6
+			focus = HM_ARC_b6
+		}
+		prerequisite = {
+			focus = HM_ARC_e_labs
+		}
+		x = 20
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_m_root
+		icon = GFX_goal_generic_construct_military
+		x = 30
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			army_experience = 25
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_hs1
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_ARC_m_root
+		}
+		x = 28
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = mass_assault
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_mass_assault cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_mass_assault bonus = 0.25 days = 365 grand_doctrine = mass_assault }
+			}
+			else = {
+				army_experience = 50
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_hs2
+		icon = GFX_focus_generic_manpower
+		prerequisite = {
+			focus = HM_ARC_hs1
+		}
+		x = 28
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_large_unit_tactics cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_large_unit_tactics bonus = 0.25 days = 365 sub_doctrine = large_unit_tactics }
+		}
+	}
+
+	focus = {
+		id = HM_ARC_hs3
+		icon = GFX_goal_generic_cavalry
+		prerequisite = {
+			focus = HM_ARC_hs2
+		}
+		x = 28
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_infiltration_tactics cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_infiltration_tactics bonus = 0.25 days = 365 sub_doctrine = infiltration_tactics }
+		}
+	}
+
+	focus = {
+		id = HM_ARC_hs4
+		icon = GFX_goal_generic_attack_allies
+		prerequisite = {
+			focus = HM_ARC_hs3
+		}
+		x = 28
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ARC_martyrs_idea
+			add_manpower = 15000
+		}
+	}
+
+	focus = {
+		id = HM_ARC_fg1
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = {
+			focus = HM_ARC_m_root
+		}
+		x = 30
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_fg2
+		icon = GFX_goal_generic_small_arms
+		prerequisite = {
+			focus = HM_ARC_fg1
+		}
+		x = 30
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3000
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.0
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_fg3
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_ARC_fg2
+		}
+		x = 30
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ARC_forges_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_wg1
+		icon = GFX_focus_generic_cas_aircraft
+		prerequisite = {
+			focus = HM_ARC_m_root
+		}
+		x = 32
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = air_bonus
+				bonus = 1.0
+				uses = 2
+				category = cas_bomber
+			}
+			air_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_ARC_wg2
+		icon = GFX_focus_generic_air_bases
+		prerequisite = {
+			focus = HM_ARC_wg1
+		}
+		x = 32
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ARC_wg3
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = {
+			focus = HM_ARC_wg2
+		}
+		x = 32
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_ARC_wings_idea
+		}
+	}
+
+	focus = {
+		id = HM_ARC_m_cap
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_ARC_hs4
+		}
+		prerequisite = {
+			focus = HM_ARC_fg3
+			focus = HM_ARC_wg3
+		}
+		x = 30
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			army_experience = 50
+			add_command_power = 25
+		}
+	}
+
+}
+

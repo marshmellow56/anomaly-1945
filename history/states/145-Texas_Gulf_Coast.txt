@@ -1,0 +1,35 @@
+state={
+	id=145
+	name="STATE_145"
+	resources={
+		oil=24
+		aluminium=14
+		rubber=6
+	}
+
+	history={
+		owner = GXT
+		add_core_of = GXT
+		victory_points = { 3906 10 }
+		victory_points = { 1213 5 }
+		victory_points = { 8465 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			anti_air_building = 1
+			3906 = {
+				naval_base = 4
+			}
+		}
+	}
+
+	provinces={
+		55 1213 1293 2951 3000 3323 3601 3906 3940 4172 4661 4769 4773 4892 5159 5841 5956 5967 8422 8442 8453 8460 8465 8482 8496 8516 8546 
+	}
+	manpower=450000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

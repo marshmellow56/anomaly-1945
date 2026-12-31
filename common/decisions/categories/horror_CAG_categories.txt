@@ -1,0 +1,28 @@
+# The California State Government overhaul. Built by kit/build_kit.py
+HM_CAG_asm_category = {
+	icon = GFX_decision_category_usa_congress
+	priority = 95
+	allowed = {
+		original_tag = CAG
+	}
+
+	visible = {
+		has_country_flag = HM_CAG_started
+	}
+
+}
+
+HM_CAG_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = CAG
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

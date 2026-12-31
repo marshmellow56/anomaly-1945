@@ -1,0 +1,32 @@
+state={
+	id=150
+	name="STATE_150"
+	resources={
+		oil=50
+		steel=8
+		coal=4
+	}
+
+	history={
+		owner = TMD
+		add_core_of = TMD
+		victory_points = { 8189 5 }
+		victory_points = { 2824 3 }
+		victory_points = { 8269 2 }
+		victory_points = { 8100 2 }
+		victory_points = { 4637 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 2
+		}
+	}
+
+	provinces={
+		329 618 874 2242 2390 2498 2674 2679 2761 2824 3018 3132 3536 4236 4342 4349 4637 4957 5518 5634 5829 8071 8099 8100 8124 8146 8153 8170 8183 8188 8189 8196 8237 8243 8264 8269 8280 8290 14934 
+	}
+	manpower=1000000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

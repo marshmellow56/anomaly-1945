@@ -1,0 +1,28 @@
+# Pleasant Valley overhaul. Built by kit/build_kit.py
+HM_PLV_wag_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 95
+	allowed = {
+		original_tag = PLV
+	}
+
+	visible = {
+		has_country_flag = HM_PLV_started
+	}
+
+}
+
+HM_PLV_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = PLV
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

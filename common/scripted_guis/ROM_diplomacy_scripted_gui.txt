@@ -1,0 +1,3 @@
+# Intentionally empty: replaces the base game file.
+# The base game Romania diplomacy GUI uses scripted triggers/effects that this mod removes
+# (replace_path common/scripted_triggers and common/scripted_effects), and Romania is not on this map.

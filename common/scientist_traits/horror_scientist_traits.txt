@@ -1,0 +1,7 @@
+# horror: so scientists of the occult field have a trait of their own to draw
+scientist_trait_occult_specialist = {
+	specialization = { specialization_occult }
+	modifier = {
+		sp_tag_occult_speed_factor = 0.05
+	}
+}

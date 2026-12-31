@@ -1,0 +1,77 @@
+# The Sub-Reichskommissariat Florida overhaul. Built by kit/build_kit.py
+add_namespace = hm_srf
+country_event = {
+	id = hm_srf.1
+	title = hm_srf.1.t
+	desc = hm_srf.1.d
+	picture = GFX_report_event_german_speech
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_srf.1.a
+		ai_chance = {
+			base = 100
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_srf.1.b
+		ai_chance = {
+			base = 0
+		}
+		add_war_support = 0.05
+		set_country_flag = HM_SRF_said_no
+		FROM = {
+			add_state_claim = 94
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_srf.2
+	title = hm_srf.2.t
+	desc = hm_srf.2.d
+	picture = GFX_report_event_german_speech
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_srf.2.a
+		ai_chance = {
+			base = 100
+		}
+		puppet = FROM
+	}
+
+	option = {
+		name = hm_srf.2.b
+		ai_chance = {
+			base = 0
+		}
+	}
+
+}
+

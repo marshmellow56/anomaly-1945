@@ -1,0 +1,9 @@
+air_wings = {
+	38 = {
+		small_plane_airframe_1 = { owner = "TEX" amount = 60 version_name = "Fighter" }
+	}
+	254 = {
+		small_plane_cas_airframe_1 = { owner = "TEX" amount = 30 version_name = "Attack Plane" }
+		medium_plane_airframe_1 = { owner = "TEX" amount = 20 version_name = "Medium Bomber" }
+	}
+}

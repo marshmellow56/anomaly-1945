@@ -1,0 +1,13 @@
+# German Florida joins the Axis only after winning Florida. Built by srf_axis.py
+HM_SRF_join_axis = {
+	RSA = {
+		if = { limit = { is_in_faction = no } create_faction_from_template = { template = HM_faction_template_axis name = HM_axis_faction icon = GFX_faction_logo_axis } }
+		if = { limit = { is_faction_leader = yes } add_to_faction = ROOT }
+	}
+}
+
+HM_SRF_axis_weekly = {
+	if = { limit = { original_tag = SRF NOT = { has_country_flag = HM_SRF_won } NOT = { has_war_with = FMM } NOT = { has_war_with = CSD } OR = { NOT = { country_exists = FMM } FMM = { is_subject_of = SRF } } OR = { NOT = { country_exists = CSD } CSD = { is_subject_of = SRF } } } set_country_flag = HM_SRF_won country_event = { id = hm_srfaxis.1 days = 1 } }
+	# loyal: once Florida has won, it is always back in the Axis
+	if = { limit = { has_country_flag = HM_SRF_won has_country_flag = HM_SRF_loyal is_in_faction = no country_exists = RSA NOT = { has_war_with = RSA } RSA = { OR = { is_faction_leader = yes is_in_faction = no } } } HM_SRF_join_axis = yes }
+}

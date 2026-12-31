@@ -1,0 +1,726 @@
+# Colorado Command overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = RMG
+				}
+				RMG = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_RMG_started
+							}
+						}
+						set_country_flag = HM_RMG_started
+						set_variable = {
+							HM_RMG_carts = 5
+						}
+						set_variable = {
+							HM_RMG_trust = 20
+						}
+						set_variable = {
+							HM_RMG_rep = 10
+						}
+						set_variable = {
+							HM_RMG_noise = 5
+						}
+						set_variable = {
+							HM_RMG_daughters = 0
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_weekly_RMG = {
+		effect = {
+			add_to_variable = {
+				HM_RMG_noise = -1
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_p_loud_idea
+				}
+				add_to_variable = {
+					HM_RMG_noise = 3
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+				add_to_variable = {
+					HM_RMG_carts = 3
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_p_quiet_idea
+				}
+				add_to_variable = {
+					HM_RMG_noise = -2
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_p_mole_idea
+				}
+				add_to_variable = {
+					HM_RMG_noise = -1
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+				add_to_variable = {
+					HM_RMG_carts = 1
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					check_variable = {
+						HM_RMG_noise > 59
+					}
+				}
+				add_to_variable = {
+					HM_RMG_trust = -1
+				}
+				clamp_variable = {
+					var = HM_RMG_trust
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					check_variable = {
+						HM_RMG_noise < 25
+					}
+					NOT = {
+						has_completed_focus = HM_RMG_e_seal
+					}
+				}
+				add_to_variable = {
+					HM_RMG_trust = 1
+				}
+				clamp_variable = {
+					var = HM_RMG_trust
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					check_variable = {
+						HM_RMG_noise > 87
+					}
+					NOT = {
+						has_country_flag = HM_RMG_turned
+					}
+				}
+				set_country_flag = {
+					flag = HM_RMG_turned
+					days = 200
+					value = 1
+				}
+				country_event = {
+					id = hm_rmg.9
+					days = 2
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						HM_RMG_noise > 59
+					}
+					NOT = {
+						has_country_flag = HM_RMG_knock
+					}
+				}
+				set_country_flag = {
+					flag = HM_RMG_knock
+					days = 100
+					value = 1
+				}
+				country_event = {
+					id = hm_rmg.8
+					days = 2
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_RMG_desk
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news40
+						}
+						country_exists = TEX
+						TEX = {
+							OR = {
+								has_country_flag = HM_TEX_path_lbj
+								has_country_flag = HM_TEX_path_coke
+								has_country_flag = HM_TEX_path_hobby
+								has_country_flag = HM_TEX_path_rai
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news40
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.40
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news41
+						}
+						country_exists = TEX
+						TEX = {
+							OR = {
+								has_country_flag = HM_TEX_path_dies
+								has_country_flag = HM_TEX_path_guided
+								has_country_flag = HM_TEX_path_rang
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news41
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.41
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news42
+						}
+						country_exists = TEX
+						TEX = {
+							OR = {
+								has_country_flag = HM_TEX_path_klan
+								has_country_flag = HM_TEX_path_fund
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news42
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.42
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news43
+						}
+						country_exists = TEX
+						TEX = {
+							OR = {
+								has_country_flag = HM_TEX_path_red
+								has_country_flag = HM_TEX_path_anar
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news43
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.43
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news44
+						}
+						country_exists = TEX
+						TEX = {
+							OR = {
+								has_country_flag = HM_TEX_path_hal
+								has_country_flag = HM_TEX_path_baron
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news44
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.44
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news45
+						}
+						country_exists = FHC
+						FHC = {
+							owns_state = 38
+						}
+					}
+					set_country_flag = HM_RMG_news45
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.45
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news46
+						}
+						country_exists = TMD
+						TMD = {
+							owns_state = 38
+						}
+					}
+					set_country_flag = HM_RMG_news46
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.46
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news47
+						}
+						38 = {
+							OWNER = {
+								has_government = anomalous
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news47
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.47
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news48
+						}
+						OR = {
+							GXT = {
+								owns_state = 38
+							}
+							RSA = {
+								owns_state = 38
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news48
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.48
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news49
+						}
+						OR = {
+							RRG = {
+								owns_state = 38
+							}
+							CMN = {
+								owns_state = 38
+							}
+							ACT = {
+								owns_state = 38
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news49
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.49
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news51
+						}
+						IPC = {
+							owns_state = 195
+							owns_state = 109
+						}
+					}
+					set_country_flag = HM_RMG_news51
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.51
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news52
+						}
+						CLA = {
+							owns_state = 195
+							owns_state = 98
+						}
+					}
+					set_country_flag = HM_RMG_news52
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.52
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news53
+						}
+						country_exists = CAG
+						OR = {
+							CAG = {
+								owns_state = 195
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news53
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.53
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news54
+						}
+						OR = {
+							JKS = {
+								owns_state = 109
+							}
+						}
+						country_exists = JKS
+					}
+					set_country_flag = HM_RMG_news54
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.54
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news55
+						}
+						SCG = {
+							owns_state = 195
+						}
+					}
+					set_country_flag = HM_RMG_news55
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.55
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news56
+						}
+						PLV = {
+							OR = {
+								owns_state = 59
+								owns_state = 195
+								owns_state = 47
+								owns_state = 109
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news56
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.56
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news57
+						}
+						OR = {
+							BWK = {
+								owns_state = 195
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news57
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.57
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news58
+						}
+						OR = {
+							ORG = {
+								owns_state = 41
+								owns_state = 28
+							}
+							WAG = {
+								owns_state = 41
+								owns_state = 28
+							}
+							PAF = {
+								owns_state = 41
+								owns_state = 28
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news58
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.58
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news59
+						}
+						OR = {
+							OR = {
+								BFT = {
+									owns_state = 41
+								}
+								BCY = {
+									owns_state = 41
+								}
+							}
+							OR = {
+								BFT = {
+									owns_state = 28
+								}
+								BCY = {
+									owns_state = 28
+								}
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news59
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.59
+						days = 2
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = HM_RMG_news60
+						}
+						OR = {
+							ARC = {
+								owns_state = 28
+							}
+						}
+					}
+					set_country_flag = HM_RMG_news60
+					add_to_variable = {
+						HM_RMG_rep = 5
+					}
+					clamp_variable = {
+						var = HM_RMG_rep
+						min = 0
+						max = 100
+					}
+					country_event = {
+						id = hm_rmg.60
+						days = 2
+					}
+				}
+			}
+		}
+	}
+
+}
+

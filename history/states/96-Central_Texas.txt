@@ -1,0 +1,28 @@
+state={
+	id=96
+	name="STATE_96"
+	resources={
+		oil=6
+		steel=1
+	}
+
+	history={
+		owner = FHC
+		add_core_of = FHC
+		victory_points = { 4990 10 }
+		victory_points = { 8324 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 3
+			air_base = 4
+		}
+	}
+
+	provinces={
+		4990 8324 3818 1205 8279 
+	}
+	manpower=160000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

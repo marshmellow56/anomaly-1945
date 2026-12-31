@@ -1,0 +1,6 @@
+# Built by srf_axis.py
+on_actions = {
+	on_weekly_SRF = {
+		effect = { HM_SRF_axis_weekly = yes }
+	}
+}

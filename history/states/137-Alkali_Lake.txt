@@ -1,0 +1,25 @@
+state={
+	id=137
+	name="STATE_137"
+	resources={
+		coal=1
+	}
+
+	history={
+		owner = ALM
+		add_core_of = ALM
+		victory_points = { 7227 3 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		4444 7227 7242 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,67 @@
+# The Skunk Ape overhaul. Built by kit/build_kit.py
+HM_SKA_take_troop = {
+	hidden_effect = {
+		clr_country_flag = HM_SKA_path_bull
+		set_country_flag = HM_SKA_path_troop
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SKA_rule_bull_idea
+		}
+		remove_ideas = HM_SKA_rule_bull_idea
+	}
+
+	add_ideas = HM_SKA_rule_troop_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_SKA_party_TheTroop
+		name = HM_SKA_party_TheTroop
+	}
+
+}
+
+HM_SKA_take_bull = {
+	hidden_effect = {
+		clr_country_flag = HM_SKA_path_troop
+		set_country_flag = HM_SKA_path_bull
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SKA_rule_troop_idea
+		}
+		remove_ideas = HM_SKA_rule_troop_idea
+	}
+
+	add_ideas = HM_SKA_rule_bull_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_SKA_party_TheOldMale
+		name = HM_SKA_party_TheOldMale
+	}
+
+}
+

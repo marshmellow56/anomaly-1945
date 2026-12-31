@@ -1,0 +1,28 @@
+state={
+	id=231
+	name="STATE_231"
+	resources={
+		aluminium=14
+		tungsten=1
+	}
+
+	history={
+		owner = OKB
+		add_core_of = OKB
+		victory_points = { 6728 5 }
+		victory_points = { 5107 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		733 1271 1284 2631 3389 3419 3427 4123 4249 4638 5107 6629 6652 6655 6695 6728 6763 6774 
+	}
+	manpower=90000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

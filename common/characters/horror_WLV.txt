@@ -1,0 +1,478 @@
+# The Wolverines overhaul. Built by kit/build_kit.py
+characters = {
+	HM_WLV_hale = {
+		name = HM_WLV_hale
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_WLV_gruening = {
+		name = HM_WLV_gruening
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_WLV_gruening
+				small = GFX_portrait_HM_WLV_gruening_small
+			}
+			army = {
+				large = GFX_portrait_HM_WLV_gruening
+				small = GFX_portrait_HM_WLV_gruening_small
+			}
+			navy = {
+				large = GFX_portrait_HM_WLV_gruening
+				small = GFX_portrait_HM_WLV_gruening_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_dimond = {
+		name = HM_WLV_dimond
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_peratrovich = {
+		name = HM_WLV_peratrovich
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_asia_female_04
+				small = GFX_portrait_generic_asia_female_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_asia_female_04
+				small = GFX_portrait_generic_asia_female_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_asia_female_04
+				small = GFX_portrait_generic_asia_female_04_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_lavoie = {
+		name = HM_WLV_lavoie
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_marston = {
+		name = HM_WLV_marston
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_WLV_kruger = {
+		name = HM_WLV_kruger
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_voss = {
+		name = HM_WLV_voss
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_olsen = {
+		name = HM_WLV_olsen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_rook = {
+		name = HM_WLV_rook
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_05
+				small = GFX_portrait_generic_europe_female_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_05
+				small = GFX_portrait_generic_europe_female_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_05
+				small = GFX_portrait_generic_europe_female_05_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_buckner = {
+		name = HM_WLV_buckner
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_WLV_klondike = {
+		name = HM_WLV_klondike
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_jackson = {
+		name = HM_WLV_jackson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_aurora = {
+		name = HM_WLV_aurora
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_WLV_wiley = {
+		name = HM_WLV_wiley
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_WLV_wiley_air_chief
+			ledger = air
+			allowed = {
+				original_tag = WLV
+			}
+			traits = { air_chief_ground_support_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_WLV_krueger = {
+		name = HM_WLV_krueger
+		portraits = {
+			civilian = {
+				large = GFX_portrait_USA_walter_krueger
+				small = GFX_portrait_USA_walter_krueger_small
+			}
+			army = {
+				large = GFX_portrait_USA_walter_krueger
+				small = GFX_portrait_USA_walter_krueger_small
+			}
+			navy = {
+				large = GFX_portrait_USA_walter_krueger
+				small = GFX_portrait_USA_walter_krueger_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_WLV_krueger_high_command
+			ledger = army
+			allowed = {
+				original_tag = WLV
+			}
+			traits = { army_regrouping_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { logistics_wizard }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 5
+			legacy_id = -1
+		}
+	}
+
+	HM_WLV_fletcher = {
+		name = HM_WLV_fletcher
+		portraits = {
+			civilian = {
+				large = GFX_portrait_USA_frank_jack_fletcher
+				small = GFX_portrait_USA_frank_jack_fletcher_small
+			}
+			army = {
+				large = GFX_portrait_USA_frank_jack_fletcher
+				small = GFX_portrait_USA_frank_jack_fletcher_small
+			}
+			navy = {
+				large = GFX_portrait_USA_frank_jack_fletcher
+				small = GFX_portrait_USA_frank_jack_fletcher_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_WLV_fletcher_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = WLV
+			}
+			traits = { navy_chief_naval_aviation_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { ironside }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+}
+

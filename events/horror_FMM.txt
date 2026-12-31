@@ -1,0 +1,76 @@
+# The Florida Minutemen overhaul. Built by kit/build_kit.py
+add_namespace = hm_fmm
+country_event = {
+	id = hm_fmm.1
+	title = hm_fmm.1.t
+	desc = hm_fmm.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_fmm.1.a
+		ai_chance = {
+			base = 100
+		}
+		if = {
+			limit = {
+				FROM = {
+					has_country_flag = HM_FMM_want_puppet
+				}
+			}
+			puppet = FROM
+		}
+		else = {
+			annex_country = {
+				target = FROM
+				transfer_troops = yes
+			}
+		}
+	}
+
+	option = {
+		name = hm_fmm.1.b
+		ai_chance = {
+			base = 0
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_fmm.2
+	title = hm_fmm.2.t
+	desc = hm_fmm.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_fmm.2.a
+		ai_chance = {
+			base = 100
+		}
+		if = {
+			limit = {
+				FROM = {
+					has_country_flag = HM_FMM_want_puppet
+				}
+			}
+			puppet = FROM
+		}
+		else = {
+			annex_country = {
+				target = FROM
+				transfer_troops = yes
+			}
+		}
+	}
+
+	option = {
+		name = hm_fmm.2.b
+		ai_chance = {
+			base = 0
+		}
+	}
+
+}
+

@@ -1,0 +1,503 @@
+# Iowa State Government overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_IAG_prob1_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				experience_gain_army_factor = -0.25
+				army_org_factor = -0.15
+				conscription_factor = -0.15
+			}
+		}
+		HM_IAG_prob1b_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				experience_gain_army_factor = -0.125
+				army_org_factor = -0.075
+				conscription_factor = -0.075
+			}
+		}
+		HM_IAG_prob2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.25
+				army_org_factor = -0.1
+				experience_gain_army_factor = -0.2
+			}
+		}
+		HM_IAG_prob2b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.125
+				army_org_factor = -0.05
+				experience_gain_army_factor = -0.1
+			}
+		}
+		HM_IAG_rule_a_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				army_defence_factor = 0.08
+				required_garrison_factor = -0.15
+			}
+		}
+		HM_IAG_rule_b_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				research_speed_factor = 0.06
+				trade_opinion_factor = 0.2
+				required_garrison_factor = -0.1
+			}
+		}
+		HM_IAG_rule_c_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.1
+				conscription_factor = 0.12
+				production_speed_buildings_factor = 0.1
+				political_power_factor = -0.1
+			}
+		}
+		HM_IAG_rule_d_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				command_power_gain_mult = 0.15
+				required_garrison_factor = -0.2
+				war_support_factor = 0.08
+				research_speed_factor = -0.04
+			}
+		}
+		HM_IAG_rule_e_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				conscription_factor = 0.15
+				trade_opinion_factor = -0.25
+				stability_factor = -0.04
+			}
+		}
+		HM_IAG_rule_f_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.2
+				army_attack_factor = 0.1
+				stability_factor = -0.06
+				army_attack_against_major_factor = 0.06
+			}
+		}
+		HM_IAG_m1_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_IAG_m2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.08
+				local_resources_factor = 0.1
+			}
+		}
+		HM_IAG_m3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_IAG_m4_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.25
+				trade_opinion_factor = 0.15
+			}
+		}
+		HM_IAG_pol_root_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_IAG_s2_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				nuclear_production_factor = 0.15
+			}
+		}
+		HM_IAG_a2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				required_garrison_factor = -0.15
+			}
+		}
+		HM_IAG_a3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				trade_opinion_factor = 0.25
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_IAG_b2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.18
+			}
+		}
+		HM_IAG_b3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				political_power_factor = 0.12
+				compliance_growth = 0.2
+			}
+		}
+		HM_IAG_c2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.12
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_IAG_c3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				production_speed_buildings_factor = 0.15
+				monthly_population = 0.25
+			}
+		}
+		HM_IAG_d2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.2
+				army_speed_factor = 0.06
+			}
+		}
+		HM_IAG_d3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				army_org_factor = 0.1
+				stability_factor = 0.04
+			}
+		}
+		HM_IAG_e2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.3
+				army_intel_to_others = -15
+				political_power_factor = 0.08
+			}
+		}
+		HM_IAG_e3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				conscription_factor = 0.15
+				compliance_growth = -0.15
+			}
+		}
+		HM_IAG_f2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 80
+				foreign_subversive_activites = -0.25
+			}
+		}
+		HM_IAG_f3_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.15
+				enemy_army_speed_factor = -0.08
+				weekly_manpower = 100
+			}
+		}
+		HM_IAG_union_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+				monthly_population = 0.25
+				defensive_war_stability_factor = 0.15
+			}
+		}
+		HM_IAG_s3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				war_support_factor = 0.06
+			}
+		}
+		HM_IAG_n1_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		HM_IAG_n2_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		HM_IAG_n3_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.15
+				sickness_chance = -0.2
+			}
+		}
+		HM_IAG_n4_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+				monthly_population = 0.1
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,28 @@
+# La Llorona overhaul. Built by kit/build_kit.py
+HM_LLO_river_category = {
+	icon = GFX_decision_category_generic_crisis
+	priority = 95
+	allowed = {
+		original_tag = LLO
+	}
+
+	visible = {
+		has_country_flag = HM_LLO_started
+	}
+
+}
+
+HM_LLO_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = LLO
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

@@ -1,0 +1,685 @@
+# Alabama-Coushatta overhaul. Built by kit/build_kit.py
+HM_ACT_trail_category = {
+	HM_ACT_v_clear = {
+		icon = GFX_decision_generic_construction
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_ACT_trails_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_ACT_trails = 10
+				}
+				clamp_variable = {
+					var = HM_ACT_trails
+					min = 0
+					max = 100
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_ACT_v_guide = {
+		icon = GFX_decision_generic_speech
+		cost = 10
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_ACT_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_ACT_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_ACT_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 20
+		days_re_enable = 75
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_ACT_trails_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_ACT_trails = 5
+				}
+				clamp_variable = {
+					var = HM_ACT_trails
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = 35
+			FROM = {
+				add_political_power = 15
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = HM_friendly
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_ACT_v_lost = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 15
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_ACT_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_ACT_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_ACT_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 20
+		days_re_enable = 80
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_ACT_trails_least10_req
+				NOT = {
+					check_variable = {
+						HM_ACT_trails < 10
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_ACT_trails_down6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_ACT_trails = -6
+				}
+				clamp_variable = {
+					var = HM_ACT_trails
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			FROM = {
+				add_manpower = -2500
+				add_command_power = -15
+				add_stability = -0.02
+			}
+			army_experience = 6
+		}
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+	HM_ACT_v_refu = {
+		icon = GFX_decision_generic_welfare
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 50
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_ACT_trails_least12_req
+				NOT = {
+					check_variable = {
+						HM_ACT_trails < 12
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_ACT_trails_down6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_ACT_trails = -6
+				}
+				clamp_variable = {
+					var = HM_ACT_trails
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 5000
+			add_stability = -0.01
+			add_popularity = {
+				ideology = progressive
+				popularity = 0.02
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_ACT_v_close = {
+		icon = GFX_decision_generic_fortification
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 140
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_ACT_trails_least15_req
+				NOT = {
+					check_variable = {
+						HM_ACT_trails < 15
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_ACT_trails_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_ACT_trails = -15
+				}
+				clamp_variable = {
+					var = HM_ACT_trails
+					min = 0
+					max = 100
+				}
+			}
+			add_timed_idea = {
+				idea = HM_ACT_t_close_idea
+				days = 90
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 8
+				has_war = yes
+			}
+		}
+	}
+
+	HM_ACT_v_must = {
+		icon = GFX_decision_generic_reorganize_irregulars
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 75
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_ACT_trails_least20_req
+				NOT = {
+					check_variable = {
+						HM_ACT_trails < 20
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_ACT_trails_down18_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_ACT_trails = -18
+				}
+				clamp_variable = {
+					var = HM_ACT_trails
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 3500
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ACT_template_Jayhawkers
+					}
+				}
+				set_country_flag = HM_ACT_template_Jayhawkers
+				division_template = {
+					name = "Jayhawkers"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Jayhawkers\" division_template = \"Jayhawkers\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_ACT_v_join = {
+		icon = GFX_decision_generic_form_nation
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_ACT_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_ACT_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_ACT_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_ACT_trails_least30_req
+				NOT = {
+					check_variable = {
+						HM_ACT_trails < 30
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_ACT_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_ACT_trails_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_ACT_trails = -20
+				}
+				clamp_variable = {
+					var = HM_ACT_trails
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				country_event = {
+					id = hm_act.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_ACT_v_war = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_ACT_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_ACT_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_ACT_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 90
+		visible = { }
+		available = {
+			HM_ai_war_date = yes # conquest lock
+ }
+		complete_effect = {
+			custom_effect_tooltip = HM_ACT_trails_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_ACT_trails = -8
+				}
+				clamp_variable = {
+					var = HM_ACT_trails
+					min = 0
+					max = 100
+				}
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+}
+
+HM_ACT_test_category = {
+	HM_ACT_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_ACT_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_ACT_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_ACT_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_ACT_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_ACT_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_ACT_test_path_council = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_ACT_path_council
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_ACT_take_council = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_ACT_test_path_refuge = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_ACT_path_refuge
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_ACT_take_refuge = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_ACT_test_path_light = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_ACT_path_light
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_ACT_take_light = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_ACT_test_trails = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_ACT_trails_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_ACT_trails = 100
+				}
+				clamp_variable = {
+					var = HM_ACT_trails
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_ACT_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

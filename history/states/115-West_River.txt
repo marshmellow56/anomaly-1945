@@ -1,0 +1,30 @@
+state={
+	id=115
+	name="STATE_115"
+	resources={
+		coal=1
+		oil=1
+	}
+
+	history={
+		owner = LAK
+		add_core_of = LAK
+		victory_points = { 5714 5 }
+		victory_points = { 3988 3 }
+		victory_points = { 7157 2 }
+		victory_points = { 4031 1 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		37 587 719 1292 1302 1321 1358 1585 1833 1929 1956 2268 2303 2533 2621 2802 2820 3603 3639 3652 3903 3988 4011 4014 4031 4114 4706 4751 4828 4839 5341 5714 6909 6910 6913 6929 6949 6996 7013 7028 7046 7080 7104 7157 7158 7163 7176 14897 
+	}
+	manpower=130000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

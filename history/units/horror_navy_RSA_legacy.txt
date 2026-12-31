@@ -1,0 +1,58 @@
+units = {
+	fleet = {
+		name = "Kriegsmarine Nordamerika"
+		naval_base = 4694
+		task_force = {
+			name = "Battle Force"
+			location = 4694
+			ship = { name = "KMS Graf Zeppelin" definition = carrier start_experience_factor = 0.40 equipment = { carrier_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "KMS Tirpitz" definition = battleship start_experience_factor = 0.40 equipment = { battleship_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "KMS Scharnhorst" definition = battleship start_experience_factor = 0.40 equipment = { battleship_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "KMS Prinz Eugen" definition = heavy_cruiser start_experience_factor = 0.40 equipment = { heavy_cruiser_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "KMS Admiral Hipper" definition = heavy_cruiser start_experience_factor = 0.40 equipment = { heavy_cruiser_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "KMS Emden" definition = light_cruiser start_experience_factor = 0.40 equipment = { light_cruiser_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "KMS Köln" definition = light_cruiser start_experience_factor = 0.40 equipment = { light_cruiser_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "KMS Nürnberg" definition = light_cruiser start_experience_factor = 0.40 equipment = { light_cruiser_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-31" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-32" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-33" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-34" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-35" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-36" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 2771
+			ship = { name = "Z-37" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-38" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-39" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-40" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-41" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "Z-42" definition = destroyer start_experience_factor = 0.40 equipment = { destroyer_2 = { amount = 1 owner = RSA } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 2255
+			ship = { name = "U-801" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-802" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-803" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-804" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-805" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-806" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-807" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-808" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-809" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-810" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-811" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-812" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-813" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-814" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-815" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-816" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-817" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-818" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-819" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+			ship = { name = "U-820" definition = submarine start_experience_factor = 0.40 equipment = { submarine_2 = { amount = 1 owner = RSA } } }
+		}
+	}
+}

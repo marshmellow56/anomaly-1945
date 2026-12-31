@@ -1,0 +1,400 @@
+# Fort Leonard Wood overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_FLW_prob1_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.15
+				experience_gain_army_factor = -0.15
+				conscription_factor = -0.2
+			}
+		}
+		HM_FLW_prob1b_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.075
+				experience_gain_army_factor = -0.075
+				conscription_factor = -0.1
+			}
+		}
+		HM_FLW_prob2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.25
+				attrition = 0.1
+				out_of_supply_factor = 0.15
+			}
+		}
+		HM_FLW_prob2b_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.125
+				attrition = 0.05
+				out_of_supply_factor = 0.075
+			}
+		}
+		HM_FLW_rule_a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				consumer_goods_factor = -0.04
+				industrial_capacity_factory = 0.06
+				research_speed_factor = 0.04
+			}
+		}
+		HM_FLW_rule_b_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				consumer_goods_factor = -0.04
+				defensive_war_stability_factor = 0.2
+				research_speed_factor = -0.04
+			}
+		}
+		HM_FLW_rule_c_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+				army_defence_factor = 0.06
+				political_power_factor = 0.08
+				compliance_growth = -0.1
+			}
+		}
+		HM_FLW_m1_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.15
+			}
+		}
+		HM_FLW_m2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.08
+			}
+		}
+		HM_FLW_m3_idea = {
+			picture = generic_armor
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_armor_attack_factor = 0.05
+				army_core_defence_factor = 0.08
+			}
+		}
+		HM_FLW_m4_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.12
+				army_core_defence_factor = 0.12
+				max_dig_in_factor = 0.15
+			}
+		}
+		HM_FLW_s1_idea = {
+			picture = generic_naval_invasion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				river_crossing_factor = -0.25
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		HM_FLW_s2_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_bunker_effectiveness_factor = 0.15
+				enemy_attrition = 0.08
+			}
+		}
+		HM_FLW_a2_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				monthly_population = 0.15
+			}
+		}
+		HM_FLW_a4_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.15
+				army_org_regain = 0.1
+			}
+		}
+		HM_FLW_a3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				research_speed_factor = 0.06
+				compliance_growth = 0.2
+			}
+		}
+		HM_FLW_b2_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.1
+				required_garrison_factor = -0.15
+				max_dig_in_factor = 0.1
+			}
+		}
+		HM_FLW_b4_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				political_power_factor = 0.06
+			}
+		}
+		HM_FLW_b3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.15
+				required_garrison_factor = -0.2
+				political_power_factor = 0.08
+			}
+		}
+		HM_FLW_c2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.2
+				foreign_subversive_activites = -0.2
+				political_power_factor = 0.06
+			}
+		}
+		HM_FLW_c4_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				command_power_gain_mult = 0.15
+				planning_speed = 0.15
+				experience_gain_army_factor = 0.1
+			}
+		}
+		HM_FLW_c3_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				army_defence_factor = 0.1
+				planning_speed = 0.15
+			}
+		}
+		HM_FLW_union_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+				conscription_factor = 0.15
+				army_morale_factor = 0.08
+			}
+		}
+		HM_FLW_s3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_armor_defence_factor = 0.1
+				breakthrough_factor = 0.08
+			}
+		}
+		HM_FLW_n1_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_conversion_speed = 0.1
+			}
+		}
+		HM_FLW_n2_idea = {
+			picture = generic_improved_industries
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industry_repair_factor = 0.15
+				attrition = -0.1
+			}
+		}
+		HM_FLW_n4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.12
+				army_speed_factor = 0.08
+			}
+		}
+	}
+
+}
+

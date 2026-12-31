@@ -1,0 +1,35 @@
+state={
+	id=94
+	name="STATE_94"
+	resources={
+		aluminium=2
+		tungsten=1
+	}
+
+	history={
+		owner = SRF
+		add_core_of = SRF
+		victory_points = { 1004 10 }
+		victory_points = { 8330 3 }
+		victory_points = { 5963 2 }
+		victory_points = { 5903 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			anti_air_building = 1
+			1004 = {
+				naval_base = 4
+			}
+		}
+	}
+
+	provinces={
+		96 1004 2906 3871 4306 4404 4667 5287 5559 5903 5963 8199 8224 8244 8245 8262 8265 8292 8293 8330 
+	}
+	manpower=550000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

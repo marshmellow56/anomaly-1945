@@ -1,0 +1,25 @@
+state={
+	id=178
+	name="STATE_178"
+	resources={
+		steel=4
+	}
+
+	history={
+		owner = OJB
+		add_core_of = OJB
+		victory_points = { 6755 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		381 2346 3606 4621 6755 6779 14587 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

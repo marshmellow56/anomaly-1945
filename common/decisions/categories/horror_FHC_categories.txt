@@ -1,0 +1,28 @@
+# The Fort Hood Clique overhaul. Built by kit/build_kit.py
+HM_FHC_pool_category = {
+	icon = GFX_decision_category_generic_industry
+	priority = 95
+	allowed = {
+		original_tag = FHC
+	}
+
+	visible = {
+		has_country_flag = HM_FHC_started
+	}
+
+}
+
+HM_FHC_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = FHC
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

@@ -1,0 +1,69 @@
+# horror: pictures of anomalous tanks and swimming anomalies in the designer
+default = {
+	living_light_tank_chassis = {
+		pool = {
+			weight = 10
+			icons = { GFX_living_light_tank_chassis_medium }
+		}
+	}
+	living_medium_tank_chassis = {
+		pool = {
+			weight = 10
+			icons = { GFX_living_medium_tank_chassis_medium }
+		}
+	}
+	living_heavy_tank_chassis = {
+		pool = {
+			weight = 10
+			icons = { GFX_living_heavy_tank_chassis_medium }
+		}
+	}
+	anomalous_hull_light_1 = {
+		pool = {
+			weight = 10
+			icons = { GFX_anomalous_hull_light_1_medium }
+		}
+	}
+	anomalous_hull_light_2 = {
+		pool = {
+			weight = 10
+			icons = { GFX_anomalous_hull_light_2_medium }
+		}
+	}
+	anomalous_hull_light_3 = {
+		pool = {
+			weight = 10
+			icons = { GFX_anomalous_hull_light_3_medium }
+		}
+	}
+	anomalous_hull_submarine_1 = {
+		pool = {
+			weight = 10
+			icons = { GFX_anomalous_hull_submarine_1_medium }
+		}
+	}
+	anomalous_hull_submarine_2 = {
+		pool = {
+			weight = 10
+			icons = { GFX_anomalous_hull_submarine_2_medium }
+		}
+	}
+	anomalous_hull_submarine_3 = {
+		pool = {
+			weight = 10
+			icons = { GFX_anomalous_hull_submarine_3_medium }
+		}
+	}
+	anomalous_hull_heavy_1 = {
+		pool = {
+			weight = 10
+			icons = { GFX_anomalous_hull_heavy_1_medium }
+		}
+	}
+	anomalous_hull_heavy_2 = {
+		pool = {
+			weight = 10
+			icons = { GFX_anomalous_hull_heavy_2_medium }
+		}
+	}
+}

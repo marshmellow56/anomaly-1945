@@ -1,0 +1,414 @@
+# Farmers' Holiday Militia overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_FHM_prob1_idea = {
+			picture = generic_neglected_military
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				command_power_gain_mult = -0.25
+				planning_speed = -0.25
+				army_org_factor = -0.1
+			}
+		}
+		HM_FHM_prob1b_idea = {
+			picture = generic_neglected_military
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				command_power_gain_mult = -0.125
+				planning_speed = -0.125
+				army_org_factor = -0.05
+			}
+		}
+		HM_FHM_prob2_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.3
+				trade_opinion_factor = -0.2
+				production_speed_buildings_factor = -0.15
+			}
+		}
+		HM_FHM_prob2b_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.15
+				trade_opinion_factor = -0.1
+				production_speed_buildings_factor = -0.075
+			}
+		}
+		HM_FHM_rule_a_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				army_morale_factor = 0.12
+				enemy_attrition = 0.1
+				political_power_factor = -0.1
+			}
+		}
+		HM_FHM_rule_b_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				monthly_population = 0.2
+				consumer_goods_factor = -0.04
+				trade_opinion_factor = -0.1
+			}
+		}
+		HM_FHM_rule_c_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				research_speed_factor = 0.06
+				trade_opinion_factor = 0.15
+			}
+		}
+		HM_FHM_rule_d_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				political_power_factor = 0.1
+				defensive_war_stability_factor = 0.15
+			}
+		}
+		HM_FHM_s1_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				trade_opinion_factor = 0.1
+			}
+		}
+		HM_FHM_s2_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_armor_defence_factor = 0.08
+				land_bunker_effectiveness_factor = 0.08
+			}
+		}
+		HM_FHM_s3_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.1
+				conscription_factor = 0.12
+			}
+		}
+		HM_FHM_a2_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_speed_factor = -0.08
+				enemy_local_supplies = -0.1
+				max_dig_in_factor = 0.1
+			}
+		}
+		HM_FHM_a3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.3
+				army_core_defence_factor = 0.15
+				army_morale_factor = 0.1
+			}
+		}
+		HM_FHM_b2_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				stability_factor = 0.05
+			}
+		}
+		HM_FHM_b3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				conscription_factor = 0.12
+				army_morale_factor = 0.08
+			}
+		}
+		HM_FHM_c2_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.15
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_FHM_c3_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.12
+				stability_factor = 0.08
+				research_speed_factor = 0.05
+			}
+		}
+		HM_FHM_d2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				compliance_growth = 0.15
+			}
+		}
+		HM_FHM_d3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				stability_factor = 0.08
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_FHM_union_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.1
+				industrial_capacity_factory = 0.08
+				monthly_population = 0.25
+			}
+		}
+		HM_FHM_m1_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = 0.04
+			}
+		}
+		HM_FHM_m2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_FHM_m3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_FHM_m4_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				army_morale_factor = 0.08
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_FHM_n1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.08
+			}
+		}
+		HM_FHM_n2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+			}
+		}
+		HM_FHM_n3_idea = {
+			picture = generic_improved_industries
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industry_repair_factor = 0.12
+				enemy_attrition = 0.08
+			}
+		}
+		HM_FHM_n4_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				army_morale_factor = 0.1
+				initiative_factor = 0.08
+			}
+		}
+	}
+
+}
+

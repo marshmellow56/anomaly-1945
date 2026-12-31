@@ -1,0 +1,52 @@
+units = {
+	fleet = {
+		name = "Imperial California Fleet"
+		naval_base = 7649
+		task_force = {
+			name = "Battle Force"
+			location = 7649
+			ship = { name = "IJN Zuikaku" definition = carrier start_experience_factor = 0.40 equipment = { ship_hull_carrier_1 = { amount = 1 owner = IPC version_name = "Fleet Carrier" } } }
+			ship = { name = "IJN Shokaku" definition = carrier start_experience_factor = 0.40 equipment = { ship_hull_carrier_1 = { amount = 1 owner = IPC version_name = "Fleet Carrier" } } }
+			ship = { name = "IJN Taiho" definition = carrier start_experience_factor = 0.40 equipment = { ship_hull_carrier_1 = { amount = 1 owner = IPC version_name = "Fleet Carrier" } } }
+			ship = { name = "IJN Nagato" definition = battleship start_experience_factor = 0.40 equipment = { ship_hull_heavy_2 = { amount = 1 owner = IPC version_name = "Battleship" } } }
+			ship = { name = "IJN Haruna" definition = battleship start_experience_factor = 0.40 equipment = { ship_hull_heavy_2 = { amount = 1 owner = IPC version_name = "Battleship" } } }
+			ship = { name = "IJN Tone" definition = heavy_cruiser start_experience_factor = 0.40 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = IPC version_name = "Heavy Cruiser" } } }
+			ship = { name = "IJN Haguro" definition = heavy_cruiser start_experience_factor = 0.40 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = IPC version_name = "Heavy Cruiser" } } }
+			ship = { name = "IJN Myoko" definition = heavy_cruiser start_experience_factor = 0.40 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = IPC version_name = "Heavy Cruiser" } } }
+			ship = { name = "IJN Yahagi" definition = light_cruiser start_experience_factor = 0.40 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = IPC version_name = "Light Cruiser" } } }
+			ship = { name = "IJN Sakawa" definition = light_cruiser start_experience_factor = 0.40 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = IPC version_name = "Light Cruiser" } } }
+			ship = { name = "IJN Oyodo" definition = light_cruiser start_experience_factor = 0.40 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = IPC version_name = "Light Cruiser" } } }
+			ship = { name = "IJN Yukikaze" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Isokaze" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Hamakaze" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Hatsushimo" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Kasumi" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Asashimo" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Suzutsuki" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Fuyutsuki" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 7749
+			ship = { name = "IJN Hibiki" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Ushio" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Yugumo" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Akizuki" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Shigure" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Amatsukaze" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+			ship = { name = "IJN Hatsuzuki" definition = destroyer start_experience_factor = 0.40 equipment = { ship_hull_light_2 = { amount = 1 owner = IPC version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 7749
+			ship = { name = "I-201" definition = submarine start_experience_factor = 0.40 equipment = { ship_hull_submarine_2 = { amount = 1 owner = IPC version_name = "Fleet Submarine" } } }
+			ship = { name = "I-202" definition = submarine start_experience_factor = 0.40 equipment = { ship_hull_submarine_2 = { amount = 1 owner = IPC version_name = "Fleet Submarine" } } }
+			ship = { name = "I-203" definition = submarine start_experience_factor = 0.40 equipment = { ship_hull_submarine_2 = { amount = 1 owner = IPC version_name = "Fleet Submarine" } } }
+			ship = { name = "I-204" definition = submarine start_experience_factor = 0.40 equipment = { ship_hull_submarine_2 = { amount = 1 owner = IPC version_name = "Fleet Submarine" } } }
+			ship = { name = "I-205" definition = submarine start_experience_factor = 0.40 equipment = { ship_hull_submarine_2 = { amount = 1 owner = IPC version_name = "Fleet Submarine" } } }
+			ship = { name = "I-206" definition = submarine start_experience_factor = 0.40 equipment = { ship_hull_submarine_2 = { amount = 1 owner = IPC version_name = "Fleet Submarine" } } }
+			ship = { name = "I-207" definition = submarine start_experience_factor = 0.40 equipment = { ship_hull_submarine_2 = { amount = 1 owner = IPC version_name = "Fleet Submarine" } } }
+			ship = { name = "I-208" definition = submarine start_experience_factor = 0.40 equipment = { ship_hull_submarine_2 = { amount = 1 owner = IPC version_name = "Fleet Submarine" } } }
+		}
+	}
+}

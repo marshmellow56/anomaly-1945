@@ -1,0 +1,26 @@
+state={
+	id=221
+	name="STATE_221"
+	resources={
+		tungsten=1
+	}
+
+	history={
+		owner = SPT
+		add_core_of = SPT
+		victory_points = { 4425 3 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		4425 
+	}
+	manpower=25000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

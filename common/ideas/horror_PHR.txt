@@ -1,0 +1,356 @@
+# Panhandle Republic overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_PHR_prob1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.35
+				production_speed_buildings_factor = -0.2
+				consumer_goods_factor = 0.05
+			}
+		}
+		HM_PHR_prob1b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.175
+				production_speed_buildings_factor = -0.1
+				consumer_goods_factor = 0.025
+			}
+		}
+		HM_PHR_prob2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.25
+				attrition = 0.1
+				out_of_supply_factor = 0.15
+			}
+		}
+		HM_PHR_prob2b_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.125
+				attrition = 0.05
+				out_of_supply_factor = 0.075
+			}
+		}
+		HM_PHR_rule_a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				consumer_goods_factor = -0.04
+				defensive_war_stability_factor = 0.2
+				research_speed_factor = -0.04
+			}
+		}
+		HM_PHR_rule_b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+				enemy_attrition = 0.08
+				required_garrison_factor = -0.2
+				command_power_gain_mult = -0.1
+			}
+		}
+		HM_PHR_rule_c_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				command_power_gain_mult = 0.15
+				required_garrison_factor = -0.2
+				war_support_factor = 0.08
+				research_speed_factor = -0.04
+			}
+		}
+		HM_PHR_a2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.2
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_PHR_a3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.15
+				required_garrison_factor = -0.2
+				political_power_factor = 0.08
+			}
+		}
+		HM_PHR_b2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				political_power_factor = -0.05
+				stability_factor = 0.06
+			}
+		}
+		HM_PHR_b3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				stability_factor = 0.08
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_PHR_c2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_PHR_c3_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.1
+				conscription_factor = 0.12
+				required_garrison_factor = -0.2
+			}
+		}
+		HM_PHR_union_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				army_defence_factor = 0.08
+				experience_gain_army_factor = 0.15
+			}
+		}
+		HM_PHR_s1_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.3
+				factory_energy_consumption = -0.2
+			}
+		}
+		HM_PHR_s2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				monthly_population = 0.2
+			}
+		}
+		HM_PHR_s3_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.15
+			}
+		}
+		HM_PHR_m1_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_conversion_speed = 0.1
+			}
+		}
+		HM_PHR_m2_idea = {
+			picture = generic_improved_industries
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industry_repair_factor = 0.15
+				attrition = -0.1
+			}
+		}
+		HM_PHR_m4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.12
+				army_speed_factor = 0.08
+			}
+		}
+		HM_PHR_n1_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_PHR_n2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.12
+			}
+		}
+		HM_PHR_n3_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.15
+				army_org_regain = 0.1
+			}
+		}
+		HM_PHR_n4_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				out_of_supply_factor = -0.2
+				no_supply_grace = 48
+				supply_node_range = 0.1
+			}
+		}
+	}
+
+}
+

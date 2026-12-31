@@ -1,0 +1,18 @@
+# Colorado Command overhaul. Built by kit/build_kit.py
+HM_RMG_complex = {
+	icon = GFX_idea_generic_fortify_the_borders
+	enable = {
+		always = yes
+	}
+
+	army_core_defence_factor = HM_RMG_m_def
+	max_dig_in = HM_RMG_m_dig
+	supply_factor = HM_RMG_m_sup
+	attrition = HM_RMG_m_att
+	monthly_population = HM_RMG_m_pop
+	conscription_factor = HM_RMG_m_con
+	research_speed_factor = HM_RMG_m_res
+	air_home_defence_factor = HM_RMG_m_air
+	local_resources_factor = HM_RMG_m_ore
+}
+

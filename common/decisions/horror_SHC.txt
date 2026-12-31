@@ -1,0 +1,750 @@
+# The Slaughterhouse Clan overhaul. Built by kit/build_kit.py
+HM_SHC_smoke_category = {
+	HM_SHC_k_det = {
+		icon = GFX_decision_generic_trucks
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 30
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_SHC_meat_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_meat = 10
+				}
+				clamp_variable = {
+					var = HM_SHC_meat
+					min = 0
+					max = 100
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 15
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_SHC_k_hitch = {
+		icon = GFX_decision_generic_operation
+		cost = 15
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_SHC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SHC_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SHC_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 20
+		days_re_enable = 70
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_SHC_meat_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_meat = 15
+				}
+				clamp_variable = {
+					var = HM_SHC_meat
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				add_stability = -0.04
+				add_manpower = -900
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_SHC_k_stand = {
+		icon = GFX_decision_generic_consumer_goods
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 75
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SHC_meat_least15_req
+				NOT = {
+					check_variable = {
+						HM_SHC_meat < 15
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SHC_meat_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_meat = -15
+				}
+				clamp_variable = {
+					var = HM_SHC_meat
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = 45
+			add_stability = 0.02
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_SHC_k_supp = {
+		icon = GFX_decision_generic_welfare
+		cost = 5
+		fire_only_once = no
+		days_re_enable = 30
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SHC_meat_least10_req
+				NOT = {
+					check_variable = {
+						HM_SHC_meat < 10
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SHC_meat_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_meat = -10
+				}
+				clamp_variable = {
+					var = HM_SHC_meat
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_SHC_mood_up22_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_mood = 22
+				}
+				clamp_variable = {
+					var = HM_SHC_mood
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 8
+				check_variable = {
+					HM_SHC_mood < 35
+				}
+			}
+		}
+	}
+
+	HM_SHC_k_hire = {
+		icon = GFX_decision_generic_reorganize_irregulars
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 180
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SHC_meat_least12_req
+				NOT = {
+					check_variable = {
+						HM_SHC_meat < 12
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SHC_meat_down12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_meat = -12
+				}
+				clamp_variable = {
+					var = HM_SHC_meat
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 5000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SHC_template_HiredHands
+					}
+				}
+				set_country_flag = HM_SHC_template_HiredHands
+				division_template = {
+					name = "Hired Hands"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Hired Hands\" division_template = \"Hired Hands\" start_experience_factor = 0.1"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_SHC_k_feast = {
+		icon = GFX_decision_generic_army_support
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 140
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SHC_meat_least20_req
+				NOT = {
+					check_variable = {
+						HM_SHC_meat < 20
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SHC_meat_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_meat = -20
+				}
+				clamp_variable = {
+					var = HM_SHC_meat
+					min = 0
+					max = 100
+				}
+			}
+			add_timed_idea = {
+				idea = HM_SHC_t_feast_idea
+				days = 90
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 8
+				has_war = yes
+			}
+		}
+	}
+
+	HM_SHC_k_hamp = {
+		icon = GFX_decision_generic_civil_support
+		cost = 15
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_SHC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SHC_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SHC_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 90
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SHC_meat_least8_req
+				NOT = {
+					check_variable = {
+						HM_SHC_meat < 8
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SHC_meat_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_meat = -8
+				}
+				clamp_variable = {
+					var = HM_SHC_meat
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				add_stability = -0.05
+				add_political_power = -30
+			}
+			add_political_power = 25
+		}
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+	HM_SHC_k_join = {
+		icon = GFX_decision_generic_form_nation
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_SHC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SHC_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SHC_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SHC_meat_least10_req
+				NOT = {
+					check_variable = {
+						HM_SHC_meat < 10
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_SHC_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SHC_meat_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_meat = -10
+				}
+				clamp_variable = {
+					var = HM_SHC_meat
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				country_event = {
+					id = hm_shc.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_SHC_k_war = {
+		icon = GFX_decision_generic_military
+		cost = 40
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_SHC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SHC_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SHC_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 90
+		visible = { }
+		available = {
+			HM_ai_war_date = yes # conquest lock
+ }
+		complete_effect = {
+			custom_effect_tooltip = HM_SHC_mood_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_mood = 4
+				}
+				clamp_variable = {
+					var = HM_SHC_mood
+					min = 0
+					max = 100
+				}
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+}
+
+HM_SHC_test_category = {
+	HM_SHC_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SHC_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_SHC_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SHC_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SHC_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_SHC_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SHC_test_path_table = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SHC_path_table
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_SHC_take_table = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SHC_test_path_corp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SHC_path_corp
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_SHC_take_corp = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SHC_test_path_cell = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SHC_path_cell
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_SHC_take_cell = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SHC_test_meat = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_SHC_meat_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_meat = 100
+				}
+				clamp_variable = {
+					var = HM_SHC_meat
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SHC_test_mood = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_SHC_mood_down100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SHC_mood = -100
+				}
+				clamp_variable = {
+					var = HM_SHC_mood
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SHC_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

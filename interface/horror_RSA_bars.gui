@@ -1,0 +1,37 @@
+# Meters over the decisions of RSA. Built by kit/kbars.py
+guiTypes = {
+	containerWindowType = {
+		name = "HM_RSA_coast_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 100 }
+
+		instantTextBoxType = {
+			name = "txt_partisans"
+			position = { x = 20 y = 6 }
+			font = "hoi_18mbs"
+			text = "HM_RSA_bar_partisans_txt"
+			format = left
+			maxWidth = 470
+			maxHeight = 20
+		}
+		iconType = {
+			name = "bar_partisans"
+			spriteType = "GFX_horror_bar_red"
+			position = { x = 20 y = 27 }
+		}
+		instantTextBoxType = {
+			name = "txt_ss"
+			position = { x = 20 y = 52 }
+			font = "hoi_18mbs"
+			text = "HM_RSA_bar_ss_txt"
+			format = left
+			maxWidth = 470
+			maxHeight = 20
+		}
+		iconType = {
+			name = "bar_ss"
+			spriteType = "GFX_horror_bar_gray"
+			position = { x = 20 y = 73 }
+		}
+	}
+}

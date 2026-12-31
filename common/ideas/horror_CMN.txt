@@ -1,0 +1,377 @@
+# Comanche Nation overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_CMN_few_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.45
+				conscription_factor = -0.15
+				global_building_slots_factor = -0.2
+			}
+		}
+		HM_CMN_fewb_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.225
+				conscription_factor = -0.075
+				global_building_slots_factor = -0.1
+			}
+		}
+		HM_CMN_leases_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.25
+				local_resources_factor = -0.25
+				consumer_goods_factor = 0.06
+				production_speed_buildings_factor = -0.2
+			}
+		}
+		HM_CMN_leasesb_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.125
+				local_resources_factor = -0.125
+				consumer_goods_factor = 0.03
+				production_speed_buildings_factor = -0.1
+			}
+		}
+		HM_CMN_riders_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.15
+				cavalry_defence_factor = 0.1
+				army_speed_factor = 0.06
+				attrition = -0.1
+			}
+		}
+		HM_CMN_rule_bands_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				army_morale_factor = 0.1
+				conscription_factor = 0.15
+				political_power_factor = 0.15
+			}
+		}
+		HM_CMN_rule_treaty_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.3
+				compliance_growth = 0.3
+				consumer_goods_factor = -0.04
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		HM_CMN_rule_moon_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.2
+				army_speed_factor = 0.1
+				equipment_capture_factor = 0.3
+				army_attack_against_major_factor = 0.06
+			}
+		}
+		HM_CMN_p_word_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.15
+				encryption_factor = 0.3
+				recon_factor = 0.1
+			}
+		}
+		HM_CMN_p_paper_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_CMN_ba_3_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.04
+				stability_factor = 0.05
+			}
+		}
+		HM_CMN_tr_2_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.15
+			}
+		}
+		HM_CMN_tr_3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.08
+				coordination_bonus = 0.1
+			}
+		}
+		HM_CMN_mo_2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				supply_consumption_factor = -0.15
+			}
+		}
+		HM_CMN_mo_3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				breakthrough_factor = 0.08
+				equipment_capture_factor = 0.2
+			}
+		}
+		HM_CMN_e_root_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.1
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_CMN_e_buff_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				supply_consumption_factor = -0.1
+				army_morale_factor = 0.05
+			}
+		}
+		HM_CMN_e_sig_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.1
+				coordination_bonus = 0.1
+			}
+		}
+		HM_CMN_e_cap_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		HM_CMN_m_ride_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.08
+				initiative_factor = 0.08
+			}
+		}
+		HM_CMN_m_hold_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.1
+			}
+		}
+		HM_CMN_m_code_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.2
+				army_intel_factor = 0.2
+				recon_factor = 0.15
+			}
+		}
+		HM_CMN_m_cap_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				army_morale_factor = 0.12
+				casualty_trickleback = 0.2
+				army_attack_factor = 0.08
+			}
+		}
+		HM_CMN_c_herd_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.08
+				land_night_attack = 0.08
+				army_attack_against_major_factor = 0.04
+			}
+		}
+		HM_CMN_t_moon_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.2
+				army_speed_factor = 0.12
+				initiative_factor = 0.12
+				recon_factor = 0.1
+			}
+		}
+	}
+
+}
+

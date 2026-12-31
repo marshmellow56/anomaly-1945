@@ -1,0 +1,28 @@
+# Bigfoot overhaul. Built by kit/build_kit.py
+HM_BFT_nw_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 95
+	allowed = {
+		original_tag = BFT
+	}
+
+	visible = {
+		has_country_flag = HM_BFT_started
+	}
+
+}
+
+HM_BFT_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = BFT
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

@@ -1,0 +1,64 @@
+# The People's Army overhaul. Built by bla/build_bla.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = BLA
+				}
+				BLA = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_BLA_started
+							}
+						}
+						set_country_flag = HM_BLA_started
+						set_country_flag = HM_BLA_phase1
+						country_event = {
+							id = hm_bla.1
+							days = 2
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = USA
+				}
+				USA = {
+					add_ai_strategy = {
+						type = send_volunteers_desire
+						id = BLA
+						value = 250
+					}
+					add_ai_strategy = {
+						type = support
+						id = BLA
+						value = 150
+					}
+					add_ai_strategy = {
+						type = befriend
+						id = BLA
+						value = 100
+					}
+				}
+			}
+		}
+	}
+
+	on_daily_BLA = {
+		effect = {
+			HM_BLA_daily = yes
+		}
+	}
+
+	on_weekly_BLA = {
+		effect = {
+			HM_BLA_weekly = yes
+			HM_BLA_sherman_weekly = yes
+		}
+	}
+
+}
+

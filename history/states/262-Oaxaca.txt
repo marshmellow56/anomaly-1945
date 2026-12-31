@@ -1,0 +1,27 @@
+state={
+	id=262
+	name="STATE_262"
+	resources={
+		oil=2
+		aluminium=2
+	}
+
+	history={
+		owner = MTL
+		add_core_of = MTL
+		victory_points = { 9020 5 }
+		victory_points = { 926 1 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		191 926 1105 1180 1432 1527 1918 2049 2078 2087 2385 2455 2581 2597 2654 2930 2985 3279 3687 4003 4058 4143 4359 4371 4412 4697 4700 4919 4956 4962 5183 5206 5589 5598 5708 5857 8945 8960 8969 8982 8992 8995 9006 9016 9020 9027 9028 9036 9042 9047 9050 9051 9053 9054 9067 9071 9073 9074 9077 9078 9081 9086 9089 9101 9105 9106 9107 9125 9135 9143 9149 9156 9159 9182 14948 
+	}
+	manpower=600000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,2 @@
+# The Wolverines overhaul. Built by kit/build_kit.py
+add_namespace = hm_wlv

@@ -1,0 +1,606 @@
+# The Burning City overhaul. Built by kit/build_kit.py
+HM_BCY_nw_category = {
+	HM_BCY_gain = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_BCY_heat_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BCY_heat = 12
+				}
+				clamp_variable = {
+					var = HM_BCY_heat
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.01
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_BCY_visit = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 30
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_BCY_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				OR = {
+					is_neighbor_of = ROOT
+					AND = {
+						ROOT = {
+							has_country_flag = HM_BCY_stage5
+						}
+						NOT = {
+							any_owned_state = {
+								OR = {
+									HM_region_west = yes
+									HM_region_east = yes
+								}
+							}
+						}
+					}
+				}
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_BCY_stage2
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_BCY_stage3
+						}
+						any_owned_state = {
+							HM_region_west = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_BCY_stage4
+						}
+						any_owned_state = {
+							HM_region_east = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_BCY_stage5
+					}
+				}
+				OR = {
+					ROOT = {
+						is_ai = no
+					}
+					any_owned_state = {
+						HM_region_s_or = yes
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 40
+		days_re_enable = 120
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_BCY_heat_up8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BCY_heat = 8
+				}
+				clamp_variable = {
+					var = HM_BCY_heat
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				add_stability = -0.06
+				add_political_power = -40
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_BCY_invite = {
+		icon = GFX_decision_generic_form_nation
+		cost = 50
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_BCY_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				OR = {
+					is_neighbor_of = ROOT
+					AND = {
+						ROOT = {
+							has_country_flag = HM_BCY_stage5
+						}
+						NOT = {
+							any_owned_state = {
+								OR = {
+									HM_region_west = yes
+									HM_region_east = yes
+								}
+							}
+						}
+					}
+				}
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_BCY_stage2
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_BCY_stage3
+						}
+						any_owned_state = {
+							HM_region_west = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_BCY_stage4
+						}
+						any_owned_state = {
+							HM_region_east = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_BCY_stage5
+					}
+				}
+				OR = {
+					ROOT = {
+						is_ai = no
+					}
+					any_owned_state = {
+						HM_region_s_or = yes
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 180
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_BCY_heat_least35_req
+				NOT = {
+					check_variable = {
+						HM_BCY_heat < 35
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_BCY_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_BCY_heat_down35_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BCY_heat = -35
+				}
+				clamp_variable = {
+					var = HM_BCY_heat
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				country_event = {
+					id = hm_bcy.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_BCY_drill = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 180
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_BCY_heat_least20_req
+				NOT = {
+					check_variable = {
+						HM_BCY_heat < 20
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_BCY_heat_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BCY_heat = -20
+				}
+				clamp_variable = {
+					var = HM_BCY_heat
+					min = 0
+					max = 100
+				}
+			}
+			add_timed_idea = {
+				idea = HM_BCY_t_drill_idea
+				days = 120
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 8
+				has_war = yes
+			}
+		}
+	}
+
+	HM_BCY_works = {
+		icon = GFX_decision_generic_construction
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 120
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_BCY_heat_least15_req
+				NOT = {
+					check_variable = {
+						HM_BCY_heat < 15
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_BCY_heat_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BCY_heat = -15
+				}
+				clamp_variable = {
+					var = HM_BCY_heat
+					min = 0
+					max = 100
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_BCY_muster = {
+		icon = GFX_decision_generic_military
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 180
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_BCY_heat_least15_req
+				NOT = {
+					check_variable = {
+						HM_BCY_heat < 15
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_BCY_heat_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BCY_heat = -15
+				}
+				clamp_variable = {
+					var = HM_BCY_heat
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 6000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_BCY_template_BurningMen
+					}
+				}
+				set_country_flag = HM_BCY_template_BurningMen
+				division_template = {
+					name = "Burning Men"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Burning Men\" division_template = \"Burning Men\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+}
+
+HM_BCY_test_category = {
+	HM_BCY_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BCY_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_BCY_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BCY_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BCY_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_BCY_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BCY_test_stage4 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BCY_stage4
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_BCY_stage4
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BCY_test_stage5 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BCY_stage5
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_BCY_stage5
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BCY_test_path_fire = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BCY_path_fire
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_BCY_take_fire = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BCY_test_path_coven = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BCY_path_coven
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_BCY_take_coven = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BCY_test_path_saved = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BCY_path_saved
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_BCY_take_saved = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BCY_test_heat = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_BCY_heat_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BCY_heat = 100
+				}
+				clamp_variable = {
+					var = HM_BCY_heat
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BCY_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

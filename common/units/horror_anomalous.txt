@@ -1,0 +1,287 @@
+# horror: anomalous infantry of human armies, and the creatures of the anomalous nations
+sub_units = {
+	anomalous_infantry = {
+		abbreviation = "AIN"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 602
+		ai_priority = 260
+		active = no
+
+		type = { infantry }
+		group = infantry
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_infantry_and_bicycle
+		}
+
+		combat_width = 2
+		max_strength = 27
+		max_organisation = 60
+		default_morale = 0.35
+		manpower = 1000
+		training_time = 120
+		suppression = 2
+		weight = 0.5
+		supply_consumption = 0.07
+
+		need = { anomalous_infantry_equipment = 100 }
+
+		urban = { attack = 0.05 }
+		forest = { attack = 0.05 }
+	}
+
+	anomalous_special_forces = {
+		abbreviation = "ASF"
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = yes
+		priority = 603
+		ai_priority = 220
+		active = no
+
+		type = { infantry }
+		group = infantry
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_special_forces_leg_infantry
+		}
+
+		combat_width = 2
+		max_strength = 24
+		max_organisation = 75
+		default_morale = 0.45
+		manpower = 1000
+		training_time = 180
+		suppression = 1.5
+		weight = 0.5
+		supply_consumption = 0.07
+		maximum_speed = 0.25
+		soft_attack = 0.15
+		hard_attack = 0.15
+		breakthrough = 0.40
+
+		need = { anomalous_infantry_equipment = 140 }
+
+		forest = { attack = 0.15 movement = 0.10 }
+		jungle = { attack = 0.15 movement = 0.10 }
+		hills = { attack = 0.15 movement = 0.05 }
+		mountain = { attack = 0.20 movement = 0.10 }
+		marsh = { attack = 0.15 movement = 0.10 }
+		urban = { attack = 0.15 }
+		river = { attack = 0.15 }
+	}
+
+	anomalous_creature = {
+		abbreviation = "ACR"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 604
+		ai_priority = 400
+		active = no
+
+		type = { infantry }
+		group = infantry
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_anomalous_creatures
+		}
+
+		combat_width = 2
+		max_strength = 30
+		max_organisation = 50 # a line battalion has 60
+		default_morale = 0.35
+		manpower = 1000
+		training_time = 90
+		suppression = 2
+		weight = 0.5
+		supply_consumption = 0.06
+		maximum_speed = 0.5
+		soft_attack = 0.45
+		hard_attack = 1
+		ap_attack = 0.5
+		breakthrough = 1
+		defense = 0.15
+
+		need = { infantry_equipment = 40 } # a line battalion needs 100
+
+		forest = { attack = 0.15 movement = 0.10 }
+		jungle = { attack = 0.10 movement = 0.10 }
+		marsh = { attack = 0.05 movement = 0.05 }
+		mountain = { attack = 0.05 movement = 0.05 }
+		amphibious = { attack = -0.20 }
+	}
+
+	fast_anomalous_creature = {
+		abbreviation = "FAC"
+		sprite = cavalry
+		map_icon_category = other
+		cavalry = yes
+		priority = 700
+		ai_priority = 900
+		active = no
+
+		type = { infantry }
+		group = mobile
+		categories = {
+			category_front_line
+			category_cavalry
+			category_army
+			category_anomalous_creatures
+		}
+
+		combat_width = 2
+		max_strength = 22
+		max_organisation = 38 # mechanized infantry has 60
+		default_morale = 0.35
+		manpower = 800
+		training_time = 120
+		suppression = 2.5
+		weight = 0.75
+		supply_consumption = 0.10
+
+		need = { fast_anomaly_equipment = 50 }
+
+		plains = { attack = 0.10 }
+		desert = { attack = 0.10 }
+		urban = { attack = -0.15 }
+		river = { attack = -0.10 }
+		amphibious = { attack = -0.30 }
+	}
+
+	large_anomalous_creature = {
+		abbreviation = "LAC"
+		sprite = infantry
+		map_icon_category = armored
+		priority = 2503
+		ai_priority = 2200
+		active = no
+
+		type = { armor }
+		group = armor
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_anomalous_creatures
+		}
+
+		combat_width = 2
+		max_strength = 4
+		max_organisation = 10
+		default_morale = 0.3
+		manpower = 300
+		training_time = 180
+		suppression = 2.5
+		weight = 1.25
+		supply_consumption = 0.22
+		breakthrough = 0.15
+
+		need = { large_anomaly_equipment = 50 }
+
+		forest = { attack = -0.05 }
+		mountain = { attack = -0.05 movement = 0.05 }
+		urban = { attack = -0.20 }
+		river = { attack = -0.05 }
+		amphibious = { attack = -0.30 }
+	}
+
+	infernal_creature = {
+		abbreviation = "INF"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 605
+		ai_priority = 400
+		active = no
+
+		type = { infantry }
+		group = infantry
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_anomalous_creatures
+		}
+
+		combat_width = 2
+		max_strength = 30
+		max_organisation = 55
+		default_morale = 0.40
+		manpower = 1000
+		training_time = 90
+		suppression = 2.5
+		weight = 0.5
+		supply_consumption = 0.05
+		maximum_speed = 0.25
+		soft_attack = 0.20
+		hard_attack = 0.50
+		breakthrough = 0.50
+		defense = 0.10
+
+		need = { infernal_equipment = 100 }
+
+		forest = { attack = 0.05 }
+		hills = { attack = 0.05 }
+		urban = { attack = 0.10 }
+		amphibious = { attack = -0.20 }
+	}
+
+	oni_creature = {
+		abbreviation = "ONI"
+		sprite = infantry
+		map_icon_category = armored
+		priority = 2504
+		ai_priority = 2200
+		active = no
+
+		type = { armor }
+		group = armor
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_anomalous_creatures
+		}
+
+		combat_width = 2
+		max_strength = 6
+		max_organisation = 14
+		default_morale = 0.3
+		manpower = 400
+		training_time = 180
+		suppression = 3
+		weight = 1.25
+		supply_consumption = 0.18
+		breakthrough = 0.20
+
+		need = { oni_equipment = 50 }
+
+		hills = { attack = 0.05 }
+		mountain = { attack = 0.10 movement = 0.05 }
+		river = { attack = -0.05 }
+		urban = { attack = -0.10 }
+		amphibious = { attack = -0.30 }
+	}
+
+	aerial_anomaly = {
+		sprite = light_plane
+		priority = 7
+		active = no
+		type = fighter
+		need = { aerial_anomaly_equipment = 1 }
+		categories = { category_fighter }
+	}
+}

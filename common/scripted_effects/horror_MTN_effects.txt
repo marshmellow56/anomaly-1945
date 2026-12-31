@@ -1,0 +1,67 @@
+# The Mountain That Was God overhaul. Built by kit/build_kit.py
+HM_MTN_take_god = {
+	hidden_effect = {
+		clr_country_flag = HM_MTN_path_wrath
+		set_country_flag = HM_MTN_path_god
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MTN_rule_wrath_idea
+		}
+		remove_ideas = HM_MTN_rule_wrath_idea
+	}
+
+	add_ideas = HM_MTN_rule_god_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_MTN_party_TheMountain
+		name = HM_MTN_party_TheMountain
+	}
+
+}
+
+HM_MTN_take_wrath = {
+	hidden_effect = {
+		clr_country_flag = HM_MTN_path_god
+		set_country_flag = HM_MTN_path_wrath
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MTN_rule_god_idea
+		}
+		remove_ideas = HM_MTN_rule_god_idea
+	}
+
+	add_ideas = HM_MTN_rule_wrath_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_MTN_party_TheMountain
+		name = HM_MTN_party_TheMountain
+	}
+
+}
+

@@ -1,0 +1,26 @@
+state={
+	id=175
+	name="STATE_175"
+	resources={
+		tungsten=6
+		coal=2
+	}
+
+	history={
+		owner = RMG
+		add_core_of = RMG
+		victory_points = { 970 3 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		970 1732 2280 2903 3023 5387 7702 7735 7763 7779 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

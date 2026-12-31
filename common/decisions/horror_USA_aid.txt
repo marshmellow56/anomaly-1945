@@ -1,0 +1,602 @@
+# Aid to the South as decisions. Written by usa_aid.py
+HM_USA_south_category = {
+	HM_USA_aid_BLA = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = yes
+		visible = { country_exists = BLA BLA = { has_war_with = CSA } NOT = { has_war_with = BLA } NOT = { has_government = fascism } NOT = { has_government = national_socialist } }
+		available = {  }
+		complete_effect = {
+			set_country_flag = HM_USA_did_aid_BLA
+			custom_effect_tooltip = HM_USA_aid_BLA_tt
+			if = {
+				limit = {
+					country_exists = BLA
+				}
+				reverse_add_opinion_modifier = {
+					target = BLA
+					modifier = HM_USA_talks
+				}
+				add_opinion_modifier = {
+					target = BLA
+					modifier = HM_USA_talks
+				}
+			}
+			set_country_flag = HM_USA_helped_BLA
+			if = {
+				limit = {
+					country_exists = BLA
+				}
+				reverse_add_opinion_modifier = {
+					target = BLA
+					modifier = HM_USA_armed_us
+				}
+			}
+			if = {
+				limit = {
+					country_exists = CSA
+				}
+				reverse_add_opinion_modifier = {
+					target = CSA
+					modifier = HM_USA_armed_enemy
+				}
+				add_opinion_modifier = {
+					target = CSA
+					modifier = HM_USA_armed_enemy
+				}
+			}
+			custom_effect_tooltip = HM_USA_fascists_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_fascists = -10
+				}
+				clamp_variable = {
+					var = HM_USA_fascists
+					min = 0
+					max = 100
+				}
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.02
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.03
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = { factor = 20 }
+	}
+	HM_USA_vol_BLA = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = yes
+		visible = { country_exists = BLA BLA = { has_war_with = CSA } NOT = { has_war_with = BLA } NOT = { has_government = fascism } NOT = { has_government = national_socialist } }
+		available = {  }
+		complete_effect = {
+			set_country_flag = HM_USA_did_vol_BLA
+			set_country_flag = HM_USA_helped_BLA
+			if = {
+				limit = {
+					NOT = {
+						has_idea = HM_USA_volunteers_idea
+					}
+				}
+				add_ideas = HM_USA_volunteers_idea
+			}
+			custom_effect_tooltip = HM_USA_volunteers_tt
+			if = {
+				limit = {
+					country_exists = BLA
+				}
+				BLA = {
+					add_manpower = 10000
+				}
+			}
+			if = {
+				limit = {
+					country_exists = CSA
+				}
+				reverse_add_opinion_modifier = {
+					target = CSA
+					modifier = HM_USA_armed_enemy
+				}
+				add_opinion_modifier = {
+					target = CSA
+					modifier = HM_USA_armed_enemy
+				}
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.02
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.03
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = { factor = 20 }
+	}
+	HM_USA_train_BLA = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = yes
+		visible = { country_exists = BLA BLA = { has_war_with = CSA } NOT = { has_war_with = BLA } NOT = { has_government = fascism } NOT = { has_government = national_socialist } }
+		available = { custom_trigger_tooltip = { tooltip = HM_USA_aid_both_tt AND = { has_country_flag = HM_USA_did_aid_BLA has_country_flag = HM_USA_did_vol_BLA } } }
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = BLA
+				}
+				BLA = {
+					army_experience = 50
+					add_war_support = 0.10
+					add_stability = 0.10
+					add_tech_bonus = {
+						name = infantry_weapons_bonus
+						bonus = 1.0
+						uses = 1
+						category = infantry_weapons
+						category = artillery
+					}
+				}
+			}
+			army_experience = 10
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.02
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+	HM_USA_aid_FMM = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = yes
+		visible = { country_exists = FMM OR = { FMM = { has_war_with = CSD } FMM = { has_war_with = SRF } CSD = { has_war_with = SRF } } NOT = { has_government = fascism } NOT = { has_government = national_socialist } NOT = { has_country_flag = HM_USA_helped_CSD } }
+		available = {  }
+		complete_effect = {
+			custom_effect_tooltip = HM_USA_aid_FMM_tt
+			set_country_flag = HM_USA_helped_FMM
+			if = {
+				limit = {
+					country_exists = FMM
+				}
+				reverse_add_opinion_modifier = {
+					target = FMM
+					modifier = HM_USA_armed_us
+				}
+			}
+			if = {
+				limit = {
+					country_exists = CSD
+				}
+				reverse_add_opinion_modifier = {
+					target = CSD
+					modifier = HM_USA_armed_enemy
+				}
+				add_opinion_modifier = {
+					target = CSD
+					modifier = HM_USA_armed_enemy
+				}
+			}
+			custom_effect_tooltip = HM_USA_reds_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_reds = -10
+				}
+				clamp_variable = {
+					var = HM_USA_reds
+					min = 0
+					max = 100
+				}
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.03
+			}
+			add_popularity = {
+				ideology = democratic_socialist
+				popularity = 0.02
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.03
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = { factor = 20 }
+	}
+	HM_USA_vol_FMM = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = yes
+		visible = { country_exists = FMM OR = { FMM = { has_war_with = CSD } FMM = { has_war_with = SRF } CSD = { has_war_with = SRF } } NOT = { has_government = fascism } NOT = { has_government = national_socialist } has_country_flag = HM_USA_helped_FMM }
+		available = {  }
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_idea = HM_USA_volunteers_idea
+					}
+				}
+				add_ideas = HM_USA_volunteers_idea
+			}
+			custom_effect_tooltip = HM_USA_volunteers_tt
+			if = {
+				limit = {
+					country_exists = FMM
+				}
+				FMM = {
+					add_manpower = 10000
+					army_experience = 50
+					add_war_support = 0.10
+				}
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.03
+			}
+			add_popularity = {
+				ideology = democratic_socialist
+				popularity = 0.02
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.03
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = { factor = 20 }
+	}
+	HM_USA_aid_CSD = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = yes
+		visible = { country_exists = CSD OR = { FMM = { has_war_with = CSD } FMM = { has_war_with = SRF } CSD = { has_war_with = SRF } } NOT = { has_government = fascism } NOT = { has_government = national_socialist } NOT = { has_country_flag = HM_USA_helped_FMM } }
+		available = {  }
+		complete_effect = {
+			custom_effect_tooltip = HM_USA_aid_CSD_tt
+			set_country_flag = HM_USA_helped_CSD
+			if = {
+				limit = {
+					country_exists = CSD
+				}
+				reverse_add_opinion_modifier = {
+					target = CSD
+					modifier = HM_USA_armed_us
+				}
+			}
+			if = {
+				limit = {
+					country_exists = FMM
+				}
+				reverse_add_opinion_modifier = {
+					target = FMM
+					modifier = HM_USA_armed_enemy
+				}
+				add_opinion_modifier = {
+					target = FMM
+					modifier = HM_USA_armed_enemy
+				}
+			}
+			custom_effect_tooltip = HM_USA_fascists_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_fascists = -10
+				}
+				clamp_variable = {
+					var = HM_USA_fascists
+					min = 0
+					max = 100
+				}
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.02
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.03
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = { factor = 8 }
+	}
+	HM_USA_vol_CSD = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = yes
+		visible = { country_exists = CSD OR = { FMM = { has_war_with = CSD } FMM = { has_war_with = SRF } CSD = { has_war_with = SRF } } NOT = { has_government = fascism } NOT = { has_government = national_socialist } has_country_flag = HM_USA_helped_CSD }
+		available = {  }
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_idea = HM_USA_volunteers_idea
+					}
+				}
+				add_ideas = HM_USA_volunteers_idea
+			}
+			custom_effect_tooltip = HM_USA_volunteers_tt
+			if = {
+				limit = {
+					country_exists = CSD
+				}
+				CSD = {
+					add_manpower = 10000
+					army_experience = 50
+					add_war_support = 0.10
+				}
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.02
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.03
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = { factor = 8 }
+	}
+
+	HM_USA_send_BLA = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			has_country_flag = HM_USA_helped_BLA
+			BLA = {
+				has_war_with = CSA
+			}
+		}
+		available = {
+			has_equipment = {
+				infantry_equipment > 1500
+			}
+		}
+		complete_effect = {
+			send_equipment = {
+				target = BLA
+				type = infantry_equipment
+				amount = 1500
+			}
+			send_equipment = {
+				target = BLA
+				type = artillery_equipment
+				amount = 50
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.02
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.03
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	HM_USA_send_FMM = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			has_country_flag = HM_USA_helped_FMM
+			FMM = {
+				has_war = yes
+			}
+			OR = {
+				FMM = {
+					has_war_with = CSD
+				}
+				FMM = {
+					has_war_with = SRF
+				}
+				CSD = {
+					has_war_with = SRF
+				}
+			}
+		}
+		available = {
+			has_equipment = {
+				infantry_equipment > 1500
+			}
+		}
+		complete_effect = {
+			send_equipment = {
+				target = FMM
+				type = infantry_equipment
+				amount = 1500
+			}
+			send_equipment = {
+				target = FMM
+				type = artillery_equipment
+				amount = 50
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.03
+			}
+			add_popularity = {
+				ideology = democratic_socialist
+				popularity = 0.02
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.03
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	HM_USA_send_CSD = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			has_country_flag = HM_USA_helped_CSD
+			CSD = {
+				has_war = yes
+			}
+			OR = {
+				FMM = {
+					has_war_with = CSD
+				}
+				FMM = {
+					has_war_with = SRF
+				}
+				CSD = {
+					has_war_with = SRF
+				}
+			}
+		}
+		available = {
+			has_equipment = {
+				infantry_equipment > 1500
+			}
+		}
+		complete_effect = {
+			send_equipment = {
+				target = CSD
+				type = infantry_equipment
+				amount = 1500
+			}
+			send_equipment = {
+				target = CSD
+				type = artillery_equipment
+				amount = 50
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.02
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.03
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+}

@@ -1,0 +1,1471 @@
+# Oklahoma State Government overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_OKG_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = OKG
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_OKG_pol_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 1700
+	}
+
+	focus = {
+		id = HM_OKG_pol_root
+		icon = GFX_goal_generic_oil_refinery
+		x = 5
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			add_fuel = 10000
+			add_political_power = 40
+		}
+	}
+
+	focus = {
+		id = HM_OKG_s1
+		icon = GFX_focus_generic_stockpile_fuel
+		prerequisite = {
+			focus = HM_OKG_pol_root
+		}
+		x = 5
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_s1_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_s2
+		icon = GFX_focus_generic_happy_cheer
+		prerequisite = {
+			focus = HM_OKG_s1
+		}
+		x = 5
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_OKG_template_OklahomaStateGuard
+					}
+				}
+				set_country_flag = HM_OKG_template_OklahomaStateGuard
+				division_template = {
+					name = "Oklahoma State Guard"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						artillery_brigade = {
+							x = 2
+							y = 0
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Oklahoma State Guard\" division_template = \"Oklahoma State Guard\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_OKG_s2_idea
+		}
+	}
+
+	focus = {
+		id = HM_OKG_a1
+		icon = GFX_focus_generic_industrialists
+		prerequisite = {
+			focus = HM_OKG_s2
+		}
+		mutually_exclusive = {
+			focus = HM_OKG_b1
+			focus = HM_OKG_c1
+			focus = HM_OKG_d1
+			focus = HM_OKG_e1
+			focus = HM_OKG_f1
+		}
+		x = 10
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_OKG_take_a = yes
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_OKG_prob1_idea
+					add_idea = HM_OKG_prob1b_idea
+				}
+			}
+			add_stability = 0.06
+		}
+	}
+
+	focus = {
+		id = HM_OKG_a2
+		icon = GFX_focus_generic_reduce_unneccessary_expenditure
+		prerequisite = {
+			focus = HM_OKG_a1
+		}
+		x = 10
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_a2_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_a3
+		icon = GFX_focus_generic_conference
+		prerequisite = {
+			focus = HM_OKG_a2
+		}
+		x = 10
+		y = 5
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_OKG_nearunion_tt
+			hidden_effect = {
+				HM_join_union_near = yes
+			}
+			add_ideas = HM_OKG_a3_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_b1
+		icon = GFX_focus_generic_vote
+		prerequisite = {
+			focus = HM_OKG_s2
+		}
+		mutually_exclusive = {
+			focus = HM_OKG_a1
+			focus = HM_OKG_c1
+			focus = HM_OKG_d1
+			focus = HM_OKG_e1
+			focus = HM_OKG_f1
+		}
+		x = 8
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			HM_OKG_take_b = yes
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_OKG_prob1_idea
+					add_idea = HM_OKG_prob1b_idea
+				}
+			}
+			add_stability = 0.06
+			add_political_power = 30
+		}
+	}
+
+	focus = {
+		id = HM_OKG_b2
+		icon = GFX_focus_generic_education
+		prerequisite = {
+			focus = HM_OKG_b1
+		}
+		x = 8
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_b2_idea
+			add_manpower = 4000
+		}
+	}
+
+	focus = {
+		id = HM_OKG_b3
+		icon = GFX_focus_generic_freedom_council
+		prerequisite = {
+			focus = HM_OKG_b2
+		}
+		x = 8
+		y = 5
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_OKG_nearunion_tt
+			hidden_effect = {
+				HM_join_union_near = yes
+			}
+			add_ideas = HM_OKG_b3_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_c1
+		icon = GFX_focus_generic_red_flags
+		prerequisite = {
+			focus = HM_OKG_s2
+		}
+		mutually_exclusive = {
+			focus = HM_OKG_a1
+			focus = HM_OKG_b1
+			focus = HM_OKG_d1
+			focus = HM_OKG_e1
+			focus = HM_OKG_f1
+		}
+		x = 6
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 6
+		}
+		completion_reward = {
+			HM_OKG_take_c = yes
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_OKG_prob1_idea
+					add_idea = HM_OKG_prob1b_idea
+				}
+			}
+			add_stability = 0.05
+			add_manpower = 2000
+		}
+	}
+
+	focus = {
+		id = HM_OKG_c2
+		icon = GFX_focus_generic_expropriate_industrialist
+		prerequisite = {
+			focus = HM_OKG_c1
+		}
+		x = 6
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_c2_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_c3
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		prerequisite = {
+			focus = HM_OKG_c2
+		}
+		x = 6
+		y = 5
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_c3_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_d1
+		icon = GFX_focus_generic_military_dictatorship
+		prerequisite = {
+			focus = HM_OKG_s2
+		}
+		mutually_exclusive = {
+			focus = HM_OKG_a1
+			focus = HM_OKG_b1
+			focus = HM_OKG_c1
+			focus = HM_OKG_e1
+			focus = HM_OKG_f1
+		}
+		x = 4
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			HM_OKG_take_d = yes
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_OKG_prob1_idea
+					add_idea = HM_OKG_prob1b_idea
+				}
+			}
+			add_political_power = 40
+			add_war_support = 0.04
+		}
+	}
+
+	focus = {
+		id = HM_OKG_d2
+		icon = GFX_focus_generic_home_defense
+		prerequisite = {
+			focus = HM_OKG_d1
+		}
+		x = 4
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_d2_idea
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HM_OKG_d3
+		icon = GFX_focus_generic_soldier_salute
+		prerequisite = {
+			focus = HM_OKG_d2
+		}
+		x = 4
+		y = 5
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_d3_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_e1
+		icon = GFX_focus_generic_fascist_troops
+		prerequisite = {
+			focus = HM_OKG_s2
+		}
+		mutually_exclusive = {
+			focus = HM_OKG_a1
+			focus = HM_OKG_b1
+			focus = HM_OKG_c1
+			focus = HM_OKG_d1
+			focus = HM_OKG_f1
+		}
+		x = 2
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			HM_OKG_take_e = yes
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_OKG_prob1_idea
+					add_idea = HM_OKG_prob1b_idea
+				}
+			}
+			add_war_support = 0.08
+		}
+	}
+
+	focus = {
+		id = HM_OKG_e2
+		icon = GFX_focus_generic_treaty
+		prerequisite = {
+			focus = HM_OKG_e1
+		}
+		x = 2
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_e2_idea
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = HM_OKG_e3
+		icon = GFX_focus_generic_spread_fascism
+		prerequisite = {
+			focus = HM_OKG_e2
+		}
+		x = 2
+		y = 5
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_e3_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_f1
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_OKG_s2
+		}
+		mutually_exclusive = {
+			focus = HM_OKG_a1
+			focus = HM_OKG_b1
+			focus = HM_OKG_c1
+			focus = HM_OKG_d1
+			focus = HM_OKG_e1
+		}
+		x = 0
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 3
+		}
+		completion_reward = {
+			HM_OKG_take_f = yes
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_OKG_prob1_idea
+					add_idea = HM_OKG_prob1b_idea
+				}
+			}
+			add_war_support = 0.05
+			add_stability = -0.03
+		}
+	}
+
+	focus = {
+		id = HM_OKG_f2
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = {
+			focus = HM_OKG_f1
+		}
+		x = 0
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_f2_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_OKG_template_OklahomaStateGuard
+					}
+				}
+				set_country_flag = HM_OKG_template_OklahomaStateGuard
+				division_template = {
+					name = "Oklahoma State Guard"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						artillery_brigade = {
+							x = 2
+							y = 0
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Oklahoma State Guard\" division_template = \"Oklahoma State Guard\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_f3
+		icon = GFX_focus_generic_nighttime_bombing
+		prerequisite = {
+			focus = HM_OKG_f2
+		}
+		x = 0
+		y = 5
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_f3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_OKG_template_OilFieldCompany
+					}
+				}
+				set_country_flag = HM_OKG_template_OilFieldCompany
+				division_template = {
+					name = "Oil Field Company"
+					regiments = {
+						motorized = {
+							x = 0
+							y = 0
+						}
+						motorized = {
+							x = 0
+							y = 1
+						}
+						motorized = {
+							x = 0
+							y = 2
+						}
+						motorized = {
+							x = 1
+							y = 0
+						}
+						motorized = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Oil Field Company\" division_template = \"Oil Field Company\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_union
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_OKG_a3
+			focus = HM_OKG_b3
+			focus = HM_OKG_c3
+			focus = HM_OKG_d3
+			focus = HM_OKG_e3
+			focus = HM_OKG_f3
+		}
+		x = 5
+		y = 6
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob1_idea
+				}
+				remove_ideas = HM_OKG_prob1_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob1b_idea
+				}
+				remove_ideas = HM_OKG_prob1b_idea
+			}
+			add_political_power = 75
+			add_ideas = HM_OKG_union_idea
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = HM_OKG_s3
+		icon = GFX_focus_generic_aircraft_production
+		prerequisite = {
+			focus = HM_OKG_union
+		}
+		x = 5
+		y = 7
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			air_experience = 15
+		}
+	}
+
+	focus = {
+		id = HM_OKG_w1
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_OKG_s3
+		}
+		x = 5
+		y = 8
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = BUT
+					NOT = {
+						has_war_with = BUT
+					}
+					NOT = {
+						BUT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = BUT
+				}
+				has_war_with = BUT
+				BUT = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = BUT
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { BUT = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = BUT ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = BUT
+					NOT = {
+						has_war_with = BUT
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BUT
+				}
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_OKG_reg1
+		icon = GFX_focus_generic_provoke_border_clashes
+		prerequisite = {
+			focus = HM_OKG_w1
+		}
+		x = 5
+		y = 9
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
+			HM_dealt_BUT = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			custom_effect_tooltip = HM_OKG_claim_S_OK_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 61
+						}
+					}
+					add_state_claim = 61
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 130
+						}
+					}
+					add_state_claim = 130
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 152
+						}
+					}
+					add_state_claim = 152
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 153
+						}
+					}
+					add_state_claim = 153
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 154
+						}
+					}
+					add_state_claim = 154
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 155
+						}
+					}
+					add_state_claim = 155
+				}
+			}
+			custom_effect_tooltip = HM_OKG_goals_S_OK_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						any_owned_state = {
+							HM_region_s_ok = yes
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_OKG_reg2
+		icon = GFX_focus_generic_annex_country_2
+		prerequisite = {
+			focus = HM_OKG_reg1
+		}
+		x = 5
+		y = 10
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_s_ok = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_OKG_need_S_OK_tt
+				61 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				130 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				152 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				153 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				154 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				155 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_open_breakthrough_state = yes
+			custom_effect_tooltip = HM_OKG_core_S_OK_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = {
+							HM_region_s_ok = yes
+						}
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						HM_region_s_ok = yes
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+					add_core_of = ROOT
+				}
+			}
+			add_stability = 0.08
+			add_political_power = 100
+			add_manpower = 8000
+		}
+	}
+
+	focus = {
+		id = HM_OKG_own
+		icon = GFX_focus_generic_league_of_nations
+		prerequisite = {
+			focus = HM_OKG_reg2
+		}
+		x = 5
+		y = 11
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_OKG_av_human_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_free_hand_tt
+			hidden_effect = {
+				HM_take_free_hand = yes
+			}
+			add_political_power = 100
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_OKG_n1
+		icon = GFX_focus_generic_manpower
+		x = 12
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_manpower = 8000
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_OKG_n2
+		icon = GFX_focus_generic_military_academy
+		prerequisite = {
+			focus = HM_OKG_n1
+		}
+		x = 12
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_n2_idea
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = HM_OKG_n3
+		icon = GFX_goal_generic_small_arms
+		prerequisite = {
+			focus = HM_OKG_n2
+		}
+		x = 12
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3500
+			}
+			add_ideas = HM_OKG_n3_idea
+		}
+	}
+
+	focus = {
+		id = HM_OKG_n4
+		icon = GFX_focus_generic_defensive_reorganization
+		prerequisite = {
+			focus = HM_OKG_n3
+		}
+		x = 12
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_OKG_template_OklahomaStateGuard
+					}
+				}
+				set_country_flag = HM_OKG_template_OklahomaStateGuard
+				division_template = {
+					name = "Oklahoma State Guard"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						artillery_brigade = {
+							x = 2
+							y = 0
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Oklahoma State Guard\" division_template = \"Oklahoma State Guard\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Oklahoma State Guard\" division_template = \"Oklahoma State Guard\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_OKG_n4_idea
+		}
+	}
+
+	focus = {
+		id = HM_OKG_m1
+		icon = GFX_focus_generic_improve_the_administration
+		x = 14
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_m1_idea
+			add_political_power = 40
+		}
+	}
+
+	focus = {
+		id = HM_OKG_m2
+		icon = GFX_focus_generic_economic_recovery
+		prerequisite = {
+			focus = HM_OKG_m1
+		}
+		x = 14
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob2_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_OKG_prob2_idea
+					add_idea = HM_OKG_prob2b_idea
+				}
+			}
+			add_ideas = HM_OKG_m2_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OKG_m3
+		icon = GFX_focus_generic_national_security
+		prerequisite = {
+			focus = HM_OKG_m2
+		}
+		x = 14
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OKG_m3_idea
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_OKG_m4
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_OKG_m3
+		}
+		x = 14
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob2_idea
+				}
+				remove_ideas = HM_OKG_prob2_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_OKG_prob2b_idea
+				}
+				remove_ideas = HM_OKG_prob2b_idea
+			}
+			add_ideas = HM_OKG_m4_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+}
+

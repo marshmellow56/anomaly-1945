@@ -1,0 +1,25 @@
+state={
+	id=240
+	name="STATE_240"
+	resources={
+		oil=4
+	}
+
+	history={
+		owner = SKA
+		add_core_of = SKA
+		victory_points = { 8329 3 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		4557 4579 4669 8329 8342 8366 
+	}
+	manpower=50000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

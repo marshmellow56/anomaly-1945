@@ -1,0 +1,24 @@
+units = {
+	fleet = {
+		name = "Minutemen Coast Guard"
+		naval_base = 4239
+		task_force = {
+			name = "Battle Force"
+			location = 4239
+			ship = { name = "Gasparilla" definition = light_cruiser start_experience_factor = 0.15 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FMM version_name = "Light Cruiser" } } }
+			ship = { name = "Tampa Bay" definition = destroyer start_experience_factor = 0.15 equipment = { ship_hull_light_2 = { amount = 1 owner = FMM version_name = "Fleet Destroyer" } } }
+			ship = { name = "Hillsborough" definition = destroyer start_experience_factor = 0.15 equipment = { ship_hull_light_2 = { amount = 1 owner = FMM version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 4239
+			ship = { name = "Manatee" definition = destroyer start_experience_factor = 0.15 equipment = { ship_hull_light_2 = { amount = 1 owner = FMM version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 4239
+			ship = { name = "Seminole" definition = submarine start_experience_factor = 0.15 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FMM version_name = "Fleet Submarine" } } }
+			ship = { name = "Osceola" definition = submarine start_experience_factor = 0.15 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FMM version_name = "Fleet Submarine" } } }
+		}
+	}
+}

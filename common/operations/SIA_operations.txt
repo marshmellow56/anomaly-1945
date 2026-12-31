@@ -1,0 +1,3 @@
+# Intentionally empty: replaces the base game file.
+# The base game Siam operations use scripted effects that this mod removes
+# (replace_path common/scripted_effects), and Siam is not on this map.

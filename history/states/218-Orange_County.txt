@@ -1,0 +1,30 @@
+state={
+	id=218
+	name="STATE_218"
+	resources={
+		oil=6
+	}
+
+	history={
+		owner = IPC
+		add_core_of = IPC
+		victory_points = { 4963 3 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 2
+			dockyard = 2
+			air_base = 2
+			4963 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces={
+		4963 
+	}
+	manpower=130000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

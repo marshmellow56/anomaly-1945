@@ -1,0 +1,34 @@
+state={
+	id=27
+	name="STATE_27"
+	resources={
+		chromium=1
+		tungsten=1
+	}
+
+	history={
+		owner = USA
+		add_core_of = USA
+		victory_points = { 6736 5 }
+		victory_points = { 5426 3 }
+		victory_points = { 6690 2 }
+		victory_points = { 6511 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 2
+			air_base = 3
+			6736 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces={
+		437 966 1043 2159 2403 2605 2950 2987 3062 3243 3474 3553 3621 3775 3822 3879 3993 4441 4580 4590 5126 5426 5450 5472 5789 6489 6498 6511 6530 6552 6559 6576 6589 6595 6602 6610 6617 6619 6630 6642 6643 6663 6664 6671 6672 6684 6690 6736 14870 
+	}
+	manpower=730000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}
+# fewer civilian factories

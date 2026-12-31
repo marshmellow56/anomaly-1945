@@ -1,0 +1,467 @@
+# Socialist Republic of the Pacific overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_CDN_prob1_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.25
+				production_factory_max_efficiency_factor = -0.15
+				production_lack_of_resource_penalty_factor = 0.15
+			}
+		}
+		HM_CDN_prob1b_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.125
+				production_factory_max_efficiency_factor = -0.075
+				production_lack_of_resource_penalty_factor = 0.075
+			}
+		}
+		HM_CDN_prob2_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = -0.3
+				defensive_war_stability_factor = -0.1
+				command_power_gain_mult = -0.1
+			}
+		}
+		HM_CDN_prob2b_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = -0.15
+				defensive_war_stability_factor = -0.05
+				command_power_gain_mult = -0.05
+			}
+		}
+		HM_CDN_rule_a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				monthly_population = 0.2
+				compliance_growth = 0.15
+				command_power_gain_mult = -0.08
+			}
+		}
+		HM_CDN_rule_b_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_factor = 0.1
+				research_speed_factor = 0.06
+				trade_opinion_factor = 0.1
+			}
+		}
+		HM_CDN_rule_c_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				monthly_population = 0.15
+				trade_opinion_factor = -0.15
+				stability_factor = -0.02
+			}
+		}
+		HM_CDN_rule_d_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				enemy_attrition = 0.12
+				army_morale_factor = 0.1
+				political_power_factor = -0.1
+			}
+		}
+		HM_CDN_m1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.12
+				stability_factor = 0.04
+			}
+		}
+		HM_CDN_m2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_CDN_m3_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_CDN_m4_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				conscription_factor = 0.1
+			}
+		}
+		HM_CDN_s1_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				base_fuel_gain_factor = 0.1
+			}
+		}
+		HM_CDN_s2_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+			}
+		}
+		HM_CDN_s3_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.15
+			}
+		}
+		HM_CDN_a2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+				consumer_goods_factor = -0.05
+			}
+		}
+		HM_CDN_a3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				army_morale_factor = 0.1
+				compliance_growth = 0.2
+			}
+		}
+		HM_CDN_b2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				compliance_growth = 0.2
+			}
+		}
+		HM_CDN_b3_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_CDN_c2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.12
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_CDN_c3_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.08
+			}
+		}
+		HM_CDN_d2_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.12
+				recon_factor = 0.12
+				out_of_supply_factor = -0.15
+			}
+		}
+		HM_CDN_d3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.3
+				consumer_goods_factor = -0.04
+				army_core_defence_factor = 0.15
+			}
+		}
+		HM_CDN_union_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				army_morale_factor = 0.1
+				monthly_population = 0.2
+			}
+		}
+		HM_CDN_n1_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = 0.04
+			}
+		}
+		HM_CDN_n2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_CDN_n3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_CDN_n4_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				army_morale_factor = 0.08
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_CDN_o1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.08
+			}
+		}
+		HM_CDN_o2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+			}
+		}
+		HM_CDN_o3_idea = {
+			picture = generic_improved_industries
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industry_repair_factor = 0.12
+				enemy_attrition = 0.08
+			}
+		}
+		HM_CDN_o4_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				army_morale_factor = 0.1
+				initiative_factor = 0.08
+			}
+		}
+	}
+
+}
+

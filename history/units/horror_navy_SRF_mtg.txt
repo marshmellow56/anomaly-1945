@@ -1,0 +1,27 @@
+units = {
+	fleet = {
+		name = "Florida Küstenflotte"
+		naval_base = 1004
+		task_force = {
+			name = "Battle Force"
+			location = 1004
+			ship = { name = "KMS Leipzig" definition = light_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SRF version_name = "Light Cruiser" } } }
+			ship = { name = "Z-51" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = SRF version_name = "Fleet Destroyer" } } }
+			ship = { name = "Z-52" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = SRF version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 1004
+			ship = { name = "Z-53" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = SRF version_name = "Fleet Destroyer" } } }
+			ship = { name = "Z-54" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = SRF version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 1004
+			ship = { name = "U-901" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SRF version_name = "Fleet Submarine" } } }
+			ship = { name = "U-902" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SRF version_name = "Fleet Submarine" } } }
+			ship = { name = "U-903" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SRF version_name = "Fleet Submarine" } } }
+			ship = { name = "U-904" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SRF version_name = "Fleet Submarine" } } }
+		}
+	}
+}

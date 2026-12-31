@@ -1,0 +1,30 @@
+state={
+	id=172
+	name="STATE_172"
+	resources={
+		oil=2
+		coal=1
+	}
+
+	history={
+		owner = MTM
+		add_core_of = MTM
+		victory_points = { 3159 3 }
+		victory_points = { 6814 1 }
+		victory_points = { 3091 1 }
+		victory_points = { 612 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		612 979 2227 2257 2594 2619 2819 3091 3159 3277 4169 4218 4531 5080 5199 5380 5959 6706 6718 6735 6752 6766 6801 6814 14892 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

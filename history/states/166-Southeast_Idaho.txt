@@ -1,0 +1,26 @@
+state={
+	id=166
+	name="STATE_166"
+	resources={
+		steel=2
+	}
+
+	history={
+		owner = FZN
+		add_core_of = FZN
+		victory_points = { 7226 5 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		562 1157 2744 3917 5742 7226 14904 
+	}
+	manpower=110000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,31 @@
+state={
+	id=33
+	name="STATE_33"
+	resources={
+		coal=6
+		oil=4
+	}
+
+	history={
+		owner = NDG
+		add_core_of = NDG
+		victory_points = { 1027 10 }
+		victory_points = { 6741 3 }
+		victory_points = { 2471 3 }
+		victory_points = { 6717 2 }
+		victory_points = { 999 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		137 421 741 788 905 999 1027 1031 1299 1562 1670 2233 2471 2535 3041 3123 3147 4454 4504 4597 4790 5083 5893 6685 6711 6717 6727 6741 6748 6775 6791 6828 6845 6851 6859 6867 6882 14890 14891 14893 
+	}
+	manpower=280000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

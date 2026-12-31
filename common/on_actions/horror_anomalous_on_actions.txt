@@ -1,0 +1,44 @@
+# horror: who has beaten which anomalous nation, and the scientists of the two nations that start with an Occult Research Center. Built by dec24/anom
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { has_dlc = "Gotterdammerung" }
+				RSA = {
+					generate_scientist_character = {
+						skills = { specialization_occult = 3 }
+						traits = { scientist_trait_occult_specialist }
+					}
+				}
+				BWK = {
+					generate_scientist_character = {
+						skills = { specialization_occult = 3 }
+						traits = { scientist_trait_occult_specialist }
+					}
+				}
+			}
+		}
+	}
+	# ROOT has capitulated, FROM is the winner. Allies who fought the same enemy may try as well
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = { HM_is_anomalous_nation = yes }
+				FROM = { set_country_flag = HM_beat_@ROOT }
+				every_enemy_country = {
+					limit = { has_war_with = ROOT }
+					set_country_flag = HM_beat_@ROOT
+				}
+			}
+		}
+	}
+	# ROOT annexes FROM
+	on_annex = {
+		effect = {
+			if = {
+				limit = { FROM = { HM_is_anomalous_nation = yes } }
+				set_country_flag = HM_beat_@FROM
+			}
+		}
+	}
+}

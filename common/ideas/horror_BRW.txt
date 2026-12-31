@@ -1,0 +1,342 @@
+# New Barrow Gang overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_BRW_prob1_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.2
+				trade_opinion_factor = -0.35
+				foreign_subversive_activites = 0.25
+			}
+		}
+		HM_BRW_prob1b_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.1
+				trade_opinion_factor = -0.175
+				foreign_subversive_activites = 0.125
+			}
+		}
+		HM_BRW_prob2_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.2
+				army_defence_factor = -0.15
+				experience_gain_army_factor = -0.25
+				conscription_factor = -0.25
+			}
+		}
+		HM_BRW_prob2b_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.1
+				army_defence_factor = -0.075
+				experience_gain_army_factor = -0.125
+				conscription_factor = -0.125
+			}
+		}
+		HM_BRW_rule_a_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.12
+				conscription_factor = 0.15
+				stability_factor = 0.08
+			}
+		}
+		HM_BRW_rule_b_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.12
+				army_org_factor = 0.08
+				monthly_population = 0.2
+			}
+		}
+		HM_BRW_rule_c_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.3
+				consumer_goods_factor = -0.05
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_BRW_a2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				propaganda_mission_factor = 0.25
+				war_support_factor = 0.08
+				conscription_factor = 0.1
+			}
+		}
+		HM_BRW_a3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.15
+				fuel_gain_factor = 0.2
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_BRW_b2_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.1
+				conscription_factor = 0.1
+				stability_factor = 0.05
+			}
+		}
+		HM_BRW_b3_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.12
+				army_org_factor = 0.08
+				enemy_attrition = 0.08
+			}
+		}
+		HM_BRW_c2_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.2
+				stability_factor = 0.05
+			}
+		}
+		HM_BRW_c3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				consumer_goods_factor = -0.04
+				trade_opinion_factor = 0.15
+			}
+		}
+		HM_BRW_union_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.4
+				army_intel_to_others = -25
+				defensive_war_stability_factor = 0.15
+			}
+		}
+		HM_BRW_s2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_speed_factor = 0.08
+				army_core_attack_factor = 0.08
+				breakthrough_factor = 0.06
+			}
+		}
+		HM_BRW_s3_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.15
+			}
+		}
+		HM_BRW_m1_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.1
+			}
+		}
+		HM_BRW_m2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.06
+				enemy_local_supplies = -0.08
+			}
+		}
+		HM_BRW_m3_idea = {
+			picture = generic_improved_industries
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industry_repair_factor = 0.15
+				equipment_conversion_speed = 0.1
+			}
+		}
+		HM_BRW_m4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.12
+				breakthrough_factor = 0.08
+			}
+		}
+		HM_BRW_n1_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.08
+			}
+		}
+		HM_BRW_n2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_BRW_n4_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.1
+				supply_node_range = 0.1
+				equipment_capture_factor = 0.15
+			}
+		}
+	}
+
+}
+

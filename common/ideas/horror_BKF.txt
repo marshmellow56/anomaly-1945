@@ -1,0 +1,434 @@
+# Blackfeet Confederacy overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_BKF_prob1_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				winter_attrition_factor = 0.2
+				consumer_goods_factor = 0.05
+				monthly_population = -0.3
+			}
+		}
+		HM_BKF_prob1b_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				winter_attrition_factor = 0.1
+				consumer_goods_factor = 0.025
+				monthly_population = -0.15
+			}
+		}
+		HM_BKF_prob2_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.3
+				industrial_capacity_factory = -0.25
+				research_speed_factor = -0.1
+			}
+		}
+		HM_BKF_prob2b_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.15
+				industrial_capacity_factory = -0.125
+				research_speed_factor = -0.05
+			}
+		}
+		HM_BKF_rule_a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				consumer_goods_factor = -0.04
+				defensive_war_stability_factor = 0.2
+				research_speed_factor = -0.04
+			}
+		}
+		HM_BKF_rule_b_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				compliance_growth = 0.2
+				monthly_population = 0.2
+				justify_war_goal_time = 0.15
+			}
+		}
+		HM_BKF_rule_c_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.2
+				monthly_population = 0.3
+				industrial_capacity_factory = 0.06
+				command_power_gain_mult = -0.1
+			}
+		}
+		HM_BKF_rule_d_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				planning_speed = 0.15
+				conscription_factor = 0.1
+				trade_opinion_factor = -0.15
+			}
+		}
+		HM_BKF_rule_e_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 120
+				army_morale_factor = 0.12
+				winter_attrition_factor = -0.4
+				stability_factor = -0.05
+			}
+		}
+		HM_BKF_s1_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.25
+				local_resources_factor = 0.1
+			}
+		}
+		HM_BKF_s2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.08
+			}
+		}
+		HM_BKF_s3_idea = {
+			picture = generic_mountain_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				winter_attrition_factor = -0.4
+				defensive_war_stability_factor = 0.2
+			}
+		}
+		HM_BKF_a2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				defensive_war_stability_factor = 0.15
+			}
+		}
+		HM_BKF_a3_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.3
+				army_morale_factor = 0.1
+				army_core_defence_factor = 0.1
+			}
+		}
+		HM_BKF_b2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				conscription_factor = 0.1
+			}
+		}
+		HM_BKF_b3_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.2
+				army_morale_factor = 0.1
+				compliance_growth = 0.2
+			}
+		}
+		HM_BKF_c2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_BKF_c3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				stability_factor = 0.08
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_BKF_d2_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				command_power_gain_mult = 0.15
+				planning_speed = 0.15
+				army_attack_factor = 0.05
+			}
+		}
+		HM_BKF_d3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				army_org_factor = 0.08
+				conscription_factor = 0.12
+			}
+		}
+		HM_BKF_e2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				stability_factor = -0.04
+			}
+		}
+		HM_BKF_e3_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.2
+				weekly_manpower = 80
+				enemy_army_speed_factor = -0.08
+			}
+		}
+		HM_BKF_union_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.25
+				army_morale_factor = 0.1
+				compliance_growth = 0.15
+			}
+		}
+		HM_BKF_m1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.08
+			}
+		}
+		HM_BKF_m2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+			}
+		}
+		HM_BKF_m3_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.12
+				recon_factor = 0.12
+				initiative_factor = 0.06
+			}
+		}
+		HM_BKF_m4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+				army_morale_factor = 0.08
+				army_attack_against_major_factor = 0.06
+			}
+		}
+		HM_BKF_n3_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				sickness_chance = -0.25
+				casualty_trickleback = 0.12
+				monthly_population = 0.1
+			}
+		}
+		HM_BKF_n4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.2
+				stability_factor = 0.05
+			}
+		}
+	}
+
+}
+

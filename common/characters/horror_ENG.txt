@@ -1,0 +1,711 @@
+# British Canada overhaul. Built by kit/build_kit.py
+characters = {
+	HM_ENG_churchill = {
+		name = HM_ENG_churchill
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_winston_churchill
+				small = GFX_portrait_ENG_winston_churchill_small
+			}
+			army = {
+				large = GFX_portrait_ENG_winston_churchill
+				small = GFX_portrait_ENG_winston_churchill_small
+			}
+			navy = {
+				large = GFX_portrait_ENG_winston_churchill
+				small = GFX_portrait_ENG_winston_churchill_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_ENG_king = {
+		name = HM_ENG_king
+		portraits = {
+			civilian = {
+				large = GFX_portrait_CAN_mackenzie_king
+				small = GFX_portrait_CAN_mackenzie_king_small
+			}
+			army = {
+				large = GFX_portrait_CAN_mackenzie_king
+				small = GFX_portrait_CAN_mackenzie_king_small
+			}
+			navy = {
+				large = GFX_portrait_CAN_mackenzie_king
+				small = GFX_portrait_CAN_mackenzie_king_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_ENG_coldwell = {
+		name = HM_ENG_coldwell
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Europe_Generic_2
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_2
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+			navy = {
+				large = GFX_Portrait_Europe_Generic_2
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_ENG_george = {
+		name = HM_ENG_george
+		portraits = {
+			civilian = {
+				large = GFX_portrait_George_VI
+				small = GFX_portrait_George_VI_small
+			}
+			army = {
+				large = GFX_portrait_George_VI
+				small = GFX_portrait_George_VI_small
+			}
+			navy = {
+				large = GFX_portrait_George_VI
+				small = GFX_portrait_George_VI_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_ENG_brooke = {
+		name = HM_ENG_brooke
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_alan_brooke
+				small = GFX_portrait_ENG_alan_brooke_small
+			}
+			army = {
+				large = GFX_portrait_ENG_alan_brooke
+				small = GFX_portrait_ENG_alan_brooke_small
+			}
+			navy = {
+				large = GFX_portrait_ENG_alan_brooke
+				small = GFX_portrait_ENG_alan_brooke_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_ENG_buck = {
+		name = HM_ENG_buck
+		portraits = {
+			civilian = {
+				large = GFX_portrait_CAN_tim_buck
+				small = GFX_portrait_CAN_tim_buck_small
+			}
+			army = {
+				large = GFX_portrait_CAN_tim_buck
+				small = GFX_portrait_CAN_tim_buck_small
+			}
+			navy = {
+				large = GFX_portrait_CAN_tim_buck
+				small = GFX_portrait_CAN_tim_buck_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_ENG_mosley = {
+		name = HM_ENG_mosley
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_oswald_mosley
+				small = GFX_portrait_ENG_oswald_mosley_small
+			}
+			army = {
+				large = GFX_portrait_ENG_oswald_mosley
+				small = GFX_portrait_ENG_oswald_mosley_small
+			}
+			navy = {
+				large = GFX_portrait_ENG_oswald_mosley
+				small = GFX_portrait_ENG_oswald_mosley_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_ENG_howe = {
+		name = HM_ENG_howe
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Europe_Generic_1
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_1
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+			navy = {
+				large = GFX_Portrait_Europe_Generic_1
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ENG_howe_political_advisor
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ENG_laurent = {
+		name = HM_ENG_laurent
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Europe_Generic_3
+				small = GFX_Portrait_Europe_Generic_3_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_3
+				small = GFX_Portrait_Europe_Generic_3_small
+			}
+			navy = {
+				large = GFX_Portrait_Europe_Generic_3
+				small = GFX_Portrait_Europe_Generic_3_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ENG_laurent_political_advisor
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ENG_halifax = {
+		name = HM_ENG_halifax
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Lord_Edward_Halifax
+				small = GFX_portrait_Lord_Edward_Halifax_small
+			}
+			army = {
+				large = GFX_portrait_Lord_Edward_Halifax
+				small = GFX_portrait_Lord_Edward_Halifax_small
+			}
+			navy = {
+				large = GFX_portrait_Lord_Edward_Halifax
+				small = GFX_portrait_Lord_Edward_Halifax_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ENG_halifax_political_advisor
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ENG_pollitt = {
+		name = HM_ENG_pollitt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_harry_pollitt
+				small = GFX_portrait_ENG_harry_pollitt_small
+			}
+			army = {
+				large = GFX_portrait_ENG_harry_pollitt
+				small = GFX_portrait_ENG_harry_pollitt_small
+			}
+			navy = {
+				large = GFX_portrait_ENG_harry_pollitt
+				small = GFX_portrait_ENG_harry_pollitt_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ENG_pollitt_political_advisor
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { communist_revolutionary }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ENG_arcand = {
+		name = HM_ENG_arcand
+		portraits = {
+			civilian = {
+				large = GFX_CAN_adrien_arcand
+				small = GFX_CAN_adrien_arcand_small
+			}
+			army = {
+				large = GFX_CAN_adrien_arcand
+				small = GFX_CAN_adrien_arcand_small
+			}
+			navy = {
+				large = GFX_CAN_adrien_arcand
+				small = GFX_CAN_adrien_arcand_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ENG_arcand_political_advisor
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { fascist_demagogue }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ENG_mackenzie = {
+		name = HM_ENG_mackenzie
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Europe_Generic_land_4
+				small = GFX_Portrait_Europe_Generic_land_4_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_land_4
+				small = GFX_Portrait_Europe_Generic_land_4_small
+			}
+			navy = {
+				large = GFX_Portrait_Europe_Generic_land_4
+				small = GFX_Portrait_Europe_Generic_land_4_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_ENG_mackenzie_theorist
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { nuclear_scientist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ENG_montgomery = {
+		name = HM_ENG_montgomery
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_bernard_montgomery
+				small = GFX_portrait_ENG_bernard_montgomery_small
+			}
+			army = {
+				large = GFX_portrait_ENG_bernard_montgomery
+				small = GFX_portrait_ENG_bernard_montgomery_small
+			}
+			navy = {
+				large = GFX_portrait_ENG_bernard_montgomery
+				small = GFX_portrait_ENG_bernard_montgomery_small
+			}
+		}
+		field_marshal = {
+			traits = { inspirational_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_ENG_alexander = {
+		name = HM_ENG_alexander
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_harold_alexander
+				small = GFX_portrait_ENG_harold_alexander_small
+			}
+			army = {
+				large = GFX_portrait_ENG_harold_alexander
+				small = GFX_portrait_ENG_harold_alexander_small
+			}
+			navy = {
+				large = GFX_portrait_ENG_harold_alexander
+				small = GFX_portrait_ENG_harold_alexander_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_ENG_alexander_army_chief
+			ledger = army
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { army_chief_defensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_ENG_slim = {
+		name = HM_ENG_slim
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_william_slim
+				small = GFX_portrait_ENG_william_slim_small
+			}
+			army = {
+				large = GFX_portrait_ENG_william_slim
+				small = GFX_portrait_ENG_william_slim_small
+			}
+			navy = {
+				large = GFX_portrait_ENG_william_slim
+				small = GFX_portrait_ENG_william_slim_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_ENG_slim_high_command
+			ledger = army
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 5
+			legacy_id = -1
+		}
+	}
+
+	HM_ENG_foulkes = {
+		name = HM_ENG_foulkes
+		portraits = {
+			civilian = {
+				large = GFX_CAN_charles_foulkes
+				small = GFX_CAN_charles_foulkes_small
+			}
+			army = {
+				large = GFX_CAN_charles_foulkes
+				small = GFX_CAN_charles_foulkes_small
+			}
+			navy = {
+				large = GFX_CAN_charles_foulkes
+				small = GFX_CAN_charles_foulkes_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_ENG_foulkes_high_command
+			ledger = army
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { army_logistics_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_ENG_hoffmeister = {
+		name = HM_ENG_hoffmeister
+		portraits = {
+			civilian = {
+				large = GFX_CAN_bert_hoffmeister
+				small = GFX_CAN_bert_hoffmeister_small
+			}
+			army = {
+				large = GFX_CAN_bert_hoffmeister
+				small = GFX_CAN_bert_hoffmeister_small
+			}
+			navy = {
+				large = GFX_CAN_bert_hoffmeister
+				small = GFX_CAN_bert_hoffmeister_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_ENG_dempsey = {
+		name = HM_ENG_dempsey
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_miles_dempsey
+				small = GFX_portrait_ENG_miles_dempsey_small
+			}
+			army = {
+				large = GFX_portrait_ENG_miles_dempsey
+				small = GFX_portrait_ENG_miles_dempsey_small
+			}
+			navy = {
+				large = GFX_portrait_ENG_miles_dempsey
+				small = GFX_portrait_ENG_miles_dempsey_small
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_ENG_cunningham = {
+		name = HM_ENG_cunningham
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_andrew_cunningham
+				small = GFX_portrait_ENG_andrew_cunningham_small
+			}
+			army = {
+				large = GFX_portrait_ENG_andrew_cunningham
+				small = GFX_portrait_ENG_andrew_cunningham_small
+			}
+			navy = {
+				large = GFX_portrait_ENG_andrew_cunningham
+				small = GFX_portrait_ENG_andrew_cunningham_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_ENG_cunningham_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { navy_chief_naval_aviation_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_ENG_fraser = {
+		name = HM_ENG_fraser
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_bruce_fraser
+				small = GFX_portrait_ENG_bruce_fraser_small
+			}
+			army = {
+				large = GFX_portrait_ENG_bruce_fraser
+				small = GFX_portrait_ENG_bruce_fraser_small
+			}
+			navy = {
+				large = GFX_portrait_ENG_bruce_fraser
+				small = GFX_portrait_ENG_bruce_fraser_small
+			}
+		}
+		navy_leader = {
+			traits = { gentlemanly }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_ENG_murray = {
+		name = HM_ENG_murray
+		portraits = {
+			civilian = {
+				large = GFX_CAN_leonard_warren_murray
+				small = GFX_CAN_leonard_warren_murray_small
+			}
+			army = {
+				large = GFX_CAN_leonard_warren_murray
+				small = GFX_CAN_leonard_warren_murray_small
+			}
+			navy = {
+				large = GFX_CAN_leonard_warren_murray
+				small = GFX_CAN_leonard_warren_murray_small
+			}
+		}
+		navy_leader = {
+			traits = { old_guard_navy }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_ENG_dewolf = {
+		name = HM_ENG_dewolf
+		portraits = {
+			civilian = {
+				large = GFX_CAN_harry_dewolf
+				small = GFX_CAN_harry_dewolf_small
+			}
+			army = {
+				large = GFX_CAN_harry_dewolf
+				small = GFX_CAN_harry_dewolf_small
+			}
+			navy = {
+				large = GFX_CAN_harry_dewolf
+				small = GFX_CAN_harry_dewolf_small
+			}
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 4
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_ENG_bishop = {
+		name = HM_ENG_bishop
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Europe_Generic_land_1
+				small = GFX_Portrait_Europe_Generic_land_1_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_land_1
+				small = GFX_Portrait_Europe_Generic_land_1_small
+			}
+			navy = {
+				large = GFX_Portrait_Europe_Generic_land_1
+				small = GFX_Portrait_Europe_Generic_land_1_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_ENG_bishop_air_chief
+			ledger = air
+			allowed = {
+				original_tag = ENG
+			}
+			traits = { air_chief_ground_support_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

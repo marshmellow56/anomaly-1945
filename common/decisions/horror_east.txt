@@ -1,0 +1,310 @@
+HM_east_category = {
+	HM_east_claim_USA = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = USA
+			NOT = { original_tag = USA }
+			NOT = { has_war_with = USA }
+			NOT = { has_wargoal_against = USA }
+			NOT = { is_in_faction_with = USA }
+			NOT = { USA = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = USA
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 USA = { is_major = yes } }
+		}
+	}
+	HM_east_claim_CSA = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = CSA
+			NOT = { original_tag = CSA }
+			NOT = { has_war_with = CSA }
+			NOT = { has_wargoal_against = CSA }
+			NOT = { is_in_faction_with = CSA }
+			NOT = { CSA = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = CSA
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 CSA = { is_major = yes } }
+		}
+	}
+	HM_east_claim_BLA = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = BLA
+			NOT = { original_tag = BLA }
+			NOT = { has_war_with = BLA }
+			NOT = { has_wargoal_against = BLA }
+			NOT = { is_in_faction_with = BLA }
+			NOT = { BLA = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = BLA
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 BLA = { is_major = yes } }
+		}
+	}
+	HM_east_claim_APP = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = APP
+			NOT = { original_tag = APP }
+			NOT = { has_war_with = APP }
+			NOT = { has_wargoal_against = APP }
+			NOT = { is_in_faction_with = APP }
+			NOT = { APP = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = APP
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 APP = { is_major = yes } }
+		}
+	}
+	HM_east_claim_WVC = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = WVC
+			NOT = { original_tag = WVC }
+			NOT = { has_war_with = WVC }
+			NOT = { has_wargoal_against = WVC }
+			NOT = { is_in_faction_with = WVC }
+			NOT = { WVC = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = WVC
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 WVC = { is_major = yes } }
+		}
+	}
+	HM_east_claim_RSA = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = RSA
+			NOT = { original_tag = RSA }
+			NOT = { has_war_with = RSA }
+			NOT = { has_wargoal_against = RSA }
+			NOT = { is_in_faction_with = RSA }
+			NOT = { RSA = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = RSA
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 RSA = { is_major = yes } }
+		}
+	}
+	HM_east_claim_CRB = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = CRB
+			NOT = { original_tag = CRB }
+			NOT = { has_war_with = CRB }
+			NOT = { has_wargoal_against = CRB }
+			NOT = { is_in_faction_with = CRB }
+			NOT = { CRB = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = CRB
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 CRB = { is_major = yes } }
+		}
+	}
+	HM_east_claim_DET = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = DET
+			NOT = { original_tag = DET }
+			NOT = { has_war_with = DET }
+			NOT = { has_wargoal_against = DET }
+			NOT = { is_in_faction_with = DET }
+			NOT = { DET = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = DET
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 DET = { is_major = yes } }
+		}
+	}
+	HM_east_claim_FMM = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = FMM
+			NOT = { original_tag = FMM }
+			NOT = { has_war_with = FMM }
+			NOT = { has_wargoal_against = FMM }
+			NOT = { is_in_faction_with = FMM }
+			NOT = { FMM = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = FMM
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 FMM = { is_major = yes } }
+		}
+	}
+	HM_east_claim_SRF = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = SRF
+			NOT = { original_tag = SRF }
+			NOT = { has_war_with = SRF }
+			NOT = { has_wargoal_against = SRF }
+			NOT = { is_in_faction_with = SRF }
+			NOT = { SRF = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = SRF
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 SRF = { is_major = yes } }
+		}
+	}
+	HM_east_claim_CSD = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 50
+		fire_only_once = no
+		visible = {
+			country_exists = CSD
+			NOT = { original_tag = CSD }
+			NOT = { has_war_with = CSD }
+			NOT = { has_wargoal_against = CSD }
+			NOT = { is_in_faction_with = CSD }
+			NOT = { CSD = { is_subject_of = ROOT } }
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			is_subject = no
+		}
+		complete_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = CSD
+			}
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 CSD = { is_major = yes } }
+		}
+	}
+}

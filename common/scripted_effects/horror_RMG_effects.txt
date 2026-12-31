@@ -1,0 +1,290 @@
+# Colorado Command overhaul. Built by kit/build_kit.py
+HM_RMG_complex_update = {
+	set_variable = {
+		HM_RMG_m_def = HM_RMG_breach
+	}
+
+	multiply_variable = {
+		HM_RMG_m_def = 0.03
+	}
+
+	set_variable = {
+		HM_RMG_m_dig = HM_RMG_breach
+	}
+
+	multiply_variable = {
+		HM_RMG_m_dig = 1
+	}
+
+	set_variable = {
+		HM_RMG_m_sup = HM_RMG_tunnel
+	}
+
+	multiply_variable = {
+		HM_RMG_m_sup = 0.05
+	}
+
+	set_variable = {
+		HM_RMG_m_att = HM_RMG_tunnel
+	}
+
+	multiply_variable = {
+		HM_RMG_m_att = -0.02
+	}
+
+	set_variable = {
+		HM_RMG_m_pop = HM_RMG_barracks
+	}
+
+	multiply_variable = {
+		HM_RMG_m_pop = 0.10
+	}
+
+	set_variable = {
+		HM_RMG_m_con = HM_RMG_barracks
+	}
+
+	multiply_variable = {
+		HM_RMG_m_con = 0.02
+	}
+
+	set_variable = {
+		HM_RMG_m_res = HM_RMG_lab
+	}
+
+	multiply_variable = {
+		HM_RMG_m_res = 0.03
+	}
+
+	set_variable = {
+		HM_RMG_m_air = HM_RMG_hangar
+	}
+
+	multiply_variable = {
+		HM_RMG_m_air = 0.06
+	}
+
+	set_variable = {
+		HM_RMG_m_ore = HM_RMG_vault
+	}
+
+	multiply_variable = {
+		HM_RMG_m_ore = 0.04
+	}
+
+	force_update_dynamic_modifier = yes
+}
+
+HM_RMG_take_staff = {
+	hidden_effect = {
+		clr_country_flag = HM_RMG_path_states
+		clr_country_flag = HM_RMG_path_faith
+		clr_country_flag = HM_RMG_path_under
+		set_country_flag = HM_RMG_path_staff
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_states_idea
+		}
+		remove_ideas = HM_RMG_rule_states_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_faith_idea
+		}
+		remove_ideas = HM_RMG_rule_faith_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_under_idea
+		}
+		remove_ideas = HM_RMG_rule_under_idea
+	}
+
+	add_ideas = HM_RMG_rule_staff_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_RMG_party_ColoradoCommand
+		name = HM_RMG_party_ColoradoCommand
+	}
+
+}
+
+HM_RMG_take_states = {
+	hidden_effect = {
+		clr_country_flag = HM_RMG_path_staff
+		clr_country_flag = HM_RMG_path_faith
+		clr_country_flag = HM_RMG_path_under
+		set_country_flag = HM_RMG_path_states
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_staff_idea
+		}
+		remove_ideas = HM_RMG_rule_staff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_faith_idea
+		}
+		remove_ideas = HM_RMG_rule_faith_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_under_idea
+		}
+		remove_ideas = HM_RMG_rule_under_idea
+	}
+
+	add_ideas = HM_RMG_rule_states_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_RMG_states
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_RMG_party_TheWesternCongress
+		name = HM_RMG_party_TheWesternCongress
+	}
+
+	promote_character = {
+		character = HM_RMG_ashby
+		ideology = liberalism
+	}
+
+}
+
+HM_RMG_take_faith = {
+	hidden_effect = {
+		clr_country_flag = HM_RMG_path_staff
+		clr_country_flag = HM_RMG_path_states
+		clr_country_flag = HM_RMG_path_under
+		set_country_flag = HM_RMG_path_faith
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_staff_idea
+		}
+		remove_ideas = HM_RMG_rule_staff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_states_idea
+		}
+		remove_ideas = HM_RMG_rule_states_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_under_idea
+		}
+		remove_ideas = HM_RMG_rule_under_idea
+	}
+
+	add_ideas = HM_RMG_rule_faith_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_RMG_party_TheLoyalCommand
+		name = HM_RMG_party_TheLoyalCommand
+	}
+
+	promote_character = {
+		character = HM_RMG_whitcomb
+		ideology = conservatism
+	}
+
+}
+
+HM_RMG_take_under = {
+	hidden_effect = {
+		clr_country_flag = HM_RMG_path_staff
+		clr_country_flag = HM_RMG_path_states
+		clr_country_flag = HM_RMG_path_faith
+		set_country_flag = HM_RMG_path_under
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_staff_idea
+		}
+		remove_ideas = HM_RMG_rule_staff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_states_idea
+		}
+		remove_ideas = HM_RMG_rule_states_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RMG_rule_faith_idea
+		}
+		remove_ideas = HM_RMG_rule_faith_idea
+	}
+
+	add_ideas = HM_RMG_rule_under_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RMG_under
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_RMG_party_TheMoleMen
+		name = HM_RMG_party_TheMoleMen
+	}
+
+	promote_character = {
+		character = HM_RMG_thumb
+		ideology = anomalous_rule
+	}
+
+}
+

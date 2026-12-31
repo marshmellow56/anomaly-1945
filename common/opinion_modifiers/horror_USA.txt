@@ -1,0 +1,29 @@
+# The United States overhaul. Built by usa/build_usa.py
+opinion_modifiers = {
+	HM_USA_friend = {
+		value = 50
+		decay = 1
+	}
+
+	HM_USA_armed_enemy = {
+		value = -75
+		decay = 1
+	}
+
+	HM_USA_armed_us = {
+		value = 75
+		decay = 1
+	}
+
+	HM_USA_talks = {
+		value = 25
+		decay = 1
+	}
+
+	HM_USA_amnesty = {
+		value = -40
+		decay = 1
+	}
+
+}
+

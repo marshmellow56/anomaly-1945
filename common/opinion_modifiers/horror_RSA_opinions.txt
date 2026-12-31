@@ -1,0 +1,7 @@
+# Used by the German focus tree and events
+opinion_modifiers = {
+	trade_agreement = {
+		value = 30
+		decay = 0.25
+	}
+}

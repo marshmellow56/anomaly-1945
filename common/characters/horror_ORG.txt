@@ -1,0 +1,216 @@
+# Oregon State Government overhaul. Built by kit/build_kit.py
+characters = {
+	HM_ORG_morse = {
+		name = HM_ORG_morse
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ORG_morse_political_advisor
+			allowed = {
+				original_tag = ORG
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ORG_snell = {
+		name = HM_ORG_snell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ORG_snell_political_advisor
+			allowed = {
+				original_tag = ORG
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ORG_hale = {
+		name = HM_ORG_hale
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_ORG_hale_high_command
+			ledger = army
+			allowed = {
+				original_tag = ORG
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { inspirational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_ORG_applegate = {
+		name = HM_ORG_applegate
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_ORG_applegate_political_advisor
+			allowed = {
+				original_tag = ORG
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ORG_tolliver = {
+		name = HM_ORG_tolliver
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { ranger }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_ORG_dietz = {
+		name = HM_ORG_dietz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_ORG_dietz_theorist
+			ledger = army
+			allowed = {
+				original_tag = ORG
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

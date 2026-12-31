@@ -1,0 +1,62 @@
+# Comanche Nation overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = CMN
+				}
+				CMN = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_CMN_started
+							}
+						}
+						set_country_flag = HM_CMN_started
+						set_variable = {
+							HM_CMN_horses = 20
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_weekly_CMN = {
+		effect = {
+			if = {
+				limit = {
+					has_war = no
+				}
+				add_to_variable = {
+					HM_CMN_horses = 1
+				}
+				clamp_variable = {
+					var = HM_CMN_horses
+					min = 0
+					max = 100
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						check_variable = {
+							HM_CMN_horses > 59
+						}
+					}
+					add_to_variable = {
+						HM_CMN_horses = -1
+					}
+					clamp_variable = {
+						var = HM_CMN_horses
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+	}
+
+}
+

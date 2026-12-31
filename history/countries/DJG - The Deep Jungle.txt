@@ -1,0 +1,40 @@
+# Locked: no army, no research, no wars in either direction. See common/ideas/horror_locked.txt and common/on_actions/horror_locked_on_actions.txt
+capital = 11
+
+set_research_slots = 0
+set_convoys = 0
+set_stability = 1.0
+set_war_support = 0
+
+set_technology = {
+	infantry_weapons = 1
+	basic_train = 1
+	electronic_mechanical_engineering = 1
+}
+
+set_politics = {
+	ruling_party = anomalous
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	anomalous = 100
+}
+
+add_ideas = HM_DJG_locked
+add_ideas = limited_conscription # start law
+
+
+# >>> horror anomaly leader
+recruit_character = HM_DJG_leader
+# <<< horror anomaly leader
+
+# >>> horror anomalous start
+set_technology = {
+	anomalous_creatures = 1
+	aerial_anomalies = 1
+	aquatic_anomalies = 1
+}
+set_grand_doctrine = anomalous_creature_warfare
+# <<< horror anomalous start

@@ -1,0 +1,467 @@
+# Small advisor pictures made from the large portraits (scratchpad dec24/smalls.py)
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CAN_adrien_arcand_small"
+		texturefile = "gfx/leaders/HM_SMALL/CAN_adrien_arcand_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CAN_mackenzie_king_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_CAN_mackenzie_king_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CAN_tim_buck_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_CAN_tim_buck_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ENG_alan_brooke_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_ENG_alan_brooke_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ENG_andrew_cunningham_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_ENG_andrew_cunningham_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ENG_bernard_montgomery_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_ENG_bernard_montgomery_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ENG_harold_alexander_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_ENG_harold_alexander_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ENG_harry_pollitt_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_ENG_harry_pollitt_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ENG_oswald_mosley_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_ENG_oswald_mosley_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ENG_winston_churchill_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_ENG_winston_churchill_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_albert_kesselring_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_albert_kesselring_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_eduard_grote_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_eduard_grote_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_ferdinand_porsche_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_ferdinand_porsche_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_gerd_von_rundstedt_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_gerd_von_rundstedt_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_hellmuth_walter_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_hellmuth_walter_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_herbert_hans_haupt_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_herbert_hans_haupt_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_karl_heinrich_emil_becker_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_karl_heinrich_emil_becker_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_konrad_zuse_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_konrad_zuse_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_kurt_student_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_kurt_student_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_kurt_tank_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_kurt_tank_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_manfred_von_ardenne_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_manfred_von_ardenne_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_max_kramer_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_max_kramer_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_werner_heisenberg_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_werner_heisenberg_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GER_wernher_von_braun_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_GER_wernher_von_braun_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_George_VI_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_George_VI_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_JAP_fumimaro_konoe_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_JAP_fumimaro_konoe_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_JAP_hideo_itokawa_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_JAP_hideo_itokawa_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_JAP_hitoshi_imamura_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_JAP_hitoshi_imamura_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_JAP_jiro_horikoshi_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_JAP_jiro_horikoshi_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_JAP_keiji_fukuda_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_JAP_keiji_fukuda_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_JAP_kijiro_nambu_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_JAP_kijiro_nambu_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_JAP_kingoro_hashimoto_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_JAP_kingoro_hashimoto_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_JAP_yoshio_kodama_civilian_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_JAP_yoshio_kodama_civilian_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_JAP_yoshio_nishina_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_JAP_yoshio_nishina_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Lord_Edward_Halifax_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_Lord_Edward_Halifax_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SOV_aleksandr_kerensky_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_SOV_aleksandr_kerensky_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SOV_aleksandra_kollontay_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_SOV_aleksandra_kollontay_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SOV_anton_denikin_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_SOV_anton_denikin_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SOV_arseny_golovko_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_SOV_arseny_golovko_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SOV_georgy_zhukov_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_SOV_georgy_zhukov_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SOV_konstantin_rodzayevsky_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_SOV_konstantin_rodzayevsky_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SOV_konstantin_rokossovsky_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_SOV_konstantin_rokossovsky_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SOV_patriarch_meletius_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_SOV_patriarch_meletius_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SOV_sergei_korolev_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_SOV_sergei_korolev_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SOV_vladimir_kirillovich_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_SOV_vladimir_kirillovich_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_USA_andrew_mckee_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_USA_andrew_mckee_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_USA_frank_jack_fletcher_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_USA_frank_jack_fletcher_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_USA_joseph_stilwell_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_USA_joseph_stilwell_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_USA_walter_krueger_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_USA_walter_krueger_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_USA_william_dudley_pelley_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_USA_william_dudley_pelley_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_female_03_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_female_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_female_05_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_female_05_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_female_06_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_female_06_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_male_01_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_male_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_male_02_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_male_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_male_03_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_male_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_male_04_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_male_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_male_05_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_male_05_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_male_06_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_male_06_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_male_07_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_male_07_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_africa_male_08_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_africa_male_08_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_asia_female_03_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_asia_female_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_asia_female_04_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_asia_female_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_asia_male_02_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_asia_male_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_asia_male_03_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_asia_male_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_asia_male_07_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_asia_male_07_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_asia_male_08_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_asia_male_08_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_australia_male_01_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_australia_male_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_australia_male_02_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_australia_male_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_australia_male_03_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_australia_male_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_01_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_02_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_03_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_04_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_05_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_05_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_06_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_06_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_07_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_07_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_08_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_08_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_09_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_09_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_10_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_10_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_11_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_11_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_12_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_12_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_13_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_13_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_female_14_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_female_14_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_01_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_02_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_03_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_04_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_05_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_05_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_06_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_06_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_07_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_07_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_08_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_08_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_09_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_09_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_10_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_10_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_11_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_11_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_12_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_12_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_13_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_13_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_14_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_14_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_15_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_15_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_europe_male_16_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_europe_male_16_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_female_01_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_female_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_female_02_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_female_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_female_03_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_female_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_female_04_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_female_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_female_05_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_female_05_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_female_06_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_female_06_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_female_07_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_female_07_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_female_08_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_female_08_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_male_01_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_male_01_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_male_02_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_male_02_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_male_03_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_male_03_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_male_04_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_male_04_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_male_05_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_male_05_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_male_06_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_male_06_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_male_07_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_male_07_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_generic_southamerica_male_08_small"
+		texturefile = "gfx/leaders/HM_SMALL/portrait_generic_southamerica_male_08_small.dds"
+	}
+}

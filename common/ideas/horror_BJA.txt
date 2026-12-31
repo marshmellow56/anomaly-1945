@@ -1,0 +1,407 @@
+# Free Territory of Baja California overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_BJA_prob1_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.25
+				monthly_population = -0.25
+				industrial_capacity_factory = -0.15
+			}
+		}
+		HM_BJA_prob1b_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.125
+				monthly_population = -0.125
+				industrial_capacity_factory = -0.075
+			}
+		}
+		HM_BJA_prob2_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.15
+				conscription_factor = -0.15
+				experience_gain_army_factor = -0.2
+			}
+		}
+		HM_BJA_prob2b_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.075
+				conscription_factor = -0.075
+				experience_gain_army_factor = -0.1
+			}
+		}
+		HM_BJA_rule_a_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				trade_opinion_factor = 0.25
+				industrial_capacity_factory = 0.06
+				political_power_factor = -0.08
+			}
+		}
+		HM_BJA_rule_b_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				army_morale_factor = 0.1
+				monthly_population = 0.2
+				political_power_factor = -0.1
+			}
+		}
+		HM_BJA_rule_c_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				army_defence_factor = 0.06
+				required_garrison_factor = -0.15
+				compliance_growth = -0.08
+			}
+		}
+		HM_BJA_rule_d_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				weekly_manpower = 80
+				army_strength_factor = 0.05
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_BJA_s1_idea = {
+			picture = generic_air_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				experience_gain_air_factor = 0.1
+			}
+		}
+		HM_BJA_s2_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.2
+			}
+		}
+		HM_BJA_a2_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.2
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_BJA_a3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_BJA_b2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.2
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_BJA_b3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.15
+				army_morale_factor = 0.12
+				enemy_attrition = 0.1
+			}
+		}
+		HM_BJA_c2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.15
+			}
+		}
+		HM_BJA_c3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				amphibious_invasion_defence = 0.2
+				army_org_factor = 0.08
+			}
+		}
+		HM_BJA_d2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.12
+				recon_factor = 0.15
+			}
+		}
+		HM_BJA_d3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.12
+				army_attack_against_major_factor = 0.08
+				heat_attrition_factor = -0.4
+			}
+		}
+		HM_BJA_union_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.15
+				trade_opinion_factor = 0.15
+				research_speed_factor = 0.06
+			}
+		}
+		HM_BJA_s3_idea = {
+			picture = generic_naval_invasion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				amphibious_invasion = 0.15
+				trade_opinion_factor = 0.1
+			}
+		}
+		HM_BJA_m1_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.15
+			}
+		}
+		HM_BJA_m3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_fuel_consumption_factor = -0.1
+			}
+		}
+		HM_BJA_m4_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.1
+				out_of_supply_factor = -0.1
+			}
+		}
+		HM_BJA_n1_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_conversion_speed = 0.1
+			}
+		}
+		HM_BJA_n2_idea = {
+			picture = generic_improved_industries
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industry_repair_factor = 0.15
+				attrition = -0.1
+			}
+		}
+		HM_BJA_n4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.12
+				army_speed_factor = 0.08
+			}
+		}
+		HM_BJA_o3_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.1
+			}
+		}
+		HM_BJA_o4_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				air_home_defence_factor = 0.15
+				experience_gain_air_factor = 0.1
+			}
+		}
+	}
+
+}
+

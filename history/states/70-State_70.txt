@@ -1,0 +1,33 @@
+state={
+	id=70
+	name="STATE_70"
+	resources={
+		oil=12
+		coal=4
+	}
+
+	history={
+		owner = ROW
+		add_core_of = ROW
+		victory_points = { 4470 10 }
+		victory_points = { 5906 5 }
+		victory_points = { 7537 3 }
+		victory_points = { 7626 2 }
+		victory_points = { 3837 2 }
+		victory_points = { 1641 2 }
+		victory_points = { 4807 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		259 656 1439 1493 1641 1679 1740 1807 1844 1887 2029 2121 2580 2846 3215 3349 3394 3409 3837 3894 4010 4101 4464 4470 4474 4507 4807 5352 5600 5685 5906 5966 7481 7491 7498 7505 7526 7527 7537 7561 7562 7598 7614 7622 7626 7641 7691 7723 7730 7731 7790 
+	}
+	manpower=1300000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

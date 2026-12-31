@@ -1,0 +1,33 @@
+state={
+	id=95
+	name="STATE_95"
+	resources={
+		oil=1
+		aluminium=1
+	}
+
+	history={
+		owner = CSD
+		add_core_of = CSD
+		victory_points = { 3964 10 }
+		victory_points = { 527 2 }
+		victory_points = { 4719 1 }
+		victory_points = { 3733 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 4
+			3964 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces={
+		25 527 581 1103 2590 2684 2970 3476 3680 3733 3756 3886 3964 3983 4397 4719 4870 5747 5782 8424 8427 8435 8449 8454 8457 8459 8463 8472 8473 8495 14623 
+	}
+	manpower=750000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

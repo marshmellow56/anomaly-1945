@@ -1,0 +1,394 @@
+# The Republic of the Rio Grande overhaul. Built by kit/build_kit.py
+characters = {
+	HM_RRG_leonor = {
+		name = HM_RRG_leonor
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_04
+				small = GFX_portrait_generic_southamerica_female_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_04
+				small = GFX_portrait_generic_southamerica_female_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_04
+				small = GFX_portrait_generic_southamerica_female_04_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_RRG_leonor_political_advisor
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RRG_benav = {
+		name = HM_RRG_benav
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_RRG_benav_army_chief
+			ledger = army
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { army_chief_drill_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { cavalry_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RRG_aniceto = {
+		name = HM_RRG_aniceto
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_RRG_idar = {
+		name = HM_RRG_idar
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_01
+				small = GFX_portrait_generic_southamerica_female_01_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_01
+				small = GFX_portrait_generic_southamerica_female_01_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_01
+				small = GFX_portrait_generic_southamerica_female_01_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_RRG_idar_political_advisor
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RRG_curan = {
+		name = HM_RRG_curan
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_08
+				small = GFX_portrait_generic_southamerica_female_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_08
+				small = GFX_portrait_generic_southamerica_female_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_08
+				small = GFX_portrait_generic_southamerica_female_08_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_RRG_curan_theorist
+			ledger = army
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RRG_bridge = {
+		name = HM_RRG_bridge
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_01
+				small = GFX_portrait_generic_southamerica_male_01_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_01
+				small = GFX_portrait_generic_southamerica_male_01_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_01
+				small = GFX_portrait_generic_southamerica_male_01_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_RRG_bridge_political_advisor
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RRG_m_doct = {
+		name = HM_RRG_m_doct
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_05
+				small = GFX_portrait_generic_southamerica_female_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_05
+				small = GFX_portrait_generic_southamerica_female_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_05
+				small = GFX_portrait_generic_southamerica_female_05_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_RRG_m_doct_political_advisor
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { compassionate_gentleman }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RRG_m_guns = {
+		name = HM_RRG_m_guns
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_RRG_m_guns_political_advisor
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { armaments_organizer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RRG_m_maj = {
+		name = HM_RRG_m_maj
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_RRG_m_maj_high_command
+			ledger = army
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { army_cavalry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RRG_m_fly = {
+		name = HM_RRG_m_fly
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_RRG_m_fly_air_chief
+			ledger = air
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { air_chief_ground_support_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RRG_m_river = {
+		name = HM_RRG_m_river
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_RRG_m_river_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { navy_chief_maneuver_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RRG_m_prof = {
+		name = HM_RRG_m_prof
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_RRG_m_prof_theorist
+			ledger = army
+			allowed = {
+				original_tag = RRG
+			}
+			traits = { mass_assault_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,158 @@
+# Main menu binders and top bar file stacks for Anomaly 1945
+spriteTypes = {
+	spriteType = {
+		name = "GFX_horror_menu_stack"
+		texturefile = "gfx/interface/horror_gui/menu_stack.dds"
+	}
+
+	spriteType = {
+		name = "GFX_horror_menu_stack_small"
+		texturefile = "gfx/interface/horror_gui/menu_stack_small.dds"
+	}
+
+	textSpriteType = {
+		name = "GFX_horror_binder_1"
+		texturefile = "gfx/interface/horror_gui/binder_1.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	textSpriteType = {
+		name = "GFX_horror_binder_2"
+		texturefile = "gfx/interface/horror_gui/binder_2.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	textSpriteType = {
+		name = "GFX_horror_binder_3"
+		texturefile = "gfx/interface/horror_gui/binder_3.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	textSpriteType = {
+		name = "GFX_horror_binder_4"
+		texturefile = "gfx/interface/horror_gui/binder_4.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	textSpriteType = {
+		name = "GFX_horror_binder_5"
+		texturefile = "gfx/interface/horror_gui/binder_5.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	textSpriteType = {
+		name = "GFX_horror_binder_6"
+		texturefile = "gfx/interface/horror_gui/binder_6.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	textSpriteType = {
+		name = "GFX_horror_binder_7"
+		texturefile = "gfx/interface/horror_gui/binder_7.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	textSpriteType = {
+		name = "GFX_horror_menu_slip"
+		texturefile = "gfx/interface/horror_gui/menu_slip.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	spriteType = {
+		name = "GFX_horror_files_decisions"
+		texturefile = "gfx/interface/horror_gui/files_decisions.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_horror_files_intelligence"
+		texturefile = "gfx/interface/horror_gui/files_intelligence.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_horror_files_research"
+		texturefile = "gfx/interface/horror_gui/files_research.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_horror_files_diplomacy"
+		texturefile = "gfx/interface/horror_gui/files_diplomacy.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_horror_files_trade"
+		texturefile = "gfx/interface/horror_gui/files_trade.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_horror_files_construction"
+		texturefile = "gfx/interface/horror_gui/files_construction.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_horror_files_production"
+		texturefile = "gfx/interface/horror_gui/files_production.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_horror_files_deployment"
+		texturefile = "gfx/interface/horror_gui/files_deployment.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_horror_files_logistics"
+		texturefile = "gfx/interface/horror_gui/files_logistics.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_horror_files_officers"
+		texturefile = "gfx/interface/horror_gui/files_officers.dds"
+		noOfFrames = 2
+	}
+
+	frameAnimatedSpriteType = {
+		name = "GFX_horror_files_glow_red"
+		texturefile = "gfx/interface/horror_gui/files_glow_red.dds"
+		noOfFrames = 2
+		animation_rate_fps = 1
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		alwaystransparent = yes
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+
+	frameAnimatedSpriteType = {
+		name = "GFX_horror_files_glow_yellow"
+		texturefile = "gfx/interface/horror_gui/files_glow_yellow.dds"
+		noOfFrames = 2
+		animation_rate_fps = 1
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		alwaystransparent = yes
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+
+	spriteType = {
+		name = "GFX_horror_topbar_background"
+		texturefile = "gfx/interface/horror_gui/topbar_background.dds"
+		transparencecheck = yes
+	}
+}

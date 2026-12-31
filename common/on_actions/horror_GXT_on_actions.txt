@@ -1,0 +1,55 @@
+# The German Expeditionary Force in Texas overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = GXT
+				}
+				GXT = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_GXT_started
+							}
+						}
+						set_country_flag = HM_GXT_started
+						set_variable = {
+							HM_GXT_boats = 30
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_weekly_GXT = {
+		effect = {
+			if = {
+				limit = {
+					owns_state = 145
+				}
+				add_to_variable = {
+					HM_GXT_boats = 1
+				}
+				clamp_variable = {
+					var = HM_GXT_boats
+					min = 0
+					max = 100
+				}
+			}
+			else = {
+				add_to_variable = {
+					HM_GXT_boats = -4
+				}
+				clamp_variable = {
+					var = HM_GXT_boats
+					min = 0
+					max = 100
+				}
+			}
+		}
+	}
+
+}
+

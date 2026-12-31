@@ -1,0 +1,490 @@
+# The Florida Minutemen overhaul. Built by kit/build_kit.py
+characters = {
+	HM_FMM_hollister = {
+		name = HM_FMM_hollister
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_stilwell = {
+		name = HM_FMM_stilwell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_USA_joseph_stilwell
+				small = GFX_portrait_USA_joseph_stilwell_small
+			}
+			army = {
+				large = GFX_portrait_USA_joseph_stilwell
+				small = GFX_portrait_USA_joseph_stilwell_small
+			}
+			navy = {
+				large = GFX_portrait_USA_joseph_stilwell
+				small = GFX_portrait_USA_joseph_stilwell_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { inflexible_strategist }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_FMM_caldwell = {
+		name = HM_FMM_caldwell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_pepper = {
+		name = HM_FMM_pepper
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_FMM_pepper
+				small = GFX_portrait_HM_FMM_pepper_small
+			}
+			army = {
+				large = GFX_portrait_HM_FMM_pepper
+				small = GFX_portrait_HM_FMM_pepper_small
+			}
+			navy = {
+				large = GFX_portrait_HM_FMM_pepper
+				small = GFX_portrait_HM_FMM_pepper_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_douglas = {
+		name = HM_FMM_douglas
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_rivero = {
+		name = HM_FMM_rivero
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_collins = {
+		name = HM_FMM_collins
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_FMM_collins
+				small = GFX_portrait_HM_FMM_collins_small
+			}
+			army = {
+				large = GFX_portrait_HM_FMM_collins
+				small = GFX_portrait_HM_FMM_collins_small
+			}
+			navy = {
+				large = GFX_portrait_HM_FMM_collins
+				small = GFX_portrait_HM_FMM_collins_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_pelley = {
+		name = HM_FMM_pelley
+		portraits = {
+			civilian = {
+				large = GFX_portrait_USA_william_dudley_pelley
+				small = GFX_portrait_USA_william_dudley_pelley_small
+			}
+			army = {
+				large = GFX_portrait_USA_william_dudley_pelley
+				small = GFX_portrait_USA_william_dudley_pelley_small
+			}
+			navy = {
+				large = GFX_portrait_USA_william_dudley_pelley
+				small = GFX_portrait_USA_william_dudley_pelley_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_kunze = {
+		name = HM_FMM_kunze
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_canto = {
+		name = HM_FMM_canto
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_lector = {
+		name = HM_FMM_lector
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_leon = {
+		name = HM_FMM_leon
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_sunday = {
+		name = HM_FMM_sunday
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_colby = {
+		name = HM_FMM_colby
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_07
+				small = GFX_portrait_generic_europe_female_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_07
+				small = GFX_portrait_generic_europe_female_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_07
+				small = GFX_portrait_generic_europe_female_07_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_FMM_vandegrift = {
+		name = HM_FMM_vandegrift
+		portraits = {
+			civilian = {
+				large = GFX_portrait_USA_alexander_vandegrift
+				small = GFX_portrait_USA_alexander_vandegrift_small
+			}
+			army = {
+				large = GFX_portrait_USA_alexander_vandegrift
+				small = GFX_portrait_USA_alexander_vandegrift_small
+			}
+			navy = {
+				large = GFX_portrait_USA_alexander_vandegrift
+				small = GFX_portrait_USA_alexander_vandegrift_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_FMM_vandegrift_high_command
+			ledger = army
+			allowed = {
+				original_tag = FMM
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { naval_invader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_FMM_lindbergh = {
+		name = HM_FMM_lindbergh
+		portraits = {
+			civilian = {
+				large = GFX_portrait_USA_charles_lindbergh
+				small = GFX_portrait_USA_charles_lindbergh_small
+			}
+			army = {
+				large = GFX_portrait_USA_charles_lindbergh
+				small = GFX_portrait_USA_charles_lindbergh_small
+			}
+			navy = {
+				large = GFX_portrait_USA_charles_lindbergh
+				small = GFX_portrait_USA_charles_lindbergh_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_FMM_lindbergh_air_chief
+			ledger = air
+			allowed = {
+				original_tag = FMM
+			}
+			traits = { air_chief_reform_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_FMM_mckee = {
+		name = HM_FMM_mckee
+		portraits = {
+			civilian = {
+				large = GFX_portrait_USA_andrew_mckee
+				small = GFX_portrait_USA_andrew_mckee_small
+			}
+			army = {
+				large = GFX_portrait_USA_andrew_mckee
+				small = GFX_portrait_USA_andrew_mckee_small
+			}
+			navy = {
+				large = GFX_portrait_USA_andrew_mckee
+				small = GFX_portrait_USA_andrew_mckee_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_FMM_mckee_political_advisor
+			allowed = {
+				original_tag = FMM
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_FMM_cooke = {
+		name = HM_FMM_cooke
+		portraits = {
+			civilian = {
+				large = GFX_portrait_USA_charles_m_cooke_jr
+				small = GFX_portrait_USA_charles_m_cooke_jr_small
+			}
+			army = {
+				large = GFX_portrait_USA_charles_m_cooke_jr
+				small = GFX_portrait_USA_charles_m_cooke_jr_small
+			}
+			navy = {
+				large = GFX_portrait_USA_charles_m_cooke_jr
+				small = GFX_portrait_USA_charles_m_cooke_jr_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_FMM_cooke_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = FMM
+			}
+			traits = { navy_chief_naval_aviation_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { blockade_runner }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+}
+

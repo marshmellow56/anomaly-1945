@@ -1,0 +1,2 @@
+# The Mountain That Was God overhaul. Built by kit/build_kit.py
+characters = { }

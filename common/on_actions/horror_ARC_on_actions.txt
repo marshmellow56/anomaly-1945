@@ -1,0 +1,8 @@
+# The Archangel's Army overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = { }
+	}
+
+}
+

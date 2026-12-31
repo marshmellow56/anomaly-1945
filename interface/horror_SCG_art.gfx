@@ -1,0 +1,75 @@
+# Pictures for the Cult of the Scarlet God, drawn for the mod (scratchpad scgart)
+spriteTypes = {
+	spriteType = {
+		name = "GFX_report_event_HM_SCG_ritual"
+		texturefile = "gfx/interface/horror_scg/report_event_HM_SCG_ritual.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_HM_SCG_sermon"
+		texturefile = "gfx/interface/horror_scg/focus_HM_SCG_sermon.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_HM_SCG_sermon_shine"
+		texturefile = "gfx/interface/horror_scg/focus_HM_SCG_sermon.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/horror_scg/focus_HM_SCG_sermon.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/horror_scg/focus_HM_SCG_sermon.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_focus_HM_SCG_door"
+		texturefile = "gfx/interface/horror_scg/focus_HM_SCG_door.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_HM_SCG_door_shine"
+		texturefile = "gfx/interface/horror_scg/focus_HM_SCG_door.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/horror_scg/focus_HM_SCG_door.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/horror_scg/focus_HM_SCG_door.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+}

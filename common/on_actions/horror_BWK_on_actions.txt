@@ -1,0 +1,41 @@
+# The Billiwhack Monster overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = BWK
+				}
+				BWK = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_BWK_started
+							}
+						}
+						set_country_flag = HM_BWK_started
+						set_variable = {
+							HM_BWK_files = 5
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = BWK
+				}
+				BWK = {
+					HM_BWK_bars = yes
+				}
+			}
+		}
+	}
+
+	on_daily_BWK = {
+		effect = {
+			HM_BWK_bars = yes
+		}
+	}
+
+}
+

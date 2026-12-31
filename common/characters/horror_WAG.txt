@@ -1,0 +1,242 @@
+# Washington State Government overhaul. Built by kit/build_kit.py
+characters = {
+	HM_WAG_wallgren = {
+		name = HM_WAG_wallgren
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_WAG_wallgren_political_advisor
+			allowed = {
+				original_tag = WAG
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_WAG_lindqvist = {
+		name = HM_WAG_lindqvist
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_WAG_lindqvist_political_advisor
+			allowed = {
+				original_tag = WAG
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_WAG_rowan = {
+		name = HM_WAG_rowan
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_WAG_rowan_high_command
+			ledger = navy
+			allowed = {
+				original_tag = WAG
+			}
+			traits = { navy_capital_ship_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_WAG_kerr = {
+		name = HM_WAG_kerr
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_WAG_kerr_political_advisor
+			allowed = {
+				original_tag = WAG
+			}
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_WAG_haugen = {
+		name = HM_WAG_haugen
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_5
+				small = GFX_Portrait_USA_Generic_land_5_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_5
+				small = GFX_Portrait_USA_Generic_land_5_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_5
+				small = GFX_Portrait_USA_Generic_land_5_small
+			}
+		}
+		field_marshal = {
+			traits = { defensive_doctrine }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_WAG_price = {
+		name = HM_WAG_price
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_WAG_ito = {
+		name = HM_WAG_ito
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_07
+				small = GFX_portrait_generic_europe_female_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_07
+				small = GFX_portrait_generic_europe_female_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_07
+				small = GFX_portrait_generic_europe_female_07_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_WAG_ito_theorist
+			allowed = {
+				original_tag = WAG
+			}
+			traits = { nuclear_scientist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

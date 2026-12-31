@@ -1,0 +1,28 @@
+state={
+	id=246
+	name="STATE_246"
+	resources={
+		steel=2
+		tungsten=1
+	}
+
+	history={
+		owner = BMM
+		add_core_of = BMM
+		add_claim_by = ORG
+		victory_points = { 3468 3 }
+		victory_points = { 457 2 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		457 622 691 1705 2033 3468 4789 5102 5755 6888 6902 6941 6992 
+	}
+	manpower=36000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

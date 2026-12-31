@@ -1,0 +1,1179 @@
+# The Sub-Reichskommissariat Florida overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_SRF_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = SRF
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_SRF_pol_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 920
+	}
+
+	focus = {
+		id = HM_SRF_pol_root
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+
+	focus = {
+		id = HM_SRF_p_gau
+		icon = GFX_focus_generic_fascist_troops
+		prerequisite = {
+			focus = HM_SRF_pol_root
+		}
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+			add_ideas = HM_SRF_gain_p_gau # spirits
+		}
+	}
+
+	focus = {
+		id = HM_SRF_p_sd
+		icon = GFX_focus_generic_national_security
+		prerequisite = {
+			focus = HM_SRF_pol_root
+		}
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.03
+			add_ideas = HM_SRF_gain_p_sd # spirits
+		}
+	}
+
+	focus = {
+		id = HM_SRF_p_radio
+		icon = GFX_focus_generic_radio_communication
+		prerequisite = {
+			focus = HM_SRF_p_gau
+		}
+		x = 0
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			add_ideas = HM_SRF_gain_p_radio # spirits
+		}
+	}
+
+	focus = {
+		id = HM_SRF_p_youth
+		icon = GFX_focus_generic_manpower
+		prerequisite = {
+			focus = HM_SRF_p_sd
+		}
+		x = 2
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_manpower = 5000
+			if = { limit = { has_idea = HM_SRF_problem1 } swap_ideas = { remove_idea = HM_SRF_problem1 add_idea = HM_SRF_problem1b } } # spirits
+		}
+	}
+
+	focus = {
+		id = HM_SRF_p_purge
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = {
+			focus = HM_SRF_p_radio
+		}
+		prerequisite = {
+			focus = HM_SRF_p_youth
+		}
+		x = 1
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_political_power = 75
+			add_stability = -0.02
+			add_ideas = HM_SRF_gain_p_purge # spirits
+		}
+	}
+
+	focus = {
+		id = HM_SRF_p_settle
+		icon = GFX_focus_generic_improve_the_administration
+		prerequisite = {
+			focus = HM_SRF_p_purge
+		}
+		x = 0
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_manpower = 5000
+			add_stability = 0.03
+			if = { limit = { has_idea = HM_SRF_problem1 } swap_ideas = { remove_idea = HM_SRF_problem1 add_idea = HM_SRF_problem1b } } # spirits
+		}
+	}
+
+	focus = {
+		id = HM_SRF_p_todt
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = {
+			focus = HM_SRF_p_purge
+		}
+		x = 2
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_p_reich
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_SRF_p_settle
+		}
+		prerequisite = {
+			focus = HM_SRF_p_todt
+		}
+		x = 1
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SRF_p_reich_idea
+			if = { limit = { has_idea = HM_SRF_problem1 } remove_ideas = HM_SRF_problem1 } # spirits
+			if = { limit = { has_idea = HM_SRF_problem1b } remove_ideas = HM_SRF_problem1b } # spirits
+		}
+	}
+
+	focus = {
+		id = HM_SRF_st_root
+		icon = GFX_focus_generic_the_giant_wakes
+		x = 9
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_SRF_rk_report
+		icon = GFX_focus_generic_atlantic_coast
+		prerequisite = {
+			focus = HM_SRF_st_root
+		}
+		mutually_exclusive = {
+			focus = HM_SRF_rk_free
+		}
+		x = 7
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			country_exists = RSA
+			NOT = {
+				has_war_with = RSA
+			}
+		}
+		bypass = {
+			NOT = {
+				country_exists = RSA
+			}
+		}
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			add_political_power = 25
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_rk_join
+		icon = GFX_focus_generic_annex_country
+		prerequisite = {
+			focus = HM_SRF_rk_report
+		}
+		x = 7
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			country_exists = RSA
+			NOT = {
+				has_war_with = RSA
+			}
+			is_subject = no
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = RSA
+				}
+				is_subject_of = RSA
+			}
+		}
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_SRF_puppet_tt
+			RSA = {
+				country_event = {
+					id = hm_srf.2
+					days = 2
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_rk_free
+		icon = GFX_focus_ICE_break_with_the_crown
+		mutually_exclusive = {
+			focus = HM_SRF_rk_report
+		}
+		x = 4
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 0
+				is_ai = yes
+			}
+		}
+		completion_reward = {
+			add_political_power = 50
+			if = {
+				limit = {
+					is_in_faction = yes
+				}
+				leave_faction = yes
+			}
+			every_country = {
+				limit = {
+					ROOT = {
+						is_subject_of = PREV
+					}
+				}
+				set_autonomy = {
+					target = ROOT
+					autonomy_state = autonomy_free
+				}
+			}
+			set_cosmetic_tag = HM_SRF_free
+			add_ideas = HM_SRF_free_state_idea
+		}
+	}
+
+	focus = {
+		id = HM_SRF_rk_home
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_SRF_rk_free
+		}
+		x = 4
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+			if = {
+				limit = {
+					has_idea = HM_SRF_free_state_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_SRF_free_state_idea
+					add_idea = HM_SRF_free_nation_idea
+				}
+			}
+			else = {
+				add_ideas = HM_SRF_free_nation_idea
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_fl_claim
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = {
+			focus = HM_SRF_st_root
+		}
+		x = 11
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 23
+					}
+				}
+				add_state_claim = 23
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 95
+					}
+				}
+				add_state_claim = 95
+			}
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = HM_SRF_war_FMM
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_SRF_fl_claim
+		}
+		x = 10
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			country_exists = FMM
+			NOT = {
+				has_war_with = FMM
+			}
+			NOT = {
+				FMM = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = FMM
+				}
+				has_war_with = FMM
+				FMM = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = FMM
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { FMM = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = FMM ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = FMM
+					NOT = {
+						has_war_with = FMM
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = FMM
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_war_CSD
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_SRF_fl_claim
+		}
+		x = 12
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			country_exists = CSD
+			NOT = {
+				has_war_with = CSD
+			}
+			NOT = {
+				CSD = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = CSD
+				}
+				has_war_with = CSD
+				CSD = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = CSD
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { CSD = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = CSD ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = CSD
+					NOT = {
+						has_war_with = CSD
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CSD
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_fl_core
+		icon = GFX_focus_generic_annex_country
+		prerequisite = {
+			focus = HM_SRF_war_FMM
+			focus = HM_SRF_war_CSD
+		}
+		x = 11
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			if = { limit = { has_completed_focus = HM_SRF_war_FMM } HM_dealt_FMM = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_SRF_war_CSD } HM_dealt_CSD = yes } # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_SRF_fl_core_own_tt
+				owns_state = 23
+				owns_state = 94
+				owns_state = 95
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			HM_open_breakthrough_state = yes
+			if = {
+				limit = {
+					owns_state = 23
+				}
+				add_state_core = 23
+			}
+			if = {
+				limit = {
+					owns_state = 94
+				}
+				add_state_core = 94
+			}
+			if = {
+				limit = {
+					owns_state = 95
+				}
+				add_state_core = 95
+			}
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_root
+		icon = GFX_goal_generic_production
+		x = 16
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_crews
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = {
+			focus = HM_SRF_se_root
+		}
+		x = 14
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SRF_se_build_idea
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_civ
+		icon = GFX_focus_generic_industry_1
+		prerequisite = {
+			focus = HM_SRF_se_crews
+		}
+		x = 14
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_infra
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = {
+			focus = HM_SRF_se_root
+		}
+		x = 16
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_fuel
+		icon = GFX_focus_generic_stockpile_fuel
+		prerequisite = {
+			focus = HM_SRF_se_infra
+		}
+		x = 16
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_fuel = 5000
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_mil
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = {
+			focus = HM_SRF_se_root
+		}
+		x = 18
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_mil2
+		icon = GFX_focus_generic_industry_2
+		prerequisite = {
+			focus = HM_SRF_se_mil
+		}
+		x = 18
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_lines
+		icon = GFX_focus_generic_industry_3
+		prerequisite = {
+			focus = HM_SRF_se_mil2
+		}
+		prerequisite = {
+			focus = HM_SRF_se_fuel
+		}
+		x = 17
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SRF_se_prod_idea
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_dock
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = {
+			focus = HM_SRF_se_civ
+		}
+		prerequisite = {
+			focus = HM_SRF_se_fuel
+		}
+		x = 15
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_labs
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = {
+			focus = HM_SRF_se_lines
+		}
+		prerequisite = {
+			focus = HM_SRF_se_dock
+		}
+		x = 16
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_tech_bonus = {
+				name = HM_SRF_research
+				bonus = 1.0
+				uses = 2
+				category = industry
+				category = electronics
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_se_cap
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_SRF_se_labs
+		}
+		x = 16
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_m_root
+		icon = GFX_goal_generic_construct_military
+		x = 21
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			army_experience = 25
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_mw1
+		icon = GFX_focus_generic_tank_assault
+		prerequisite = {
+			focus = HM_SRF_m_root
+		}
+		x = 20
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = new_mobile_warfare
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_new_mobile_warfare cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_new_mobile_warfare bonus = 0.25 days = 365 grand_doctrine = new_mobile_warfare }
+			}
+			else = {
+				army_experience = 50
+			}
+			if = { limit = { has_idea = HM_SRF_problem2 } swap_ideas = { remove_idea = HM_SRF_problem2 add_idea = HM_SRF_problem2b } } # spirits
+		}
+	}
+
+	focus = {
+		id = HM_SRF_mw2
+		icon = GFX_focus_generic_mechanized
+		prerequisite = {
+			focus = HM_SRF_mw1
+		}
+		x = 20
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_mobile_infantry cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_mobile_infantry bonus = 0.25 days = 365 sub_doctrine = mobile_infantry }
+		}
+	}
+
+	focus = {
+		id = HM_SRF_mw3
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = {
+			focus = HM_SRF_mw2
+		}
+		x = 20
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_mission_type_tactics cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_mission_type_tactics bonus = 0.25 days = 365 sub_doctrine = mission_type_tactics }
+		}
+	}
+
+	focus = {
+		id = HM_SRF_mw4
+		icon = GFX_goal_generic_build_tank
+		prerequisite = {
+			focus = HM_SRF_mw3
+		}
+		x = 20
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SRF_mw_idea
+		}
+	}
+
+	focus = {
+		id = HM_SRF_tk1
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = {
+			focus = HM_SRF_m_root
+		}
+		x = 22
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.0
+				uses = 2
+				category = armor
+			}
+			if = { limit = { has_idea = HM_SRF_problem2 } swap_ideas = { remove_idea = HM_SRF_problem2 add_idea = HM_SRF_problem2b } } # spirits
+		}
+	}
+
+	focus = {
+		id = HM_SRF_tk2
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = {
+			focus = HM_SRF_tk1
+		}
+		x = 22
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 400
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.0
+				uses = 1
+				category = motorized_equipment
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SRF_m_cap
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_SRF_mw4
+		}
+		prerequisite = {
+			focus = HM_SRF_tk2
+		}
+		x = 21
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 15
+		}
+		completion_reward = {
+			army_experience = 25
+			add_command_power = 15
+			if = { limit = { has_idea = HM_SRF_problem2 } remove_ideas = HM_SRF_problem2 } # spirits
+			if = { limit = { has_idea = HM_SRF_problem2b } remove_ideas = HM_SRF_problem2b } # spirits
+		}
+	}
+
+}
+

@@ -1,0 +1,323 @@
+# The Face in the Mountains overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_FAC_prob1_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.35
+				planning_speed = -0.35
+				research_speed_factor = -0.2
+			}
+		}
+		HM_FAC_prob1b_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.175
+				planning_speed = -0.175
+				research_speed_factor = -0.1
+			}
+		}
+		HM_FAC_prob2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				attrition = 0.2
+				production_speed_buildings_factor = -0.3
+				supply_consumption_factor = 0.2
+			}
+		}
+		HM_FAC_prob2b_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				attrition = 0.1
+				production_speed_buildings_factor = -0.15
+				supply_consumption_factor = 0.1
+			}
+		}
+		HM_FAC_rule_a_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.15
+				enemy_army_speed_factor = -0.12
+				army_core_defence_factor = 0.08
+			}
+		}
+		HM_FAC_rule_b_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_to_others = -35
+				foreign_subversive_activites = -0.4
+				war_support_factor = 0.08
+			}
+		}
+		HM_FAC_m1_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				army_strength_factor = 0.05
+			}
+		}
+		HM_FAC_m2_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.25
+				army_org_regain = 0.15
+			}
+		}
+		HM_FAC_m3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.1
+			}
+		}
+		HM_FAC_m4_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				army_armor_defence_factor = 0.1
+				army_org_regain = 0.1
+			}
+		}
+		HM_FAC_a2_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_bunker_effectiveness_factor = 0.12
+				army_defence_factor = 0.1
+			}
+		}
+		HM_FAC_a3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.12
+				equipment_capture_factor = 0.2
+				enemy_army_speed_factor = -0.1
+			}
+		}
+		HM_FAC_b2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_to_others = -25
+				conscription_factor = 0.15
+			}
+		}
+		HM_FAC_b3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.2
+				army_morale_factor = 0.12
+				winter_attrition_factor = -0.4
+			}
+		}
+		HM_FAC_union_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.25
+				winter_attrition_factor = -0.5
+				surrender_limit = 0.2
+			}
+		}
+		HM_FAC_n1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+			}
+		}
+		HM_FAC_n2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_FAC_n3_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industry_air_damage_factor = -0.2
+				max_dig_in_factor = 0.15
+			}
+		}
+		HM_FAC_n4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 150
+				conscription_factor = 0.15
+			}
+		}
+		HM_FAC_s1_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.12
+				equipment_capture_factor = 0.2
+				army_attack_factor = 0.08
+			}
+		}
+		HM_FAC_s2_idea = {
+			picture = generic_mountain_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				winter_attrition_factor = -0.4
+				enemy_attrition = 0.15
+			}
+		}
+		HM_FAC_s3_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.2
+			}
+		}
+	}
+
+}
+

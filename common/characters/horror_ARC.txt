@@ -1,0 +1,218 @@
+# The Archangel's Army overhaul. Built by kit/build_kit.py
+characters = {
+	HM_ARC_michael = {
+		name = HM_ARC_michael
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_ARC_michael
+				small = GFX_portrait_HM_ARC_michael_small
+			}
+			army = {
+				large = GFX_portrait_HM_ARC_michael
+				small = GFX_portrait_HM_ARC_michael_small
+			}
+			navy = {
+				large = GFX_portrait_HM_ARC_michael
+				small = GFX_portrait_HM_ARC_michael_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_ARC_vale = {
+		name = HM_ARC_vale
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_01
+				small = GFX_portrait_generic_europe_male_01_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_01
+				small = GFX_portrait_generic_europe_male_01_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_01
+				small = GFX_portrait_generic_europe_male_01_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_ARC_vale_political_advisor
+			allowed = {
+				original_tag = ARC
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ARC_dunning = {
+		name = HM_ARC_dunning
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+		}
+		field_marshal = {
+			traits = { offensive_doctrine }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_ARC_rusk = {
+		name = HM_ARC_rusk
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_ARC_rusk_high_command
+			ledger = army
+			allowed = {
+				original_tag = ARC
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_ARC_kane = {
+		name = HM_ARC_kane
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_8
+				small = GFX_Portrait_USA_Generic_land_8_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_8
+				small = GFX_Portrait_USA_Generic_land_8_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_8
+				small = GFX_Portrait_USA_Generic_land_8_small
+			}
+		}
+		corps_commander = {
+			traits = { hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_ARC_orr = {
+		name = HM_ARC_orr
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_ARC_orr_political_advisor
+			allowed = {
+				original_tag = ARC
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_ARC_lowe = {
+		name = HM_ARC_lowe
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_ARC_lowe_theorist
+			allowed = {
+				original_tag = ARC
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

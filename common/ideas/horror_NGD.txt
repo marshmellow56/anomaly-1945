@@ -1,0 +1,309 @@
+# The New Garden overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_NGD_prob1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				training_time_factor = 0.4
+				conscription_factor = -0.25
+				planning_speed = -0.2
+			}
+		}
+		HM_NGD_prob1b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				training_time_factor = 0.2
+				conscription_factor = -0.125
+				planning_speed = -0.1
+			}
+		}
+		HM_NGD_prob2_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.35
+				production_factory_max_efficiency_factor = -0.15
+				research_speed_factor = -0.15
+			}
+		}
+		HM_NGD_prob2b_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.175
+				production_factory_max_efficiency_factor = -0.075
+				research_speed_factor = -0.075
+			}
+		}
+		HM_NGD_rule_a_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.4
+				compliance_growth = 0.2
+				required_garrison_factor = -0.2
+			}
+		}
+		HM_NGD_rule_b_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.4
+				consumer_goods_factor = -0.06
+				trade_opinion_factor = 0.2
+			}
+		}
+		HM_NGD_m1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+			}
+		}
+		HM_NGD_m2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_NGD_m3_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industry_air_damage_factor = -0.2
+				max_dig_in_factor = 0.15
+			}
+		}
+		HM_NGD_m4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 150
+				conscription_factor = 0.15
+			}
+		}
+		HM_NGD_n1_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_NGD_n3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.06
+			}
+		}
+		HM_NGD_n4_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.25
+				required_garrison_factor = -0.25
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_NGD_s1_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.2
+				enemy_attrition = 0.12
+				army_defence_factor = 0.08
+			}
+		}
+		HM_NGD_s2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_NGD_s3_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.1
+				army_core_defence_factor = 0.12
+			}
+		}
+		HM_NGD_a2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.2
+				max_dig_in_factor = 0.1
+			}
+		}
+		HM_NGD_a3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				weekly_manpower = 150
+				enemy_army_speed_factor = -0.1
+			}
+		}
+		HM_NGD_b2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+				foreign_subversive_activites = -0.25
+			}
+		}
+		HM_NGD_b3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.2
+				army_morale_factor = 0.15
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_NGD_union_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.15
+				defensive_war_stability_factor = 0.25
+				sickness_chance = -0.4
+			}
+		}
+	}
+
+}
+

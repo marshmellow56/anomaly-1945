@@ -1,0 +1,20 @@
+state={
+	id=232
+	name="STATE_232"
+
+	history={
+		owner = ARC
+		add_core_of = ARC
+		victory_points = { 6794 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		495 2224 6768 6781 6794 6813 6820 
+	}
+	manpower=45000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,57 @@
+# Base game files still ask about these removed ideas. Empty versions keep error.log clean.
+ideas = {
+	hidden_ideas = {
+		BUL_army_restrictions_aat = {
+			allowed = {
+				always = no
+			}
+		}
+		SOV_purged_junior_army_officers_3 = {
+			allowed = {
+				always = no
+			}
+		}
+		SOV_purged_junior_navy_officers_3 = {
+			allowed = {
+				always = no
+			}
+		}
+		academy_scholarships_spirit = {
+			allowed = {
+				always = no
+			}
+		}
+		best_of_the_best_naval_academy_spirit = {
+			allowed = {
+				always = no
+			}
+		}
+		best_of_the_best_spirit = {
+			allowed = {
+				always = no
+			}
+		}
+		mass_assault_academy_spirit = {
+			allowed = {
+				always = no
+			}
+		}
+		mobile_warfare_academy_spirit = {
+			allowed = {
+				always = no
+			}
+		}
+		naval_academy_scholarships_spirit = {
+			allowed = {
+				always = no
+			}
+		}
+		superior_firepower_academy_spirit = {
+			allowed = {
+				always = no
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,461 @@
+# Crow Nation overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_CRW_prob1_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.35
+				production_factory_max_efficiency_factor = -0.15
+				fuel_gain_factor = -0.2
+			}
+		}
+		HM_CRW_prob1b_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.175
+				production_factory_max_efficiency_factor = -0.075
+				fuel_gain_factor = -0.1
+			}
+		}
+		HM_CRW_prob2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.3
+				sickness_chance = 0.25
+				conscription_factor = -0.1
+			}
+		}
+		HM_CRW_prob2b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.15
+				sickness_chance = 0.125
+				conscription_factor = -0.05
+			}
+		}
+		HM_CRW_rule_a_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				army_defence_factor = 0.08
+				required_garrison_factor = -0.15
+			}
+		}
+		HM_CRW_rule_b_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				research_speed_factor = 0.06
+				trade_opinion_factor = 0.2
+				required_garrison_factor = -0.1
+			}
+		}
+		HM_CRW_rule_c_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+				army_defence_factor = 0.06
+				political_power_factor = 0.08
+				compliance_growth = -0.1
+			}
+		}
+		HM_CRW_rule_d_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.2
+				monthly_population = 0.3
+				industrial_capacity_factory = 0.06
+				command_power_gain_mult = -0.1
+			}
+		}
+		HM_CRW_rule_e_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.2
+				enemy_attrition = 0.12
+				land_night_attack = 0.15
+				trade_opinion_factor = -0.2
+			}
+		}
+		HM_CRW_m1_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.1
+				army_speed_factor = 0.05
+			}
+		}
+		HM_CRW_m2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				out_of_supply_factor = -0.15
+				attrition = -0.1
+				recon_factor = 0.1
+			}
+		}
+		HM_CRW_m3_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_local_supplies = -0.15
+				enemy_attrition = 0.08
+			}
+		}
+		HM_CRW_m4_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.08
+				initiative_factor = 0.1
+			}
+		}
+		HM_CRW_s1_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				cavalry_attack_factor = 0.12
+			}
+		}
+		HM_CRW_s2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.2
+				initiative_factor = 0.1
+			}
+		}
+		HM_CRW_a2_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.12
+				stability_factor = 0.05
+			}
+		}
+		HM_CRW_a3_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				recon_factor = 0.2
+				breakthrough_factor = 0.08
+			}
+		}
+		HM_CRW_b2_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.06
+			}
+		}
+		HM_CRW_b3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				trade_opinion_factor = 0.25
+				research_speed_factor = 0.06
+			}
+		}
+		HM_CRW_c2_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				experience_gain_army_factor = 0.15
+				army_org_factor = 0.06
+			}
+		}
+		HM_CRW_c3_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.12
+				breakthrough_factor = 0.1
+				army_defence_factor = 0.08
+			}
+		}
+		HM_CRW_d2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_CRW_d3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.3
+				army_core_defence_factor = 0.12
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_CRW_e2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_to_others = -20
+				army_attack_against_major_factor = 0.06
+			}
+		}
+		HM_CRW_e3_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.15
+				enemy_attrition = 0.1
+				stability_factor = -0.04
+			}
+		}
+		HM_CRW_union_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.15
+				army_morale_factor = 0.1
+				political_power_factor = 0.1
+			}
+		}
+		HM_CRW_s3_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				factory_energy_consumption = -0.15
+				fuel_gain_factor = 0.1
+			}
+		}
+		HM_CRW_n1_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_CRW_n2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.12
+			}
+		}
+		HM_CRW_n3_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.1
+				monthly_population = 0.15
+			}
+		}
+		HM_CRW_n4_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				stability_factor = 0.06
+				supply_consumption_factor = -0.08
+			}
+		}
+	}
+
+}
+

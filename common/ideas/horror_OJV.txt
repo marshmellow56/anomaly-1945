@@ -1,0 +1,312 @@
+# The Char Man overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_OJV_prob1_idea = {
+			picture = generic_logistics
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = -0.15
+				army_attack_factor = -0.15
+				land_night_attack = 0.2
+				planning_speed = -0.25
+			}
+		}
+		HM_OJV_prob1b_idea = {
+			picture = generic_logistics
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = -0.075
+				army_attack_factor = -0.075
+				land_night_attack = 0.1
+				planning_speed = -0.125
+			}
+		}
+		HM_OJV_prob2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.35
+				industrial_capacity_factory = -0.3
+				monthly_population = -0.5
+			}
+		}
+		HM_OJV_prob2b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.175
+				industrial_capacity_factory = -0.15
+				monthly_population = -0.25
+			}
+		}
+		HM_OJV_rule_a_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_speed_factor = -0.12
+				equipment_capture_factor = 0.15
+				land_night_attack = 0.1
+			}
+		}
+		HM_OJV_rule_b_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				propaganda_mission_factor = 0.4
+				trade_opinion_factor = 0.2
+				compliance_growth = 0.15
+			}
+		}
+		HM_OJV_a2_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.2
+				equipment_capture_factor = 0.12
+			}
+		}
+		HM_OJV_a3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_attack_against_major_factor = 0.12
+				army_defence_factor = 0.08
+			}
+		}
+		HM_OJV_b2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+				army_intel_factor = 0.2
+			}
+		}
+		HM_OJV_b3_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				command_power_gain_mult = 0.2
+				breakthrough_factor = 0.12
+				army_morale_factor = 0.12
+			}
+		}
+		HM_OJV_union_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				surrender_limit = 0.2
+				required_garrison_factor = -0.25
+				foreign_subversive_activites = -0.3
+			}
+		}
+		HM_OJV_s1_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.12
+				enemy_attrition = 0.1
+			}
+		}
+		HM_OJV_s2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.25
+				training_time_factor = -0.2
+			}
+		}
+		HM_OJV_s3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				army_org_regain = 0.12
+				experience_loss_factor = -0.25
+			}
+		}
+		HM_OJV_n1_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+			}
+		}
+		HM_OJV_n2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.1
+				army_armor_attack_factor = 0.05
+			}
+		}
+		HM_OJV_n3_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				recon_factor = 0.15
+			}
+		}
+		HM_OJV_n4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				breakthrough_factor = 0.1
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_OJV_m1_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_OJV_m3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.06
+			}
+		}
+		HM_OJV_m4_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.25
+				required_garrison_factor = -0.25
+				industrial_capacity_factory = 0.08
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,32 @@
+
+is_enemy_ideology = {
+	OR = {
+		AND = {
+			is_left_wing_ideology = yes
+			ROOT = {
+				OR = {
+					is_right_wing_ideology = yes
+					is_democratic_ideology = yes
+				}
+			}
+		}
+		AND = {
+			is_democratic_ideology = yes
+			ROOT = {
+				OR = {
+					is_left_wing_ideology = yes
+					is_right_wing_ideology = yes
+				}
+			}
+		}
+		AND = {
+			is_right_wing_ideology = yes
+			ROOT = {
+				OR = {
+					is_democratic_ideology = yes
+					is_left_wing_ideology = yes
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,15 @@
+# Built by srf_axis.py
+ideas = {
+	country = {
+		HM_SRF_loyal_idea = {
+			picture = german_advisors
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+	}
+}

@@ -1,0 +1,173 @@
+# The Florida Minutemen overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_FMM_tampa_militias_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				conscription_factor = 0.05
+				army_org_factor = 0.05
+			}
+		}
+		HM_FMM_refugee_ports_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.10
+				stability_factor = -0.05
+				consumer_goods_factor = 0.03
+			}
+		}
+		HM_FMM_dixie_state_idea = {
+			picture = ARG_military_government
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.10
+				conscription_factor = 0.05
+			}
+		}
+		HM_FMM_dixie_order_idea = {
+			picture = ARG_military_government
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.10
+				conscription_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+		HM_FMM_free_state_idea = {
+			picture = citizen_militia_2
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				conscription_factor = 0.05
+				political_power_factor = 0.05
+			}
+		}
+		HM_FMM_free_guard_idea = {
+			picture = citizen_militia_2
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				conscription_factor = 0.05
+				political_power_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+		HM_FMM_se_build_idea = {
+			picture = generic_build_infrastructure
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		HM_FMM_se_prod_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.10
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		HM_FMM_mount_idea = {
+			picture = generic_mountain_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				modifier_army_sub_unit_mountaineers_attack_factor = 0.15
+				modifier_army_sub_unit_mountaineers_defence_factor = 0.15
+				special_forces_cap = 0.05
+				special_forces_attack_factor = 0.05
+			}
+		}
+		HM_FMM_rang_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_no_supply_grace = 48
+				special_forces_attack_factor = 0.10
+				special_forces_cap = 0.05
+				land_night_attack = 0.10
+			}
+		}
+		HM_FMM_sf_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 0.05
+				special_forces_defence_factor = 0.10
+				special_forces_training_time_factor = -0.15
+			}
+		}
+	}
+
+}
+

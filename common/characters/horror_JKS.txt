@@ -1,0 +1,653 @@
+# The Free State of Jefferson overhaul. Built by kit/build_kit.py
+characters = {
+	HM_JKS_childs = {
+		name = HM_JKS_childs
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_JKS_collier = {
+		name = HM_JKS_collier
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_JKS_collier
+				small = GFX_portrait_HM_JKS_collier_small
+			}
+			army = {
+				large = GFX_portrait_HM_JKS_collier
+				small = GFX_portrait_HM_JKS_collier_small
+			}
+			navy = {
+				large = GFX_portrait_HM_JKS_collier
+				small = GFX_portrait_HM_JKS_collier_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_JKS_engle = {
+		name = HM_JKS_engle
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_JKS_engle
+				small = GFX_portrait_HM_JKS_engle_small
+			}
+			army = {
+				large = GFX_portrait_HM_JKS_engle
+				small = GFX_portrait_HM_JKS_engle_small
+			}
+			navy = {
+				large = GFX_portrait_HM_JKS_engle
+				small = GFX_portrait_HM_JKS_engle_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_JKS_marsh = {
+		name = HM_JKS_marsh
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_JKS_bowen = {
+		name = HM_JKS_bowen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_JKS_reed = {
+		name = HM_JKS_reed
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_JKS_pierce = {
+		name = HM_JKS_pierce
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_JKS_pierce
+				small = GFX_portrait_HM_JKS_pierce_small
+			}
+			army = {
+				large = GFX_portrait_HM_JKS_pierce
+				small = GFX_portrait_HM_JKS_pierce_small
+			}
+			navy = {
+				large = GFX_portrait_HM_JKS_pierce
+				small = GFX_portrait_HM_JKS_pierce_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_JKS_hagen = {
+		name = HM_JKS_hagen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_JKS_larsen = {
+		name = HM_JKS_larsen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_JKS_ballard = {
+		name = HM_JKS_ballard
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_JKS_ballard
+				small = GFX_portrait_HM_JKS_ballard_small
+			}
+			army = {
+				large = GFX_portrait_HM_JKS_ballard
+				small = GFX_portrait_HM_JKS_ballard_small
+			}
+			navy = {
+				large = GFX_portrait_HM_JKS_ballard
+				small = GFX_portrait_HM_JKS_ballard_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_JKS_prior = {
+		name = HM_JKS_prior
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_JKS_mcclure = {
+		name = HM_JKS_mcclure
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_JKS_mcclure_high_command
+			ledger = army
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { army_regrouping_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { ranger }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_JKS_m_hale = {
+		name = HM_JKS_m_hale
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_JKS_m_hale_political_advisor
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_JKS_m_tibbs = {
+		name = HM_JKS_m_tibbs
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_06
+				small = GFX_portrait_generic_europe_female_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_06
+				small = GFX_portrait_generic_europe_female_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_06
+				small = GFX_portrait_generic_europe_female_06_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_JKS_m_tibbs_political_advisor
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_JKS_m_garrow = {
+		name = HM_JKS_m_garrow
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_JKS_m_garrow_political_advisor
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { backroom_backstabber }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_JKS_m_lind = {
+		name = HM_JKS_m_lind
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_JKS_m_lind_political_advisor
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { quartermaster_general }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_JKS_m_deer = {
+		name = HM_JKS_m_deer
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_JKS_m_deer_political_advisor
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_JKS_m_sloan = {
+		name = HM_JKS_m_sloan
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_10
+				small = GFX_portrait_generic_europe_female_10_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_10
+				small = GFX_portrait_generic_europe_female_10_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_10
+				small = GFX_portrait_generic_europe_female_10_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_JKS_m_sloan_theorist
+			ledger = army
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_JKS_m_kemper = {
+		name = HM_JKS_m_kemper
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_JKS_m_kemper_theorist
+			ledger = army
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { grand_battle_plan_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_JKS_m_rudd = {
+		name = HM_JKS_m_rudd
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_JKS_m_rudd_army_chief
+			ledger = army
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { army_chief_defensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_JKS_m_cole = {
+		name = HM_JKS_m_cole
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_navy_1
+				small = GFX_Portrait_USA_Generic_navy_1_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_navy_1
+				small = GFX_Portrait_USA_Generic_navy_1_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_navy_1
+				small = GFX_Portrait_USA_Generic_navy_1_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_JKS_m_cole_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { navy_chief_commerce_raiding_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_JKS_m_finch = {
+		name = HM_JKS_m_finch
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_australia_male_02
+				small = GFX_portrait_generic_australia_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_australia_male_02
+				small = GFX_portrait_generic_australia_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_australia_male_02
+				small = GFX_portrait_generic_australia_male_02_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_JKS_m_finch_air_chief
+			ledger = air
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { air_chief_ground_support_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_JKS_m_oakes = {
+		name = HM_JKS_m_oakes
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_JKS_m_oakes_high_command
+			ledger = army
+			allowed = {
+				original_tag = JKS
+			}
+			traits = { army_entrenchment_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

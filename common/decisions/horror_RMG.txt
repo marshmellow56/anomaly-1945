@@ -1,0 +1,5293 @@
+# Colorado Command overhaul. Built by kit/build_kit.py
+HM_RMG_complex_category = {
+	HM_RMG_bk_armory1 = {
+		icon = GFX_decision_generic_factory
+		cost = 25
+		fire_only_once = no
+		days_remove = 40
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_armory = 0
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth1_tt
+				check_variable = {
+					HM_RMG_depth > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_armory_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_armory = 1
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+	}
+
+	HM_RMG_bk_armory2 = {
+		icon = GFX_decision_generic_factory
+		cost = 35
+		fire_only_once = no
+		days_remove = 55
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_armory = 1
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth2_tt
+				check_variable = {
+					HM_RMG_depth > 1
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_armory_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_armory = 1
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+	}
+
+	HM_RMG_bk_armory3 = {
+		icon = GFX_decision_generic_factory
+		cost = 45
+		fire_only_once = no
+		days_remove = 70
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_armory = 2
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth3_tt
+				check_variable = {
+					HM_RMG_depth > 2
+				}
+			}
+			has_completed_focus = HM_RMG_e_armory
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_armory_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_armory = 1
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+	}
+
+	HM_RMG_bk_armory4 = {
+		icon = GFX_decision_generic_factory
+		cost = 55
+		fire_only_once = no
+		days_remove = 85
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_armory = 3
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth4_tt
+				check_variable = {
+					HM_RMG_depth > 3
+				}
+			}
+			has_completed_focus = HM_RMG_e_armory
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_armory_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_armory = 1
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+	}
+
+	HM_RMG_bk_armory5 = {
+		icon = GFX_decision_generic_factory
+		cost = 65
+		fire_only_once = no
+		days_remove = 100
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_armory = 4
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth5_tt
+				check_variable = {
+					HM_RMG_depth > 4
+				}
+			}
+			has_completed_focus = HM_RMG_e_armory
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_armory_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_armory = 1
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+	}
+
+	HM_RMG_bk_workshop1 = {
+		icon = GFX_decision_generic_construction
+		cost = 25
+		fire_only_once = no
+		days_remove = 40
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_workshop = 0
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth1_tt
+				check_variable = {
+					HM_RMG_depth > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_workshop_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_workshop = 1
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 25
+		}
+	}
+
+	HM_RMG_bk_workshop2 = {
+		icon = GFX_decision_generic_construction
+		cost = 35
+		fire_only_once = no
+		days_remove = 55
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_workshop = 1
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth2_tt
+				check_variable = {
+					HM_RMG_depth > 1
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_workshop_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_workshop = 1
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 25
+		}
+	}
+
+	HM_RMG_bk_workshop3 = {
+		icon = GFX_decision_generic_construction
+		cost = 45
+		fire_only_once = no
+		days_remove = 70
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_workshop = 2
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth3_tt
+				check_variable = {
+					HM_RMG_depth > 2
+				}
+			}
+			has_completed_focus = HM_RMG_e_workshop
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_workshop_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_workshop = 1
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 25
+		}
+	}
+
+	HM_RMG_bk_workshop4 = {
+		icon = GFX_decision_generic_construction
+		cost = 55
+		fire_only_once = no
+		days_remove = 85
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_workshop = 3
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth4_tt
+				check_variable = {
+					HM_RMG_depth > 3
+				}
+			}
+			has_completed_focus = HM_RMG_e_workshop
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_workshop_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_workshop = 1
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 25
+		}
+	}
+
+	HM_RMG_bk_workshop5 = {
+		icon = GFX_decision_generic_construction
+		cost = 65
+		fire_only_once = no
+		days_remove = 100
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_workshop = 4
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth5_tt
+				check_variable = {
+					HM_RMG_depth > 4
+				}
+			}
+			has_completed_focus = HM_RMG_e_workshop
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_workshop_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_workshop = 1
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 25
+		}
+	}
+
+	HM_RMG_bk_breach1 = {
+		icon = GFX_decision_generic_fortification
+		cost = 25
+		fire_only_once = no
+		days_remove = 40
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_breach = 0
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth1_tt
+				check_variable = {
+					HM_RMG_depth > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_breach_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_breach = 1
+			}
+			every_owned_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_RMG_bk_breach2 = {
+		icon = GFX_decision_generic_fortification
+		cost = 35
+		fire_only_once = no
+		days_remove = 55
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_breach = 1
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth2_tt
+				check_variable = {
+					HM_RMG_depth > 1
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_breach_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_breach = 1
+			}
+			every_owned_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_RMG_bk_breach3 = {
+		icon = GFX_decision_generic_fortification
+		cost = 45
+		fire_only_once = no
+		days_remove = 70
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_breach = 2
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth3_tt
+				check_variable = {
+					HM_RMG_depth > 2
+				}
+			}
+			has_completed_focus = HM_RMG_e_breach
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_breach_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_breach = 1
+			}
+			every_owned_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_RMG_bk_breach4 = {
+		icon = GFX_decision_generic_fortification
+		cost = 55
+		fire_only_once = no
+		days_remove = 85
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_breach = 3
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth4_tt
+				check_variable = {
+					HM_RMG_depth > 3
+				}
+			}
+			has_completed_focus = HM_RMG_e_breach
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_breach_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_breach = 1
+			}
+			every_owned_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_RMG_bk_breach5 = {
+		icon = GFX_decision_generic_fortification
+		cost = 65
+		fire_only_once = no
+		days_remove = 100
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_breach = 4
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth5_tt
+				check_variable = {
+					HM_RMG_depth > 4
+				}
+			}
+			has_completed_focus = HM_RMG_e_breach
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_breach_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_breach = 1
+			}
+			every_owned_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_RMG_bk_tunnel1 = {
+		icon = GFX_decision_generic_industry
+		cost = 25
+		fire_only_once = no
+		days_remove = 40
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_tunnel = 0
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth1_tt
+				check_variable = {
+					HM_RMG_depth > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_tunnel_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_tunnel = 1
+			}
+			if = {
+				limit = {
+					owns_state = 175
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 175
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 102
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 102
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 203
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 203
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 63
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 63
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 201
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 201
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 202
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 202
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 166
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 166
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 131
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 131
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 160
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 160
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 161
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 161
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 162
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 162
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 44
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 44
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 159
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 159
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 158
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 158
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 49
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 49
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 173
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 173
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 174
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 174
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 31
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 31
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 172
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 172
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 134
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 134
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 171
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 171
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 170
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 170
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 29
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 29
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 167
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 167
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 169
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 169
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 168
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 168
+					build_only_on_allied = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_bk_tunnel2 = {
+		icon = GFX_decision_generic_industry
+		cost = 35
+		fire_only_once = no
+		days_remove = 55
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_tunnel = 1
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth2_tt
+				check_variable = {
+					HM_RMG_depth > 1
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_tunnel_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_tunnel = 1
+			}
+			if = {
+				limit = {
+					owns_state = 175
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 175
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 102
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 102
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 203
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 203
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 63
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 63
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 201
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 201
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 202
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 202
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 166
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 166
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 131
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 131
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 160
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 160
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 161
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 161
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 162
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 162
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 44
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 44
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 159
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 159
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 158
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 158
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 49
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 49
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 173
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 173
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 174
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 174
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 31
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 31
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 172
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 172
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 134
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 134
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 171
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 171
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 170
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 170
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 29
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 29
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 167
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 167
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 169
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 169
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 168
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 168
+					build_only_on_allied = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_bk_tunnel3 = {
+		icon = GFX_decision_generic_industry
+		cost = 45
+		fire_only_once = no
+		days_remove = 70
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_tunnel = 2
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth3_tt
+				check_variable = {
+					HM_RMG_depth > 2
+				}
+			}
+			has_completed_focus = HM_RMG_e_tunnel
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_tunnel_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_tunnel = 1
+			}
+			if = {
+				limit = {
+					owns_state = 175
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 175
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 102
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 102
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 203
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 203
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 63
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 63
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 201
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 201
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 202
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 202
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 166
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 166
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 131
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 131
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 160
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 160
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 161
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 161
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 162
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 162
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 44
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 44
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 159
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 159
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 158
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 158
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 49
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 49
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 173
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 173
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 174
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 174
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 31
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 31
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 172
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 172
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 134
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 134
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 171
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 171
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 170
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 170
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 29
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 29
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 167
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 167
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 169
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 169
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 168
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 168
+					build_only_on_allied = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_bk_tunnel4 = {
+		icon = GFX_decision_generic_industry
+		cost = 55
+		fire_only_once = no
+		days_remove = 85
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_tunnel = 3
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth4_tt
+				check_variable = {
+					HM_RMG_depth > 3
+				}
+			}
+			has_completed_focus = HM_RMG_e_tunnel
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_tunnel_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_tunnel = 1
+			}
+			if = {
+				limit = {
+					owns_state = 175
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 175
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 102
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 102
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 203
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 203
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 63
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 63
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 201
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 201
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 202
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 202
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 166
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 166
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 131
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 131
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 160
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 160
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 161
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 161
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 162
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 162
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 44
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 44
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 159
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 159
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 158
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 158
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 49
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 49
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 173
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 173
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 174
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 174
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 31
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 31
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 172
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 172
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 134
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 134
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 171
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 171
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 170
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 170
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 29
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 29
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 167
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 167
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 169
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 169
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 168
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 168
+					build_only_on_allied = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_bk_tunnel5 = {
+		icon = GFX_decision_generic_industry
+		cost = 65
+		fire_only_once = no
+		days_remove = 100
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_tunnel = 4
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth5_tt
+				check_variable = {
+					HM_RMG_depth > 4
+				}
+			}
+			has_completed_focus = HM_RMG_e_tunnel
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_tunnel_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_tunnel = 1
+			}
+			if = {
+				limit = {
+					owns_state = 175
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 175
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 102
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 102
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 203
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 203
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 63
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 63
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 201
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 201
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 202
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 202
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 166
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 166
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 131
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 131
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 160
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 160
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 161
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 161
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 162
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 162
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 44
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 44
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 159
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 159
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 158
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 158
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 49
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 49
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 173
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 173
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 174
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 174
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 31
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 31
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 172
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 172
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 134
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 134
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 171
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 171
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 170
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 170
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 29
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 29
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 167
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 167
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 169
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 169
+					build_only_on_allied = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 168
+					owns_state = 68
+				}
+				build_railway = {
+					level = 1
+					start_state = 68
+					target_state = 168
+					build_only_on_allied = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_bk_barracks1 = {
+		icon = GFX_decision_generic_civil_support
+		cost = 25
+		fire_only_once = no
+		days_remove = 40
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_barracks = 0
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth1_tt
+				check_variable = {
+					HM_RMG_depth > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_barracks_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_barracks = 1
+			}
+			add_manpower = 10000
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_RMG_bk_barracks2 = {
+		icon = GFX_decision_generic_civil_support
+		cost = 35
+		fire_only_once = no
+		days_remove = 55
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_barracks = 1
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth2_tt
+				check_variable = {
+					HM_RMG_depth > 1
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_barracks_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_barracks = 1
+			}
+			add_manpower = 10000
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_RMG_bk_barracks3 = {
+		icon = GFX_decision_generic_civil_support
+		cost = 45
+		fire_only_once = no
+		days_remove = 70
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_barracks = 2
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth3_tt
+				check_variable = {
+					HM_RMG_depth > 2
+				}
+			}
+			has_completed_focus = HM_RMG_e_barracks
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_barracks_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_barracks = 1
+			}
+			add_manpower = 10000
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_RMG_bk_barracks4 = {
+		icon = GFX_decision_generic_civil_support
+		cost = 55
+		fire_only_once = no
+		days_remove = 85
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_barracks = 3
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth4_tt
+				check_variable = {
+					HM_RMG_depth > 3
+				}
+			}
+			has_completed_focus = HM_RMG_e_barracks
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_barracks_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_barracks = 1
+			}
+			add_manpower = 10000
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_RMG_bk_barracks5 = {
+		icon = GFX_decision_generic_civil_support
+		cost = 65
+		fire_only_once = no
+		days_remove = 100
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_barracks = 4
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth5_tt
+				check_variable = {
+					HM_RMG_depth > 4
+				}
+			}
+			has_completed_focus = HM_RMG_e_barracks
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_barracks_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_barracks = 1
+			}
+			add_manpower = 10000
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_RMG_bk_lab1 = {
+		icon = GFX_decision_generic_research
+		cost = 25
+		fire_only_once = no
+		days_remove = 40
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_lab = 0
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth1_tt
+				check_variable = {
+					HM_RMG_depth > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_lab_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_lab = 1
+			}
+			add_research_slot = 1
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 15
+		}
+	}
+
+	HM_RMG_bk_lab2 = {
+		icon = GFX_decision_generic_research
+		cost = 35
+		fire_only_once = no
+		days_remove = 55
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_lab = 1
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth2_tt
+				check_variable = {
+					HM_RMG_depth > 1
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_lab_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_lab = 1
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 15
+		}
+	}
+
+	HM_RMG_bk_lab3 = {
+		icon = GFX_decision_generic_research
+		cost = 45
+		fire_only_once = no
+		days_remove = 70
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_lab = 2
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth3_tt
+				check_variable = {
+					HM_RMG_depth > 2
+				}
+			}
+			has_completed_focus = HM_RMG_e_lab
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_lab_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_lab = 1
+			}
+			add_research_slot = 1
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 15
+		}
+	}
+
+	HM_RMG_bk_lab4 = {
+		icon = GFX_decision_generic_research
+		cost = 55
+		fire_only_once = no
+		days_remove = 85
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_lab = 3
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth4_tt
+				check_variable = {
+					HM_RMG_depth > 3
+				}
+			}
+			has_completed_focus = HM_RMG_e_lab
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_lab_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_lab = 1
+			}
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 15
+		}
+	}
+
+	HM_RMG_bk_lab5 = {
+		icon = GFX_decision_generic_research
+		cost = 65
+		fire_only_once = no
+		days_remove = 100
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_lab = 4
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth5_tt
+				check_variable = {
+					HM_RMG_depth > 4
+				}
+			}
+			has_completed_focus = HM_RMG_e_lab
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_lab_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_lab = 1
+			}
+			add_research_slot = 1
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 15
+		}
+	}
+
+	HM_RMG_bk_hangar1 = {
+		icon = GFX_decision_generic_air
+		cost = 25
+		fire_only_once = no
+		days_remove = 40
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_hangar = 0
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth1_tt
+				check_variable = {
+					HM_RMG_depth > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_hangar_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_hangar = 1
+			}
+			capital_scope = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 1
+					instant_build = yes
+				}
+			}
+			air_experience = 15
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_bk_hangar2 = {
+		icon = GFX_decision_generic_air
+		cost = 35
+		fire_only_once = no
+		days_remove = 55
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_hangar = 1
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth2_tt
+				check_variable = {
+					HM_RMG_depth > 1
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_hangar_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_hangar = 1
+			}
+			capital_scope = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 1
+					instant_build = yes
+				}
+			}
+			air_experience = 15
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_bk_hangar3 = {
+		icon = GFX_decision_generic_air
+		cost = 45
+		fire_only_once = no
+		days_remove = 70
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_hangar = 2
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth3_tt
+				check_variable = {
+					HM_RMG_depth > 2
+				}
+			}
+			has_completed_focus = HM_RMG_e_hangar
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_hangar_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_hangar = 1
+			}
+			capital_scope = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 1
+					instant_build = yes
+				}
+			}
+			air_experience = 15
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_bk_hangar4 = {
+		icon = GFX_decision_generic_air
+		cost = 55
+		fire_only_once = no
+		days_remove = 85
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_hangar = 3
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth4_tt
+				check_variable = {
+					HM_RMG_depth > 3
+				}
+			}
+			has_completed_focus = HM_RMG_e_hangar
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_hangar_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_hangar = 1
+			}
+			capital_scope = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 1
+					instant_build = yes
+				}
+			}
+			air_experience = 15
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_bk_hangar5 = {
+		icon = GFX_decision_generic_air
+		cost = 65
+		fire_only_once = no
+		days_remove = 100
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_hangar = 4
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth5_tt
+				check_variable = {
+					HM_RMG_depth > 4
+				}
+			}
+			has_completed_focus = HM_RMG_e_hangar
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_hangar_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_hangar = 1
+			}
+			capital_scope = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 1
+					instant_build = yes
+				}
+			}
+			air_experience = 15
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_bk_vault1 = {
+		icon = GFX_decision_generic_confiscation
+		cost = 25
+		fire_only_once = no
+		days_remove = 40
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_vault = 0
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth1_tt
+				check_variable = {
+					HM_RMG_depth > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_vault_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_vault = 1
+			}
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+				add_resource = {
+					type = aluminium
+					amount = 3
+				}
+			}
+			add_fuel = 5000
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_RMG_bk_vault2 = {
+		icon = GFX_decision_generic_confiscation
+		cost = 35
+		fire_only_once = no
+		days_remove = 55
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_vault = 1
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth2_tt
+				check_variable = {
+					HM_RMG_depth > 1
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_vault_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_vault = 1
+			}
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+				add_resource = {
+					type = aluminium
+					amount = 3
+				}
+			}
+			add_fuel = 5000
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_RMG_bk_vault3 = {
+		icon = GFX_decision_generic_confiscation
+		cost = 45
+		fire_only_once = no
+		days_remove = 70
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_vault = 2
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth3_tt
+				check_variable = {
+					HM_RMG_depth > 2
+				}
+			}
+			has_completed_focus = HM_RMG_e_vault
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_vault_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_vault = 1
+			}
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+				add_resource = {
+					type = aluminium
+					amount = 3
+				}
+			}
+			add_fuel = 5000
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_RMG_bk_vault4 = {
+		icon = GFX_decision_generic_confiscation
+		cost = 55
+		fire_only_once = no
+		days_remove = 85
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_vault = 3
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth4_tt
+				check_variable = {
+					HM_RMG_depth > 3
+				}
+			}
+			has_completed_focus = HM_RMG_e_vault
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_vault_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_vault = 1
+			}
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+				add_resource = {
+					type = aluminium
+					amount = 3
+				}
+			}
+			add_fuel = 5000
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_RMG_bk_vault5 = {
+		icon = GFX_decision_generic_confiscation
+		cost = 65
+		fire_only_once = no
+		days_remove = 100
+		visible = {
+			has_country_flag = HM_RMG_complex
+			check_variable = {
+				HM_RMG_vault = 4
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_depth5_tt
+				check_variable = {
+					HM_RMG_depth > 4
+				}
+			}
+			has_completed_focus = HM_RMG_e_vault
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_vault_tt
+			custom_effect_tooltip = HM_RMG_noise_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 4
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				HM_RMG_vault = 1
+			}
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+				add_resource = {
+					type = aluminium
+					amount = 3
+				}
+			}
+			add_fuel = 5000
+			HM_RMG_complex_update = yes
+			custom_effect_tooltip = HM_RMG_carts_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 5
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_RMG_dig2 = {
+		icon = GFX_decision_generic_industry
+		cost = 75
+		fire_only_once = no
+		days_remove = 75
+		visible = {
+			has_completed_focus = HM_RMG_e_dig
+			check_variable = {
+				HM_RMG_depth = 1
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_exc2_tt
+				has_tech = excavation2
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_layer_tt
+			custom_effect_tooltip = HM_RMG_noise_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 12
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			set_variable = {
+				HM_RMG_depth = 2
+			}
+			custom_effect_tooltip = HM_RMG_carts_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			country_event = {
+				id = hm_rmg.1
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	HM_RMG_dig3 = {
+		icon = GFX_decision_generic_industry
+		cost = 100
+		fire_only_once = no
+		days_remove = 90
+		visible = {
+			has_completed_focus = HM_RMG_e_dig
+			check_variable = {
+				HM_RMG_depth = 2
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_exc3_tt
+				has_tech = excavation3
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_layer_tt
+			custom_effect_tooltip = HM_RMG_noise_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 12
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			set_variable = {
+				HM_RMG_depth = 3
+			}
+			custom_effect_tooltip = HM_RMG_carts_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			country_event = {
+				id = hm_rmg.5
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	HM_RMG_dig4 = {
+		icon = GFX_decision_generic_industry
+		cost = 125
+		fire_only_once = no
+		days_remove = 105
+		visible = {
+			has_completed_focus = HM_RMG_e_dig
+			check_variable = {
+				HM_RMG_depth = 3
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_exc4_tt
+				has_tech = excavation4
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_layer_tt
+			custom_effect_tooltip = HM_RMG_noise_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 12
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			set_variable = {
+				HM_RMG_depth = 4
+			}
+			custom_effect_tooltip = HM_RMG_carts_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			country_event = {
+				id = hm_rmg.3
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	HM_RMG_dig5 = {
+		icon = GFX_decision_generic_industry
+		cost = 150
+		fire_only_once = no
+		days_remove = 120
+		visible = {
+			has_completed_focus = HM_RMG_e_dig
+			check_variable = {
+				HM_RMG_depth = 4
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_exc5_tt
+				has_tech = excavation5
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_layer_tt
+			custom_effect_tooltip = HM_RMG_noise_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 12
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			set_variable = {
+				HM_RMG_depth = 5
+			}
+			custom_effect_tooltip = HM_RMG_carts_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			country_event = {
+				id = hm_rmg.4
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	HM_RMG_dig6 = {
+		icon = GFX_decision_generic_industry
+		cost = 150
+		fire_only_once = no
+		days_remove = 120
+		visible = {
+			has_completed_focus = HM_RMG_e_below
+			check_variable = {
+				HM_RMG_depth = 5
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_trust_least45_req
+				NOT = {
+					check_variable = {
+						HM_RMG_trust < 45
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_layer_tt
+			custom_effect_tooltip = HM_RMG_noise_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 12
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			set_variable = {
+				HM_RMG_depth = 6
+			}
+			custom_effect_tooltip = HM_RMG_carts_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			country_event = {
+				id = hm_rmg.6
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	HM_RMG_dig7 = {
+		icon = GFX_decision_generic_industry
+		cost = 150
+		fire_only_once = no
+		days_remove = 120
+		visible = {
+			has_completed_focus = HM_RMG_e_below
+			check_variable = {
+				HM_RMG_depth = 6
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_trust_least65_req
+				NOT = {
+					check_variable = {
+						HM_RMG_trust < 65
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_dig_layer_tt
+			custom_effect_tooltip = HM_RMG_noise_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 12
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			set_variable = {
+				HM_RMG_depth = 7
+			}
+			custom_effect_tooltip = HM_RMG_carts_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 15
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			country_event = {
+				id = hm_rmg.7
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+}
+
+HM_RMG_deep_category = {
+	HM_RMG_xp_loud = {
+		icon = GFX_decision_generic_factory
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 40
+		visible = {
+			NOT = {
+				has_idea = HM_RMG_p_loud_idea
+			}
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_p_quiet_idea
+				}
+				remove_ideas = HM_RMG_p_quiet_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_p_mole_idea
+				}
+				remove_ideas = HM_RMG_p_mole_idea
+			}
+			add_ideas = HM_RMG_p_loud_idea
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_RMG_xp_quiet = {
+		icon = GFX_decision_generic_protection
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 40
+		visible = {
+			NOT = {
+				has_idea = HM_RMG_p_quiet_idea
+			}
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_p_loud_idea
+				}
+				remove_ideas = HM_RMG_p_loud_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_p_mole_idea
+				}
+				remove_ideas = HM_RMG_p_mole_idea
+			}
+			add_ideas = HM_RMG_p_quiet_idea
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 12
+				check_variable = {
+					HM_RMG_noise > 49
+				}
+			}
+		}
+	}
+
+	HM_RMG_xp_mole = {
+		icon = GFX_decision_generic_civil_support
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 40
+		visible = {
+			NOT = {
+				has_idea = HM_RMG_p_mole_idea
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_trust_least35_req
+				NOT = {
+					check_variable = {
+						HM_RMG_trust < 35
+					}
+				}
+			}
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_idea = HM_RMG_p_loud_idea
+				}
+				remove_ideas = HM_RMG_p_loud_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_RMG_p_quiet_idea
+				}
+				remove_ideas = HM_RMG_p_quiet_idea
+			}
+			add_ideas = HM_RMG_p_mole_idea
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	HM_RMG_x_mush = {
+		icon = GFX_decision_generic_welfare
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 35
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_trust_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_trust = 10
+				}
+				clamp_variable = {
+					var = HM_RMG_trust
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_x_smelt = {
+		icon = GFX_decision_generic_industry
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_carts_least20_req
+				NOT = {
+					check_variable = {
+						HM_RMG_carts < 20
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_carts_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = -20
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_RMG_noise_up3_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 3
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 6
+				}
+				add_resource = {
+					type = tungsten
+					amount = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_RMG_x_guns = {
+		icon = GFX_decision_generic_army_support
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_carts_least20_req
+				NOT = {
+					check_variable = {
+						HM_RMG_carts < 20
+					}
+				}
+			}
+			check_variable = {
+				HM_RMG_armory > 0
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_carts_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = -20
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1800
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 90
+			}
+			add_equipment_to_stockpile = {
+				type = anti_tank_equipment_1
+				amount = 40
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_RMG_x_mint = {
+		icon = GFX_decision_generic_fundraising
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_carts_least15_req
+				NOT = {
+					check_variable = {
+						HM_RMG_carts < 15
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_carts_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = -15
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = 60
+		}
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+	HM_RMG_x_prop = {
+		icon = GFX_decision_generic_fortification
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 30
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_carts_least15_req
+				NOT = {
+					check_variable = {
+						HM_RMG_carts < 15
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_carts_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = -15
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_RMG_noise_down25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = -25
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 15
+				check_variable = {
+					HM_RMG_noise > 44
+				}
+			}
+		}
+	}
+
+	HM_RMG_x_lamp = {
+		icon = GFX_decision_generic_operation
+		cost = 30
+		fire_only_once = no
+		days_remove = 30
+		days_re_enable = 60
+		visible = {
+			check_variable = {
+				HM_RMG_depth > 3
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_noise_up2_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 2
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				22 = {
+					country_event = {
+						id = hm_rmg.11
+					}
+				}
+				20 = {
+					country_event = {
+						id = hm_rmg.12
+					}
+				}
+				20 = {
+					country_event = {
+						id = hm_rmg.13
+					}
+				}
+				20 = {
+					country_event = {
+						id = hm_rmg.14
+					}
+				}
+				18 = {
+					country_event = {
+						id = hm_rmg.15
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+}
+
+HM_RMG_desk_category = {
+	HM_RMG_y_pat = {
+		icon = GFX_decision_generic_army_support
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 35
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_rep_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_rep = 12
+				}
+				clamp_variable = {
+					var = HM_RMG_rep
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_RMG_y_spy = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 20
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_RMG_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				OR = {
+					is_neighbor_of = ROOT
+					AND = {
+						ROOT = {
+							has_country_flag = HM_RMG_stage5
+						}
+						NOT = {
+							any_owned_state = {
+								OR = {
+									HM_region_west = yes
+									HM_region_east = yes
+								}
+							}
+						}
+					}
+				}
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_RMG_stage2
+						}
+						any_owned_state = {
+							HM_region_mountain = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_RMG_stage3
+						}
+						any_owned_state = {
+							HM_region_west = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_RMG_stage4
+						}
+						any_owned_state = {
+							HM_region_east = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_RMG_stage5
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 30
+		days_re_enable = 110
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RMG_rep_least5_req
+				NOT = {
+					check_variable = {
+						HM_RMG_rep < 5
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_rep_down5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_rep = -5
+				}
+				clamp_variable = {
+					var = HM_RMG_rep
+					min = 0
+					max = 100
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = HM_RMG_rep_up14_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_rep = 14
+				}
+				clamp_variable = {
+					var = HM_RMG_rep
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				add_stability = -0.04
+				add_command_power = -10
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+}
+
+HM_RMG_test_category = {
+	HM_RMG_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RMG_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_RMG_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RMG_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_RMG_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_stage4 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RMG_stage4
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_RMG_stage4
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_stage5 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RMG_stage5
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_RMG_stage5
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_path_staff = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RMG_path_staff
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_RMG_take_staff = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_path_states = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RMG_path_states
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_RMG_take_states = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_path_faith = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RMG_path_faith
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_RMG_take_faith = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_path_under = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RMG_path_under
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_RMG_take_under = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_carts = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_carts_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_carts = 100
+				}
+				clamp_variable = {
+					var = HM_RMG_carts
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_RMG_rep_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_rep = 100
+				}
+				clamp_variable = {
+					var = HM_RMG_rep
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_trust = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_trust_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_trust = 100
+				}
+				clamp_variable = {
+					var = HM_RMG_trust
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_noise = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_noise_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = 100
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_hush = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RMG_noise_down100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RMG_noise = -100
+				}
+				clamp_variable = {
+					var = HM_RMG_noise
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_deep5 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			set_variable = {
+				HM_RMG_depth = 5
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RMG_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

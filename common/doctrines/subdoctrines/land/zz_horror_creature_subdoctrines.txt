@@ -1,0 +1,326 @@
+# horror: the branches of Anomalous Creature Warfare
+creature_swarm = {
+	track = creature_pack
+	name = SUBDOCTRINE_CREATURE_SWARM
+	description = SUBDOCTRINE_CREATURE_SWARM_DESC
+	icon = GFX_doctrine_creature_swarm_medium
+
+	xp_cost = 100
+	xp_type = army
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	category_anomalous_creatures = { supply_consumption = -0.01 }
+	land_reinforce_rate = 0.02
+
+	rewards = {
+		new_litters = {
+			training_time_army_factor = -0.10
+			conscription_factor = 0.05
+		}
+		shoulder_to_shoulder = {
+			anomalous_creature = { combat_width = -0.2 }
+		}
+		over_their_own = {
+			land_reinforce_rate = 0.05
+			enable_tactic = tactic_human_wave_tactics
+		}
+		feed_the_wounded = {
+			casualty_trickleback = 0.10
+			category_anomalous_creatures = { max_strength_factor = 0.05 }
+		}
+		no_end_of_them = {
+			anomalous_creature = { max_organisation = 10 soft_attack = 0.05 }
+		}
+	}
+}
+
+creature_ambush = {
+	track = creature_pack
+	name = SUBDOCTRINE_CREATURE_AMBUSH
+	description = SUBDOCTRINE_CREATURE_AMBUSH_DESC
+	icon = GFX_doctrine_creature_ambush_medium
+
+	xp_cost = 100
+	xp_type = army
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	category_anomalous_creatures = { entrenchment = 0.2 }
+	initiative_factor = 0.05
+
+	rewards = {
+		perfectly_still = {
+			max_dig_in = 5
+			dig_in_speed_factor = 0.10
+		}
+		the_wrong_path = {
+			enable_tactic = tactic_elastic_defense
+			category_anomalous_creatures = { defense = 0.10 }
+		}
+		night_eyes = {
+			land_night_attack = 0.20
+		}
+		wait_for_the_last_man = {
+			anomalous_creature = { soft_attack = 0.10 breakthrough = 0.10 }
+		}
+		nobody_comes_back = {
+			enable_tactic = tactic_backhand_blow
+			category_anomalous_creatures = { max_organisation = 5 defense = 0.05 }
+		}
+	}
+}
+
+creature_first_blood = {
+	track = creature_pack
+	name = SUBDOCTRINE_CREATURE_FIRST_BLOOD
+	description = SUBDOCTRINE_CREATURE_FIRST_BLOOD_DESC
+	icon = GFX_doctrine_creature_first_blood_medium
+
+	xp_cost = 100
+	xp_type = army
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	category_anomalous_creatures = { breakthrough = 0.10 }
+
+	rewards = {
+		smell_of_fear = {
+			anomalous_creature = { soft_attack = 0.05 }
+			enable_tactic = tactic_infantry_charge
+		}
+		teeth_and_claws = {
+			anomalous_creature = { soft_attack = 0.10 }
+		}
+		into_the_trench = {
+			anomalous_creature = { breakthrough = 0.15 }
+			land_bunker_effectiveness_factor = -0.10
+		}
+		the_taste = {
+			org_loss_at_low_org_factor = -0.10
+			anomalous_creature = { max_organisation = 5 }
+		}
+		red_morning = {
+			enable_tactic = tactic_relentless_assault
+			category_anomalous_creatures = { soft_attack = 0.05 hard_attack = 0.10 }
+		}
+	}
+}
+
+creature_running_hunt = {
+	track = creature_hunt
+	name = SUBDOCTRINE_CREATURE_RUNNING_HUNT
+	description = SUBDOCTRINE_CREATURE_RUNNING_HUNT_DESC
+	icon = GFX_doctrine_creature_running_hunt_medium
+
+	xp_cost = 100
+	xp_type = army
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	army_speed_factor = 0.05
+	fast_anomalous_creature = { maximum_speed = 0.05 }
+
+	rewards = {
+		all_night = {
+			org_loss_when_moving = -0.15
+		}
+		at_the_heels = {
+			fast_anomalous_creature = { breakthrough = 0.15 }
+			enable_tactic = tactic_unexpected_thrust
+		}
+		eat_on_the_way = {
+			category_anomalous_creatures = { supply_consumption = -0.02 }
+			no_supply_grace = 48
+		}
+		run_with_the_pack = {
+			anomalous_creature = { maximum_speed = 0.10 }
+			fast_anomalous_creature = { max_organisation = 10 }
+		}
+		nowhere_to_run = {
+			army_speed_factor = 0.05
+			fast_anomalous_creature = { soft_attack = 0.10 hard_attack = 0.10 }
+		}
+	}
+}
+
+creature_circle = {
+	track = creature_hunt
+	name = SUBDOCTRINE_CREATURE_CIRCLE
+	description = SUBDOCTRINE_CREATURE_CIRCLE_DESC
+	icon = GFX_doctrine_creature_circle_medium
+
+	xp_cost = 100
+	xp_type = army
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	recon_factor = 0.10
+	fast_anomalous_creature = { soft_attack = 0.05 }
+
+	rewards = {
+		show_yourself = {
+			initiative_factor = 0.05
+			enable_tactic = tactic_overwhelming_fire
+		}
+		ring_of_eyes = {
+			fast_anomalous_creature = { recon = 0.2 }
+			planning_speed = 0.10
+		}
+		cut_the_weak_one = {
+			coordination_bonus = 0.05
+			fast_anomalous_creature = { breakthrough = 0.10 }
+		}
+		close = {
+			category_anomalous_creatures = { soft_attack = 0.05 breakthrough = 0.05 }
+		}
+		no_way_out = {
+			enable_tactic = tactic_masterful_blitz
+			fast_anomalous_creature = { max_organisation = 10 }
+		}
+	}
+}
+
+creature_rams = {
+	track = creature_giants
+	name = SUBDOCTRINE_CREATURE_RAMS
+	description = SUBDOCTRINE_CREATURE_RAMS_DESC
+	icon = GFX_doctrine_creature_rams_medium
+
+	xp_cost = 100
+	xp_type = army
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	large_anomalous_creature = { breakthrough = 0.10 }
+
+	rewards = {
+		head_first = {
+			land_bunker_effectiveness_factor = -0.15
+		}
+		trample = {
+			large_anomalous_creature = { soft_attack = 0.10 }
+		}
+		turn_them_over = {
+			large_anomalous_creature = { hard_attack = 0.15 ap_attack = 0.10 }
+		}
+		follow_the_big_ones = {
+			category_anomalous_creatures = { breakthrough = 0.10 max_organisation = 3 }
+			enable_tactic = tactic_planned_attack
+		}
+		nothing_left_standing = {
+			large_anomalous_creature = { soft_attack = 0.10 breakthrough = 0.15 }
+		}
+	}
+}
+
+creature_walls = {
+	track = creature_giants
+	name = SUBDOCTRINE_CREATURE_WALLS
+	description = SUBDOCTRINE_CREATURE_WALLS_DESC
+	icon = GFX_doctrine_creature_walls_medium
+
+	xp_cost = 100
+	xp_type = army
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	large_anomalous_creature = { defense = 0.20 }
+
+	rewards = {
+		thick_hides = {
+			large_anomalous_creature = { armor_value = 0.10 }
+			fast_anomalous_creature = { armor_value = 0.10 }
+		}
+		they_mend = {
+			large_anomalous_creature = { max_strength_factor = 0.10 }
+		}
+		lie_down_in_the_road = {
+			category_anomalous_creatures = { entrenchment = 0.2 defense = 0.05 }
+		}
+		stand_over_the_young = {
+			large_anomalous_creature = { max_organisation = 5 }
+			anomalous_creature = { max_organisation = 5 }
+		}
+		hills_that_walk = {
+			large_anomalous_creature = { armor_value = 0.10 breakthrough = 0.10 }
+			enable_tactic = tactic_overwhelming_fire
+		}
+	}
+}
+
+creature_terror = {
+	track = creature_dread
+	name = SUBDOCTRINE_CREATURE_TERROR
+	description = SUBDOCTRINE_CREATURE_TERROR_DESC
+	icon = GFX_doctrine_creature_terror_medium
+
+	xp_cost = 100
+	xp_type = army
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	land_night_attack = 0.10
+	enable_tactic = tactic_barrage
+
+	rewards = {
+		voices_in_the_dark = {
+			initiative_factor = 0.05
+			land_night_attack = 0.10
+		}
+		empty_foxholes = {
+			recon_factor = 0.10
+			equipment_capture_factor = 0.03
+		}
+		what_they_left = {
+			category_anomalous_creatures = { soft_attack = 0.05 }
+			war_support_factor = 0.05
+		}
+		the_line_breaks = {
+			category_anomalous_creatures = { breakthrough = 0.10 }
+		}
+		do_not_look_at_it = {
+			category_anomalous_creatures = { soft_attack = 0.05 hard_attack = 0.05 }
+			pocket_penalty = -0.10
+		}
+	}
+}
+
+creature_lairs = {
+	track = creature_dread
+	name = SUBDOCTRINE_CREATURE_LAIRS
+	description = SUBDOCTRINE_CREATURE_LAIRS_DESC
+	icon = GFX_doctrine_creature_lairs_medium
+
+	xp_cost = 100
+	xp_type = army
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	dig_in_speed_factor = 0.10
+	no_supply_grace = 48
+
+	rewards = {
+		larders = {
+			supply_consumption_factor = -0.05
+			out_of_supply_factor = -0.10
+		}
+		dig_deeper = {
+			max_dig_in = 5
+			category_anomalous_creatures = { entrenchment = 0.2 }
+		}
+		used_to_worse = {
+			winter_attrition_factor = -0.15
+			heat_attrition_factor = -0.15
+			attrition = -0.10
+		}
+		tunnels_to_the_rear = {
+			terrain_penalty_reduction = 0.10
+			enable_tactic = tactic_elastic_defense
+		}
+		home_ground = {
+			category_anomalous_creatures = { defense = 0.10 max_organisation = 5 }
+		}
+	}
+}
+

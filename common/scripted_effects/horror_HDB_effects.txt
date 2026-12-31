@@ -1,0 +1,67 @@
+# The Hidebehind overhaul. Built by kit/build_kit.py
+HM_HDB_take_many = {
+	hidden_effect = {
+		clr_country_flag = HM_HDB_path_one
+		set_country_flag = HM_HDB_path_many
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_HDB_rule_one_idea
+		}
+		remove_ideas = HM_HDB_rule_one_idea
+	}
+
+	add_ideas = HM_HDB_rule_many_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_HDB_party_TheHidebehind
+		name = HM_HDB_party_TheHidebehind
+	}
+
+}
+
+HM_HDB_take_one = {
+	hidden_effect = {
+		clr_country_flag = HM_HDB_path_many
+		set_country_flag = HM_HDB_path_one
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_HDB_rule_many_idea
+		}
+		remove_ideas = HM_HDB_rule_many_idea
+	}
+
+	add_ideas = HM_HDB_rule_one_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_HDB_party_TheHidebehind
+		name = HM_HDB_party_TheHidebehind
+	}
+
+}
+

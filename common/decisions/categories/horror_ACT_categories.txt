@@ -1,0 +1,28 @@
+# Alabama-Coushatta overhaul. Built by kit/build_kit.py
+HM_ACT_trail_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 95
+	allowed = {
+		original_tag = ACT
+	}
+
+	visible = {
+		has_country_flag = HM_ACT_started
+	}
+
+}
+
+HM_ACT_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = ACT
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

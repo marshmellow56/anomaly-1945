@@ -1,0 +1,25 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = ARC
+				}
+				ARC = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_ARC_opening_sent
+							}
+						}
+						set_country_flag = HM_ARC_opening_sent
+						country_event = {
+							id = hm_arc_open.1
+							days = 2
+						}
+					}
+				}
+			}
+		}
+	}
+}

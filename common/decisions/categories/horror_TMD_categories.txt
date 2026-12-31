@@ -1,0 +1,28 @@
+# Anderson's New Raiders overhaul. Built by kit/build_kit.py
+HM_TMD_camp_category = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 95
+	allowed = {
+		original_tag = TMD
+	}
+
+	visible = {
+		has_country_flag = HM_TMD_started
+	}
+
+}
+
+HM_TMD_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = TMD
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

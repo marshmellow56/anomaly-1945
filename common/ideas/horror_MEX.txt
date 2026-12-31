@@ -1,0 +1,486 @@
+# Mexican Government overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_MEX_prob1_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.2
+				stability_factor = -0.1
+				supply_consumption_factor = 0.15
+			}
+		}
+		HM_MEX_prob1b_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.1
+				stability_factor = -0.05
+				supply_consumption_factor = 0.075
+			}
+		}
+		HM_MEX_prob2_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.2
+				production_speed_buildings_factor = -0.15
+				trade_opinion_factor = -0.2
+			}
+		}
+		HM_MEX_prob2b_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.1
+				production_speed_buildings_factor = -0.075
+				trade_opinion_factor = -0.1
+			}
+		}
+		HM_MEX_rule_a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				army_org_factor = 0.06
+				political_power_factor = 0.08
+				compliance_growth = -0.1
+			}
+		}
+		HM_MEX_rule_b_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				research_speed_factor = 0.06
+				trade_opinion_factor = 0.15
+			}
+		}
+		HM_MEX_rule_c_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				trade_opinion_factor = 0.2
+				army_core_defence_factor = 0.08
+			}
+		}
+		HM_MEX_rule_d_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				monthly_population = 0.2
+				trade_opinion_factor = -0.2
+			}
+		}
+		HM_MEX_rule_e_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				conscription_factor = 0.12
+				stability_factor = -0.04
+				trade_opinion_factor = -0.2
+			}
+		}
+		HM_MEX_rule_f_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.08
+				weekly_manpower = 80
+				army_attack_against_major_factor = 0.08
+				stability_factor = -0.06
+			}
+		}
+		HM_MEX_a2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+				experience_gain_army_factor = 0.1
+			}
+		}
+		HM_MEX_a3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				army_org_factor = 0.08
+				political_power_factor = 0.1
+			}
+		}
+		HM_MEX_b2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				compliance_growth = 0.2
+			}
+		}
+		HM_MEX_b3_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_MEX_c2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		HM_MEX_c3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				industrial_capacity_factory = 0.1
+				trade_opinion_factor = 0.15
+			}
+		}
+		HM_MEX_d2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.12
+				planning_speed = 0.15
+			}
+		}
+		HM_MEX_d3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+				army_morale_factor = 0.1
+				war_support_factor = 0.08
+			}
+		}
+		HM_MEX_e2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_capture_factor = 0.15
+				required_garrison_factor = -0.2
+			}
+		}
+		HM_MEX_e3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				breakthrough_factor = 0.08
+				war_support_factor = 0.1
+			}
+		}
+		HM_MEX_f2_idea = {
+			picture = generic_naval_invasion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				river_crossing_factor = 0.25
+				enemy_attrition = 0.12
+				max_dig_in_factor = 0.15
+			}
+		}
+		HM_MEX_f3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				land_night_attack = 0.15
+				army_morale_factor = 0.12
+			}
+		}
+		HM_MEX_union_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				defensive_war_stability_factor = 0.15
+				compliance_growth = 0.15
+			}
+		}
+		HM_MEX_s2_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				monthly_population = 0.15
+				compliance_growth = 0.15
+			}
+		}
+		HM_MEX_s3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				consumer_goods_factor = -0.03
+				casualty_trickleback = 0.15
+			}
+		}
+		HM_MEX_m1_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.15
+			}
+		}
+		HM_MEX_m3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_fuel_consumption_factor = -0.1
+			}
+		}
+		HM_MEX_m4_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.1
+				out_of_supply_factor = -0.1
+			}
+		}
+		HM_MEX_n1_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_conversion_speed = 0.1
+			}
+		}
+		HM_MEX_n3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				production_lack_of_resource_penalty_factor = -0.1
+			}
+		}
+		HM_MEX_n4_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.08
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_MEX_o3_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.1
+			}
+		}
+		HM_MEX_o4_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				air_home_defence_factor = 0.15
+				experience_gain_air_factor = 0.1
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,143 @@
+# The California Liberation Army overhaul. Built by kit/build_kit.py
+HM_CLA_take_commune = {
+	hidden_effect = {
+		clr_country_flag = HM_CLA_path_wob
+		clr_country_flag = HM_CLA_path_stalin
+		set_country_flag = HM_CLA_path_commune
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CLA_rule_wob_idea
+		}
+		remove_ideas = HM_CLA_rule_wob_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CLA_rule_stalin_idea
+		}
+		remove_ideas = HM_CLA_rule_stalin_idea
+	}
+
+	add_ideas = HM_CLA_rule_commune_idea
+	add_popularity = {
+		ideology = communism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_CLA_commune
+	set_party_name = {
+		ideology = communism
+		long_name = HM_CLA_party_CaliforniaLiberationArmy
+		name = HM_CLA_party_CaliforniaLiberationArmy
+	}
+
+	promote_character = {
+		character = HM_CLA_bridges
+		ideology = marxism
+	}
+
+}
+
+HM_CLA_take_wob = {
+	hidden_effect = {
+		clr_country_flag = HM_CLA_path_commune
+		clr_country_flag = HM_CLA_path_stalin
+		set_country_flag = HM_CLA_path_wob
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CLA_rule_commune_idea
+		}
+		remove_ideas = HM_CLA_rule_commune_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CLA_rule_stalin_idea
+		}
+		remove_ideas = HM_CLA_rule_stalin_idea
+	}
+
+	add_ideas = HM_CLA_rule_wob_idea
+	add_popularity = {
+		ideology = anarchist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anarchist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_CLA_union
+	set_party_name = {
+		ideology = anarchist
+		long_name = HM_CLA_party_IndustrialWorkersoftheWorld
+		name = HM_CLA_party_IndustrialWorkersoftheWorld
+	}
+
+}
+
+HM_CLA_take_stalin = {
+	hidden_effect = {
+		clr_country_flag = HM_CLA_path_commune
+		clr_country_flag = HM_CLA_path_wob
+		set_country_flag = HM_CLA_path_stalin
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CLA_rule_commune_idea
+		}
+		remove_ideas = HM_CLA_rule_commune_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CLA_rule_wob_idea
+		}
+		remove_ideas = HM_CLA_rule_wob_idea
+	}
+
+	add_ideas = HM_CLA_rule_stalin_idea
+	add_popularity = {
+		ideology = communism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_CLA_stalin
+	set_party_name = {
+		ideology = communism
+		long_name = HM_CLA_party_Stalinists
+		name = HM_CLA_party_Stalinists
+	}
+
+	HM_CLA_schneiderman = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = stalinism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+

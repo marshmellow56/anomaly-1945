@@ -1,0 +1,28 @@
+state={
+	id=21
+	name="STATE_21"
+	resources={
+		steel=2
+	}
+
+	history={
+		owner = MEX
+		add_core_of = MEX
+		victory_points = { 4269 40 }
+		victory_points = { 8889 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 4
+			arms_factory = 2
+			air_base = 3
+			anti_air_building = 1
+		}
+	}
+
+	provinces={
+		723 1291 1521 1891 2082 2247 2400 2945 3193 3291 3295 3584 4083 4216 4269 4363 4668 4876 4889 4934 5016 5040 5060 5104 5155 5333 5453 5651 5810 5836 5917 8789 8798 8805 8811 8831 8843 8844 8846 8847 8862 8864 8865 8869 8873 8875 8886 8887 8889 8890 8892 8899 8900 8911 8913 8922 8931 8935 
+	}
+	manpower=3500000
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

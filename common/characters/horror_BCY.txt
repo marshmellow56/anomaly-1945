@@ -1,0 +1,165 @@
+# The Burning City overhaul. Built by kit/build_kit.py
+characters = {
+	HM_BCY_witch = {
+		name = HM_BCY_witch
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BCY_witch
+				small = GFX_portrait_HM_BCY_witch_small
+			}
+			army = {
+				large = GFX_portrait_HM_BCY_witch
+				small = GFX_portrait_HM_BCY_witch_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BCY_witch
+				small = GFX_portrait_HM_BCY_witch_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BCY_witch_political_advisor
+			allowed = {
+				original_tag = BCY
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BCY_pastor = {
+		name = HM_BCY_pastor
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BCY_pastor
+				small = GFX_portrait_HM_BCY_pastor_small
+			}
+			army = {
+				large = GFX_portrait_HM_BCY_pastor
+				small = GFX_portrait_HM_BCY_pastor_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BCY_pastor
+				small = GFX_portrait_HM_BCY_pastor_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BCY_pastor_political_advisor
+			allowed = {
+				original_tag = BCY
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BCY_marshal = {
+		name = HM_BCY_marshal
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BCY_marshal
+				small = GFX_portrait_HM_BCY_marshal_small
+			}
+			army = {
+				large = GFX_portrait_HM_BCY_marshal
+				small = GFX_portrait_HM_BCY_marshal_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BCY_marshal
+				small = GFX_portrait_HM_BCY_marshal_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_BCY_marshal_high_command
+			ledger = army
+			allowed = {
+				original_tag = BCY
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { offensive_doctrine }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_BCY_smith = {
+		name = HM_BCY_smith
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BCY_smith
+				small = GFX_portrait_HM_BCY_smith_small
+			}
+			army = {
+				large = GFX_portrait_HM_BCY_smith
+				small = GFX_portrait_HM_BCY_smith_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BCY_smith
+				small = GFX_portrait_HM_BCY_smith_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_BCY_smith_political_advisor
+			allowed = {
+				original_tag = BCY
+			}
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BCY_clerk = {
+		name = HM_BCY_clerk
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BCY_clerk
+				small = GFX_portrait_HM_BCY_clerk_small
+			}
+			army = {
+				large = GFX_portrait_HM_BCY_clerk
+				small = GFX_portrait_HM_BCY_clerk_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BCY_clerk
+				small = GFX_portrait_HM_BCY_clerk_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_BCY_clerk_theorist
+			ledger = army
+			allowed = {
+				original_tag = BCY
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

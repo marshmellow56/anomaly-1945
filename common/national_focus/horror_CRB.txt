@@ -1,0 +1,35 @@
+# The Harbor Sleeps: frozen. Nothing here can be taken.
+focus_tree = {
+	id = HM_CRB_focus
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = CRB
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+
+	initial_show_position = {
+		focus = HM_CRB_dormant
+	}
+
+	focus = {
+		id = HM_CRB_dormant
+		icon = GFX_goal_generic_dangerous_deal
+		x = 0
+		y = 0
+		cost = 10
+		available = {
+			always = no
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+		}
+	}
+}

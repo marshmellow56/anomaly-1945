@@ -1,0 +1,424 @@
+# Commander names for the anomalies.
+
+ALM = {
+	male = {
+		names = { "Old" "Horned" "Mudbelly" "Brine" "Gulping" "Salt-Eyed" "Grunt" "Bubbling" }
+	}
+	female = {
+		names = { "Mother" "Sister" }
+	}
+	surnames = { "Alkali" "Cattle-Eater" "of the Green Fog" "Reedjaw" "Sinkhole" "of the White Shore" "Bonewallow" "Mireback" }
+}
+
+BDG = {
+	male = {
+		names = { "Mister" "Doctor" "Dripping" "Unraveled" "Hitchhiking" "Seeping" "Patient" "Stumbling" }
+	}
+	female = {
+		names = { "Nurse" "Widow" }
+	}
+	surnames = { "Gauze" "Linen" "Rot" "Tourniquet" "Suture" "Dressing" "of Cannon Beach" "Splint" }
+}
+
+BHM = {
+	male = {
+		names = { "Granite" "President" "Founding" "Unfinished" "Blasted" "Founder" "Chiseled" "Patriot" }
+	}
+	female = {
+		names = { "Lady" "Stone" }
+	}
+	surnames = { "Cliffjaw" "Dynamite" "Cold-Eye" "of the Fifth Face" "Rubble" "Marble-Tongue" "Halfcarved" "Scree" }
+}
+
+BLM = {
+	male = {
+		names = { "Deacon" "Sunken" "Elder" "Finned" "Coldwater" "Silent" "Ferryman" "Barnabas" }
+	}
+	female = {
+		names = { "Drowned" "Blue" }
+	}
+	surnames = { "Fishhook" "Longneck" "Under-the-Ice" "Netbreaker" "Deepwell" "of Bear Lake" "Siltmouth" "Raspberry" }
+}
+
+
+BNZ = {
+	male = {
+		names = { "Foreman" "Hired" "Overseer" "Thresher" "Salaried" "Dayshift" "Nightshift" "Combine" }
+	}
+	female = {
+		names = { "Cook" "Milkmaid" }
+	}
+	surnames = { "Chaff" "Sickle" "Furrow" "Overtime" "Handless" "Silo" "Paymaster" "Grainlung" }
+}
+
+CBR = {
+	male = {
+		names = { "Thirsty" "Flaco" "Seco" "Colmillo" "Spined" "Empty" "Hopping" "Sediento" }
+	}
+	female = {
+		names = { "Flaca" "Sedienta" }
+	}
+	surnames = { "Goatbane" "Sangre" "Three-Holes" "Dry-Wash" "Espinas" "Veinfinder" "Last-Drop" "Huesos" }
+}
+
+CRB = {
+	male = {
+		names = { "Admiral" "Commodore" "Barnacled" "Boiled" "Bosun" "Clicking" "Sideways" "Captain" }
+	}
+	female = {
+		names = { "Brood-Mother" "Softshell" }
+	}
+	surnames = { "Pincer" "Old Bay" "Carapace" "Dockeater" "Mandible" "Chesapeake" "Moult" "Bilge" }
+}
+
+DET = {
+	male = {
+		names = { "Vacant" "Idling" "Foreclosed" "Driverless" "Chrome" "Foreman" "Nightshift" "Condemned" }
+	}
+	female = {
+		names = { "Neon" "Dispatcher" }
+	}
+	surnames = { "Headlight" "Woodward" "Boulevard" "Exhaust" "No-Exit" "Cadillac" "Streetlamp" "Doorway" }
+}
+
+EYE = {
+	male = {
+		names = { "Russet" "Blinking" "Lidless" "Starchy" "Unpeeled" "Staring" "Sprouted" "Spud" }
+	}
+	female = {
+		names = { "Weeping" "Golden" }
+	}
+	surnames = { "Thousand-Eye" "Cellar" "Rootvein" "Never-Blinks" "Tuber" "Pupil" "Snake River" "Underfield" }
+}
+
+FAC = {
+	male = {
+		names = { "Frowning" "Looming" "Echoing" "Craggy" "Watching" "Upturned" "Bearded" "Grinning" }
+	}
+	female = {
+		names = { "Smiling" "Whispering" }
+	}
+	surnames = { "Bitterroot" "Landslide" "Jawbone" "Browridge" "Valleyteeth" "Avalanche" "Knows-You" "Profile" }
+}
+
+FGC = {
+	male = {
+		names = { "Guide" "Ranger" "Tourist" "Smiling" "Scenic" "Souvenir" "Shadowless" "Hollow" }
+	}
+	female = {
+		names = { "Hostess" "Photogenic" }
+	}
+	surnames = { "Rimwalker" "Too-Close" "Postcard" "Echo" "Southrim" "Gullet" "Lookout" "Long-Way-Down" }
+}
+
+FTN = {
+	male = {
+		names = { "Brother" "Uncle" "Firstborn" "Antlered" "Frostbitten" "Starving" "Grandfather" "Cousin" }
+	}
+	female = {
+		names = { "Sister" "Auntie" }
+	}
+	surnames = { "Borrowed-Skin" "Longnight" "Hollowbelly" "Snowblind" "Thin-Ice" "Lipless" "of the Larder" "Marrow" }
+}
+
+HOR = {
+	male = {
+		names = { "Singing" "Roaming" "Cowpoke" "Grazing" "Cheerful" "Humming" "Cloudless" "Drover" }
+	}
+	female = {
+		names = { "Songbird" "Prairie" }
+	}
+	surnames = { "Antelope" "Seldom" "Discouraging" "All-Day" "Last-Verse" "Buffalo" "Stampede" "Deer-and-Dust" }
+}
+
+
+LHP = {
+	male = {
+		names = { "Pa" "Brother" "Reverend" "Schoolmaster" "Neighbor" "Uncle" "Little" "Grandpa" }
+	}
+	female = {
+		names = { "Ma" "Sister" }
+	}
+	surnames = { "Axe" "Lamplight" "Suppertime" "Butterchurn" "Woodpile" "Rootcellar" "Sunday-Best" "Bonnet" }
+}
+
+LLO = {
+	male = {
+		names = { "Ahogado" "Pale" "Barefoot" "Lost" "Dripping" "Muddy" "Huérfano" "Little" }
+	}
+	female = {
+		names = { "Weeping" "Llorosa" }
+	}
+	surnames = { "Lágrimas" "Riverbed" "del Río" "Acequia" "Undertow" "Not-Her-Son" "Lullaby" "Coldhand" }
+}
+
+LWM = {
+	male = {
+		names = { "Billy" "Shaggy" "Scaly" "Horned" "Bleating" "Gruff" "Furious" "Buck" }
+	}
+	female = {
+		names = { "Nanny" "Ewe" }
+	}
+	surnames = { "Tirethrower" "Greer" "Hoofhammer" "Teenbane" "Bridgekeeper" "Cloven" "Roadkill" "Lakeside" }
+}
+
+MTN = {
+	male = {
+		names = { "Saint" "Apostle" "Blessed" "Pilgrim" "Molten" "Martyr" "Prophet" "Barefoot" }
+	}
+	female = {
+		names = { "Abbess" "Holy" }
+	}
+	surnames = { "Glacier" "Lahar" "Cinder" "Crevasse" "of the First Sermon" "Tahoma" "Firevein" "Summit" }
+}
+
+NDW = {
+	male = {
+		names = { "First" "Segmented" "Ringed" "Second" "Blind" "Divided" "Burrowing" "Acid" }
+	}
+	female = {
+		names = { "Brood-Mother" "Egg-Heavy" }
+	}
+	surnames = { "Half" "Other-Half" "Underroad" "Sinkhole" "Manytooth" "Sandswallow" "Tremor" "Coil" }
+}
+
+NGD = {
+	male = {
+		names = { "Ripe" "Grafted" "Adam" "Seeded" "Orchardist" "Sweet" "Gardener" "Hollow" }
+	}
+	female = {
+		names = { "Eve" "Blossom" }
+	}
+	surnames = { "Slugtongue" "Applecore" "Pipswallow" "Windfall" "Rootmouth" "First-Bite" "Cider" "Wormwood" }
+}
+
+PLV = {
+	male = {
+		names = { "Bob" "Ted" "Hank" "Jim" "Officer" "Coach" "Skip" "Neighbor" }
+	}
+	female = {
+		names = { "Betty" "Peggy" }
+	}
+	surnames = { "Smiles" "Lawnmower" "Casserole" "Nextdoor" "Picket" "Wallpaper" "Just-Like-Us" "Goodneighbor" }
+}
+
+
+RGR = {
+	male = {
+		names = { "Jean" "Boudreaux" "Père" "Thibodeaux" "Remy" "Old" "Alphonse" "Moonsick" }
+	}
+	female = {
+		names = { "Marie" "Evangeline" }
+	}
+	surnames = { "Garou" "Lentbreaker" "Cypress" "Loupfang" "Hundred-and-One" "Bayoujaw" "Thirteen-Pennies" "Malédiction" }
+}
+
+ROW = {
+	male = {
+		names = { "Deacon" "Straw" "Burlap" "Elder" "Harvester" "Husked" "Brother" "Scythe" }
+	}
+	female = {
+		names = { "Sister" "Cornsilk" }
+	}
+	surnames = { "Crowless" "Twelve-Foot" "Stitchmouth" "Bonemeal" "Last-Row" "Sickle" "Postnail" "Tassel" }
+}
+
+SLP = {
+	male = {
+		names = { "Dreaming" "Yawning" "Drowsy" "Ashen" "Snoring" "Half-Awake" "Sleepless" "Somnolent" }
+	}
+	female = {
+		names = { "Lulled" "Dozing" }
+	}
+	surnames = { "Nightmare" "Spirit Lake" "Eyes-Shut" "Sleepwalker" "Pillow-of-Ash" "Tremor" "Lullaby" "Do-Not-Wake" }
+}
+
+THB = {
+	male = {
+		names = { "Thunder" "Storm" "Lightning" "Black-Winged" "Roaring" "Squall" "Nightfeather" "Tempest" }
+	}
+	female = {
+		names = { "Rain" "Cloud" }
+	}
+	surnames = { "Milewide" "Skybreaker" "Truckhunter" "Hailclaw" "Anvilhead" "Stormshadow" "Killdeer" "Plainsfire" }
+}
+
+VMV = {
+	male = {
+		names = { "Visitor" "Beaming" "Horned" "Leathery" "Nocturnal" "Three-Toed" "Second" "Uninvited" }
+	}
+	female = {
+		names = { "Glowing" "Roosting" }
+	}
+	surnames = { "Nineteen-Three" "Brow-Light" "Coalshaft" "Mineborn" "Bulletproof" "Stench" "Rooftop" "Beakless" }
+}
+
+WLD = {
+	male = {
+		names = { "Tall" "Knocking" "Shaggy" "Big" "Rockthrower" "Stinking" "Elder" "Treebender" }
+	}
+	female = {
+		names = { "Matriarch" "Grey" }
+	}
+	surnames = { "Three-Knocks" "Four-Knocks" "Footprint" "Cedarbreaker" "Longstride" "Blurry" "Campcrusher" "Hoh" }
+}
+
+BTW = {
+	male = {
+		names = { "Tollkeeper" "Rusted" "Suspended" "Troubled" "Jumper" "Riveted" "Spanning" "Midnight" }
+	}
+	female = {
+		names = { "Sorrowful" "Beckoning" }
+	}
+	surnames = { "Undertow" "Crossing" "Halfway" "Girder" "One-Way" "Last-Step" "Guardrail" "Pylon" }
+}
+
+BWK = {
+	male = {
+		names = { "Old" "Private" "Horned" "Corporal" "Bleating" "Yellow-Eyed" "Club-Handed" "Number Nineteen" }
+	}
+	female = {
+		names = { "Nanny" "Nurse" }
+	}
+	surnames = { "Aliso" "Billiwhack" "Milk House" "of the Lower Cellar" "Grayhide" "Bonebreaker" "of the Orange Groves" "Ramshead" }
+}
+
+OJV = {
+	male = {
+		names = { "Blackened" "Signor" "Smoldering" "Conte" "Peeling" "Ashen" "Hollow" "Brother" }
+	}
+	female = {
+		names = { "Donna" "Sister" }
+	}
+	surnames = { "Cinder" "Creek Road" "Skinless" "of Camp Comfort" "Emberhand" "Nightcoat" "Sootmouth" "of the Old Bridge" }
+}
+
+SPT = {
+	male = {
+		names = { "Long-Beaked" "Shrieking" "Leathery" "Iron-Hided" "Circling" "Old" "Sulfur" "Hooked" }
+	}
+	female = {
+		names = { "Mother" "Black" }
+	}
+	surnames = { "Talon" "Steer-Taker" "of the Fault" "Lakewing" "Brimstone" "Bulletproof" "of the Deep Door" "Miguel's Bane" }
+}
+
+LMU = {
+	male = {
+		names = { "Adama" "Ordan" "Sharu" "Zorath" "Elam" "Iru" "Rama" "Selvanus" }
+	}
+	female = {
+		names = { "Aurelia" "Rana" }
+	}
+	surnames = { "of Telos" "of the First Level" "of the Fifth Level" "the Tall" "Goldbell" "of the Tunnels" "the White-Robed" "Mu" }
+}
+
+BFT = {
+	male = {
+		names = { "Old" "Broken" "Tall" "Silver" "Red" "Limping" "Whistling" "Mossy" }
+	}
+	female = {
+		names = { "Grandmother" "Gray" }
+	}
+	surnames = { "Stonethrower" "Longstride" "Knock-on-Wood" "of Ape Canyon" "Treebender" "Creekwalker" "Salmonhand" "of the High Meadow" }
+}
+
+BCY = {
+	male = {
+		names = { "Charred" "Kindling" "Brother" "Smoking" "Deacon" "Flue" "Blistered" "Tallow" }
+	}
+	female = {
+		names = { "Sister" "Goody" }
+	}
+	surnames = { "Cinderfield" "of Third Street" "Lampblack" "Coalman" "of the Burned Mill" "Ashwood" "Ember" "Matchstick" }
+}
+
+HDB = {
+	male = {
+		names = { "Behind" "Unseen" "Second" "Quiet" "Turned" "Missing" "Thin" "Last" }
+	}
+	female = {
+		names = { "Nearer" "Following" }
+	}
+	surnames = { "Shadow" "Footstep" "Over-the-Shoulder" "Barkback" "of the Skid Road" "Holdbreath" "Snapped-Twig" "Bunkhouse" }
+}
+
+HBM = {
+	male = {
+		names = { "Perched" "Folded" "Gray" "Gliding" "Nightwatch" "Hanging" "Dim" "Rooftop" }
+	}
+	female = {
+		names = { "Third Street" "Whispering" }
+	}
+	surnames = { "of the Heights" "Pecan Bough" "Longshadow" "Ship Channel" "Overhead" "of the Water Tower" "Lampglow" "Leatherback" }
+}
+
+SKA = {
+	male = {
+		names = { "Ripe" "Swamp" "Rank" "Muddy" "Big" "Matted" "Sour" "Cousin" }
+	}
+	female = {
+		names = { "Auntie" "Mama" }
+	}
+	surnames = { "Cabbage" "Sabine" "of the Bottoms" "Lima Bean" "Cypress Knee" "Stinkfoot" "Hogwallow" "Palmetto" }
+}
+
+TNN = {
+	male = {
+		names = { "Dusty" "Nameless" "Quiet" "Blind" "Lefty" "Hollow" "Noon" "Old" }
+	}
+	female = {
+		names = { "Widow" "Miss" }
+	}
+	surnames = { "Nobody" "of the Undertaker" "Tumbleweed" "Boot Hill" "Six Shells" "of the Last Saloon" "Stranger" "No Shadow" }
+}
+
+DJG = {
+	male = {
+		names = { "Old" "Hollow" "Rooted" "Dripping" "Moss-Backed" "Long-Armed" "Quiet" "Blind" }
+	}
+	female = {
+		names = { "Mother" "Aunt" }
+	}
+	surnames = { "Strangler Fig" "Black Water" "of the Canopy" "Vinethroat" "Leafmouth" "of the Drowned Road" "Orchid" "Barkskin" }
+}
+
+SLI = {
+	male = {
+		names = { "Deaf" "Patient" "Salted" "Bellringer" "Gray" "Barefoot" "Tidal" "Whispering" }
+	}
+	female = {
+		names = { "Sister" "Widow" }
+	}
+	surnames = { "Low Tide" "Coral" "of the Empty Harbor" "Stillwater" "Shell-Ear" "of the Third Island" "Driftwood" "Saltmouth" }
+}
+
+VLL = {
+	male = {
+		names = { "Rodolfo" "Old" "Lame" "Hanged" "Pale" "Twice-Shot" "Buried" "Dusty" }
+	}
+	female = {
+		names = { "Widow" "Adelita" }
+	}
+	surnames = { "of Canutillo" "of Celaya" "No-Hat" "of the Empty Collar" "Dorado" "of Parral" "Coldsaddle" "Gravedigger" }
+}
+
+MTL = {
+	male = {
+		names = { "Don" "Grandfather" "Compadre" "Uncle" "Little" "Smiling" "Late" "Candle" }
+	}
+	female = {
+		names = { "Doña" "Grandmother" }
+	}
+	surnames = { "Bonedancer" "Marigold" "of the Third Altar" "Sugar-Teeth" "of Mitla" "Paper-Lace" "Copal" "of the Long Table" }
+}
+
+TCX = {
+	male = {
+		names = { "Ah" "Captain" "Listening" "Kneeling" "Juan" "Quiet" "Barefoot" "Second" }
+	}
+	female = {
+		names = { "Sister" "Mother" }
+	}
+	surnames = { "of the Sanctuary" "Cedarwood" "of the Cenote" "Whispered-To" "of Chan Santa Cruz" "Greenvoice" "of the Four Roads" "Candlekeeper" }
+}

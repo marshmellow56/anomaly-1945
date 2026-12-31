@@ -1,0 +1,177 @@
+# Comanche Nation overhaul. Built by kit/build_kit.py
+add_namespace = hm_cmn
+country_event = {
+	id = hm_cmn.220
+	title = hm_cmn.220.t
+	desc = hm_cmn.220.d
+	picture = GFX_report_event_generic_peaceful_annexation
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_cmn.220.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_cmn.220.b
+		ai_chance = {
+			base = 50
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_cmn.240
+	title = hm_cmn.240.t
+	desc = hm_cmn.240.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_cmn.240.a
+		ai_chance = {
+			base = 55
+			modifier = {
+				factor = 0.2
+				has_country_flag = HM_TEX_path_klan
+			}
+		}
+		add_stability = 0.03
+		add_political_power = -40
+		FROM = {
+			add_political_power = 80
+			add_stability = 0.08
+		}
+		if = {
+			limit = {
+				has_war_with = FROM
+			}
+			white_peace = FROM
+		}
+		diplomatic_relation = {
+			country = FROM
+			relation = non_aggression_pact
+			active = yes
+		}
+		add_opinion_modifier = {
+			target = FROM
+			modifier = HM_friendly
+		}
+		reverse_add_opinion_modifier = {
+			target = FROM
+			modifier = HM_friendly
+		}
+	}
+
+	option = {
+		name = hm_cmn.240.b
+		ai_chance = {
+			base = 45
+		}
+		add_war_support = 0.03
+		FROM = {
+			add_war_support = 0.10
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_cmn.11
+	title = hm_cmn.11.t
+	desc = hm_cmn.11.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_cmn.11.a
+		custom_effect_tooltip = HM_CMN_horses_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CMN_horses = 10
+			}
+			clamp_variable = {
+				var = HM_CMN_horses
+				min = 0
+				max = 100
+			}
+		}
+		add_political_power = 60
+	}
+
+}
+
+country_event = {
+	id = hm_cmn.202
+	title = hm_cmn.202.t
+	desc = hm_cmn.202.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_cmn.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

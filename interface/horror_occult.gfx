@@ -1,0 +1,27 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_specialization_occult"
+		texturefile = "gfx/interface/special_project/specialization_occult.dds"
+	}
+	spriteType = {
+		name = "GFX_mapicon_facility_specialization_occult"
+		texturefile = "gfx/interface/special_project/mapicon_facility_specialization_occult.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_technology_specialization_occult"
+		texturefile = "gfx/interface/special_project/technology_specialization_occult.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_containment_protocols"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_containment_protocols.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_occult_anomalous_weapon_integration"
+		texturefile = "gfx/interface/special_project/project_icons/sp_occult_anomalous_weapon_integration.dds"
+	}
+	spriteType = {
+		name = "GFX_scientist_trait_occult_specialist"
+		texturefile = "gfx/interface/traits/scientist_traits/scientist_trait_occult_specialist.dds"
+	}
+}

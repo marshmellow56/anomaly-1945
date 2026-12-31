@@ -1,0 +1,25 @@
+state={
+	id=170
+	name="STATE_170"
+	resources={
+		oil=2
+	}
+
+	history={
+		owner = BKF
+		add_core_of = BKF
+		victory_points = { 398 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		398 481 1897 4656 5113 6744 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,21 @@
+state={
+	id=229
+	name="STATE_229"
+
+	history={
+		owner = WAG
+		add_core_of = WAG
+		victory_points = { 5202 2 }
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+		}
+	}
+
+	provinces={
+		4089 5202 
+	}
+	manpower=75000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

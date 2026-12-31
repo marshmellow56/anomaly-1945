@@ -1,0 +1,23 @@
+units = {
+	fleet = {
+		name = "Texas Navy"
+		naval_base = 3365
+		task_force = {
+			name = "Battle Force"
+			location = 3365
+			ship = { name = "TNS Austin" definition = light_cruiser start_experience_factor = 0.10 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = TEX version_name = "Light Cruiser" } } }
+			ship = { name = "TNS Brutus" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = TEX version_name = "Fleet Destroyer" } } }
+			ship = { name = "TNS Invincible" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = TEX version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 3365
+			ship = { name = "TNS Zavala" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = TEX version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 3365
+			ship = { name = "TNS Wharton" definition = submarine start_experience_factor = 0.10 equipment = { ship_hull_submarine_2 = { amount = 1 owner = TEX version_name = "Fleet Submarine" } } }
+		}
+	}
+}

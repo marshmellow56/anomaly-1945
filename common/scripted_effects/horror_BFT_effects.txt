@@ -1,0 +1,137 @@
+# Bigfoot overhaul. Built by kit/build_kit.py
+HM_BFT_take_wrath = {
+	hidden_effect = {
+		clr_country_flag = HM_BFT_path_hide
+		clr_country_flag = HM_BFT_path_treaty
+		set_country_flag = HM_BFT_path_wrath
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BFT_rule_hide_idea
+		}
+		remove_ideas = HM_BFT_rule_hide_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BFT_rule_treaty_idea
+		}
+		remove_ideas = HM_BFT_rule_treaty_idea
+	}
+
+	add_ideas = HM_BFT_rule_wrath_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_BFT_party_TheTallOne
+		name = HM_BFT_party_TheTallOne
+	}
+
+}
+
+HM_BFT_take_hide = {
+	hidden_effect = {
+		clr_country_flag = HM_BFT_path_wrath
+		clr_country_flag = HM_BFT_path_treaty
+		set_country_flag = HM_BFT_path_hide
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BFT_rule_wrath_idea
+		}
+		remove_ideas = HM_BFT_rule_wrath_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BFT_rule_treaty_idea
+		}
+		remove_ideas = HM_BFT_rule_treaty_idea
+	}
+
+	add_ideas = HM_BFT_rule_hide_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_BFT_hidden
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_BFT_party_TheQuietFamilies
+		name = HM_BFT_party_TheQuietFamilies
+	}
+
+	HM_BFT_grandmother = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = anomalous_rule
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+
+HM_BFT_take_treaty = {
+	hidden_effect = {
+		clr_country_flag = HM_BFT_path_wrath
+		clr_country_flag = HM_BFT_path_hide
+		set_country_flag = HM_BFT_path_treaty
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BFT_rule_wrath_idea
+		}
+		remove_ideas = HM_BFT_rule_wrath_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BFT_rule_hide_idea
+		}
+		remove_ideas = HM_BFT_rule_hide_idea
+	}
+
+	add_ideas = HM_BFT_rule_treaty_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_BFT_treaty
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_BFT_party_TheRidgeClans
+		name = HM_BFT_party_TheRidgeClans
+	}
+
+}
+

@@ -1,0 +1,416 @@
+# Mexican Government overhaul. Built by kit/build_kit.py
+HM_MEX_take_a = {
+	hidden_effect = {
+		clr_country_flag = HM_MEX_path_b
+		clr_country_flag = HM_MEX_path_c
+		clr_country_flag = HM_MEX_path_d
+		clr_country_flag = HM_MEX_path_e
+		clr_country_flag = HM_MEX_path_f
+		set_country_flag = HM_MEX_path_a
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_b_idea
+		}
+		remove_ideas = HM_MEX_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_c_idea
+		}
+		remove_ideas = HM_MEX_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_d_idea
+		}
+		remove_ideas = HM_MEX_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_e_idea
+		}
+		remove_ideas = HM_MEX_rule_e_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_f_idea
+		}
+		remove_ideas = HM_MEX_rule_f_idea
+	}
+
+	add_ideas = HM_MEX_rule_a_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_MEX_party_PartyoftheMexicanRevolution
+		name = HM_MEX_party_PartyoftheMexicanRevolution
+	}
+
+	promote_character = {
+		character = HM_MEX_l1
+		ideology = guided_democracy
+	}
+
+}
+
+HM_MEX_take_b = {
+	hidden_effect = {
+		clr_country_flag = HM_MEX_path_a
+		clr_country_flag = HM_MEX_path_c
+		clr_country_flag = HM_MEX_path_d
+		clr_country_flag = HM_MEX_path_e
+		clr_country_flag = HM_MEX_path_f
+		set_country_flag = HM_MEX_path_b
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_a_idea
+		}
+		remove_ideas = HM_MEX_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_c_idea
+		}
+		remove_ideas = HM_MEX_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_d_idea
+		}
+		remove_ideas = HM_MEX_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_e_idea
+		}
+		remove_ideas = HM_MEX_rule_e_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_f_idea
+		}
+		remove_ideas = HM_MEX_rule_f_idea
+	}
+
+	add_ideas = HM_MEX_rule_b_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_MEX_party_NationalActionParty
+		name = HM_MEX_party_NationalActionParty
+	}
+
+	promote_character = {
+		character = HM_MEX_l2
+		ideology = liberalism
+	}
+
+}
+
+HM_MEX_take_c = {
+	hidden_effect = {
+		clr_country_flag = HM_MEX_path_a
+		clr_country_flag = HM_MEX_path_b
+		clr_country_flag = HM_MEX_path_d
+		clr_country_flag = HM_MEX_path_e
+		clr_country_flag = HM_MEX_path_f
+		set_country_flag = HM_MEX_path_c
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_a_idea
+		}
+		remove_ideas = HM_MEX_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_b_idea
+		}
+		remove_ideas = HM_MEX_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_d_idea
+		}
+		remove_ideas = HM_MEX_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_e_idea
+		}
+		remove_ideas = HM_MEX_rule_e_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_f_idea
+		}
+		remove_ideas = HM_MEX_rule_f_idea
+	}
+
+	add_ideas = HM_MEX_rule_c_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_MEX_party_RevolutionaryPartyofNationalUnification
+		name = HM_MEX_party_RevolutionaryPartyofNationalUnification
+	}
+
+	promote_character = {
+		character = HM_MEX_l3
+		ideology = conservatism
+	}
+
+}
+
+HM_MEX_take_d = {
+	hidden_effect = {
+		clr_country_flag = HM_MEX_path_a
+		clr_country_flag = HM_MEX_path_b
+		clr_country_flag = HM_MEX_path_c
+		clr_country_flag = HM_MEX_path_e
+		clr_country_flag = HM_MEX_path_f
+		set_country_flag = HM_MEX_path_d
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_a_idea
+		}
+		remove_ideas = HM_MEX_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_b_idea
+		}
+		remove_ideas = HM_MEX_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_c_idea
+		}
+		remove_ideas = HM_MEX_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_e_idea
+		}
+		remove_ideas = HM_MEX_rule_e_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_f_idea
+		}
+		remove_ideas = HM_MEX_rule_f_idea
+	}
+
+	add_ideas = HM_MEX_rule_d_idea
+	add_popularity = {
+		ideology = communism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = communism
+		long_name = HM_MEX_party_MexicanCommunistParty
+		name = HM_MEX_party_MexicanCommunistParty
+	}
+
+	promote_character = {
+		character = HM_MEX_l4
+		ideology = marxism
+	}
+
+}
+
+HM_MEX_take_e = {
+	hidden_effect = {
+		clr_country_flag = HM_MEX_path_a
+		clr_country_flag = HM_MEX_path_b
+		clr_country_flag = HM_MEX_path_c
+		clr_country_flag = HM_MEX_path_d
+		clr_country_flag = HM_MEX_path_f
+		set_country_flag = HM_MEX_path_e
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_a_idea
+		}
+		remove_ideas = HM_MEX_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_b_idea
+		}
+		remove_ideas = HM_MEX_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_c_idea
+		}
+		remove_ideas = HM_MEX_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_d_idea
+		}
+		remove_ideas = HM_MEX_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_f_idea
+		}
+		remove_ideas = HM_MEX_rule_f_idea
+	}
+
+	add_ideas = HM_MEX_rule_e_idea
+	add_popularity = {
+		ideology = fascism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = fascism
+		long_name = HM_MEX_party_GoldShirts
+		name = HM_MEX_party_GoldShirts
+	}
+
+	promote_character = {
+		character = HM_MEX_l5
+		ideology = fascism_ideology
+	}
+
+}
+
+HM_MEX_take_f = {
+	hidden_effect = {
+		clr_country_flag = HM_MEX_path_a
+		clr_country_flag = HM_MEX_path_b
+		clr_country_flag = HM_MEX_path_c
+		clr_country_flag = HM_MEX_path_d
+		clr_country_flag = HM_MEX_path_e
+		set_country_flag = HM_MEX_path_f
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_a_idea
+		}
+		remove_ideas = HM_MEX_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_b_idea
+		}
+		remove_ideas = HM_MEX_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_c_idea
+		}
+		remove_ideas = HM_MEX_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_d_idea
+		}
+		remove_ideas = HM_MEX_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_MEX_rule_e_idea
+		}
+		remove_ideas = HM_MEX_rule_e_idea
+	}
+
+	add_ideas = HM_MEX_rule_f_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_MEX_party_TheHouseoftheEagles
+		name = HM_MEX_party_TheHouseoftheEagles
+	}
+
+}
+

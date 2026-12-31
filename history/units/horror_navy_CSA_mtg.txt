@@ -1,0 +1,29 @@
+units = {
+	fleet = {
+		name = "Confederate States Navy"
+		naval_base = 5170
+		task_force = {
+			name = "Battle Force"
+			location = 5170
+			ship = { name = "CSS Virginia" definition = heavy_cruiser start_experience_factor = 0.10 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = CSA version_name = "Heavy Cruiser" } } }
+			ship = { name = "CSS Alabama" definition = light_cruiser start_experience_factor = 0.10 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = CSA version_name = "Light Cruiser" } } }
+			ship = { name = "CSS Tennessee" definition = light_cruiser start_experience_factor = 0.10 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = CSA version_name = "Light Cruiser" } } }
+			ship = { name = "CSS Florida" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = CSA version_name = "Fleet Destroyer" } } }
+			ship = { name = "CSS Shenandoah" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = CSA version_name = "Fleet Destroyer" } } }
+			ship = { name = "CSS Sumter" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = CSA version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 3578
+			ship = { name = "CSS Nashville" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = CSA version_name = "Fleet Destroyer" } } }
+			ship = { name = "CSS Tallahassee" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = CSA version_name = "Fleet Destroyer" } } }
+			ship = { name = "CSS Stonewall" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = CSA version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 5170
+			ship = { name = "CSS Hunley" definition = submarine start_experience_factor = 0.10 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CSA version_name = "Fleet Submarine" } } }
+			ship = { name = "CSS Pioneer" definition = submarine start_experience_factor = 0.10 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CSA version_name = "Fleet Submarine" } } }
+		}
+	}
+}

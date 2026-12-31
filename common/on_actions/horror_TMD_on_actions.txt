@@ -1,0 +1,75 @@
+# Anderson's New Raiders overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = TMD
+				}
+				TMD = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_TMD_started
+							}
+						}
+						set_country_flag = HM_TMD_started
+						set_variable = {
+							HM_TMD_loot = 20
+						}
+						set_variable = {
+							HM_TMD_fame = 25
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_weekly_TMD = {
+		effect = {
+			if = {
+				limit = {
+					check_variable = {
+						HM_TMD_fame > 69
+					}
+					NOT = {
+						has_country_flag = HM_TMD_posse
+					}
+				}
+				set_country_flag = {
+					flag = HM_TMD_posse
+					days = 180
+					value = 1
+				}
+				country_event = {
+					id = hm_tmd.11
+					days = 4
+				}
+			}
+			if = {
+				limit = {
+					check_variable = {
+						HM_TMD_fame > 39
+					}
+				}
+				add_manpower = 250
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_TMD_dent
+					}
+					has_completed_focus = HM_TMD_p_train
+				}
+				set_country_flag = HM_TMD_dent
+				country_event = {
+					id = hm_tmd.12
+					days = 30
+				}
+			}
+		}
+	}
+
+}
+

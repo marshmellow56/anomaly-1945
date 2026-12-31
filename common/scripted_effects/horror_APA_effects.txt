@@ -1,0 +1,286 @@
+# Apache overhaul. Built by kit/build_kit.py
+HM_APA_take_a = {
+	hidden_effect = {
+		clr_country_flag = HM_APA_path_b
+		clr_country_flag = HM_APA_path_c
+		clr_country_flag = HM_APA_path_d
+		clr_country_flag = HM_APA_path_e
+		set_country_flag = HM_APA_path_a
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_b_idea
+		}
+		remove_ideas = HM_APA_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_c_idea
+		}
+		remove_ideas = HM_APA_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_d_idea
+		}
+		remove_ideas = HM_APA_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_e_idea
+		}
+		remove_ideas = HM_APA_rule_e_idea
+	}
+
+	add_ideas = HM_APA_rule_a_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_APA_party_TheCamps
+		name = HM_APA_party_TheCamps
+	}
+
+}
+
+HM_APA_take_b = {
+	hidden_effect = {
+		clr_country_flag = HM_APA_path_a
+		clr_country_flag = HM_APA_path_c
+		clr_country_flag = HM_APA_path_d
+		clr_country_flag = HM_APA_path_e
+		set_country_flag = HM_APA_path_b
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_a_idea
+		}
+		remove_ideas = HM_APA_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_c_idea
+		}
+		remove_ideas = HM_APA_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_d_idea
+		}
+		remove_ideas = HM_APA_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_e_idea
+		}
+		remove_ideas = HM_APA_rule_e_idea
+	}
+
+	add_ideas = HM_APA_rule_b_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_APA_party_TheChiricahuaFamilies
+		name = HM_APA_party_TheChiricahuaFamilies
+	}
+
+}
+
+HM_APA_take_c = {
+	hidden_effect = {
+		clr_country_flag = HM_APA_path_a
+		clr_country_flag = HM_APA_path_b
+		clr_country_flag = HM_APA_path_d
+		clr_country_flag = HM_APA_path_e
+		set_country_flag = HM_APA_path_c
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_a_idea
+		}
+		remove_ideas = HM_APA_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_b_idea
+		}
+		remove_ideas = HM_APA_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_d_idea
+		}
+		remove_ideas = HM_APA_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_e_idea
+		}
+		remove_ideas = HM_APA_rule_e_idea
+	}
+
+	add_ideas = HM_APA_rule_c_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_APA_party_TheTribalEnterprise
+		name = HM_APA_party_TheTribalEnterprise
+	}
+
+}
+
+HM_APA_take_d = {
+	hidden_effect = {
+		clr_country_flag = HM_APA_path_a
+		clr_country_flag = HM_APA_path_b
+		clr_country_flag = HM_APA_path_c
+		clr_country_flag = HM_APA_path_e
+		set_country_flag = HM_APA_path_d
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_a_idea
+		}
+		remove_ideas = HM_APA_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_b_idea
+		}
+		remove_ideas = HM_APA_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_c_idea
+		}
+		remove_ideas = HM_APA_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_e_idea
+		}
+		remove_ideas = HM_APA_rule_e_idea
+	}
+
+	add_ideas = HM_APA_rule_d_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_APA_party_TheApacheScouts
+		name = HM_APA_party_TheApacheScouts
+	}
+
+}
+
+HM_APA_take_e = {
+	hidden_effect = {
+		clr_country_flag = HM_APA_path_a
+		clr_country_flag = HM_APA_path_b
+		clr_country_flag = HM_APA_path_c
+		clr_country_flag = HM_APA_path_d
+		set_country_flag = HM_APA_path_e
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_a_idea
+		}
+		remove_ideas = HM_APA_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_b_idea
+		}
+		remove_ideas = HM_APA_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_c_idea
+		}
+		remove_ideas = HM_APA_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_APA_rule_d_idea
+		}
+		remove_ideas = HM_APA_rule_d_idea
+	}
+
+	add_ideas = HM_APA_rule_e_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_APA_party_TheMountainSpirits
+		name = HM_APA_party_TheMountainSpirits
+	}
+
+}
+

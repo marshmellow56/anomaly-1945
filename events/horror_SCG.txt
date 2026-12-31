@@ -1,0 +1,187 @@
+# The Cult of the Scarlet God overhaul. Built by kit/build_kit.py
+add_namespace = hm_scg
+country_event = {
+	id = hm_scg.240
+	title = hm_scg.240.t
+	desc = hm_scg.240.d
+	picture = GFX_report_event_HM_SCG_ritual
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = { clr_country_flag = HM_SCG_choosing }
+	}
+
+	option = {
+		name = hm_scg.240.a
+		ai_chance = {
+			base = 50
+		}
+		set_country_flag = HM_SCG_got_needle
+		HM_SCG_take_needle = yes
+	}
+
+	option = {
+		name = hm_scg.240.b
+		ai_chance = {
+			base = 10
+		}
+		set_country_flag = HM_SCG_got_bride
+		HM_SCG_take_bride = yes
+	}
+
+	option = {
+		name = hm_scg.240.c
+		ai_chance = {
+			base = 10
+		}
+		set_country_flag = HM_SCG_got_butch
+		HM_SCG_take_butch = yes
+	}
+
+	option = {
+		name = hm_scg.240.e
+		ai_chance = {
+			base = 10
+		}
+		set_country_flag = HM_SCG_got_hands
+		HM_SCG_take_hands = yes
+	}
+
+	option = {
+		name = hm_scg.240.f
+		ai_chance = {
+			base = 10
+		}
+		set_country_flag = HM_SCG_got_choir
+		HM_SCG_take_choir = yes
+	}
+
+	option = {
+		name = hm_scg.240.g
+		ai_chance = {
+			base = 10
+		}
+		set_country_flag = HM_SCG_got_tallow
+		HM_SCG_take_tallow = yes
+	}
+
+}
+
+country_event = {
+	id = hm_scg.241
+	title = hm_scg.241.t
+	desc = hm_scg.241.d
+	picture = GFX_report_event_generic_rally
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_scg.241.a
+		add_war_support = 0.10
+		add_stability = 0.10
+	}
+
+}
+
+country_event = {
+	id = hm_scg.220
+	title = hm_scg.220.t
+	desc = hm_scg.220.d
+	picture = GFX_report_event_generic_rally
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_scg.220.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_scg.220.b
+		ai_chance = {
+			base = 50
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+		add_stability = -0.08
+	}
+
+}
+
+country_event = {
+	id = hm_scg.202
+	title = hm_scg.202.t
+	desc = hm_scg.202.d
+	picture = GFX_report_event_generic_train
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_scg.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_scg.203
+	title = hm_scg.203.t
+	desc = hm_scg.203.d
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_scg.203.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

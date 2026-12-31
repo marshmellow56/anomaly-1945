@@ -1,0 +1,136 @@
+# The Republic of the Rio Grande overhaul. Built by kit/build_kit.py
+HM_RRG_take_cons = {
+	hidden_effect = {
+		clr_country_flag = HM_RRG_path_rural
+		clr_country_flag = HM_RRG_path_mago
+		set_country_flag = HM_RRG_path_cons
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RRG_rule_rural_idea
+		}
+		remove_ideas = HM_RRG_rule_rural_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RRG_rule_mago_idea
+		}
+		remove_ideas = HM_RRG_rule_mago_idea
+	}
+
+	add_ideas = HM_RRG_rule_cons_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_RRG_fed
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_RRG_party_PartidoConstitucional
+		name = HM_RRG_party_PartidoConstitucional
+	}
+
+}
+
+HM_RRG_take_rural = {
+	hidden_effect = {
+		clr_country_flag = HM_RRG_path_cons
+		clr_country_flag = HM_RRG_path_mago
+		set_country_flag = HM_RRG_path_rural
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RRG_rule_cons_idea
+		}
+		remove_ideas = HM_RRG_rule_cons_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RRG_rule_mago_idea
+		}
+		remove_ideas = HM_RRG_rule_mago_idea
+	}
+
+	add_ideas = HM_RRG_rule_rural_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_RRG_party_LosRurales
+		name = HM_RRG_party_LosRurales
+	}
+
+	promote_character = {
+		character = HM_RRG_benav
+		ideology = guided_democracy
+	}
+
+}
+
+HM_RRG_take_mago = {
+	hidden_effect = {
+		clr_country_flag = HM_RRG_path_cons
+		clr_country_flag = HM_RRG_path_rural
+		set_country_flag = HM_RRG_path_mago
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RRG_rule_cons_idea
+		}
+		remove_ideas = HM_RRG_rule_cons_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RRG_rule_rural_idea
+		}
+		remove_ideas = HM_RRG_rule_rural_idea
+	}
+
+	add_ideas = HM_RRG_rule_mago_idea
+	add_popularity = {
+		ideology = anarchist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anarchist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RRG_plan
+	set_party_name = {
+		ideology = anarchist
+		long_name = HM_RRG_party_LosMagonistas
+		name = HM_RRG_party_LosMagonistas
+	}
+
+	promote_character = {
+		character = HM_RRG_aniceto
+		ideology = anarchism
+	}
+
+}
+

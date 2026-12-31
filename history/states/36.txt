@@ -1,0 +1,31 @@
+state={
+	id=36
+	name="STATE_36"
+	resources={
+		steel=32
+		coal=14
+		aluminium=4
+	}
+
+	history={
+		owner = CSA
+		add_core_of = CSA
+		victory_points = { 7979 15 }
+		victory_points = { 5641 3 }
+		victory_points = { 1968 2 }
+		victory_points = { 7938 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 2
+		}
+	}
+
+	provinces={
+		150 1923 1968 2598 2640 2753 2766 2773 2845 3336 3642 3992 4069 4907 4972 5022 5242 5308 5449 5603 5641 5811 5854 7858 7871 7892 7906 7908 7920 7936 7937 7938 7965 7978 7979 7980 7989 8012 8013 8028 8032 8038 8039 8055 14924 14927 14929 14930 
+	}
+	manpower=1500000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

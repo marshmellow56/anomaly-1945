@@ -1,0 +1,7 @@
+air_wings = {
+	96 = {
+		small_plane_airframe_1 = { owner = "FHC" amount = 40 version_name = "Fighter" }
+		small_plane_cas_airframe_1 = { owner = "FHC" amount = 20 version_name = "Attack Plane" }
+		medium_plane_airframe_1 = { owner = "FHC" amount = 20 version_name = "Medium Bomber" }
+	}
+}

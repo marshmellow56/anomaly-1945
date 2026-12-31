@@ -1,0 +1,148 @@
+# The Town with No Name overhaul. Built by kit/build_kit.py
+HM_TNN_take_star = {
+	hidden_effect = {
+		clr_country_flag = HM_TNN_path_hill
+		clr_country_flag = HM_TNN_path_ride
+		set_country_flag = HM_TNN_path_star
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TNN_rule_hill_idea
+		}
+		remove_ideas = HM_TNN_rule_hill_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TNN_rule_ride_idea
+		}
+		remove_ideas = HM_TNN_rule_ride_idea
+	}
+
+	add_ideas = HM_TNN_rule_star_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_TNN_party_TheMarshal
+		name = HM_TNN_party_TheMarshal
+	}
+
+}
+
+HM_TNN_take_hill = {
+	hidden_effect = {
+		clr_country_flag = HM_TNN_path_star
+		clr_country_flag = HM_TNN_path_ride
+		set_country_flag = HM_TNN_path_hill
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TNN_rule_star_idea
+		}
+		remove_ideas = HM_TNN_rule_star_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TNN_rule_ride_idea
+		}
+		remove_ideas = HM_TNN_rule_ride_idea
+	}
+
+	add_ideas = HM_TNN_rule_hill_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TNN_hill
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_TNN_party_TheUndertaker
+		name = HM_TNN_party_TheUndertaker
+	}
+
+	HM_TNN_under = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = anomalous_rule
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+
+HM_TNN_take_ride = {
+	hidden_effect = {
+		clr_country_flag = HM_TNN_path_star
+		clr_country_flag = HM_TNN_path_hill
+		set_country_flag = HM_TNN_path_ride
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TNN_rule_star_idea
+		}
+		remove_ideas = HM_TNN_rule_star_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TNN_rule_hill_idea
+		}
+		remove_ideas = HM_TNN_rule_hill_idea
+	}
+
+	add_ideas = HM_TNN_rule_ride_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TNN_line
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_TNN_party_TheStranger
+		name = HM_TNN_party_TheStranger
+	}
+
+	HM_TNN_stranger = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = anomalous_rule
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+

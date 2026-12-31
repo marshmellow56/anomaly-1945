@@ -1,0 +1,85 @@
+capital = 104
+
+oob = "horror_RRG"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 0
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 55
+	conservative = 25
+	democratic_socialist = 20
+}
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	basic_train = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+		}
+	}
+}
+add_manpower = 16000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 400
+	producer = RRG
+}
+# <<< horror start setup
+
+# >>> horror RRG people and politics
+set_politics = {
+	ruling_party = democratic
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	democratic = 45
+	conservative = 20
+	authoritarian_democracy = 15
+	anarchist = 9
+	progressive = 7
+	libertarian = 4
+}
+
+recruit_character = HM_RRG_leonor
+recruit_character = HM_RRG_benav
+recruit_character = HM_RRG_aniceto
+recruit_character = HM_RRG_idar
+recruit_character = HM_RRG_curan
+recruit_character = HM_RRG_bridge
+recruit_character = HM_RRG_m_doct
+recruit_character = HM_RRG_m_guns
+recruit_character = HM_RRG_m_maj
+recruit_character = HM_RRG_m_fly
+recruit_character = HM_RRG_m_river
+recruit_character = HM_RRG_m_prof
+add_ideas = { HM_RRG_laws_idea HM_RRG_dry_idea HM_RRG_anvil_idea }
+# <<< horror RRG people and politics
+add_ideas = limited_conscription # start law

@@ -1,0 +1,28 @@
+state={
+	id=131
+	name="STATE_131"
+	resources={
+		tungsten=4
+		coal=1
+	}
+
+	history={
+		owner = LAL
+		add_core_of = LAL
+		victory_points = { 254 10 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 2
+			anti_air_building = 1
+		}
+	}
+
+	provinces={
+		254 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

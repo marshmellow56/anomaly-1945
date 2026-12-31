@@ -1,0 +1,29 @@
+units = {
+	fleet = {
+		name = "Flotte du Saint-Laurent"
+		naval_base = 1519
+		task_force = {
+			name = "Battle Force"
+			location = 1519
+			ship = { name = "Richelieu" definition = battleship start_experience_factor = 0.30 equipment = { ship_hull_heavy_2 = { amount = 1 owner = FRA version_name = "Battleship" } } }
+			ship = { name = "Suffren" definition = heavy_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "Heavy Cruiser" } } }
+			ship = { name = "Montcalm" definition = light_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "Light Cruiser" } } }
+			ship = { name = "Le Fantasque" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Fleet Destroyer" } } }
+			ship = { name = "Le Terrible" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Fleet Destroyer" } } }
+			ship = { name = "Le Malin" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 1519
+			ship = { name = "Le Triomphant" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Fleet Destroyer" } } }
+			ship = { name = "Tempête" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 1519
+			ship = { name = "Surcouf" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Fleet Submarine" } } }
+			ship = { name = "Casabianca" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Fleet Submarine" } } }
+			ship = { name = "Rubis" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Fleet Submarine" } } }
+		}
+	}
+}

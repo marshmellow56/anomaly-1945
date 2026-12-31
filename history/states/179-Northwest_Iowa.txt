@@ -1,0 +1,26 @@
+state={
+	id=179
+	name="STATE_179"
+	resources={
+		coal=1
+	}
+
+	history={
+		owner = PRV
+		add_core_of = PRV
+		victory_points = { 5787 5 }
+		victory_points = { 4549 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		1058 4549 5312 5787 7128 7131 7180 7188 
+	}
+	manpower=200000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

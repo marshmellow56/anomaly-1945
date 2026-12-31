@@ -1,0 +1,25 @@
+state={
+	id=149
+	name="STATE_149"
+	resources={
+		oil=6
+	}
+
+	history={
+		owner = ACT
+		add_core_of = ACT
+		victory_points = { 1502 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		1502 3703 5266 8312 8337 8345 8353 14935 
+	}
+	manpower=130000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,433 @@
+# The German Expeditionary Force in Texas overhaul. Built by kit/build_kit.py
+characters = {
+	HM_GXT_wolff = {
+		name = HM_GXT_wolff
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_01
+				small = GFX_portrait_generic_europe_male_01_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_01
+				small = GFX_portrait_generic_europe_male_01_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_01
+				small = GFX_portrait_generic_europe_male_01_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { offensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_GXT_brandt = {
+		name = HM_GXT_brandt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_GXT_brandt_army_chief
+			ledger = army
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { army_chief_offensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_GXT_ottilie = {
+		name = HM_GXT_ottilie
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_10
+				small = GFX_portrait_generic_europe_female_10_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_10
+				small = GFX_portrait_generic_europe_female_10_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_10
+				small = GFX_portrait_generic_europe_female_10_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_GXT_ottilie_political_advisor
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_GXT_kruse = {
+		name = HM_GXT_kruse
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_GXT_kruse_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { navy_chief_commerce_raiding_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { seawolf }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 2
+			maneuvering_skill = 5
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_GXT_voss = {
+		name = HM_GXT_voss
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_12
+				small = GFX_portrait_generic_europe_female_12_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_12
+				small = GFX_portrait_generic_europe_female_12_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_12
+				small = GFX_portrait_generic_europe_female_12_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_GXT_voss_theorist
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { rocket_scientist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_GXT_fritz = {
+		name = HM_GXT_fritz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_GXT_fritz_political_advisor
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { backroom_backstabber }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_GXT_m_eberl = {
+		name = HM_GXT_m_eberl
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_GXT_m_eberl_political_advisor
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_GXT_m_stahl = {
+		name = HM_GXT_m_stahl
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_GXT_m_stahl_political_advisor
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_GXT_m_hauser = {
+		name = HM_GXT_m_hauser
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_GXT_m_hauser_political_advisor
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { compassionate_gentleman }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_GXT_m_reuss = {
+		name = HM_GXT_m_reuss
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_GXT_m_reuss_theorist
+			ledger = army
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_GXT_m_falk = {
+		name = HM_GXT_m_falk
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_10
+				small = GFX_portrait_generic_europe_male_10_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_GXT_m_falk_air_chief
+			ledger = air
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { air_chief_all_weather_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_GXT_m_lamm = {
+		name = HM_GXT_m_lamm
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_GXT_m_lamm_high_command
+			ledger = army
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { army_artillery_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_GXT_m_brehm = {
+		name = HM_GXT_m_brehm
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_GXT_m_brehm_high_command
+			ledger = army
+			allowed = {
+				original_tag = GXT
+			}
+			traits = { army_armored_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

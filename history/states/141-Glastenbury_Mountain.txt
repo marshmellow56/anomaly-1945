@@ -1,0 +1,25 @@
+state={
+	id=141
+	name="STATE_141"
+	resources={
+		steel=1
+	}
+
+	history={
+		owner = USA
+		add_core_of = USA
+		victory_points = { 5382 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		5382 6830 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

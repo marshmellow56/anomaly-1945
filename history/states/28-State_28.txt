@@ -1,0 +1,34 @@
+state={
+	id=28
+	name="STATE_28"
+	resources={
+		aluminium=8
+		steel=4
+	}
+
+	history={
+		owner = WAG
+		add_core_of = WAG
+		victory_points = { 6710 20 }
+		victory_points = { 3608 5 }
+		victory_points = { 2750 5 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 1
+			air_base = 3
+			anti_air_building = 1
+			6710 = {
+				naval_base = 5
+			}
+		}
+	}
+
+	provinces={
+		811 2750 3094 3608 5628 6673 6692 6710 6732 
+	}
+	manpower=855000
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

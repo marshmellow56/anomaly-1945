@@ -1,0 +1,1791 @@
+# The Imperial Protectorate of California overhaul. Built by kit/build_kit.py
+characters = {
+	HM_IPC_nomura = {
+		name = HM_IPC_nomura
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_nomura
+				small = GFX_portrait_HM_IPC_nomura_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_nomura
+				small = GFX_portrait_HM_IPC_nomura_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_nomura
+				small = GFX_portrait_HM_IPC_nomura_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		navy_leader = {
+			traits = { old_guard_navy superior_tactician }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_yamashita = {
+		name = HM_IPC_yamashita
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_yamashita
+				small = GFX_portrait_HM_IPC_yamashita_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_yamashita
+				small = GFX_portrait_HM_IPC_yamashita_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_yamashita
+				small = GFX_portrait_HM_IPC_yamashita_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { offensive_doctrine }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_tanaka = {
+		name = HM_IPC_tanaka
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_tanaka
+				small = GFX_portrait_HM_IPC_tanaka_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_tanaka
+				small = GFX_portrait_HM_IPC_tanaka_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_tanaka
+				small = GFX_portrait_HM_IPC_tanaka_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_takamatsu = {
+		name = HM_IPC_takamatsu
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_takamatsu
+				small = GFX_portrait_HM_IPC_takamatsu_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_takamatsu
+				small = GFX_portrait_HM_IPC_takamatsu_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_takamatsu
+				small = GFX_portrait_HM_IPC_takamatsu_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		navy_leader = {
+			traits = { gentlemanly }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_chichibu = {
+		name = HM_IPC_chichibu
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_chichibu
+				small = GFX_portrait_HM_IPC_chichibu_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_chichibu
+				small = GFX_portrait_HM_IPC_chichibu_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_chichibu
+				small = GFX_portrait_HM_IPC_chichibu_small
+			}
+		}
+		corps_commander = {
+			traits = { winter_specialist }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_ishii = {
+		name = HM_IPC_ishii
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_ishii
+				small = GFX_portrait_HM_IPC_ishii_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_ishii
+				small = GFX_portrait_HM_IPC_ishii_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_ishii
+				small = GFX_portrait_HM_IPC_ishii_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_IPC_enma = {
+		name = HM_IPC_enma
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_enma
+				small = GFX_portrait_HM_IPC_enma_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_enma
+				small = GFX_portrait_HM_IPC_enma_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_enma
+				small = GFX_portrait_HM_IPC_enma_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_IPC_shang = {
+		name = HM_IPC_shang
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_shang
+				small = GFX_portrait_HM_IPC_shang_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_shang
+				small = GFX_portrait_HM_IPC_shang_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_shang
+				small = GFX_portrait_HM_IPC_shang_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_IPC_hushih = {
+		name = HM_IPC_hushih
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_hushih
+				small = GFX_portrait_HM_IPC_hushih_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_hushih
+				small = GFX_portrait_HM_IPC_hushih_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_hushih
+				small = GFX_portrait_HM_IPC_hushih_small
+			}
+		}
+	}
+
+	HM_IPC_soong = {
+		name = HM_IPC_soong
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_soong
+				small = GFX_portrait_HM_IPC_soong_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_soong
+				small = GFX_portrait_HM_IPC_soong_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_soong
+				small = GFX_portrait_HM_IPC_soong_small
+			}
+		}
+	}
+
+	HM_IPC_tang = {
+		name = HM_IPC_tang
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_tang
+				small = GFX_portrait_HM_IPC_tang_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_tang
+				small = GFX_portrait_HM_IPC_tang_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_tang
+				small = GFX_portrait_HM_IPC_tang_small
+			}
+		}
+	}
+
+	HM_IPC_doyle = {
+		name = HM_IPC_doyle
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_IPC_costa = {
+		name = HM_IPC_costa
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_IPC_kodama = {
+		name = HM_IPC_kodama
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_yoshio_kodama_civilian
+				small = GFX_portrait_JAP_yoshio_kodama_civilian_small
+			}
+			army = {
+				large = GFX_portrait_JAP_yoshio_kodama_civilian
+				small = GFX_portrait_JAP_yoshio_kodama_civilian_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_yoshio_kodama_civilian
+				small = GFX_portrait_JAP_yoshio_kodama_civilian_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_IPC_deguchi = {
+		name = HM_IPC_deguchi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_asia_male_03
+				small = GFX_portrait_generic_asia_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_asia_male_03
+				small = GFX_portrait_generic_asia_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_asia_male_03
+				small = GFX_portrait_generic_asia_male_03_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_IPC_ozawa = {
+		name = HM_IPC_ozawa
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_ozawa
+				small = GFX_portrait_HM_IPC_ozawa_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_ozawa
+				small = GFX_portrait_HM_IPC_ozawa_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_ozawa
+				small = GFX_portrait_HM_IPC_ozawa_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_IPC_ozawa_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { navy_chief_naval_aviation_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_homma = {
+		name = HM_IPC_homma
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_homma
+				small = GFX_portrait_HM_IPC_homma_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_homma
+				small = GFX_portrait_HM_IPC_homma_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_homma
+				small = GFX_portrait_HM_IPC_homma_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_IPC_homma_high_command
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { naval_invader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_kitano = {
+		name = HM_IPC_kitano
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_kitano
+				small = GFX_portrait_HM_IPC_kitano_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_kitano
+				small = GFX_portrait_HM_IPC_kitano_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_kitano
+				small = GFX_portrait_HM_IPC_kitano_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_IPC_kitano_theorist
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_horikoshi = {
+		name = HM_IPC_horikoshi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_jiro_horikoshi
+				small = GFX_portrait_JAP_jiro_horikoshi_small
+			}
+			army = {
+				large = GFX_portrait_JAP_jiro_horikoshi
+				small = GFX_portrait_JAP_jiro_horikoshi_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_jiro_horikoshi
+				small = GFX_portrait_JAP_jiro_horikoshi_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_IPC_horikoshi_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_feng = {
+		name = HM_IPC_feng
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_feng
+				small = GFX_portrait_HM_IPC_feng_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_feng
+				small = GFX_portrait_HM_IPC_feng_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_feng
+				small = GFX_portrait_HM_IPC_feng_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_IPC_feng_high_command
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				has_country_flag = HM_IPC_kmt
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_lijishen = {
+		name = HM_IPC_lijishen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_lijishen
+				small = GFX_portrait_HM_IPC_lijishen_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_lijishen
+				small = GFX_portrait_HM_IPC_lijishen_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_lijishen
+				small = GFX_portrait_HM_IPC_lijishen_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_IPC_lijishen_army_chief
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				has_country_flag = HM_IPC_kmt
+			}
+			traits = { army_chief_organizational_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_rhee = {
+		name = HM_IPC_rhee
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_rhee
+				small = GFX_portrait_HM_IPC_rhee_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_rhee
+				small = GFX_portrait_HM_IPC_rhee_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_rhee
+				small = GFX_portrait_HM_IPC_rhee_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_IPC_rhee_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				has_country_flag = HM_IPC_kmt
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_maobang = {
+		name = HM_IPC_maobang
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_asia_male_07
+				small = GFX_portrait_generic_asia_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_asia_male_07
+				small = GFX_portrait_generic_asia_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_asia_male_07
+				small = GFX_portrait_generic_asia_male_07_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_IPC_maobang_air_chief
+			ledger = air
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				has_country_flag = HM_IPC_kmt
+			}
+			traits = { air_chief_ground_support_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_xu = {
+		name = HM_IPC_xu
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_asia_male_08
+				small = GFX_portrait_generic_asia_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_asia_male_08
+				small = GFX_portrait_generic_asia_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_asia_male_08
+				small = GFX_portrait_generic_asia_male_08_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_IPC_xu_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				has_country_flag = HM_IPC_path_red
+			}
+			traits = { communist_revolutionary }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_imamura = {
+		name = HM_IPC_imamura
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_hitoshi_imamura
+				small = GFX_portrait_JAP_hitoshi_imamura_small
+			}
+			army = {
+				large = GFX_portrait_JAP_hitoshi_imamura
+				small = GFX_portrait_JAP_hitoshi_imamura_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_hitoshi_imamura
+				small = GFX_portrait_JAP_hitoshi_imamura_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_IPC_imamura_army_chief
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { army_chief_morale_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_muto = {
+		name = HM_IPC_muto
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_akira_muto
+				small = GFX_portrait_JAP_akira_muto_small
+			}
+			army = {
+				large = GFX_portrait_JAP_akira_muto
+				small = GFX_portrait_JAP_akira_muto_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_akira_muto
+				small = GFX_portrait_JAP_akira_muto_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_IPC_muto_high_command
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { army_regrouping_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_adachi = {
+		name = HM_IPC_adachi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_hatazo_adachi
+				small = GFX_portrait_JAP_hatazo_adachi_small
+			}
+			army = {
+				large = GFX_portrait_JAP_hatazo_adachi
+				small = GFX_portrait_JAP_hatazo_adachi_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_hatazo_adachi
+				small = GFX_portrait_JAP_hatazo_adachi_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_IPC_adachi_high_command
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { army_entrenchment_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer jungle_rat }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_hyakutake = {
+		name = HM_IPC_hyakutake
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_harukichi_hyakutake
+				small = GFX_portrait_JAP_harukichi_hyakutake_small
+			}
+			army = {
+				large = GFX_portrait_JAP_harukichi_hyakutake
+				small = GFX_portrait_JAP_harukichi_hyakutake_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_harukichi_hyakutake
+				small = GFX_portrait_JAP_harukichi_hyakutake_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_higuchi = {
+		name = HM_IPC_higuchi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_kiichiro_higuchi
+				small = GFX_portrait_JAP_kiichiro_higuchi_small
+			}
+			army = {
+				large = GFX_portrait_JAP_kiichiro_higuchi
+				small = GFX_portrait_JAP_kiichiro_higuchi_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_kiichiro_higuchi
+				small = GFX_portrait_JAP_kiichiro_higuchi_small
+			}
+		}
+		corps_commander = {
+			traits = { winter_specialist }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_tsuji = {
+		name = HM_IPC_tsuji
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_masanobu_tsuji
+				small = GFX_portrait_JAP_masanobu_tsuji_small
+			}
+			army = {
+				large = GFX_portrait_JAP_masanobu_tsuji
+				small = GFX_portrait_JAP_masanobu_tsuji_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_masanobu_tsuji
+				small = GFX_portrait_JAP_masanobu_tsuji_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_IPC_tsuji_high_command
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { army_commando_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless commando }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_kondo = {
+		name = HM_IPC_kondo
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_nobutake_kondo
+				small = GFX_portrait_JAP_nobutake_kondo_small
+			}
+			army = {
+				large = GFX_portrait_JAP_nobutake_kondo
+				small = GFX_portrait_JAP_nobutake_kondo_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_nobutake_kondo
+				small = GFX_portrait_JAP_nobutake_kondo_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_IPC_kondo_high_command
+			ledger = navy
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { navy_capital_ship_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { ironside }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 2
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_inoue = {
+		name = HM_IPC_inoue
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_shigeyoshi_inoue
+				small = GFX_portrait_JAP_shigeyoshi_inoue_small
+			}
+			army = {
+				large = GFX_portrait_JAP_shigeyoshi_inoue
+				small = GFX_portrait_JAP_shigeyoshi_inoue_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_shigeyoshi_inoue
+				small = GFX_portrait_JAP_shigeyoshi_inoue_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_IPC_inoue_theorist
+			ledger = navy
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { naval_aviation_pioneer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { air_controller }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_IPC_ishiwara = {
+		name = HM_IPC_ishiwara
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_kanji_ishiwara
+				small = GFX_portrait_JAP_kanji_ishiwara_small
+			}
+			army = {
+				large = GFX_portrait_JAP_kanji_ishiwara
+				small = GFX_portrait_JAP_kanji_ishiwara_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_kanji_ishiwara
+				small = GFX_portrait_JAP_kanji_ishiwara_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_IPC_ishiwara_theorist
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { grand_battle_plan_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_itokawa = {
+		name = HM_IPC_itokawa
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_hideo_itokawa
+				small = GFX_portrait_JAP_hideo_itokawa_small
+			}
+			army = {
+				large = GFX_portrait_JAP_hideo_itokawa
+				small = GFX_portrait_JAP_hideo_itokawa_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_hideo_itokawa
+				small = GFX_portrait_JAP_hideo_itokawa_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_IPC_itokawa_theorist
+			ledger = air
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { air_warfare_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_nishina = {
+		name = HM_IPC_nishina
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_yoshio_nishina
+				small = GFX_portrait_JAP_yoshio_nishina_small
+			}
+			army = {
+				large = GFX_portrait_JAP_yoshio_nishina
+				small = GFX_portrait_JAP_yoshio_nishina_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_yoshio_nishina
+				small = GFX_portrait_JAP_yoshio_nishina_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_IPC_nishina_theorist
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { nuclear_enthusiast }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_tokugawa = {
+		name = HM_IPC_tokugawa
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_yoshitoshi_tokugawa
+				small = GFX_portrait_JAP_yoshitoshi_tokugawa_small
+			}
+			army = {
+				large = GFX_portrait_JAP_yoshitoshi_tokugawa
+				small = GFX_portrait_JAP_yoshitoshi_tokugawa_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_yoshitoshi_tokugawa
+				small = GFX_portrait_JAP_yoshitoshi_tokugawa_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_IPC_tokugawa_air_chief
+			ledger = air
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { air_chief_reform_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_konoe = {
+		name = HM_IPC_konoe
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_fumimaro_konoe
+				small = GFX_portrait_JAP_fumimaro_konoe_small
+			}
+			army = {
+				large = GFX_portrait_JAP_fumimaro_konoe
+				small = GFX_portrait_JAP_fumimaro_konoe_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_fumimaro_konoe
+				small = GFX_portrait_JAP_fumimaro_konoe_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_IPC_konoe_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_hirota = {
+		name = HM_IPC_hirota
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_koki_hirota
+				small = GFX_portrait_JAP_koki_hirota_small
+			}
+			army = {
+				large = GFX_portrait_JAP_koki_hirota
+				small = GFX_portrait_JAP_koki_hirota_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_koki_hirota
+				small = GFX_portrait_JAP_koki_hirota_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_IPC_hirota_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_iwakuro = {
+		name = HM_IPC_iwakuro
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_hideo_iwakuro
+				small = GFX_portrait_JAP_hideo_iwakuro_small
+			}
+			army = {
+				large = GFX_portrait_JAP_hideo_iwakuro
+				small = GFX_portrait_JAP_hideo_iwakuro_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_hideo_iwakuro
+				small = GFX_portrait_JAP_hideo_iwakuro_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_IPC_iwakuro_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { head_of_intelligence }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_toyoda = {
+		name = HM_IPC_toyoda
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_teijiro_toyoda
+				small = GFX_portrait_JAP_teijiro_toyoda_small
+			}
+			army = {
+				large = GFX_portrait_JAP_teijiro_toyoda
+				small = GFX_portrait_JAP_teijiro_toyoda_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_teijiro_toyoda
+				small = GFX_portrait_JAP_teijiro_toyoda_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_IPC_toyoda_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_nambu = {
+		name = HM_IPC_nambu
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_kijiro_nambu
+				small = GFX_portrait_JAP_kijiro_nambu_small
+			}
+			army = {
+				large = GFX_portrait_JAP_kijiro_nambu
+				small = GFX_portrait_JAP_kijiro_nambu_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_kijiro_nambu
+				small = GFX_portrait_JAP_kijiro_nambu_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_IPC_nambu_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { armaments_organizer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_fukuda = {
+		name = HM_IPC_fukuda
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_keiji_fukuda
+				small = GFX_portrait_JAP_keiji_fukuda_small
+			}
+			army = {
+				large = GFX_portrait_JAP_keiji_fukuda
+				small = GFX_portrait_JAP_keiji_fukuda_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_keiji_fukuda
+				small = GFX_portrait_JAP_keiji_fukuda_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_IPC_fukuda_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { naval_architect }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_hashimoto = {
+		name = HM_IPC_hashimoto
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_kingoro_hashimoto
+				small = GFX_portrait_JAP_kingoro_hashimoto_small
+			}
+			army = {
+				large = GFX_portrait_JAP_kingoro_hashimoto
+				small = GFX_portrait_JAP_kingoro_hashimoto_small
+			}
+			navy = {
+				large = GFX_portrait_JAP_kingoro_hashimoto
+				small = GFX_portrait_JAP_kingoro_hashimoto_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_IPC_hashimoto_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_IPC_kmt
+				}
+			}
+			traits = { fascist_demagogue }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_gozumezu = {
+		name = HM_IPC_gozumezu
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_gozumezu
+				small = GFX_portrait_HM_IPC_gozumezu_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_gozumezu
+				small = GFX_portrait_HM_IPC_gozumezu_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_gozumezu
+				small = GFX_portrait_HM_IPC_gozumezu_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_IPC_gozumezu_army_chief
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			visible = {
+				has_country_flag = HM_IPC_path_enma
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_IPC_2ic_need_tok_tt
+					OR = {
+						has_country_flag = HM_IPC_2ic_tok
+						has_country_flag = HM_IPC_eh_bench
+					}
+				}
+			}
+			traits = { army_chief_morale_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_datsueba = {
+		name = HM_IPC_datsueba
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_datsueba
+				small = GFX_portrait_HM_IPC_datsueba_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_datsueba
+				small = GFX_portrait_HM_IPC_datsueba_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_datsueba
+				small = GFX_portrait_HM_IPC_datsueba_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_IPC_datsueba_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			visible = {
+				has_country_flag = HM_IPC_path_enma
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_IPC_2ic_need_kok_tt
+					OR = {
+						has_country_flag = HM_IPC_2ic_kok
+						has_country_flag = HM_IPC_eh_bench
+					}
+				}
+			}
+			traits = { quartermaster_general }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_jigoku = {
+		name = HM_IPC_jigoku
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_jigoku
+				small = GFX_portrait_HM_IPC_jigoku_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_jigoku
+				small = GFX_portrait_HM_IPC_jigoku_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_jigoku
+				small = GFX_portrait_HM_IPC_jigoku_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_IPC_jigoku_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			visible = {
+				has_country_flag = HM_IPC_path_enma
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_IPC_2ic_need_shu_tt
+					OR = {
+						has_country_flag = HM_IPC_2ic_shu
+						has_country_flag = HM_IPC_eh_bench
+					}
+				}
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_shuten = {
+		name = HM_IPC_shuten
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_shuten
+				small = GFX_portrait_HM_IPC_shuten_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_shuten
+				small = GFX_portrait_HM_IPC_shuten_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_shuten
+				small = GFX_portrait_HM_IPC_shuten_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_IPC_shuten_high_command
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			visible = {
+				has_country_flag = HM_IPC_path_enma
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_IPC_2ic_need_kyo_tt
+					OR = {
+						has_country_flag = HM_IPC_2ic_kyo
+						has_country_flag = HM_IPC_eh_bench
+					}
+				}
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_takamura = {
+		name = HM_IPC_takamura
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_takamura
+				small = GFX_portrait_HM_IPC_takamura_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_takamura
+				small = GFX_portrait_HM_IPC_takamura_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_takamura
+				small = GFX_portrait_HM_IPC_takamura_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_IPC_takamura_political_advisor
+			allowed = {
+				original_tag = IPC
+			}
+			visible = {
+				has_country_flag = HM_IPC_path_enma
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_IPC_2ic_need_dai_tt
+					OR = {
+						has_country_flag = HM_IPC_2ic_dai
+						has_country_flag = HM_IPC_eh_bench
+					}
+				}
+			}
+			traits = { head_of_intelligence }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_wanyudo = {
+		name = HM_IPC_wanyudo
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_wanyudo
+				small = GFX_portrait_HM_IPC_wanyudo_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_wanyudo
+				small = GFX_portrait_HM_IPC_wanyudo_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_wanyudo
+				small = GFX_portrait_HM_IPC_wanyudo_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_IPC_wanyudo_theorist
+			ledger = army
+			allowed = {
+				original_tag = IPC
+			}
+			visible = {
+				has_country_flag = HM_IPC_path_enma
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_IPC_2ic_need_sho_tt
+					OR = {
+						has_country_flag = HM_IPC_2ic_sho
+						has_country_flag = HM_IPC_eh_bench
+					}
+				}
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_kasha = {
+		name = HM_IPC_kasha
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_kasha
+				small = GFX_portrait_HM_IPC_kasha_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_kasha
+				small = GFX_portrait_HM_IPC_kasha_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_kasha
+				small = GFX_portrait_HM_IPC_kasha_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_IPC_kasha_air_chief
+			ledger = air
+			allowed = {
+				original_tag = IPC
+			}
+			visible = {
+				has_country_flag = HM_IPC_path_enma
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_IPC_2ic_need_den_tt
+					OR = {
+						has_country_flag = HM_IPC_2ic_den
+						has_country_flag = HM_IPC_eh_bench
+					}
+				}
+			}
+			traits = { air_chief_ground_support_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_IPC_kiyomori = {
+		name = HM_IPC_kiyomori
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IPC_kiyomori
+				small = GFX_portrait_HM_IPC_kiyomori_small
+			}
+			army = {
+				large = GFX_portrait_HM_IPC_kiyomori
+				small = GFX_portrait_HM_IPC_kiyomori_small
+			}
+			navy = {
+				large = GFX_portrait_HM_IPC_kiyomori
+				small = GFX_portrait_HM_IPC_kiyomori_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_IPC_kiyomori_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = IPC
+			}
+			visible = {
+				has_country_flag = HM_IPC_path_enma
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_IPC_2ic_need_mug_tt
+					OR = {
+						has_country_flag = HM_IPC_2ic_mug
+						has_country_flag = HM_IPC_eh_bench
+					}
+				}
+			}
+			traits = { navy_chief_maneuver_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

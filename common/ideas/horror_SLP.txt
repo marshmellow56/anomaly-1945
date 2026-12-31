@@ -1,0 +1,244 @@
+# The Sleeper of St. Helens overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_SLP_hush_idea = {
+			picture = generic_neglected_military
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				planning_speed = -0.35
+				command_power_gain_mult = -0.35
+				coordination_bonus = -0.15
+				army_org_factor = -0.1
+			}
+		}
+		HM_SLP_hushb_idea = {
+			picture = generic_neglected_military
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				planning_speed = -0.175
+				command_power_gain_mult = -0.175
+				coordination_bonus = -0.075
+				army_org_factor = -0.05
+			}
+		}
+		HM_SLP_dream_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.25
+				research_speed_factor = -0.15
+				stability_factor = -0.15
+				production_speed_buildings_factor = -0.2
+			}
+		}
+		HM_SLP_dreamb_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.125
+				research_speed_factor = -0.075
+				stability_factor = -0.075
+				production_speed_buildings_factor = -0.1
+			}
+		}
+		HM_SLP_rule_sleep_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.15
+				army_defence_factor = 0.1
+				max_dig_in_factor = 0.2
+				foreign_subversive_activites = -0.3
+			}
+		}
+		HM_SLP_rule_wake_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.12
+				enemy_attrition = 0.12
+				breakthrough_factor = 0.1
+				stability_factor = -0.1
+			}
+		}
+		HM_SLP_p_dre_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.1
+				army_intel_factor = 0.2
+				max_planning_factor = 0.15
+			}
+		}
+		HM_SLP_p_ash_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_speed_factor = -0.15
+				enemy_attrition = 0.08
+				enemy_army_bonus_air_superiority_factor = -0.2
+			}
+		}
+		HM_SLP_p_cap_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.2
+				army_morale_factor = 0.1
+			}
+		}
+		HM_SLP_e_felt_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_SLP_e_warm_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				factory_energy_consumption = -0.2
+				monthly_population = 0.2
+			}
+		}
+		HM_SLP_e_cap_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.25
+				industrial_capacity_factory = 0.12
+			}
+		}
+		HM_SLP_m_hush_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.25
+				initiative_factor = 0.1
+			}
+		}
+		HM_SLP_m_ashm_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_strength_factor = 0.08
+			}
+		}
+		HM_SLP_m_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_org_factor = 0.08
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_SLP_c_mtn_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.12
+			}
+		}
+	}
+
+}
+

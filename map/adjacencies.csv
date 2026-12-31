@@ -1,0 +1,5 @@
+From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
+3334;3509;sea;10974;-1;-1;-1;-1;;Potomac crossing (Washington - Alexandria)
+2547;3509;sea;10974;-1;-1;-1;-1;;Potomac crossing (Washington - Mount Vernon)
+2547;7366;sea;10974;-1;-1;-1;-1;;Potomac crossing (Charles County - Fredericksburg)
+-1;-1;;-1;-1;-1;-1;-1;-1

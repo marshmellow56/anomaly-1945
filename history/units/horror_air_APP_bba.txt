@@ -1,0 +1,5 @@
+air_wings = {
+	117 = {
+		small_plane_airframe_1 = { owner = "APP" amount = 24 version_name = "Fighter" }
+	}
+}

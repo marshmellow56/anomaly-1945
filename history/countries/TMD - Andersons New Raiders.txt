@@ -1,0 +1,92 @@
+capital = 150
+
+oob = "horror_TMD"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 0
+
+set_politics = {
+	ruling_party = fascism
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	fascism = 60
+	authoritarian_democracy = 40
+}
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	basic_train = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+		}
+	}
+}
+add_manpower = 8000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 200
+	producer = TMD
+}
+# <<< horror start setup
+
+# >>> horror TMD people and politics
+set_politics = {
+	ruling_party = fascism
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	fascism = 58
+	authoritarian_democracy = 17
+	neutrality = 12
+	monarchy = 6
+	occult = 4
+	libertarian = 3
+}
+
+recruit_character = HM_TMD_anderson
+recruit_character = HM_TMD_kirby
+recruit_character = HM_TMD_magee
+recruit_character = HM_TMD_archie
+recruit_character = HM_TMD_josie
+recruit_character = HM_TMD_fletch
+recruit_character = HM_TMD_cobb
+recruit_character = HM_TMD_sabine
+recruit_character = HM_TMD_kellum
+recruit_character = HM_TMD_m_reeve
+recruit_character = HM_TMD_m_lacy
+recruit_character = HM_TMD_m_hogg
+recruit_character = HM_TMD_m_tull
+recruit_character = HM_TMD_m_wren
+recruit_character = HM_TMD_m_quarles
+recruit_character = HM_TMD_m_pike
+add_ideas = { HM_TMD_few_idea HM_TMD_hunted_idea HM_TMD_feud_idea HM_TMD_pines_idea HM_TMD_cord_idea }
+# <<< horror TMD people and politics
+add_ideas = limited_conscription # start law
+declare_war_on = {
+	target = TEX
+	type = annex_everything
+}

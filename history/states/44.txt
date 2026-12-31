@@ -1,0 +1,38 @@
+state={
+	id=44
+	name="STATE_44"
+	resources={
+		coal=4
+		aluminium=8
+		tungsten=2
+		oil=2
+	}
+
+	history={
+		owner = NMX
+		add_core_of = NMX
+		victory_points = { 7924 15 }
+		victory_points = { 7986 10 }
+		victory_points = { 8223 3 }
+		victory_points = { 8037 2 }
+		victory_points = { 5166 2 }
+		victory_points = { 4627 2 }
+		victory_points = { 4141 2 }
+		victory_points = { 7983 1 }
+		victory_points = { 7925 1 }
+		victory_points = { 4657 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 2
+		}
+	}
+
+	provinces={
+		14 104 162 537 560 573 660 680 894 942 1033 1056 1282 1351 1443 1657 1847 1977 2171 2349 2375 2524 2606 2616 2667 2814 2832 2865 2878 2917 2929 2943 3013 3055 3069 3104 3114 3146 3402 3504 3544 3546 3815 3856 3898 4051 4141 4219 4262 4276 4369 4463 4570 4606 4627 4647 4657 4741 4762 4849 4914 4924 4931 5024 5166 5204 5304 5395 5495 5630 7833 7834 7852 7870 7879 7899 7910 7924 7925 7939 7951 7983 7986 7987 7995 7998 8008 8021 8024 8029 8036 8037 8061 8062 8089 8106 8113 8137 8139 8147 8164 8194 8195 8223 8240 8283 8295 
+	}
+	manpower=250000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

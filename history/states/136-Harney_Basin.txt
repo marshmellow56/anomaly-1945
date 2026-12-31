@@ -1,0 +1,26 @@
+state={
+	id=136
+	name="STATE_136"
+	resources={
+		chromium=1
+	}
+
+	history={
+		owner = HCR
+		add_core_of = HCR
+		victory_points = { 5465 3 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		386 2241 5193 5465 7096 14901 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

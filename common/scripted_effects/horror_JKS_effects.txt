@@ -1,0 +1,132 @@
+# The Free State of Jefferson overhaul. Built by kit/build_kit.py
+HM_JKS_take_free = {
+	hidden_effect = {
+		clr_country_flag = HM_JKS_path_cross
+		clr_country_flag = HM_JKS_path_lights
+		set_country_flag = HM_JKS_path_free
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_JKS_rule_cross_idea
+		}
+		remove_ideas = HM_JKS_rule_cross_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_JKS_rule_lights_idea
+		}
+		remove_ideas = HM_JKS_rule_lights_idea
+	}
+
+	add_ideas = HM_JKS_rule_free_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_JKS_free
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_JKS_party_JeffersonCitizensCommittee
+		name = HM_JKS_party_JeffersonCitizensCommittee
+	}
+
+}
+
+HM_JKS_take_cross = {
+	hidden_effect = {
+		clr_country_flag = HM_JKS_path_free
+		clr_country_flag = HM_JKS_path_lights
+		set_country_flag = HM_JKS_path_cross
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_JKS_rule_free_idea
+		}
+		remove_ideas = HM_JKS_rule_free_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_JKS_rule_lights_idea
+		}
+		remove_ideas = HM_JKS_rule_lights_idea
+	}
+
+	add_ideas = HM_JKS_rule_cross_idea
+	add_popularity = {
+		ideology = fascism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_JKS_cross
+	set_party_name = {
+		ideology = fascism
+		long_name = HM_JKS_party_OrderoftheDoubleCross
+		name = HM_JKS_party_OrderoftheDoubleCross
+	}
+
+}
+
+HM_JKS_take_lights = {
+	hidden_effect = {
+		clr_country_flag = HM_JKS_path_free
+		clr_country_flag = HM_JKS_path_cross
+		set_country_flag = HM_JKS_path_lights
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_JKS_rule_free_idea
+		}
+		remove_ideas = HM_JKS_rule_free_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_JKS_rule_cross_idea
+		}
+		remove_ideas = HM_JKS_rule_cross_idea
+	}
+
+	add_ideas = HM_JKS_rule_lights_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_JKS_lights
+	set_party_name = {
+		ideology = occult
+		long_name = HM_JKS_party_IAMActivity
+		name = HM_JKS_party_IAMActivity
+	}
+
+	promote_character = {
+		character = HM_JKS_ballard
+		ideology = occultism
+	}
+
+}
+

@@ -1,0 +1,26 @@
+state={
+	id=158
+	name="STATE_158"
+	resources={
+		tungsten=1
+		steel=1
+	}
+
+	history={
+		owner = APA
+		add_core_of = APA
+		victory_points = { 8148 3 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		3762 4332 8107 8148 8167 
+	}
+	manpower=80000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

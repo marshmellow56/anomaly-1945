@@ -1,0 +1,76 @@
+capital = 63
+
+oob = "horror_DSR"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 0
+
+set_politics = {
+	ruling_party = authoritarian_democracy
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	authoritarian_democracy = 60
+	fundamentalist = 25
+	conservative = 15
+}
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	basic_train = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+		}
+	}
+}
+add_manpower = 26000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 600
+	producer = DSR
+}
+# <<< horror start setup
+
+# >>> horror fleets and wings
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	create_equipment_variant = {
+		name = "Fighter"
+		type = small_plane_airframe_1
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			fixed_auxiliary_weapon_slot_1 = light_mg_2x
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+	}
+	set_air_oob = "horror_air_DSR_bba"
+	else = {
+		set_air_oob = "horror_air_DSR_legacy"
+	}
+}
+add_manpower = 600
+set_fuel_ratio = 0.8
+# <<< horror fleets and wings
+add_ideas = limited_conscription # start law
+add_ideas = { HM_DSR_problem1 HM_DSR_problem2 } # spirits

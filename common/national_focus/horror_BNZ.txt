@@ -1,0 +1,1354 @@
+# The Bonanza Farm overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_BNZ_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = BNZ
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_BNZ_pol_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 1570
+	}
+
+	focus = {
+		id = HM_BNZ_pol_root
+		icon = GFX_focus_generic_farmland
+		x = 1
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_BNZ_template_TheHiredHands
+					}
+				}
+				set_country_flag = HM_BNZ_template_TheHiredHands
+				division_template = {
+					name = "The Hired Hands"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Hired Hands\" division_template = \"The Hired Hands\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_a1
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_BNZ_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_BNZ_b1
+		}
+		x = 2
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 30
+		}
+		completion_reward = {
+			HM_BNZ_take_a = yes
+			if = {
+				limit = {
+					has_idea = HM_BNZ_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_BNZ_prob1_idea
+					add_idea = HM_BNZ_prob1b_idea
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_BNZ_template_TheHiredHands
+					}
+				}
+				set_country_flag = HM_BNZ_template_TheHiredHands
+				division_template = {
+					name = "The Hired Hands"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_a2
+		icon = GFX_focus_generic_tank_assembly
+		prerequisite = {
+			focus = HM_BNZ_a1
+		}
+		x = 2
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BNZ_a2_idea
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 150
+			}
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_a3
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = {
+			focus = HM_BNZ_a2
+		}
+		x = 2
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_learn_large = yes
+			add_ideas = HM_BNZ_a3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_BNZ_template_ThreshingCrew
+					}
+				}
+				set_country_flag = HM_BNZ_template_ThreshingCrew
+				division_template = {
+					name = "Threshing Crew"
+					regiments = {
+						large_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						large_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						motorized = {
+							x = 1
+							y = 0
+						}
+						motorized = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						maintenance_company = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Threshing Crew\" division_template = \"Threshing Crew\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_b1
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_BNZ_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_BNZ_a1
+		}
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 30
+		}
+		completion_reward = {
+			HM_learn_large = yes add_doctrine_cost_reduction = { name = HM_doc_creature_swarm cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_swarm bonus = 0.25 days = 365 sub_doctrine = creature_swarm }
+			HM_BNZ_take_b = yes
+			if = {
+				limit = {
+					has_idea = HM_BNZ_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_BNZ_prob1_idea
+					add_idea = HM_BNZ_prob1b_idea
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_BNZ_template_ThreshingCrew
+					}
+				}
+				set_country_flag = HM_BNZ_template_ThreshingCrew
+				division_template = {
+					name = "Threshing Crew"
+					regiments = {
+						large_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						large_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						motorized = {
+							x = 1
+							y = 0
+						}
+						motorized = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						maintenance_company = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Threshing Crew\" division_template = \"Threshing Crew\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_b2
+		icon = GFX_focus_generic_manpower
+		prerequisite = {
+			focus = HM_BNZ_b1
+		}
+		x = 0
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BNZ_b2_idea
+			add_manpower = 7000
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_b3
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_BNZ_b2
+		}
+		x = 0
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = { add_doctrine_cost_reduction = { name = HM_doc_creature_first_blood cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_first_blood bonus = 0.25 days = 365 sub_doctrine = creature_first_blood }
+			add_ideas = HM_BNZ_b3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_BNZ_template_TheHiredHands
+					}
+				}
+				set_country_flag = HM_BNZ_template_TheHiredHands
+				division_template = {
+					name = "The Hired Hands"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Hired Hands\" division_template = \"The Hired Hands\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_union
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_BNZ_a3
+			focus = HM_BNZ_b3
+		}
+		x = 1
+		y = 4
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_BNZ_prob1_idea
+				}
+				remove_ideas = HM_BNZ_prob1_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_BNZ_prob1b_idea
+				}
+				remove_ideas = HM_BNZ_prob1b_idea
+			}
+			add_political_power = 75
+			add_ideas = HM_BNZ_union_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_BNZ_template_TheHiredHands
+					}
+				}
+				set_country_flag = HM_BNZ_template_TheHiredHands
+				division_template = {
+					name = "The Hired Hands"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_s1
+		icon = GFX_focus_generic_coal_mining
+		prerequisite = {
+			focus = HM_BNZ_union
+		}
+		x = 1
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BNZ_s1_idea
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_s2
+		icon = GFX_focus_generic_agricultural_subsidies
+		prerequisite = {
+			focus = HM_BNZ_s1
+		}
+		x = 2
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BNZ_s2_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_s3
+		icon = GFX_focus_generic_mechanized
+		prerequisite = {
+			focus = HM_BNZ_s1
+		}
+		x = 0
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BNZ_s3_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_m1
+		icon = GFX_focus_generic_workers
+		x = 5
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_BNZ_m1_idea
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_m2
+		icon = GFX_focus_generic_university_1
+		prerequisite = {
+			focus = HM_BNZ_m1
+		}
+		x = 6
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_BNZ_prob2_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_BNZ_prob2_idea
+					add_idea = HM_BNZ_prob2b_idea
+				}
+			}
+			add_research_slot = 1
+			add_tech_bonus = {
+				name = HM_BNZ_research
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_m3
+		icon = GFX_focus_generic_military_industry
+		prerequisite = {
+			focus = HM_BNZ_m1
+		}
+		x = 4
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = { add_doctrine_cost_reduction = { name = HM_doc_creature_terror cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_terror bonus = 0.25 days = 365 sub_doctrine = creature_terror }
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_BNZ_m3_idea
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_m4
+		icon = GFX_focus_generic_industry_3
+		prerequisite = {
+			focus = HM_BNZ_m2
+		}
+		prerequisite = {
+			focus = HM_BNZ_m3
+		}
+		x = 5
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_BNZ_prob2_idea
+				}
+				remove_ideas = HM_BNZ_prob2_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_BNZ_prob2b_idea
+				}
+				remove_ideas = HM_BNZ_prob2b_idea
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_BNZ_m4_idea
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_n1
+		icon = GFX_focus_generic_expropriate_industrialist
+		x = 9
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = { add_doctrine_cost_reduction = { name = HM_doc_creature_lairs cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_lairs bonus = 0.25 days = 365 sub_doctrine = creature_lairs }
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_n2
+		icon = GFX_focus_generic_supply_line
+		prerequisite = {
+			focus = HM_BNZ_n1
+		}
+		x = 8
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_BNZ_n2_idea
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_n3
+		icon = GFX_focus_generic_steel_mill
+		prerequisite = {
+			focus = HM_BNZ_n1
+		}
+		x = 10
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+			}
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_n4
+		icon = GFX_focus_generic_industry_2
+		prerequisite = {
+			focus = HM_BNZ_n3
+		}
+		x = 10
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_BNZ_n4_idea
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_o1
+		icon = GFX_focus_generic_population_growth
+		prerequisite = {
+			focus = HM_BNZ_n4
+		}
+		x = 10
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_manpower = 5000
+			add_ideas = HM_BNZ_o1_idea
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_o2
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_BNZ_o1
+		}
+		x = 10
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = { add_doctrine_cost_reduction = { name = HM_doc_creature_ambush cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_ambush bonus = 0.25 days = 365 sub_doctrine = creature_ambush }
+			add_ideas = HM_BNZ_o2_idea
+			add_manpower = 4000
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_o3
+		icon = GFX_focus_generic_low_cost_housing
+		prerequisite = {
+			focus = HM_BNZ_o2
+		}
+		x = 10
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_BNZ_o3_idea
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_o4
+		icon = GFX_focus_generic_nighttime_bombing
+		prerequisite = {
+			focus = HM_BNZ_o3
+		}
+		x = 10
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_BNZ_template_TheHiredHands
+					}
+				}
+				set_country_flag = HM_BNZ_template_TheHiredHands
+				division_template = {
+					name = "The Hired Hands"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Hired Hands\" division_template = \"The Hired Hands\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_BNZ_o4_idea
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_w1
+		icon = GFX_goal_generic_major_war
+		prerequisite = {
+			focus = HM_BNZ_o4
+		}
+		x = 10
+		y = 7
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = NDG
+					NOT = {
+						has_war_with = NDG
+					}
+					NOT = {
+						NDG = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = NDG
+				}
+				has_war_with = NDG
+				NDG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = NDG
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { NDG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = NDG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = NDG
+					NOT = {
+						has_war_with = NDG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = NDG
+				}
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_reg1
+		icon = GFX_focus_generic_strike_at_democracy2
+		prerequisite = {
+			focus = HM_BNZ_w1
+		}
+		x = 10
+		y = 8
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
+			HM_dealt_NDG = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			custom_effect_tooltip = HM_BNZ_claim_S_ND_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 33
+						}
+					}
+					add_state_claim = 33
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 176
+						}
+					}
+					add_state_claim = 176
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 204
+						}
+					}
+					add_state_claim = 204
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 205
+						}
+					}
+					add_state_claim = 205
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 206
+						}
+					}
+					add_state_claim = 206
+				}
+			}
+			custom_effect_tooltip = HM_BNZ_goals_S_ND_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						any_owned_state = {
+							HM_region_s_nd = yes
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_reg2
+		icon = GFX_focus_generic_annex_country_2
+		prerequisite = {
+			focus = HM_BNZ_reg1
+		}
+		x = 10
+		y = 9
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_s_nd = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_BNZ_need_S_ND_tt
+				33 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				176 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				204 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				205 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				206 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_open_breakthrough_state = yes
+			custom_effect_tooltip = HM_BNZ_core_S_ND_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = {
+							HM_region_s_nd = yes
+						}
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						HM_region_s_nd = yes
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+					add_core_of = ROOT
+				}
+			}
+			add_stability = 0.08
+			add_political_power = 100
+			add_manpower = 8000
+		}
+	}
+
+	focus = {
+		id = HM_BNZ_own
+		icon = GFX_focus_generic_league_of_nations
+		prerequisite = {
+			focus = HM_BNZ_reg2
+		}
+		x = 10
+		y = 10
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_BNZ_av_human_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_free_hand_tt
+			hidden_effect = {
+				HM_take_free_hand = yes
+			}
+			add_political_power = 100
+			add_war_support = 0.05
+		}
+	}
+
+}
+

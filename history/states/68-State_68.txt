@@ -1,0 +1,35 @@
+state={
+	id=68
+	name="STATE_68"
+	resources={
+		tungsten=40
+		steel=6
+		coal=4
+	}
+
+	history={
+		owner = RMG
+		add_core_of = RMG
+		victory_points = { 2595 20 }
+		victory_points = { 2927 5 }
+		victory_points = { 3388 3 }
+		victory_points = { 2844 2 }
+		victory_points = { 2229 1 }
+		victory_points = { 1413 1 }
+		victory_points = { 1412 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 4
+			anti_air_building = 2
+		}
+	}
+
+	provinces={
+		221 529 639 644 654 789 967 1407 1412 1413 1955 1963 2229 2278 2367 2477 2595 2604 2844 2870 2927 3014 3117 3266 3356 3388 3422 3617 3959 4102 4182 4243 4493 4792 4862 5652 7394 7409 7410 7415 7446 7465 7479 7480 7510 7515 7531 7534 7579 7613 7628 7659 7679 7687 7753 
+	}
+	manpower=250000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

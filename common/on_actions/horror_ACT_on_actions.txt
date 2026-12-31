@@ -1,0 +1,49 @@
+# Alabama-Coushatta overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = ACT
+				}
+				ACT = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_ACT_started
+							}
+						}
+						set_country_flag = HM_ACT_started
+						set_variable = {
+							HM_ACT_trails = 20
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_weekly_ACT = {
+		effect = {
+			if = {
+				limit = {
+					check_variable = {
+						HM_ACT_trails > 24
+					}
+				}
+				add_manpower = 150
+			}
+			if = {
+				limit = {
+					has_war = no
+					check_variable = {
+						HM_ACT_trails > 49
+					}
+				}
+				add_political_power = 1
+			}
+		}
+	}
+
+}
+

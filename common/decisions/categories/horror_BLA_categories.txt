@@ -1,0 +1,113 @@
+# The People's Army overhaul. Built by bla/build_bla.py
+HM_BLA_sides_category = {
+	icon = GFX_decision_category_power_struggle
+	priority = 105
+	allowed = {
+		original_tag = BLA
+	}
+
+	visible = {
+		has_country_flag = HM_BLA_phase1
+	}
+
+}
+
+HM_BLA_convention_category = {
+	icon = GFX_decision_category_usa_congress
+	priority = 105
+	allowed = {
+		original_tag = BLA
+	}
+
+	visible = {
+		has_country_flag = HM_BLA_convention
+	}
+
+}
+
+HM_BLA_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = BLA
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+
+HM_BLA_crossroads_category = {
+	icon = GFX_decision_category_generic_crisis
+	priority = 98
+	allowed = {
+		original_tag = BLA
+	}
+
+	visible = {
+		has_country_flag = HM_BLA_path_occult
+	}
+
+}
+
+HM_BLA_patmos_category = {
+	icon = GFX_decision_category_generic_industry
+	priority = 98
+	allowed = {
+		original_tag = BLA
+	}
+
+	visible = {
+		has_country_flag = HM_BLA_path_yaqub
+	}
+
+}
+
+HM_BLA_third_category = {
+	icon = GFX_decision_category_generic_formable_nations
+	priority = 90
+	allowed = {
+		original_tag = BLA
+	}
+
+	visible = {
+		has_country_flag = HM_BLA_phase3
+		OR = {
+			has_completed_focus = HM_BLA_un_root
+			has_completed_focus = HM_BLA_br_south
+		}
+	}
+
+}
+
+HM_BLA_border_category = {
+	icon = GFX_decision_category_border_war
+	priority = 95
+	allowed = {
+		original_tag = BLA
+	}
+
+	visible = {
+		has_country_flag = HM_BLA_path_sherman
+		has_completed_focus = HM_BLA_bs_border
+	}
+
+}
+
+HM_BLA_newunion_category = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 92
+	allowed = {
+		original_tag = BLA
+	}
+
+	visible = {
+		has_country_flag = HM_BLA_path_sherman
+		has_completed_focus = HM_BLA_bd_root
+		is_faction_leader = yes
+	}
+
+}
+

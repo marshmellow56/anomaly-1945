@@ -1,0 +1,28 @@
+# The Town with No Name overhaul. Built by kit/build_kit.py
+HM_TNN_nw_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 95
+	allowed = {
+		original_tag = TNN
+	}
+
+	visible = {
+		has_country_flag = HM_TNN_started
+	}
+
+}
+
+HM_TNN_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = TNN
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

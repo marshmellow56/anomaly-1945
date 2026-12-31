@@ -1,0 +1,190 @@
+# horror: spirits of captured anomalies. Built by dec24/anom
+ideas = {
+	country = {
+		HM_captured_BCY_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		HM_captured_BDG_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.10
+				army_morale_factor = 0.05
+			}
+		}
+		HM_captured_BHM_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.10
+			}
+		}
+		HM_captured_BNZ_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				monthly_population = 0.10
+			}
+		}
+		HM_captured_BTW_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.08
+				army_speed_factor = 0.05
+			}
+		}
+		HM_captured_BWK_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.04
+				special_forces_cap = 0.05
+			}
+		}
+		HM_captured_DET_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				industrial_capacity_factory = 0.05
+			}
+		}
+		HM_captured_FGC_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.15
+			}
+		}
+		HM_captured_HDB_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.10
+				recon_factor = 0.10
+				initiative_factor = 0.05
+			}
+		}
+		HM_captured_LHP_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+			}
+		}
+		HM_captured_LLO_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.05
+				max_dig_in = 5
+			}
+		}
+		HM_captured_LWM_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.08
+			}
+		}
+		HM_captured_NGD_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.20
+				conscription_factor = 0.05
+			}
+		}
+		HM_captured_OJV_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+			}
+		}
+		HM_captured_PLV_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+		HM_captured_TNN_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_infantry_attack_factor = 0.05
+			}
+		}
+		HM_captured_VLL_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.10
+				army_speed_factor = 0.05
+			}
+		}
+		HM_captured_MTL_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.10
+				army_morale_factor = 0.05
+			}
+		}
+		HM_captured_TCX_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				planning_speed = 0.10
+				army_intel_factor = 0.10
+			}
+		}
+	}
+}

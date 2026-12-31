@@ -1,0 +1,137 @@
+# The Slaughterhouse Clan overhaul. Built by kit/build_kit.py
+HM_SHC_take_table = {
+	hidden_effect = {
+		clr_country_flag = HM_SHC_path_corp
+		clr_country_flag = HM_SHC_path_cell
+		set_country_flag = HM_SHC_path_table
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SHC_rule_corp_idea
+		}
+		remove_ideas = HM_SHC_rule_corp_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SHC_rule_cell_idea
+		}
+		remove_ideas = HM_SHC_rule_cell_idea
+	}
+
+	add_ideas = HM_SHC_rule_table_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_SHC_table
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_SHC_party_GrandpasTable
+		name = HM_SHC_party_GrandpasTable
+	}
+
+}
+
+HM_SHC_take_corp = {
+	hidden_effect = {
+		clr_country_flag = HM_SHC_path_table
+		clr_country_flag = HM_SHC_path_cell
+		set_country_flag = HM_SHC_path_corp
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SHC_rule_table_idea
+		}
+		remove_ideas = HM_SHC_rule_table_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SHC_rule_cell_idea
+		}
+		remove_ideas = HM_SHC_rule_cell_idea
+	}
+
+	add_ideas = HM_SHC_rule_corp_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_SHC_corp
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_SHC_party_CuttersBarbecueIncorporated
+		name = HM_SHC_party_CuttersBarbecueIncorporated
+	}
+
+	promote_character = {
+		character = HM_SHC_lyle
+		ideology = libertarianism
+	}
+
+}
+
+HM_SHC_take_cell = {
+	hidden_effect = {
+		clr_country_flag = HM_SHC_path_table
+		clr_country_flag = HM_SHC_path_corp
+		set_country_flag = HM_SHC_path_cell
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SHC_rule_table_idea
+		}
+		remove_ideas = HM_SHC_rule_table_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SHC_rule_corp_idea
+		}
+		remove_ideas = HM_SHC_rule_corp_idea
+	}
+
+	add_ideas = HM_SHC_rule_cell_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_SHC_cell
+	set_party_name = {
+		ideology = occult
+		long_name = HM_SHC_party_TheThingintheCellar
+		name = HM_SHC_party_TheThingintheCellar
+	}
+
+	promote_character = {
+		character = HM_SHC_mama
+		ideology = occultism
+	}
+
+}
+

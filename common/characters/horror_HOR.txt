@@ -1,0 +1,94 @@
+# Home on the Range overhaul. Built by kit/build_kit.py
+characters = {
+	HM_HOR_herdsman = {
+		name = HM_HOR_herdsman
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_HOR_herdsman
+				small = GFX_portrait_HM_HOR_herdsman_small
+			}
+			army = {
+				large = GFX_portrait_HM_HOR_herdsman
+				small = GFX_portrait_HM_HOR_herdsman_small
+			}
+			navy = {
+				large = GFX_portrait_HM_HOR_herdsman
+				small = GFX_portrait_HM_HOR_herdsman_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { offensive_doctrine }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_HOR_singer = {
+		name = HM_HOR_singer
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_HOR_singer_political_advisor
+			allowed = {
+				original_tag = HOR
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_HOR_boss = {
+		name = HM_HOR_boss
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_5
+				small = GFX_Portrait_USA_Generic_land_5_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_5
+				small = GFX_Portrait_USA_Generic_land_5_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_5
+				small = GFX_Portrait_USA_Generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+}
+

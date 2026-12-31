@@ -1,0 +1,144 @@
+# Bigfoot overhaul. Built by kit/build_kit.py
+characters = {
+	HM_BFT_grandmother = {
+		name = HM_BFT_grandmother
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BFT_grandmother
+				small = GFX_portrait_HM_BFT_grandmother_small
+			}
+			army = {
+				large = GFX_portrait_HM_BFT_grandmother
+				small = GFX_portrait_HM_BFT_grandmother_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BFT_grandmother
+				small = GFX_portrait_HM_BFT_grandmother_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_BFT_grandmother_political_advisor
+			allowed = {
+				original_tag = BFT
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BFT_pruitt = {
+		name = HM_BFT_pruitt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_05
+				small = GFX_portrait_generic_europe_female_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_05
+				small = GFX_portrait_generic_europe_female_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_05
+				small = GFX_portrait_generic_europe_female_05_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_BFT_pruitt_theorist
+			ledger = army
+			allowed = {
+				original_tag = BFT
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BFT_longarm = {
+		name = HM_BFT_longarm
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BFT_longarm
+				small = GFX_portrait_HM_BFT_longarm_small
+			}
+			army = {
+				large = GFX_portrait_HM_BFT_longarm
+				small = GFX_portrait_HM_BFT_longarm_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BFT_longarm
+				small = GFX_portrait_HM_BFT_longarm_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_BFT_longarm_high_command
+			ledger = army
+			allowed = {
+				original_tag = BFT
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { offensive_doctrine }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_BFT_whistler = {
+		name = HM_BFT_whistler
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BFT_whistler
+				small = GFX_portrait_HM_BFT_whistler_small
+			}
+			army = {
+				large = GFX_portrait_HM_BFT_whistler
+				small = GFX_portrait_HM_BFT_whistler_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BFT_whistler
+				small = GFX_portrait_HM_BFT_whistler_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_BFT_whistler_political_advisor
+			allowed = {
+				original_tag = BFT
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+}
+

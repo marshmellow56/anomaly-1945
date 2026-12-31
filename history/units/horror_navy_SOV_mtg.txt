@@ -1,0 +1,37 @@
+units = {
+	fleet = {
+		name = "Red Pacific Fleet"
+		naval_base = 2857
+		task_force = {
+			name = "Battle Force"
+			location = 2857
+			ship = { name = "Kalinin" definition = heavy_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Heavy Cruiser" } } }
+			ship = { name = "Kaganovich" definition = light_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Light Cruiser" } } }
+			ship = { name = "Petropavlovsk" definition = light_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Light Cruiser" } } }
+			ship = { name = "Baku" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = SOV version_name = "Fleet Destroyer" } } }
+			ship = { name = "Tbilisi" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = SOV version_name = "Fleet Destroyer" } } }
+			ship = { name = "Razumny" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = SOV version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 2857
+			ship = { name = "Razyashchy" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = SOV version_name = "Fleet Destroyer" } } }
+			ship = { name = "Revnostny" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = SOV version_name = "Fleet Destroyer" } } }
+			ship = { name = "Rezky" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = SOV version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 681
+			ship = { name = "S-51" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SOV version_name = "Fleet Submarine" } } }
+			ship = { name = "S-52" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SOV version_name = "Fleet Submarine" } } }
+			ship = { name = "S-53" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SOV version_name = "Fleet Submarine" } } }
+			ship = { name = "S-54" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SOV version_name = "Fleet Submarine" } } }
+			ship = { name = "S-55" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SOV version_name = "Fleet Submarine" } } }
+			ship = { name = "S-56" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SOV version_name = "Fleet Submarine" } } }
+			ship = { name = "S-57" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SOV version_name = "Fleet Submarine" } } }
+			ship = { name = "S-58" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SOV version_name = "Fleet Submarine" } } }
+			ship = { name = "S-59" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SOV version_name = "Fleet Submarine" } } }
+			ship = { name = "S-60" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = SOV version_name = "Fleet Submarine" } } }
+		}
+	}
+}

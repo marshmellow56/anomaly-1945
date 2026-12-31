@@ -1,0 +1,219 @@
+# The window in which the Cult of the Scarlet God calls one of the servants. Built by dec25/window.py
+guiTypes = {
+	containerWindowType = {
+		name = "HM_SCG_servants_window"
+		position = { x = -520 y = -330 }
+		size = { width = 1040 height = 620 }
+		Orientation = CENTER
+		moveable = yes
+		clipping = no
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_tiled_window_2b_border"
+		}
+		instantTextBoxType = {
+			name = "servants_title"
+			position = { x = 20 y = 18 }
+			font = "hoi_24header"
+			text = "HM_SCG_servants_title"
+			format = center
+			maxWidth = 1000
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "servants_text"
+			position = { x = 60 y = 52 }
+			font = "hoi_16mbs"
+			text = "HM_SCG_servants_text"
+			format = center
+			maxWidth = 920
+			maxHeight = 60
+		}
+		iconType = {
+			name = "card_needle"
+			position = { x = 25 y = 118 }
+			spriteType = "GFX_portrait_HM_SCG_needleface"
+		}
+		instantTextBoxType = {
+			name = "name_needle"
+			position = { x = 189 y = 122 }
+			font = "hoi_20bs"
+			text = "HM_SCG_servant_needle"
+			format = left
+			maxWidth = 156
+			maxHeight = 46
+		}
+		instantTextBoxType = {
+			name = "text_needle"
+			position = { x = 189 y = 170 }
+			font = "hoi_16mbs"
+			text = "HM_SCG_servant_needle_desc"
+			format = left
+			maxWidth = 156
+			maxHeight = 118
+		}
+		buttonType = {
+			name = "call_needle"
+			position = { x = 187 y = 292 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonFont = "hoi_16mbs"
+			buttonText = "HM_SCG_servant_needle_call"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "card_bride"
+			position = { x = 355 y = 118 }
+			spriteType = "GFX_portrait_HM_SCG_weeper"
+		}
+		instantTextBoxType = {
+			name = "name_bride"
+			position = { x = 519 y = 122 }
+			font = "hoi_20bs"
+			text = "HM_SCG_servant_bride"
+			format = left
+			maxWidth = 156
+			maxHeight = 46
+		}
+		instantTextBoxType = {
+			name = "text_bride"
+			position = { x = 519 y = 170 }
+			font = "hoi_16mbs"
+			text = "HM_SCG_servant_bride_desc"
+			format = left
+			maxWidth = 156
+			maxHeight = 118
+		}
+		buttonType = {
+			name = "call_bride"
+			position = { x = 517 y = 292 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonFont = "hoi_16mbs"
+			buttonText = "HM_SCG_servant_bride_call"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "card_butch"
+			position = { x = 685 y = 118 }
+			spriteType = "GFX_portrait_HM_SCG_butcher"
+		}
+		instantTextBoxType = {
+			name = "name_butch"
+			position = { x = 849 y = 122 }
+			font = "hoi_20bs"
+			text = "HM_SCG_servant_butch"
+			format = left
+			maxWidth = 156
+			maxHeight = 46
+		}
+		instantTextBoxType = {
+			name = "text_butch"
+			position = { x = 849 y = 170 }
+			font = "hoi_16mbs"
+			text = "HM_SCG_servant_butch_desc"
+			format = left
+			maxWidth = 156
+			maxHeight = 118
+		}
+		buttonType = {
+			name = "call_butch"
+			position = { x = 847 y = 292 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonFont = "hoi_16mbs"
+			buttonText = "HM_SCG_servant_butch_call"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "card_hands"
+			position = { x = 25 y = 356 }
+			spriteType = "GFX_portrait_HM_SCG_mother"
+		}
+		instantTextBoxType = {
+			name = "name_hands"
+			position = { x = 189 y = 360 }
+			font = "hoi_20bs"
+			text = "HM_SCG_servant_hands"
+			format = left
+			maxWidth = 156
+			maxHeight = 46
+		}
+		instantTextBoxType = {
+			name = "text_hands"
+			position = { x = 189 y = 408 }
+			font = "hoi_16mbs"
+			text = "HM_SCG_servant_hands_desc"
+			format = left
+			maxWidth = 156
+			maxHeight = 118
+		}
+		buttonType = {
+			name = "call_hands"
+			position = { x = 187 y = 530 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonFont = "hoi_16mbs"
+			buttonText = "HM_SCG_servant_hands_call"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "card_choir"
+			position = { x = 355 y = 356 }
+			spriteType = "GFX_portrait_HM_SCG_hollow"
+		}
+		instantTextBoxType = {
+			name = "name_choir"
+			position = { x = 519 y = 360 }
+			font = "hoi_20bs"
+			text = "HM_SCG_servant_choir"
+			format = left
+			maxWidth = 156
+			maxHeight = 46
+		}
+		instantTextBoxType = {
+			name = "text_choir"
+			position = { x = 519 y = 408 }
+			font = "hoi_16mbs"
+			text = "HM_SCG_servant_choir_desc"
+			format = left
+			maxWidth = 156
+			maxHeight = 118
+		}
+		buttonType = {
+			name = "call_choir"
+			position = { x = 517 y = 530 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonFont = "hoi_16mbs"
+			buttonText = "HM_SCG_servant_choir_call"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "card_tallow"
+			position = { x = 685 y = 356 }
+			spriteType = "GFX_portrait_HM_SCG_tallow"
+		}
+		instantTextBoxType = {
+			name = "name_tallow"
+			position = { x = 849 y = 360 }
+			font = "hoi_20bs"
+			text = "HM_SCG_servant_tallow"
+			format = left
+			maxWidth = 156
+			maxHeight = 46
+		}
+		instantTextBoxType = {
+			name = "text_tallow"
+			position = { x = 849 y = 408 }
+			font = "hoi_16mbs"
+			text = "HM_SCG_servant_tallow_desc"
+			format = left
+			maxWidth = 156
+			maxHeight = 118
+		}
+		buttonType = {
+			name = "call_tallow"
+			position = { x = 847 y = 530 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonFont = "hoi_16mbs"
+			buttonText = "HM_SCG_servant_tallow_call"
+			clicksound = click_default
+		}
+	}
+}

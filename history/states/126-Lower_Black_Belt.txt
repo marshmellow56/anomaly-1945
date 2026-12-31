@@ -1,0 +1,24 @@
+state={
+	id=126
+	name="STATE_126"
+	resources={
+		oil=1
+	}
+
+	history={
+		owner = BLA
+		add_core_of = BLA
+		victory_points = { 4202 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+
+	provinces={
+		2558 4202 4225 4355 4591 5061 8175 8176 8180 8197 
+	}
+	manpower=180000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,9 @@
+HM_compact = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 60
+	visible = {
+		has_country_flag = HM_loyal
+		is_subject = no
+		HM_allies_open = yes
+	}
+}

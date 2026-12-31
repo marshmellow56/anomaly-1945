@@ -1,0 +1,128 @@
+# The Sub-Reichskommissariat Florida overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_SRF_jax_garrison_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.10
+				war_support_factor = 0.05
+			}
+		}
+		HM_SRF_two_fronts_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.05
+				war_support_factor = 0.05
+				stability_factor = -0.05
+			}
+		}
+		HM_SRF_p_reich_idea = {
+			picture = german_advisors
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.06 # spirits
+				amphibious_invasion_defence = 0.15 # spirits
+				max_dig_in_factor = 0.2 # spirits
+				war_support_factor = 0.10
+				political_power_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+		HM_SRF_free_state_idea = {
+			picture = generic_constitutional_guarantees
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				planning_speed = 0.15 # spirits
+				command_power_gain_mult = 0.2 # spirits
+				initiative_factor = 0.1 # spirits
+				stability_factor = 0.05
+				political_power_factor = 0.10
+			}
+		}
+		HM_SRF_free_nation_idea = {
+			picture = generic_constitutional_guarantees
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				political_power_factor = 0.10
+				monthly_population = 0.10
+			}
+		}
+		HM_SRF_se_build_idea = {
+			picture = generic_build_infrastructure
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		HM_SRF_se_prod_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.10
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		HM_SRF_mw_idea = {
+			picture = generic_armor
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_armor_attack_factor = 0.10
+				army_speed_factor = 0.05
+				motorized_attack_factor = 0.10
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,52 @@
+# horror: parts of anomalous armor
+equipment_modules = {
+	limit = { has_dlc = "No Step Back" }
+
+	tank_living_steel_armor = {
+		abbreviation = "lsa"
+		category = tank_armor_type
+		sfx = sfx_ui_sd_module_sonar
+		add_stats = { defense = 6 breakthrough = 6 build_cost_ic = 1.5 }
+		multiply_stats = { armor_value = 0.5 max_strength = 0.1 }
+		xp_cost = 8
+		dismantle_cost_ic = 1
+		build_cost_resources = { chromium = 1 }
+	}
+
+	tank_artifact_engine = {
+		abbreviation = "are"
+		category = tank_engine_type
+		sfx = sfx_ui_sd_module_engine
+		add_stats = { build_cost_ic = 2 fuel_consumption = 1 reliability = 0.15 }
+		multiply_stats = { maximum_speed = 0.1 }
+		xp_cost = 5
+	}
+
+	tank_ward_plates = {
+		abbreviation = "wrd"
+		category = tank_special_module
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { build_cost_ic = 1 defense = 6 breakthrough = 6 }
+		multiply_stats = { armor_value = 0.1 }
+		xp_cost = 5
+	}
+
+	tank_dread_siren = {
+		abbreviation = "drd"
+		category = tank_special_module
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { build_cost_ic = 1 breakthrough = 5 }
+		multiply_stats = { soft_attack = 0.08 }
+		xp_cost = 5
+	}
+
+	tank_mending_hull = {
+		abbreviation = "mnd"
+		category = tank_special_module
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { build_cost_ic = 1 reliability = 0.15 }
+		multiply_stats = { max_strength = 0.2 }
+		xp_cost = 5
+	}
+
+}

@@ -1,0 +1,345 @@
+# La Llorona overhaul. Built by kit/build_kit.py
+characters = {
+	HM_LLO_luz = {
+		name = HM_LLO_luz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_05
+				small = GFX_portrait_generic_southamerica_female_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_05
+				small = GFX_portrait_generic_southamerica_female_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_05
+				small = GFX_portrait_generic_southamerica_female_05_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_LLO_luz_political_advisor
+			allowed = {
+				original_tag = LLO
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LLO_hidalgo = {
+		name = HM_LLO_hidalgo
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_LLO_tomas = {
+		name = HM_LLO_tomas
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_LLO_tomas_political_advisor
+			allowed = {
+				original_tag = LLO
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LLO_ferry = {
+		name = HM_LLO_ferry
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_LLO_ferry_army_chief
+			ledger = army
+			allowed = {
+				original_tag = LLO
+			}
+			traits = { army_chief_defensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { defensive_doctrine }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_LLO_wash = {
+		name = HM_LLO_wash
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_07
+				small = GFX_portrait_generic_southamerica_female_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_07
+				small = GFX_portrait_generic_southamerica_female_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_07
+				small = GFX_portrait_generic_southamerica_female_07_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_LLO_wash_theorist
+			ledger = army
+			allowed = {
+				original_tag = LLO
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LLO_m_cand = {
+		name = HM_LLO_m_cand
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_LLO_m_cand_political_advisor
+			allowed = {
+				original_tag = LLO
+			}
+			traits = { compassionate_gentleman }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LLO_m_agua = {
+		name = HM_LLO_m_agua
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_LLO_m_agua_political_advisor
+			allowed = {
+				original_tag = LLO
+			}
+			traits = { quartermaster_general }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LLO_m_susp = {
+		name = HM_LLO_m_susp
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_08
+				small = GFX_portrait_generic_southamerica_female_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_08
+				small = GFX_portrait_generic_southamerica_female_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_08
+				small = GFX_portrait_generic_southamerica_female_08_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_LLO_m_susp_political_advisor
+			allowed = {
+				original_tag = LLO
+			}
+			traits = { head_of_intelligence }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LLO_m_orilla = {
+		name = HM_LLO_m_orilla
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_LLO_m_orilla_high_command
+			ledger = army
+			allowed = {
+				original_tag = LLO
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LLO_m_barca = {
+		name = HM_LLO_m_barca
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_LLO_m_barca_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = LLO
+			}
+			traits = { navy_chief_maneuver_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LLO_m_nina = {
+		name = HM_LLO_m_nina
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_LLO_m_nina_theorist
+			ledger = army
+			allowed = {
+				original_tag = LLO
+			}
+			traits = { mass_assault_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

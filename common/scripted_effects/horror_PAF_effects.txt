@@ -1,0 +1,220 @@
+# Portland Anti-Fascist Organization overhaul. Built by kit/build_kit.py
+HM_PAF_take_front = {
+	hidden_effect = {
+		clr_country_flag = HM_PAF_path_free
+		clr_country_flag = HM_PAF_path_red
+		clr_country_flag = HM_PAF_path_rose
+		set_country_flag = HM_PAF_path_front
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_free_idea
+		}
+		remove_ideas = HM_PAF_rule_free_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_red_idea
+		}
+		remove_ideas = HM_PAF_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_rose_idea
+		}
+		remove_ideas = HM_PAF_rule_rose_idea
+	}
+
+	add_ideas = HM_PAF_rule_front_idea
+	add_popularity = {
+		ideology = democratic_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic_socialist
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = democratic_socialist
+		long_name = HM_PAF_party_TheUnitedFront
+		name = HM_PAF_party_TheUnitedFront
+	}
+
+	promote_character = {
+		character = HM_PAF_kowalski
+		ideology = democratic_socialism
+	}
+
+}
+
+HM_PAF_take_free = {
+	hidden_effect = {
+		clr_country_flag = HM_PAF_path_front
+		clr_country_flag = HM_PAF_path_red
+		clr_country_flag = HM_PAF_path_rose
+		set_country_flag = HM_PAF_path_free
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_front_idea
+		}
+		remove_ideas = HM_PAF_rule_front_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_red_idea
+		}
+		remove_ideas = HM_PAF_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_rose_idea
+		}
+		remove_ideas = HM_PAF_rule_rose_idea
+	}
+
+	add_ideas = HM_PAF_rule_free_idea
+	add_popularity = {
+		ideology = anarchist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anarchist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_PAF_free
+	set_party_name = {
+		ideology = anarchist
+		long_name = HM_PAF_party_TheFreeAssemblies
+		name = HM_PAF_party_TheFreeAssemblies
+	}
+
+	promote_character = {
+		character = HM_PAF_barlow
+		ideology = anarchism
+	}
+
+}
+
+HM_PAF_take_red = {
+	hidden_effect = {
+		clr_country_flag = HM_PAF_path_front
+		clr_country_flag = HM_PAF_path_free
+		clr_country_flag = HM_PAF_path_rose
+		set_country_flag = HM_PAF_path_red
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_front_idea
+		}
+		remove_ideas = HM_PAF_rule_front_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_free_idea
+		}
+		remove_ideas = HM_PAF_rule_free_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_rose_idea
+		}
+		remove_ideas = HM_PAF_rule_rose_idea
+	}
+
+	add_ideas = HM_PAF_rule_red_idea
+	add_popularity = {
+		ideology = communism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_PAF_red
+	set_party_name = {
+		ideology = communism
+		long_name = HM_PAF_party_PartyCommitteeofPortland
+		name = HM_PAF_party_PartyCommitteeofPortland
+	}
+
+	promote_character = {
+		character = HM_PAF_feld
+		ideology = marxism
+	}
+
+}
+
+HM_PAF_take_rose = {
+	hidden_effect = {
+		clr_country_flag = HM_PAF_path_front
+		clr_country_flag = HM_PAF_path_free
+		clr_country_flag = HM_PAF_path_red
+		set_country_flag = HM_PAF_path_rose
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_front_idea
+		}
+		remove_ideas = HM_PAF_rule_front_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_free_idea
+		}
+		remove_ideas = HM_PAF_rule_free_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAF_rule_red_idea
+		}
+		remove_ideas = HM_PAF_rule_red_idea
+	}
+
+	add_ideas = HM_PAF_rule_rose_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_PAF_rose
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_PAF_party_TheRoseCityLeague
+		name = HM_PAF_party_TheRoseCityLeague
+	}
+
+	promote_character = {
+		character = HM_PAF_gaines
+		ideology = progressivism
+	}
+
+}
+

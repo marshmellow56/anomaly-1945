@@ -1,0 +1,30 @@
+state={
+	id=38
+	name="STATE_38"
+	resources={
+		steel=14
+		oil=2
+		aluminium=4
+	}
+
+	history={
+		owner = TEX
+		add_core_of = TEX
+		victory_points = { 1449 25 }
+		victory_points = { 1399 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 2
+			anti_air_building = 1
+		}
+	}
+
+	provinces={
+		20 334 1399 1403 1449 2952 3709 5487 5580 8352 8369 8376 8385 8388 8403 8411 
+	}
+	manpower=300000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

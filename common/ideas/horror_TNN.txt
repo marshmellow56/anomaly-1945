@@ -1,0 +1,442 @@
+# The Town with No Name overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_TNN_street_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				global_building_slots_factor = -0.3
+				production_speed_buildings_factor = -0.25
+				local_resources_factor = -0.2
+				industrial_capacity_factory = -0.2
+			}
+		}
+		HM_TNN_streetb_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				global_building_slots_factor = -0.15
+				production_speed_buildings_factor = -0.125
+				local_resources_factor = -0.1
+				industrial_capacity_factory = -0.1
+			}
+		}
+		HM_TNN_forgot_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.3
+				coordination_bonus = -0.2
+				planning_speed = -0.2
+			}
+		}
+		HM_TNN_forgotb_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.15
+				coordination_bonus = -0.1
+				planning_speed = -0.1
+			}
+		}
+		HM_TNN_noon_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.15
+				breakthrough_factor = 0.08
+				heat_attrition_factor = -0.80
+			}
+		}
+		HM_TNN_rule_star_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.4
+				initiative_factor = 0.12
+				army_attack_factor = 0.08
+				compliance_growth = -0.1
+			}
+		}
+		HM_TNN_rule_hill_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.3
+				weekly_manpower = 150
+				army_morale_factor = 0.1
+				stability_factor = -0.05
+			}
+		}
+		HM_TNN_rule_ride_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.2
+				army_speed_factor = 0.12
+				initiative_factor = 0.1
+				recon_factor = 0.1
+			}
+		}
+		HM_TNN_p_sal_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.1
+				army_org_regain = 0.08
+			}
+		}
+		HM_TNN_p_wat_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				heat_attrition_factor = -0.2
+				attrition = -0.1
+			}
+		}
+		HM_TNN_st_2_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.15
+				army_core_attack_factor = 0.1
+				army_attack_factor = 0.05
+			}
+		}
+		HM_TNN_st_5_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.1
+				army_attack_speed_factor = 0.08
+			}
+		}
+		HM_TNN_st_3_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.3
+				stability_factor = 0.1
+				army_defence_factor = 0.1
+			}
+		}
+		HM_TNN_hi_2_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.25
+			}
+		}
+		HM_TNN_hi_4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 150
+				experience_loss_factor = -0.15
+			}
+		}
+		HM_TNN_hi_5_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.08
+				max_dig_in_factor = 0.15
+			}
+		}
+		HM_TNN_hi_3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 200
+				army_morale_factor = 0.12
+				enemy_attrition = 0.08
+			}
+		}
+		HM_TNN_ri_2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.15
+			}
+		}
+		HM_TNN_ri_4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+			}
+		}
+		HM_TNN_ri_5_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.12
+				supply_consumption_factor = -0.15
+				heat_attrition_factor = -0.3
+			}
+		}
+		HM_TNN_ri_3_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.12
+				recon_factor = 0.15
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_TNN_e_tele_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.2
+				army_intel_factor = 0.15
+			}
+		}
+		HM_TNN_e_bank_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+		HM_TNN_e_rail_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_node_range = 0.2
+				army_speed_factor = 0.08
+			}
+		}
+		HM_TNN_m_wait_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				initiative_factor = 0.1
+			}
+		}
+		HM_TNN_m_buzz_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.12
+			}
+		}
+		HM_TNN_m_gatl_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.08
+				army_core_attack_factor = 0.06
+			}
+		}
+		HM_TNN_m_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				initiative_factor = 0.1
+				army_org_factor = 0.06
+			}
+		}
+		HM_TNN_c_alp_t_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				heat_attrition_factor = -0.5
+				army_speed_factor = 0.1
+			}
+		}
+		HM_TNN_t_drill_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.2
+				army_attack_factor = 0.1
+				breakthrough_factor = 0.08
+			}
+		}
+	}
+
+}
+

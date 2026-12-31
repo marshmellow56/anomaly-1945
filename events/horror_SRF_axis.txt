@@ -1,0 +1,18 @@
+# Built by srf_axis.py
+add_namespace = hm_srfaxis
+
+country_event = {
+	id = hm_srfaxis.1
+	title = hm_srfaxis.1.t
+	desc = hm_srfaxis.1.d
+	picture = GFX_report_event_german_speech
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = hm_srfaxis.1.a
+		set_country_flag = HM_SRF_loyal
+		add_ideas = HM_SRF_loyal_idea
+		if = { limit = { is_in_faction = no country_exists = RSA NOT = { has_war_with = RSA } RSA = { OR = { is_faction_leader = yes is_in_faction = no } } } HM_SRF_join_axis = yes }
+		else = { custom_effect_tooltip = hm_srfaxis_none_tt }
+	}
+}

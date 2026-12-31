@@ -1,0 +1,30 @@
+state={
+	id=65
+	name="STATE_65"
+	resources={
+		steel=20
+		coal=2
+		rubber=2
+	}
+
+	history={
+		owner = CSA
+		add_core_of = CSA
+		victory_points = { 3300 15 }
+		victory_points = { 7818 2 }
+		victory_points = { 7724 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 3
+		}
+	}
+
+	provinces={
+		678 1281 1451 2272 2692 3229 3240 3300 3313 3359 3968 4007 4398 4407 4652 5168 5855 5879 7724 7746 7759 7772 7774 7785 7794 7802 7804 7818 7830 7841 7847 7855 7883 14914 
+	}
+	manpower=1150000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

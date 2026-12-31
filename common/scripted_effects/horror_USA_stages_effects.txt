@@ -1,0 +1,28 @@
+# United States stages and the Great Depression. Written by usa_stages.py
+HM_USA_depression_ease = {
+	if = { limit = { has_idea = HM_USA_great_depression } swap_ideas = { remove_idea = HM_USA_great_depression add_idea = HM_USA_great_depression_2 } }
+	else_if = { limit = { has_idea = HM_USA_great_depression_2 } swap_ideas = { remove_idea = HM_USA_great_depression_2 add_idea = HM_USA_great_depression_3 } }
+	else_if = { limit = { has_idea = HM_USA_great_depression_3 } remove_ideas = HM_USA_great_depression_3 }
+}
+HM_USA_depression_end = {
+	if = { limit = { has_idea = HM_USA_great_depression } remove_ideas = HM_USA_great_depression }
+	if = { limit = { has_idea = HM_USA_great_depression_2 } remove_ideas = HM_USA_great_depression_2 }
+	if = { limit = { has_idea = HM_USA_great_depression_3 } remove_ideas = HM_USA_great_depression_3 }
+}
+HM_USA_enter_stage2 = {
+	if = {
+		limit = { NOT = { has_country_flag = HM_USA_stage2 } NOT = { has_country_flag = HM_USA_stage3 } }
+		set_country_flag = HM_USA_stage2
+		mark_focus_tree_layout_dirty = yes
+		country_event = { id = hm_usa_stage.2 days = 1 }
+	}
+}
+HM_USA_enter_stage3 = {
+	if = {
+		limit = { NOT = { has_country_flag = HM_USA_stage3 } }
+		clr_country_flag = HM_USA_stage2
+		set_country_flag = HM_USA_stage3
+		mark_focus_tree_layout_dirty = yes
+		country_event = { id = hm_usa_stage.3 days = 1 }
+	}
+}

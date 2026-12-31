@@ -1,0 +1,25 @@
+state={
+	id=199
+	name="STATE_199"
+	resources={
+		chromium=2
+	}
+
+	history={
+		owner = PLV
+		add_core_of = PLV
+		victory_points = { 2362 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		2362 7655 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

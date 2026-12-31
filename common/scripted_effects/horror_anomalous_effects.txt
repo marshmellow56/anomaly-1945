@@ -1,0 +1,529 @@
+# horror: what special projects, focuses and captured anomalies unlock. Built by dec24/anom
+
+HM_get_anomalous_infantry = {
+	if = {
+		limit = { NOT = { has_tech = anomalous_infantry_weapons } }
+		set_technology = { anomalous_infantry_weapons = 1 popup = no }
+		if = {
+			limit = { NOT = { has_country_flag = HM_get_anomalous_infantry_template } }
+			set_country_flag = HM_get_anomalous_infantry_template
+			division_template = { name = "Anomalous Infantry Division" regiments = { anomalous_infantry = { x = 0 y = 0 } anomalous_infantry = { x = 0 y = 1 } anomalous_infantry = { x = 0 y = 2 } anomalous_infantry = { x = 1 y = 0 } anomalous_infantry = { x = 1 y = 1 } anomalous_infantry = { x = 1 y = 2 } anomalous_infantry = { x = 2 y = 0 } anomalous_infantry = { x = 2 y = 1 } anomalous_infantry = { x = 2 y = 2 } } }
+		}
+	}
+	else = {
+		add_tech_bonus = { name = HM_anomalous_research_bonus bonus = 0.5 uses = 2 category = cat_anomalous }
+	}
+}
+
+HM_get_enhancements = {
+	if = {
+		limit = { NOT = { has_tech = anomalous_enhancements } }
+		set_technology = { anomalous_enhancements = 1 popup = no }
+		if = {
+			limit = { NOT = { has_country_flag = HM_get_enhancements_template } }
+			set_country_flag = HM_get_enhancements_template
+			division_template = { name = "Anomalous Strike Division" regiments = { anomalous_special_forces = { x = 0 y = 0 } anomalous_special_forces = { x = 0 y = 1 } anomalous_special_forces = { x = 0 y = 2 } anomalous_special_forces = { x = 1 y = 0 } anomalous_special_forces = { x = 1 y = 1 } anomalous_special_forces = { x = 1 y = 2 } } }
+		}
+	}
+	else = {
+		add_tech_bonus = { name = HM_anomalous_research_bonus bonus = 0.5 uses = 2 category = cat_anomalous }
+	}
+}
+
+HM_get_living_armor = {
+	if = {
+		limit = { NOT = { has_tech = living_armor_light } }
+		set_technology = { living_armor_light = 1 popup = no }
+		HM_anom_designs_living_armor_light = yes
+	}
+	else = {
+		add_tech_bonus = { name = HM_anomalous_research_bonus bonus = 0.5 uses = 2 category = cat_anomalous }
+	}
+}
+
+HM_get_creatures = {
+	if = {
+		limit = { has_country_flag = HM_IPC_path_enma }
+		add_equipment_to_stockpile = { type = infernal_equipment amount = 800 producer = ROOT }
+	}
+	else = { HM_get_creatures_plain = yes }
+}
+
+HM_get_creatures_plain = {
+	if = {
+		limit = { NOT = { has_tech = anomalous_creatures } }
+		set_technology = { anomalous_creatures = 1 popup = no }
+		if = {
+			limit = { NOT = { has_country_flag = HM_get_creatures_template } }
+			set_country_flag = HM_get_creatures_template
+			division_template = { name = "Creature Division" regiments = { anomalous_creature = { x = 0 y = 0 } anomalous_creature = { x = 0 y = 1 } anomalous_creature = { x = 0 y = 2 } anomalous_creature = { x = 1 y = 0 } anomalous_creature = { x = 1 y = 1 } anomalous_creature = { x = 1 y = 2 } anomalous_creature = { x = 2 y = 0 } anomalous_creature = { x = 2 y = 1 } anomalous_creature = { x = 2 y = 2 } } }
+		}
+	}
+	else = {
+		add_tech_bonus = { name = HM_anomalous_research_bonus bonus = 0.5 uses = 2 category = cat_anomalous }
+	}
+}
+
+HM_get_fast = {
+	if = {
+		limit = { NOT = { has_tech = fast_anomalous_creatures } }
+		set_technology = { fast_anomalous_creatures = 1 popup = no }
+		if = {
+			limit = { NOT = { has_country_flag = HM_get_fast_template } }
+			set_country_flag = HM_get_fast_template
+			division_template = { name = "Fast Creature Division" regiments = { fast_anomalous_creature = { x = 0 y = 0 } fast_anomalous_creature = { x = 0 y = 1 } fast_anomalous_creature = { x = 0 y = 2 } fast_anomalous_creature = { x = 1 y = 0 } fast_anomalous_creature = { x = 1 y = 1 } fast_anomalous_creature = { x = 1 y = 2 } } }
+		}
+	}
+	else = {
+		add_tech_bonus = { name = HM_anomalous_research_bonus bonus = 0.5 uses = 2 category = cat_anomalous }
+	}
+}
+
+HM_get_large = {
+	if = {
+		limit = { has_country_flag = HM_IPC_path_enma }
+		add_equipment_to_stockpile = { type = oni_equipment amount = 100 producer = ROOT }
+	}
+	else = { HM_get_large_plain = yes }
+}
+
+HM_get_large_plain = {
+	if = {
+		limit = { NOT = { has_tech = large_anomalous_creatures } }
+		set_technology = { large_anomalous_creatures = 1 popup = no }
+		if = {
+			limit = { NOT = { has_country_flag = HM_get_large_template } }
+			set_country_flag = HM_get_large_template
+			if = { limit = { has_tech = anomalous_creatures } division_template = { name = "Large Creature Division" regiments = { large_anomalous_creature = { x = 0 y = 0 } large_anomalous_creature = { x = 0 y = 1 } large_anomalous_creature = { x = 0 y = 2 } large_anomalous_creature = { x = 1 y = 0 } large_anomalous_creature = { x = 1 y = 1 } anomalous_creature = { x = 2 y = 0 } anomalous_creature = { x = 2 y = 1 } anomalous_creature = { x = 2 y = 2 } anomalous_creature = { x = 3 y = 0 } anomalous_creature = { x = 3 y = 1 } } } } else = { division_template = { name = "Large Creature Division" regiments = { large_anomalous_creature = { x = 0 y = 0 } large_anomalous_creature = { x = 0 y = 1 } large_anomalous_creature = { x = 0 y = 2 } large_anomalous_creature = { x = 1 y = 0 } large_anomalous_creature = { x = 1 y = 1 } motorized = { x = 2 y = 0 } motorized = { x = 2 y = 1 } motorized = { x = 2 y = 2 } motorized = { x = 3 y = 0 } motorized = { x = 3 y = 1 } } } }
+		}
+	}
+	else = {
+		add_tech_bonus = { name = HM_anomalous_research_bonus bonus = 0.5 uses = 2 category = cat_anomalous }
+	}
+}
+
+HM_get_aerial = {
+	if = {
+		limit = { NOT = { has_tech = aerial_anomalies } }
+		set_technology = { aerial_anomalies = 1 popup = no }
+	}
+	else = {
+		add_tech_bonus = { name = HM_anomalous_research_bonus bonus = 0.5 uses = 2 category = cat_anomalous }
+	}
+}
+
+HM_get_aquatic = {
+	if = {
+		limit = { NOT = { has_tech = aquatic_anomalies } }
+		set_technology = { aquatic_anomalies = 1 popup = no }
+		HM_anom_designs_aquatic_anomalies = yes
+	}
+	else = {
+		add_tech_bonus = { name = HM_anomalous_research_bonus bonus = 0.5 uses = 2 category = cat_anomalous }
+	}
+}
+
+# the protocols open the capture decisions
+HM_get_containment = {
+	custom_effect_tooltip = HM_containment_done_tt
+	hidden_effect = { set_country_flag = HM_containment }
+}
+
+# a focus gives the protocols without the research
+HM_free_containment = {
+	custom_effect_tooltip = HM_free_containment_tt
+	hidden_effect = {
+		set_country_flag = HM_containment
+		if = {
+			limit = { has_dlc = "Gotterdammerung" }
+			if = {
+				limit = { NOT = { is_special_project_completed = sp:sp_occult_containment_protocols } }
+				complete_special_project = { project = sp:sp_occult_containment_protocols show_modifiers = no }
+			}
+		}
+		else = { set_technology = { anomalous_containment = 1 popup = no } }
+	}
+}
+
+# a focus builds the center for nothing. A nation that has one already gets help with its research
+HM_free_occult_center = {
+	if = {
+		limit = {
+			has_dlc = "Gotterdammerung"
+			NOT = { has_facility_specialization = specialization_occult }
+			any_owned_state = {
+				is_controlled_by = ROOT
+				can_construct_building = occult_facility
+			}
+		}
+		custom_effect_tooltip = HM_free_occult_center_tt
+		hidden_effect = {
+			random_owned_controlled_state = {
+				limit = { can_construct_building = occult_facility }
+				add_building_construction = {
+					type = occult_facility
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						first = yes
+					}
+				}
+			}
+			generate_scientist_character = {
+				skills = { specialization_occult = 2 }
+				traits = { scientist_trait_occult_specialist }
+			}
+		}
+	}
+	else = {
+		add_tech_bonus = { name = HM_anomalous_research_bonus bonus = 0.5 uses = 2 category = cat_anomalous }
+	}
+}
+
+# the two cults can fight like the things they serve
+HM_learn_creature_warfare = {
+	custom_effect_tooltip = HM_learn_creature_warfare_tt
+	hidden_effect = { set_country_flag = HM_creature_doctrine }
+	add_doctrine_cost_reduction = { name = HM_doc_anomalous_creature_warfare cost_reduction = 0.5 uses = 1 category = land_doctrine }
+	add_mastery_bonus = { name = HM_doc_anomalous_creature_warfare bonus = 0.25 days = 365 grand_doctrine = anomalous_creature_warfare }
+}
+
+# the Court of Enma takes power: its own soldiers replace the ordinary creatures
+HM_court_of_enma_arms = {
+	custom_effect_tooltip = HM_court_of_enma_arms_tt
+	hidden_effect = {
+		if = {
+			limit = { has_tech = anomalous_creatures_3 }
+			set_technology = { anomalous_creatures_3 = 0 popup = no }
+		}
+		if = {
+			limit = { has_tech = anomalous_creatures_2 }
+			set_technology = { anomalous_creatures_2 = 0 popup = no }
+		}
+		if = {
+			limit = { has_tech = anomalous_creatures }
+			set_technology = { anomalous_creatures = 0 popup = no }
+		}
+		if = {
+			limit = { has_tech = large_anomalous_creatures_3 }
+			set_technology = { large_anomalous_creatures_3 = 0 popup = no }
+		}
+		if = {
+			limit = { has_tech = large_anomalous_creatures_2 }
+			set_technology = { large_anomalous_creatures_2 = 0 popup = no }
+		}
+		if = {
+			limit = { has_tech = large_anomalous_creatures }
+			set_technology = { large_anomalous_creatures = 0 popup = no }
+		}
+		if = {
+			limit = { has_template = "Creature Division" }
+			set_division_template_lock = { division_template = "Creature Division" is_locked = yes }
+		}
+		if = {
+			limit = { has_template = "Large Creature Division" }
+			set_division_template_lock = { division_template = "Large Creature Division" is_locked = yes }
+		}
+		set_technology = {
+			infernal_creatures = 1
+			oni_creatures = 1
+			popup = no
+		}
+	}
+	add_equipment_to_stockpile = { type = infernal_equipment amount = 1500 producer = ROOT }
+	add_equipment_to_stockpile = { type = oni_equipment amount = 150 producer = ROOT }
+}
+
+# a capture that goes wrong
+HM_capture_failed = {
+	custom_effect_tooltip = HM_capture_failed_tt
+	add_manpower = -2000
+	army_experience = 10
+	hidden_effect = { country_event = { id = horror_containment.2 } }
+}
+
+HM_anom_designs_living_armor_light = {
+	if = {
+		limit = {
+			has_dlc = "No Step Back"
+			NOT = { has_country_flag = HM_anom_design_light }
+		}
+		custom_effect_tooltip = HM_anom_design_tt
+		hidden_effect = {
+			set_country_flag = HM_anom_design_light
+			create_equipment_variant = {
+				name = "Living Light Tank"
+				type = living_light_tank_chassis
+				allow_without_tech = yes
+				modules = {
+					main_armament_slot = tank_small_cannon_2
+					turret_type_slot = tank_light_three_man_tank_turret
+					suspension_type_slot = tank_torsion_bar_suspension
+					armor_type_slot = tank_living_steel_armor
+					engine_type_slot = tank_artifact_engine
+					special_type_slot_1 = tank_ward_plates
+					special_type_slot_2 = empty
+					special_type_slot_3 = empty
+					special_type_slot_4 = empty
+				}
+				upgrades = {
+					tank_nsb_engine_upgrade = 9
+					tank_nsb_armor_upgrade = 6
+				}
+			}
+		}
+	}
+}
+
+HM_anom_designs_living_armor_medium = {
+	if = {
+		limit = {
+			has_dlc = "No Step Back"
+			NOT = { has_country_flag = HM_anom_design_medium }
+		}
+		custom_effect_tooltip = HM_anom_design_tt
+		hidden_effect = {
+			set_country_flag = HM_anom_design_medium
+			create_equipment_variant = {
+				name = "Living Medium Tank"
+				type = living_medium_tank_chassis
+				allow_without_tech = yes
+				modules = {
+					main_armament_slot = tank_high_velocity_cannon_2
+					turret_type_slot = tank_medium_three_man_tank_turret
+					suspension_type_slot = tank_torsion_bar_suspension
+					armor_type_slot = tank_living_steel_armor
+					engine_type_slot = tank_artifact_engine
+					special_type_slot_1 = tank_ward_plates
+					special_type_slot_2 = tank_dread_siren
+					special_type_slot_3 = empty
+					special_type_slot_4 = empty
+				}
+				upgrades = {
+					tank_nsb_engine_upgrade = 11
+					tank_nsb_armor_upgrade = 8
+				}
+			}
+		}
+	}
+}
+
+HM_anom_designs_living_armor_heavy = {
+	if = {
+		limit = {
+			has_dlc = "No Step Back"
+			NOT = { has_country_flag = HM_anom_design_heavy }
+		}
+		custom_effect_tooltip = HM_anom_design_tt
+		hidden_effect = {
+			set_country_flag = HM_anom_design_heavy
+			create_equipment_variant = {
+				name = "Living Heavy Tank"
+				type = living_heavy_tank_chassis
+				allow_without_tech = yes
+				modules = {
+					main_armament_slot = tank_high_velocity_cannon_3
+					turret_type_slot = tank_heavy_three_man_tank_turret
+					suspension_type_slot = tank_torsion_bar_suspension
+					armor_type_slot = tank_living_steel_armor
+					engine_type_slot = tank_artifact_engine
+					special_type_slot_1 = tank_ward_plates
+					special_type_slot_2 = tank_dread_siren
+					special_type_slot_3 = tank_mending_hull
+					special_type_slot_4 = empty
+				}
+				upgrades = {
+					tank_nsb_engine_upgrade = 12
+					tank_nsb_armor_upgrade = 8
+				}
+			}
+		}
+	}
+}
+
+HM_anom_designs_aquatic_anomalies = {
+	if = {
+		limit = {
+			has_dlc = "Man the Guns"
+			NOT = { has_country_flag = HM_anom_design_ships_1 }
+		}
+		custom_effect_tooltip = HM_anom_design_tt
+		hidden_effect = {
+			set_country_flag = HM_anom_design_ships_1
+			create_equipment_variant = {
+				name = "Shoal Hunter"
+				type = anomalous_hull_light_1
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_battery_slot = anomaly_jaws
+					fixed_ship_anti_air_slot = empty
+					fixed_ship_fire_control_system_slot = empty
+					fixed_ship_radar_slot = empty
+					fixed_ship_torpedo_slot = anomaly_tendrils
+					fixed_ship_engine_slot = anomaly_swim_light
+					mid_1_custom_slot = anomaly_tendrils
+					rear_1_custom_slot = empty
+				}
+			}
+			create_equipment_variant = {
+				name = "Deep Lurker"
+				type = anomalous_hull_submarine_1
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_torpedo_slot = anomaly_tendrils_sub
+					fixed_ship_engine_slot = anomaly_swim_sub
+					rear_1_custom_slot = anomaly_tendrils_sub
+				}
+			}
+		}
+	}
+}
+
+HM_anom_designs_aquatic_anomalies_2 = {
+	if = {
+		limit = {
+			has_dlc = "Man the Guns"
+			NOT = { has_country_flag = HM_anom_design_ships_2 }
+		}
+		custom_effect_tooltip = HM_anom_design_tt
+		hidden_effect = {
+			set_country_flag = HM_anom_design_ships_2
+			create_equipment_variant = {
+				name = "Shoal Hunter Mk. 2"
+				type = anomalous_hull_light_2
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_battery_slot = anomaly_jaws
+					fixed_ship_anti_air_slot = anomaly_spines
+					fixed_ship_fire_control_system_slot = anomaly_lure
+					fixed_ship_radar_slot = empty
+					fixed_ship_torpedo_slot = anomaly_tendrils
+					fixed_ship_engine_slot = anomaly_swim_light
+					front_1_custom_slot = anomaly_jaws
+					mid_1_custom_slot = anomaly_tendrils
+					rear_1_custom_slot = empty
+				}
+			}
+			create_equipment_variant = {
+				name = "Deep Lurker Mk. 2"
+				type = anomalous_hull_submarine_2
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_torpedo_slot = anomaly_tendrils_sub
+					fixed_ship_engine_slot = anomaly_swim_sub
+					front_1_custom_slot = anomaly_tendrils_sub
+					rear_1_custom_slot = anomaly_tendrils_sub
+				}
+			}
+			create_equipment_variant = {
+				name = "Leviathan"
+				type = anomalous_hull_heavy_1
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_battery_slot = anomaly_great_jaws
+					fixed_ship_anti_air_slot = anomaly_spines
+					fixed_ship_fire_control_system_slot = empty
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = anomaly_swim_heavy
+					fixed_ship_secondaries_slot = empty
+					fixed_ship_armor_slot = anomaly_carapace
+					front_1_custom_slot = anomaly_great_jaws
+					mid_1_custom_slot = anomaly_tendrils
+					mid_2_custom_slot = anomaly_spines
+					rear_1_custom_slot = empty
+				}
+			}
+		}
+	}
+}
+
+HM_anom_designs_aquatic_anomalies_3 = {
+	if = {
+		limit = {
+			has_dlc = "Man the Guns"
+			NOT = { has_country_flag = HM_anom_design_ships_3 }
+		}
+		custom_effect_tooltip = HM_anom_design_tt
+		hidden_effect = {
+			set_country_flag = HM_anom_design_ships_3
+			create_equipment_variant = {
+				name = "Shoal Hunter Mk. 3"
+				type = anomalous_hull_light_3
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_battery_slot = anomaly_jaws
+					fixed_ship_anti_air_slot = anomaly_spines
+					fixed_ship_fire_control_system_slot = anomaly_lure
+					fixed_ship_radar_slot = empty
+					fixed_ship_torpedo_slot = anomaly_tendrils
+					fixed_ship_engine_slot = anomaly_swim_light
+					front_1_custom_slot = anomaly_jaws
+					mid_1_custom_slot = anomaly_tendrils
+					rear_1_custom_slot = anomaly_tendrils
+				}
+			}
+			create_equipment_variant = {
+				name = "Deep Lurker Mk. 3"
+				type = anomalous_hull_submarine_3
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_torpedo_slot = anomaly_tendrils_sub
+					fixed_ship_engine_slot = anomaly_swim_sub
+					front_1_custom_slot = anomaly_tendrils_sub
+					rear_1_custom_slot = anomaly_tendrils_sub
+				}
+			}
+			create_equipment_variant = {
+				name = "Leviathan Mk. 2"
+				type = anomalous_hull_heavy_2
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_battery_slot = anomaly_great_jaws
+					fixed_ship_anti_air_slot = anomaly_spines
+					fixed_ship_fire_control_system_slot = empty
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = anomaly_swim_heavy
+					fixed_ship_secondaries_slot = empty
+					fixed_ship_armor_slot = anomaly_carapace
+					front_1_custom_slot = anomaly_great_jaws
+					mid_1_custom_slot = anomaly_tendrils
+					mid_2_custom_slot = anomaly_spines
+					rear_1_custom_slot = anomaly_great_jaws
+				}
+			}
+		}
+	}
+}
+
+# research from captured anomalies
+HM_capture_research_LMU = {
+	add_tech_bonus = { name = HM_captured_LMU_research bonus = 0.75 uses = 1 category = rocketry }
+	add_tech_bonus = { name = HM_captured_LMU_research bonus = 0.75 uses = 1 category = nuclear }
+	add_tech_bonus = { name = HM_captured_LMU_research bonus = 0.75 uses = 1 category = electronics }
+}
+
+HM_capture_research_SLP = {
+	add_tech_bonus = { name = HM_captured_SLP_research bonus = 0.75 uses = 2 category = electronics }
+	add_tech_bonus = { name = HM_captured_SLP_research bonus = 0.75 uses = 1 category = cat_anomalous }
+}
+
+HM_capture_research_VMV = {
+	add_tech_bonus = { name = HM_captured_VMV_research bonus = 0.75 uses = 1 category = electronics }
+	add_tech_bonus = { name = HM_captured_VMV_research bonus = 0.75 uses = 2 category = cat_anomalous }
+}
+
+HM_learn_fast = {
+	if = {
+		limit = { NOT = { has_tech = fast_anomalous_creatures } }
+		HM_get_fast = yes
+	}
+}
+
+HM_learn_large = {
+	if = {
+		limit = { NOT = { has_tech = large_anomalous_creatures } }
+		HM_get_large = yes
+	}
+}
+

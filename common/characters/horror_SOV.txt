@@ -1,0 +1,486 @@
+# Soviet Alaska overhaul. Built by kit/build_kit.py
+characters = {
+	HM_SOV_stalin = {
+		name = HM_SOV_stalin
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_iosif_stalin
+				small = GFX_portrait_SOV_iosif_stalin_small
+			}
+			army = {
+				large = GFX_portrait_SOV_iosif_stalin
+				small = GFX_portrait_SOV_iosif_stalin_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_iosif_stalin
+				small = GFX_portrait_SOV_iosif_stalin_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_beriya = {
+		name = HM_SOV_beriya
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_lavrenty_beriya
+				small = GFX_portrait_SOV_lavrenty_beriya_small
+			}
+			army = {
+				large = GFX_portrait_SOV_lavrenty_beriya
+				small = GFX_portrait_SOV_lavrenty_beriya_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_lavrenty_beriya
+				small = GFX_portrait_SOV_lavrenty_beriya_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_zhukov = {
+		name = HM_SOV_zhukov
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_georgy_zhukov
+				small = GFX_portrait_SOV_georgy_zhukov_small
+			}
+			army = {
+				large = GFX_portrait_SOV_georgy_zhukov
+				small = GFX_portrait_SOV_georgy_zhukov_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_georgy_zhukov
+				small = GFX_portrait_SOV_georgy_zhukov_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { offensive_doctrine thorough_planner }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_SOV_kerensky = {
+		name = HM_SOV_kerensky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_aleksandr_kerensky
+				small = GFX_portrait_SOV_aleksandr_kerensky_small
+			}
+			army = {
+				large = GFX_portrait_SOV_aleksandr_kerensky
+				small = GFX_portrait_SOV_aleksandr_kerensky_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_aleksandr_kerensky
+				small = GFX_portrait_SOV_aleksandr_kerensky_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_denikin = {
+		name = HM_SOV_denikin
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_anton_denikin
+				small = GFX_portrait_SOV_anton_denikin_small
+			}
+			army = {
+				large = GFX_portrait_SOV_anton_denikin
+				small = GFX_portrait_SOV_anton_denikin_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_anton_denikin
+				small = GFX_portrait_SOV_anton_denikin_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_milyukov = {
+		name = HM_SOV_milyukov
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_12
+				small = GFX_portrait_generic_europe_male_12_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_12
+				small = GFX_portrait_generic_europe_male_12_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_12
+				small = GFX_portrait_generic_europe_male_12_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_kollontay = {
+		name = HM_SOV_kollontay
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_aleksandra_kollontay
+				small = GFX_portrait_SOV_aleksandra_kollontay_small
+			}
+			army = {
+				large = GFX_portrait_SOV_aleksandra_kollontay
+				small = GFX_portrait_SOV_aleksandra_kollontay_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_aleksandra_kollontay
+				small = GFX_portrait_SOV_aleksandra_kollontay_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_rodzayevsky = {
+		name = HM_SOV_rodzayevsky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_konstantin_rodzayevsky
+				small = GFX_portrait_SOV_konstantin_rodzayevsky_small
+			}
+			army = {
+				large = GFX_portrait_SOV_konstantin_rodzayevsky
+				small = GFX_portrait_SOV_konstantin_rodzayevsky_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_konstantin_rodzayevsky
+				small = GFX_portrait_SOV_konstantin_rodzayevsky_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_kaminski = {
+		name = HM_SOV_kaminski
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_bronislav_kaminski
+				small = GFX_portrait_SOV_bronislav_kaminski_small
+			}
+			army = {
+				large = GFX_portrait_SOV_bronislav_kaminski
+				small = GFX_portrait_SOV_bronislav_kaminski_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_bronislav_kaminski
+				small = GFX_portrait_SOV_bronislav_kaminski_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_volin = {
+		name = HM_SOV_volin
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_baranov = {
+		name = HM_SOV_baranov
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_kirill = {
+		name = HM_SOV_kirill
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_vladimir_kirillovich
+				small = GFX_portrait_SOV_vladimir_kirillovich_small
+			}
+			army = {
+				large = GFX_portrait_SOV_vladimir_kirillovich
+				small = GFX_portrait_SOV_vladimir_kirillovich_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_vladimir_kirillovich
+				small = GFX_portrait_SOV_vladimir_kirillovich_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_meletius = {
+		name = HM_SOV_meletius
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_patriarch_meletius
+				small = GFX_portrait_SOV_patriarch_meletius_small
+			}
+			army = {
+				large = GFX_portrait_SOV_patriarch_meletius
+				small = GFX_portrait_SOV_patriarch_meletius_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_patriarch_meletius
+				small = GFX_portrait_SOV_patriarch_meletius_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_grigori = {
+		name = HM_SOV_grigori
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SOV_chuykov = {
+		name = HM_SOV_chuykov
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_vasily_chuykov
+				small = GFX_portrait_SOV_vasily_chuykov_small
+			}
+			army = {
+				large = GFX_portrait_SOV_vasily_chuykov
+				small = GFX_portrait_SOV_vasily_chuykov_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_vasily_chuykov
+				small = GFX_portrait_SOV_vasily_chuykov_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_SOV_chuykov_high_command
+			ledger = army
+			allowed = {
+				original_tag = SOV
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { urban_assault_specialist }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_SOV_rokossovsky = {
+		name = HM_SOV_rokossovsky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_konstantin_rokossovsky
+				small = GFX_portrait_SOV_konstantin_rokossovsky_small
+			}
+			army = {
+				large = GFX_portrait_SOV_konstantin_rokossovsky
+				small = GFX_portrait_SOV_konstantin_rokossovsky_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_konstantin_rokossovsky
+				small = GFX_portrait_SOV_konstantin_rokossovsky_small
+			}
+		}
+		field_marshal = {
+			traits = { defensive_doctrine }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_SOV_golovko = {
+		name = HM_SOV_golovko
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_arseny_golovko
+				small = GFX_portrait_SOV_arseny_golovko_small
+			}
+			army = {
+				large = GFX_portrait_SOV_arseny_golovko
+				small = GFX_portrait_SOV_arseny_golovko_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_arseny_golovko
+				small = GFX_portrait_SOV_arseny_golovko_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_SOV_golovko_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = SOV
+			}
+			traits = { navy_chief_decisive_battle_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_SOV_korolev = {
+		name = HM_SOV_korolev
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_sergei_korolev
+				small = GFX_portrait_SOV_sergei_korolev_small
+			}
+			army = {
+				large = GFX_portrait_SOV_sergei_korolev
+				small = GFX_portrait_SOV_sergei_korolev_small
+			}
+			navy = {
+				large = GFX_portrait_SOV_sergei_korolev
+				small = GFX_portrait_SOV_sergei_korolev_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_SOV_korolev_political_advisor
+			allowed = {
+				original_tag = SOV
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

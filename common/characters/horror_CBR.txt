@@ -1,0 +1,345 @@
+# The Chupacabra overhaul. Built by kit/build_kit.py
+characters = {
+	HM_CBR_vaquero = {
+		name = HM_CBR_vaquero
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CBR_vaquero_political_advisor
+			allowed = {
+				original_tag = CBR
+			}
+			traits = { backroom_backstabber }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CBR_bruja = {
+		name = HM_CBR_bruja
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_06
+				small = GFX_portrait_generic_southamerica_female_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_06
+				small = GFX_portrait_generic_southamerica_female_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_06
+				small = GFX_portrait_generic_southamerica_female_06_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CBR_bruja_political_advisor
+			allowed = {
+				original_tag = CBR
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CBR_vet = {
+		name = HM_CBR_vet
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_CBR_vet_theorist
+			ledger = army
+			allowed = {
+				original_tag = CBR
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CBR_old = {
+		name = HM_CBR_old
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_CBR_old_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CBR
+			}
+			traits = { army_chief_offensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { offensive_doctrine }
+			skill = 4
+			attack_skill = 6
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_CBR_runt = {
+		name = HM_CBR_runt
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 5
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CBR_m_carni = {
+		name = HM_CBR_m_carni
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CBR_m_carni_political_advisor
+			allowed = {
+				original_tag = CBR
+			}
+			traits = { quartermaster_general }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CBR_m_abog = {
+		name = HM_CBR_m_abog
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_01
+				small = GFX_portrait_generic_southamerica_male_01_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_01
+				small = GFX_portrait_generic_southamerica_male_01_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_01
+				small = GFX_portrait_generic_southamerica_male_01_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CBR_m_abog_political_advisor
+			allowed = {
+				original_tag = CBR
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CBR_m_radio = {
+		name = HM_CBR_m_radio
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CBR_m_radio_political_advisor
+			allowed = {
+				original_tag = CBR
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CBR_m_lomo = {
+		name = HM_CBR_m_lomo
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CBR_m_lomo_high_command
+			ledger = army
+			allowed = {
+				original_tag = CBR
+			}
+			traits = { army_commando_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CBR_m_rastro = {
+		name = HM_CBR_m_rastro
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_07
+				small = GFX_portrait_generic_southamerica_female_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_07
+				small = GFX_portrait_generic_southamerica_female_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_07
+				small = GFX_portrait_generic_southamerica_female_07_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_CBR_m_rastro_theorist
+			ledger = army
+			allowed = {
+				original_tag = CBR
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CBR_m_poncho = {
+		name = HM_CBR_m_poncho
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_08
+				small = GFX_portrait_generic_southamerica_male_08_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CBR_m_poncho_high_command
+			ledger = army
+			allowed = {
+				original_tag = CBR
+			}
+			traits = { army_logistics_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

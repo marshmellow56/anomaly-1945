@@ -1,0 +1,345 @@
+# Colorado Command overhaul. Built by kit/build_kit.py
+characters = {
+	HM_RMG_hale = {
+		name = HM_RMG_hale
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_RMG_ashby = {
+		name = HM_RMG_ashby
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_03
+				small = GFX_portrait_generic_europe_male_03_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RMG_whitcomb = {
+		name = HM_RMG_whitcomb
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RMG_kearney = {
+		name = HM_RMG_kearney
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_05
+				small = GFX_portrait_generic_europe_female_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_05
+				small = GFX_portrait_generic_europe_female_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_05
+				small = GFX_portrait_generic_europe_female_05_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_RMG_kearney_political_advisor
+			allowed = {
+				original_tag = RMG
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RMG_thumb = {
+		name = HM_RMG_thumb
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_RMG_thumb_political_advisor
+			allowed = {
+				original_tag = RMG
+			}
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RMG_brandt = {
+		name = HM_RMG_brandt
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_RMG_brandt_high_command
+			ledger = army
+			allowed = {
+				original_tag = RMG
+			}
+			traits = { army_entrenchment_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RMG_ortega = {
+		name = HM_RMG_ortega
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_RMG_lindqvist = {
+		name = HM_RMG_lindqvist
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_RMG_lindqvist_army_chief
+			ledger = army
+			allowed = {
+				original_tag = RMG
+			}
+			traits = { army_chief_defensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RMG_marsh = {
+		name = HM_RMG_marsh
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_RMG_marsh_political_advisor
+			allowed = {
+				original_tag = RMG
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RMG_pell = {
+		name = HM_RMG_pell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_RMG_pell_theorist
+			allowed = {
+				original_tag = RMG
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RMG_renner = {
+		name = HM_RMG_renner
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_11
+				small = GFX_portrait_generic_europe_female_11_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_11
+				small = GFX_portrait_generic_europe_female_11_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_11
+				small = GFX_portrait_generic_europe_female_11_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_RMG_renner_political_advisor
+			allowed = {
+				original_tag = RMG
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

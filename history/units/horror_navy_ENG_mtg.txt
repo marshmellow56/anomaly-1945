@@ -1,0 +1,47 @@
+units = {
+	fleet = {
+		name = "Royal Navy in Exile"
+		naval_base = 2391
+		task_force = {
+			name = "Battle Force"
+			location = 2391
+			ship = { name = "HMS Victorious" definition = carrier start_experience_factor = 0.30 equipment = { ship_hull_carrier_1 = { amount = 1 owner = ENG version_name = "Fleet Carrier" } } }
+			ship = { name = "HMS Duke of York" definition = battleship start_experience_factor = 0.30 equipment = { ship_hull_heavy_2 = { amount = 1 owner = ENG version_name = "Battleship" } } }
+			ship = { name = "HMS Warspite" definition = battleship start_experience_factor = 0.30 equipment = { ship_hull_heavy_2 = { amount = 1 owner = ENG version_name = "Battleship" } } }
+			ship = { name = "HMS Norfolk" definition = heavy_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = ENG version_name = "Heavy Cruiser" } } }
+			ship = { name = "HMS Suffolk" definition = heavy_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = ENG version_name = "Heavy Cruiser" } } }
+			ship = { name = "HMS Belfast" definition = light_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = ENG version_name = "Light Cruiser" } } }
+			ship = { name = "HMS Sheffield" definition = light_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = ENG version_name = "Light Cruiser" } } }
+			ship = { name = "HMCS Ontario" definition = light_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = ENG version_name = "Light Cruiser" } } }
+			ship = { name = "HMCS Uganda" definition = light_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = ENG version_name = "Light Cruiser" } } }
+			ship = { name = "HMCS Haida" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMCS Huron" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMCS Iroquois" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMCS Athabaskan" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMCS Algonquin" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMCS Sioux" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMCS Saguenay" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMCS Skeena" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 6366
+			ship = { name = "HMS Cossack" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMS Eskimo" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMS Ashanti" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMS Tartar" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMS Onslow" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMS Savage" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMS Scorpion" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+			ship = { name = "HMS Matchless" definition = destroyer start_experience_factor = 0.30 equipment = { ship_hull_light_2 = { amount = 1 owner = ENG version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 2579
+			ship = { name = "HMS Upholder" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = ENG version_name = "Fleet Submarine" } } }
+			ship = { name = "HMS Unbroken" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = ENG version_name = "Fleet Submarine" } } }
+			ship = { name = "HMS Tally-Ho" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = ENG version_name = "Fleet Submarine" } } }
+			ship = { name = "HMS Storm" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = ENG version_name = "Fleet Submarine" } } }
+		}
+	}
+}

@@ -1,0 +1,68 @@
+# Home on the Range overhaul. Built by kit/build_kit.py
+add_namespace = hm_hor
+country_event = {
+	id = hm_hor.1
+	title = hm_hor.1.t
+	desc = hm_hor.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_hor.1.a
+		ai_chance = {
+			base = 40
+			modifier = {
+				factor = 0
+				has_government = anomalous
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0
+				has_war = yes
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_hor.1.b
+		ai_chance = {
+			base = 60
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+

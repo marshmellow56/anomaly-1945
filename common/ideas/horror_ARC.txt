@@ -1,0 +1,409 @@
+# The Archangel's Army overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_ARC_voice_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.15
+				stability_factor = 0.10
+				conscription_factor = 0.05
+				research_speed_factor = -0.05
+			}
+		}
+		HM_ARC_no_heresy_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.10
+				stability_factor = 0.05
+				consumer_goods_factor = 0.05
+			}
+		}
+		HM_ARC_p_host_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.10
+				political_power_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+		HM_ARC_kingdom_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.10
+				war_support_factor = 0.10
+				army_morale_factor = 0.10
+			}
+		}
+		HM_ARC_swords_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALM
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = BDG
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = BHM
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = BLM
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = BNZ
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = BTW
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = CBR
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = CRB
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = DET
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = EYE
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = FAC
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = FGC
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = FTN
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = HOR
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = LHP
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = LLO
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = LWM
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = MTN
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = NDW
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = NGD
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = PLV
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = RGR
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = ROW
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = SLP
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = THB
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = VMV
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = WLD
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = BWK
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = OJV
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = SPT
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = LMU
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = BFT
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = BCY
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = HDB
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = HBM
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = SKA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = TNN
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = SHC
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = VLL
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = MTL
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = TCX
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			modifier = {
+				army_morale_factor = 0.05
+				army_attack_factor = 0.05
+			}
+		}
+		HM_ARC_choir_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.10
+			}
+		}
+		HM_ARC_a_eco1_idea = {
+			picture = generic_agrarian_society
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				consumer_goods_factor = -0.03
+				monthly_population = 0.10
+				industrial_capacity_factory = -0.05
+			}
+		}
+		HM_ARC_a_eco2_idea = {
+			picture = ROM_harvest_excellent
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				consumer_goods_factor = -0.06
+				monthly_population = 0.20
+				local_resources_factor = 0.15
+				war_support_factor = 0.05
+			}
+		}
+		HM_ARC_b_eco1_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.15
+				industrial_capacity_factory = 0.05
+				consumer_goods_factor = 0.03
+				stability_factor = -0.05
+			}
+		}
+		HM_ARC_b_eco2_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.20
+				industrial_capacity_factory = 0.10
+				production_factory_max_efficiency_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+		HM_ARC_martyrs_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.10
+				army_org_factor = 0.05
+				recruitable_population_factor = 0.05
+			}
+		}
+		HM_ARC_forges_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.10
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		HM_ARC_wings_idea = {
+			picture = generic_aircraft_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				air_cas_efficiency = 0.10
+				army_bonus_air_superiority_factor = 0.05
+			}
+		}
+	}
+
+}
+

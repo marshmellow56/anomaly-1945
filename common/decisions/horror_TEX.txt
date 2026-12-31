@@ -1,0 +1,1632 @@
+# The Second Republic of Texas overhaul. Built by kit/build_kit.py
+HM_TEX_vote_category = {
+	HM_TEX_v_barn = {
+		icon = GFX_decision_generic_political_rally
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 30
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_votes_up7_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_votes = 7
+				}
+				clamp_variable = {
+					var = HM_TEX_votes
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_TEX_votes > 54
+				}
+			}
+		}
+	}
+
+	HM_TEX_v_radio = {
+		icon = GFX_decision_generic_speech
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 25
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_votes_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_votes = 4
+				}
+				clamp_variable = {
+					var = HM_TEX_votes
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_TEX_votes > 54
+				}
+			}
+		}
+	}
+
+	HM_TEX_v_poll = {
+		icon = GFX_decision_generic_police_action
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_votes_up8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_votes = 8
+				}
+				clamp_variable = {
+					var = HM_TEX_votes
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_TEX_ranger_up9_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 9
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_TEX_v_mud = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_votes_up8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_votes = 8
+				}
+				clamp_variable = {
+					var = HM_TEX_votes
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = -0.04
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_TEX_v_klan = {
+		icon = GFX_decision_generic_civil_support
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			OR = {
+				has_country_flag = HM_TEX_run_dies
+				has_country_flag = HM_TEX_run_coke
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_votes_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_votes = 12
+				}
+				clamp_variable = {
+					var = HM_TEX_votes
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_TEX_klan_up14_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_klan = 14
+				}
+				clamp_variable = {
+					var = HM_TEX_klan
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_TEX_v_pulp = {
+		icon = GFX_decision_generic_speech
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = HM_TEX_run_dies
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_votes_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_votes = 12
+				}
+				clamp_variable = {
+					var = HM_TEX_votes
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_TEX_pulpit_up14_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_pulpit = 14
+				}
+				clamp_variable = {
+					var = HM_TEX_pulpit
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_TEX_v_reds = {
+		icon = GFX_decision_generic_political_rally
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = HM_TEX_run_rai
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_votes_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_votes = 12
+				}
+				clamp_variable = {
+					var = HM_TEX_votes
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_TEX_reds_up14_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_reds = 14
+				}
+				clamp_variable = {
+					var = HM_TEX_reds
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_TEX_v_oil = {
+		icon = GFX_decision_generic_fundraising
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = HM_TEX_run_hal
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_votes_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_votes = 12
+				}
+				clamp_variable = {
+					var = HM_TEX_votes
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_TEX_grip_up6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_grip = 6
+				}
+				clamp_variable = {
+					var = HM_TEX_grip
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	HM_TEX_v_late = {
+		icon = GFX_decision_generic_decision
+		allowed = {
+			original_tag = TEX
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		days_mission_timeout = 330
+		available = {
+			has_country_flag = HM_TEX_elected
+		}
+		complete_effect = {
+			add_political_power = 50
+		}
+		timeout_effect = {
+			custom_effect_tooltip = HM_TEX_ranger_up30_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 30
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = -0.10
+		}
+	}
+
+}
+
+HM_TEX_house_category = {
+	HM_TEX_h_truce = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 120
+		fire_only_once = yes
+		visible = {
+			country_exists = GXT
+			has_war_with = GXT
+		}
+		available = { }
+		complete_effect = {
+			white_peace = GXT
+			add_war_support = -0.10
+			add_stability = -0.05
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_h_amn = {
+		icon = GFX_decision_generic_civil_support
+		cost = 90
+		fire_only_once = yes
+		visible = {
+			country_exists = TMD
+			has_war_with = TMD
+		}
+		available = { }
+		complete_effect = {
+			white_peace = TMD
+			add_war_support = -0.06
+			custom_effect_tooltip = HM_TEX_ranger_up8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 8
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_h_wage = {
+		icon = GFX_decision_generic_fundraising
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 75
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_rang
+			}
+			NOT = {
+				has_country_flag = HM_TEX_path_guided
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_ranger_down14_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = -14
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 5
+				check_variable = {
+					HM_TEX_ranger > 59
+				}
+			}
+		}
+	}
+
+	HM_TEX_h_capt = {
+		icon = GFX_decision_generic_arrest
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_rang
+			}
+			NOT = {
+				has_country_flag = HM_TEX_path_guided
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_ranger_down9_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = -9
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
+				}
+			}
+			add_command_power = -10
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	HM_TEX_h_ride = {
+		icon = GFX_decision_generic_cavalry
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_rang
+			}
+			NOT = {
+				has_country_flag = HM_TEX_path_guided
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_ranger_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 10
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.05
+			add_manpower = 2000
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_TEX_h_klan = {
+		icon = GFX_decision_generic_police_action
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = HM_TEX_path_dies
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_klan_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_klan = -15
+				}
+				clamp_variable = {
+					var = HM_TEX_klan
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = -0.02
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	HM_TEX_h_dep = {
+		icon = GFX_decision_generic_army_support
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = HM_TEX_path_dies
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_klan_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_klan = 15
+				}
+				clamp_variable = {
+					var = HM_TEX_klan
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 5000
+			add_war_support = 0.03
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_TEX_h_pul = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = HM_TEX_path_dies
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_pulpit_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_pulpit = -15
+				}
+				clamp_variable = {
+					var = HM_TEX_pulpit
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	HM_TEX_h_tent = {
+		icon = GFX_decision_generic_speech
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = HM_TEX_path_dies
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_pulpit_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_pulpit = 15
+				}
+				clamp_variable = {
+					var = HM_TEX_pulpit
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.03
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_TEX_h_purge = {
+		icon = GFX_decision_generic_arrest
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = HM_TEX_path_rai
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_reds_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_reds = -15
+				}
+				clamp_variable = {
+					var = HM_TEX_reds
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = -0.03
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	HM_TEX_h_unban = {
+		icon = GFX_decision_generic_political_rally
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = HM_TEX_path_rai
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_reds_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_reds = 15
+				}
+				clamp_variable = {
+					var = HM_TEX_reds
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = 40
+			add_manpower = 3000
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_TEX_g_bonus = {
+		icon = GFX_decision_generic_fundraising
+		cost = 45
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			has_country_flag = HM_TEX_path_baron
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_grip_up14_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_grip = 14
+				}
+				clamp_variable = {
+					var = HM_TEX_grip
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_TEX_g_cops = {
+		icon = GFX_decision_generic_police_action
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = HM_TEX_path_baron
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_grip_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_grip = 12
+				}
+				clamp_variable = {
+					var = HM_TEX_grip
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = -0.04
+			add_manpower = -1500
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_TEX_g_buy = {
+		icon = GFX_decision_generic_consumer_goods
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			has_country_flag = HM_TEX_path_baron
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_grip_up8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_grip = 8
+				}
+				clamp_variable = {
+					var = HM_TEX_grip
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_TEX_g_pump = {
+		icon = GFX_decision_generic_industry
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 90
+		visible = {
+			has_country_flag = HM_TEX_path_baron
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_grip_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_grip = -10
+				}
+				clamp_variable = {
+					var = HM_TEX_grip
+					min = 0
+					max = 100
+				}
+			}
+			add_fuel = 20000
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_TEX_d_field = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 180
+		visible = {
+			has_completed_focus = HM_TEX_d_file
+		}
+		available = { }
+		complete_effect = {
+			HM_sp_breakthrough = yes
+			if = {
+				limit = {
+					NOT = {
+						has_dlc = "Gotterdammerung"
+					}
+				}
+				add_tech_bonus = {
+					name = HM_TEX_research
+					bonus = 0.5
+					uses = 1
+					category = cat_anomalous
+				}
+			}
+			add_manpower = -300
+		}
+		ai_will_do = {
+			factor = 15
+		}
+	}
+
+}
+
+HM_TEX_road_category = {
+	HM_TEX_n_ult = {
+		icon = GFX_decision_generic_military
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_TEX_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TEX_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TEX_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 90
+		visible = {
+			OR = {
+				has_country_flag = HM_TEX_openemp
+			}
+		}
+		available = {
+			HM_ai_war_date = yes # conquest lock
+ }
+		complete_effect = {
+			add_named_threat = {
+				threat = 1
+				name = HM_TEX_n_ult
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_TEX_path_klan
+				}
+				add_war_support = 0.02
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_TEX_n_term = {
+		icon = GFX_decision_generic_form_nation
+		cost = 50
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_TEX_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TEX_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TEX_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = {
+			OR = {
+				has_country_flag = HM_TEX_openemp
+				has_country_flag = HM_TEX_openmid
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_TEX_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			FROM = {
+				country_event = {
+					id = hm_tex.221
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_TEX_n_inv = {
+		icon = GFX_decision_generic_political_address
+		cost = 30
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_TEX_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TEX_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TEX_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+				is_in_faction = no
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 120
+		visible = {
+			OR = {
+				has_country_flag = HM_TEX_openmid
+				has_country_flag = HM_TEX_openfre
+			}
+		}
+		available = {
+			is_faction_leader = yes
+		}
+		complete_effect = {
+			FROM = {
+				country_event = {
+					id = hm_tex.230
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_TEX_n_rid = {
+		icon = GFX_decision_generic_cavalry
+		cost = 20
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_TEX_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TEX_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TEX_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 40
+		days_re_enable = 100
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_openfre
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			army_experience = 10
+			FROM = {
+				add_stability = -0.05
+				add_war_support = -0.05
+				add_manpower = -1500
+			}
+			custom_effect_tooltip = HM_TEX_ranger_up3_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 3
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_TEX_n_trd = {
+		icon = GFX_decision_generic_trucks
+		cost = 25
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_TEX_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TEX_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TEX_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 120
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_openemp
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_TEX_t_trade_idea
+				days = 180
+			}
+			FROM = {
+				add_political_power = 40
+				add_stability = 0.03
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+}
+
+HM_TEX_test_category = {
+	HM_TEX_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_TEX_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_TEX_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_lbj = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_lbj
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_lbj = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_coke = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_coke
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_coke = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_hobby = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_hobby
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_hobby = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_rai = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_rai
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_rai = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_dies = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_dies
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_dies = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_hal = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_hal
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_hal = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_klan = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_klan
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_klan = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_fund = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_fund
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_fund = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_red = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_red
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_red = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_baron = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_baron
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_baron = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_anar = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_anar
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_anar = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_rang = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_rang
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_rang = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_path_guided = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TEX_path_guided
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TEX_take_guided = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_votes = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_votes_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_votes = 100
+				}
+				clamp_variable = {
+					var = HM_TEX_votes
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_bill = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_klan_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_klan = 100
+				}
+				clamp_variable = {
+					var = HM_TEX_klan
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_billp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_pulpit_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_pulpit = 100
+				}
+				clamp_variable = {
+					var = HM_TEX_pulpit
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_billr = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_reds_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_reds = 100
+				}
+				clamp_variable = {
+					var = HM_TEX_reds
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_hamer = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_ranger_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 100
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_hunt = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			country_event = {
+				id = hm_tex.11
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_ranch = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_grip_down100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_grip = -100
+				}
+				clamp_variable = {
+					var = HM_TEX_grip
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TEX_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

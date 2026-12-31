@@ -1,0 +1,2086 @@
+# The Second Republic of Texas overhaul. Built by kit/build_kit.py
+HM_TEX_spoils = {
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_lbj
+		}
+		add_political_power = 40
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				free_building_slots = {
+					building = infrastructure
+					size > 0
+				}
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				free_building_slots = {
+					building = infrastructure
+					size > 0
+				}
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_coke
+		}
+		add_political_power = 60
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = 0.02
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_hobby
+		}
+		add_manpower = 12000
+		add_tech_bonus = {
+			name = HM_TEX_research
+			bonus = 1.0
+			uses = 1
+			category = electronics
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_rai
+		}
+		add_tech_bonus = {
+			name = HM_TEX_research
+			bonus = 1.0
+			uses = 1
+			category = industry
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_manpower = 15000
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_dies
+		}
+		army_experience = 15
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 1000
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_hal
+		}
+		add_political_power = 30
+		add_equipment_to_stockpile = {
+			type = convoy
+			amount = 20
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_klan
+		}
+		add_manpower = -8000
+		add_stability = 0.05
+		add_war_support = 0.06
+		army_experience = 20
+		if = {
+			limit = {
+				NOT = {
+					has_idea = HM_TEX_kbuff_idea
+				}
+			}
+			add_ideas = HM_TEX_kbuff_idea
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_fund
+		}
+		add_stability = 0.04
+		add_manpower = 10000
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_TEX_template_CampMeetingRegiment
+				}
+			}
+			set_country_flag = HM_TEX_template_CampMeetingRegiment
+			division_template = {
+				name = "Camp Meeting Regiment"
+				regiments = {
+					infantry = {
+						x = 0
+						y = 0
+					}
+					infantry = {
+						x = 0
+						y = 1
+					}
+					infantry = {
+						x = 0
+						y = 2
+					}
+					infantry = {
+						x = 0
+						y = 3
+					}
+					infantry = {
+						x = 1
+						y = 0
+					}
+					infantry = {
+						x = 1
+						y = 1
+					}
+					infantry = {
+						x = 1
+						y = 2
+					}
+					infantry = {
+						x = 1
+						y = 3
+					}
+				}
+				support = {
+					field_hospital = {
+						x = 0
+						y = 0
+					}
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				ROOT = {
+					has_full_control_of_state = PREV
+				}
+			}
+			create_unit = {
+				division = "name = \"1st Camp Meeting Regiment\" division_template = \"Camp Meeting Regiment\" start_experience_factor = 0.3"
+				owner = ROOT
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_red
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+		}
+		add_manpower = 10000
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_baron
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+				type = industrial_complex
+				level = 3
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_resource = {
+				type = oil
+				amount = 15
+			}
+			add_resource = {
+				type = steel
+				amount = 8
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_anar
+		}
+		add_manpower = 15000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 3000
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_rang
+		}
+		army_experience = 20
+		add_command_power = 20
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_TEX_template_RangerBattalion
+				}
+			}
+			set_country_flag = HM_TEX_template_RangerBattalion
+			division_template = {
+				name = "Ranger Battalion"
+				regiments = {
+					cavalry = {
+						x = 0
+						y = 0
+					}
+					cavalry = {
+						x = 0
+						y = 1
+					}
+					cavalry = {
+						x = 0
+						y = 2
+					}
+					motorized = {
+						x = 1
+						y = 0
+					}
+					motorized = {
+						x = 1
+						y = 1
+					}
+				}
+				support = {
+					recon = {
+						x = 0
+						y = 0
+					}
+					military_police = {
+						x = 0
+						y = 1
+					}
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				ROOT = {
+					has_full_control_of_state = PREV
+				}
+			}
+			create_unit = {
+				division = "name = \"1st Ranger Battalion\" division_template = \"Ranger Battalion\" start_experience_factor = 0.6"
+				owner = ROOT
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_TEX_path_guided
+		}
+		add_command_power = 20
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = 0.02
+	}
+
+}
+
+HM_TEX_hatred = {
+	if = {
+		limit = {
+			has_idea = HM_TEX_hate2_idea
+		}
+		swap_ideas = {
+			remove_idea = HM_TEX_hate2_idea
+			add_idea = HM_TEX_hate3_idea
+		}
+	}
+
+	else_if = {
+		limit = {
+			has_idea = HM_TEX_hate1_idea
+		}
+		swap_ideas = {
+			remove_idea = HM_TEX_hate1_idea
+			add_idea = HM_TEX_hate2_idea
+		}
+	}
+
+	else_if = {
+		limit = {
+			NOT = {
+				has_idea = HM_TEX_hate3_idea
+			}
+		}
+		add_ideas = HM_TEX_hate1_idea
+	}
+
+}
+
+HM_TEX_take_lbj = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_lbj
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_lbj_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_TEX_party_TexanDemocratParty
+		name = HM_TEX_party_TexanDemocratParty
+	}
+
+	promote_character = {
+		character = HM_TEX_lbj
+		ideology = conservatism
+	}
+
+}
+
+HM_TEX_take_coke = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_coke
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_coke_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_TEX_party_TexanDemocratParty
+		name = HM_TEX_party_TexanDemocratParty
+	}
+
+	HM_TEX_coke = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = conservatism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+
+HM_TEX_take_hobby = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_hobby
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_hobby_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_TEX_party_TexanRepublicanParty
+		name = HM_TEX_party_TexanRepublicanParty
+	}
+
+	promote_character = {
+		character = HM_TEX_hobby
+		ideology = liberalism
+	}
+
+}
+
+HM_TEX_take_rai = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_rai
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_rai_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_TEX_party_TexanFarmerLaborLeague
+		name = HM_TEX_party_TexanFarmerLaborLeague
+	}
+
+	promote_character = {
+		character = HM_TEX_rainey
+		ideology = progressivism
+	}
+
+}
+
+HM_TEX_take_dies = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_dies
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_dies_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_TEX_party_TexanStatesRightsParty
+		name = HM_TEX_party_TexanStatesRightsParty
+	}
+
+	promote_character = {
+		character = HM_TEX_dies
+		ideology = guided_democracy
+	}
+
+}
+
+HM_TEX_take_hal = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_hal
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_hal_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_TEX_party_AssociationforaFreeandFairTexas
+		name = HM_TEX_party_AssociationforaFreeandFairTexas
+	}
+
+	promote_character = {
+		character = HM_TEX_haley
+		ideology = libertarianism
+	}
+
+}
+
+HM_TEX_take_klan = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_klan
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_klan_idea
+	add_popularity = {
+		ideology = fascism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TEX_klan
+	set_party_name = {
+		ideology = fascism
+		long_name = HM_TEX_party_KlavernofTexas
+		name = HM_TEX_party_KlavernofTexas
+	}
+
+	promote_character = {
+		character = HM_TEX_evans
+		ideology = fascism_ideology
+	}
+
+}
+
+HM_TEX_take_fund = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_fund
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_fund_idea
+	add_popularity = {
+		ideology = fundamentalist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = fundamentalist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TEX_saint
+	set_party_name = {
+		ideology = fundamentalist
+		long_name = HM_TEX_party_FirstBaptistChurch
+		name = HM_TEX_party_FirstBaptistChurch
+	}
+
+	promote_character = {
+		character = HM_TEX_norris
+		ideology = fundamentalism
+	}
+
+}
+
+HM_TEX_take_red = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_red
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_red_idea
+	add_popularity = {
+		ideology = communism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TEX_red
+	set_party_name = {
+		ideology = communism
+		long_name = HM_TEX_party_CommunistPartyofTexas
+		name = HM_TEX_party_CommunistPartyofTexas
+	}
+
+	promote_character = {
+		character = HM_TEX_tenayuca
+		ideology = marxism
+	}
+
+}
+
+HM_TEX_take_baron = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_baron
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_baron_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_TEX_baron
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_TEX_party_TheOilBarons
+		name = HM_TEX_party_TheOilBarons
+	}
+
+	HM_TEX_hunt = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = libertarianism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+
+HM_TEX_take_anar = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_rang
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_anar
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_anar_idea
+	add_popularity = {
+		ideology = anarchist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anarchist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TEX_range
+	set_party_name = {
+		ideology = anarchist
+		long_name = HM_TEX_party_FreeRanchersLeague
+		name = HM_TEX_party_FreeRanchersLeague
+	}
+
+	promote_character = {
+		character = HM_TEX_holloway
+		ideology = anarchism
+	}
+
+}
+
+HM_TEX_take_rang = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_guided
+		set_country_flag = HM_TEX_path_rang
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_guided_idea
+		}
+		remove_ideas = HM_TEX_rule_guided_idea
+	}
+
+	add_ideas = HM_TEX_rule_rang_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TEX_ranger
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_TEX_party_TexasRangers
+		name = HM_TEX_party_TexasRangers
+	}
+
+	promote_character = {
+		character = HM_TEX_hamer
+		ideology = despotism
+	}
+
+}
+
+HM_TEX_take_guided = {
+	hidden_effect = {
+		clr_country_flag = HM_TEX_path_lbj
+		clr_country_flag = HM_TEX_path_coke
+		clr_country_flag = HM_TEX_path_hobby
+		clr_country_flag = HM_TEX_path_rai
+		clr_country_flag = HM_TEX_path_dies
+		clr_country_flag = HM_TEX_path_hal
+		clr_country_flag = HM_TEX_path_klan
+		clr_country_flag = HM_TEX_path_fund
+		clr_country_flag = HM_TEX_path_red
+		clr_country_flag = HM_TEX_path_baron
+		clr_country_flag = HM_TEX_path_anar
+		clr_country_flag = HM_TEX_path_rang
+		set_country_flag = HM_TEX_path_guided
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_lbj_idea
+		}
+		remove_ideas = HM_TEX_rule_lbj_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_coke_idea
+		}
+		remove_ideas = HM_TEX_rule_coke_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hobby_idea
+		}
+		remove_ideas = HM_TEX_rule_hobby_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rai_idea
+		}
+		remove_ideas = HM_TEX_rule_rai_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_dies_idea
+		}
+		remove_ideas = HM_TEX_rule_dies_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_hal_idea
+		}
+		remove_ideas = HM_TEX_rule_hal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_klan_idea
+		}
+		remove_ideas = HM_TEX_rule_klan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_fund_idea
+		}
+		remove_ideas = HM_TEX_rule_fund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_red_idea
+		}
+		remove_ideas = HM_TEX_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_baron_idea
+		}
+		remove_ideas = HM_TEX_rule_baron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_anar_idea
+		}
+		remove_ideas = HM_TEX_rule_anar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TEX_rule_rang_idea
+		}
+		remove_ideas = HM_TEX_rule_rang_idea
+	}
+
+	add_ideas = HM_TEX_rule_guided_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TEX_ranger
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_TEX_party_TheRangerGuard
+		name = HM_TEX_party_TheRangerGuard
+	}
+
+	HM_TEX_gonzaullas = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = guided_democracy
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+

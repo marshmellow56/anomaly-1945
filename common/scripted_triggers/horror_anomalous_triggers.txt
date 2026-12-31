@@ -1,0 +1,54 @@
+# horror: nations of anomalies. They fight with Anomalous Creature Warfare and with nothing else
+HM_is_anomalous_nation = {
+	OR = {
+		original_tag = ALM
+		original_tag = BCY
+		original_tag = BDG
+		original_tag = BFT
+		original_tag = BHM
+		original_tag = BLM
+		original_tag = BNZ
+		original_tag = BTW
+		original_tag = BWK
+		original_tag = CBR
+		original_tag = CRB
+		original_tag = DET
+		original_tag = DJG
+		original_tag = EYE
+		original_tag = FAC
+		original_tag = FGC
+		original_tag = FTN
+		original_tag = HBM
+		original_tag = HDB
+		original_tag = HOR
+		original_tag = LHP
+		original_tag = LLO
+		original_tag = LMU
+		original_tag = LWM
+		original_tag = MTN
+		original_tag = NDW
+		original_tag = NGD
+		original_tag = OJV
+		original_tag = PLV
+		original_tag = RGR
+		original_tag = ROW
+		original_tag = SKA
+		original_tag = SLI
+		original_tag = SLP
+		original_tag = SPT
+		original_tag = THB
+		original_tag = TNN
+		original_tag = VMV
+		original_tag = WLD
+		original_tag = VLL
+		original_tag = MTL
+		original_tag = TCX
+	}
+}
+# the Slaughterhouse Clan and the Cult of the Scarlet God learn it through a focus
+HM_can_use_creature_warfare = {
+	OR = {
+		HM_is_anomalous_nation = yes
+		has_country_flag = HM_creature_doctrine
+	}
+}

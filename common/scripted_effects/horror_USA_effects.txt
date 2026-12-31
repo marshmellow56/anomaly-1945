@@ -1,0 +1,699 @@
+# The United States overhaul. Built by usa/build_usa.py
+HM_USA_end_crisis = {
+	set_country_flag = HM_USA_crisis_over
+	set_country_flag = HM_USA_path_chosen
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+		}
+		remove_power_balance = {
+			id = HM_USA_legitimacy
+		}
+	}
+
+	if = {
+		limit = {
+			has_active_mission = HM_USA_case_reds
+		}
+		remove_mission = HM_USA_case_reds
+	}
+
+	if = {
+		limit = {
+			has_active_mission = HM_USA_case_fascists
+		}
+		remove_mission = HM_USA_case_fascists
+	}
+
+	if = {
+		limit = {
+			has_active_mission = HM_USA_case_army
+		}
+		remove_mission = HM_USA_case_army
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_USA_collapsing_legitimacy
+		}
+		remove_ideas = HM_USA_collapsing_legitimacy
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_USA_red_scare
+		}
+		remove_ideas = HM_USA_red_scare
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_USA_fascist_threat
+		}
+		remove_ideas = HM_USA_fascist_threat
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_USA_defend1
+		}
+		remove_ideas = HM_USA_defend1
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_USA_defend2
+		}
+		remove_ideas = HM_USA_defend2
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_USA_defend3
+		}
+		remove_ideas = HM_USA_defend3
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_USA_defend4
+		}
+		remove_ideas = HM_USA_defend4
+	}
+
+}
+
+HM_USA_takeover_democracy = {
+	hidden_effect = {
+		HM_USA_end_crisis = yes
+		clr_country_flag = HM_USA_path_junta
+		clr_country_flag = HM_USA_path_fascist
+		clr_country_flag = HM_USA_path_red
+		clr_country_flag = HM_USA_path_clique
+		clr_country_flag = HM_USA_path_syndicate
+		clr_country_flag = HM_USA_path_cult
+		set_country_flag = HM_USA_path_democracy
+		if = {
+			limit = {
+				has_idea = HM_USA_disobedient_military
+			}
+			remove_ideas = HM_USA_disobedient_military
+		}
+		if = {
+			limit = {
+				has_idea = HM_USA_grumbling_officers
+			}
+			remove_ideas = HM_USA_grumbling_officers
+		}
+	}
+
+	add_stability = 0.10
+	add_political_power = 100
+}
+
+HM_USA_takeover_junta = {
+	hidden_effect = {
+		HM_USA_end_crisis = yes
+		HM_USA_enter_stage2 = yes # HM stages
+		clr_country_flag = HM_USA_path_democracy
+		clr_country_flag = HM_USA_path_fascist
+		clr_country_flag = HM_USA_path_red
+		clr_country_flag = HM_USA_path_clique
+		clr_country_flag = HM_USA_path_syndicate
+		clr_country_flag = HM_USA_path_cult
+		set_country_flag = HM_USA_path_junta
+		if = {
+			limit = {
+				has_idea = HM_USA_disobedient_military
+			}
+			remove_ideas = HM_USA_disobedient_military
+		}
+		if = {
+			limit = {
+				has_idea = HM_USA_grumbling_officers
+			}
+			remove_ideas = HM_USA_grumbling_officers
+		}
+	}
+
+	set_popularities = {
+		authoritarian_democracy = 55
+		conservative = 15
+		democratic = 15
+		neutrality = 10
+		fascism = 3
+		occult = 2
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	add_war_support = 0.10
+}
+
+HM_USA_takeover_fascist = {
+	hidden_effect = {
+		HM_USA_end_crisis = yes
+		HM_USA_enter_stage2 = yes # HM stages
+		clr_country_flag = HM_USA_path_democracy
+		clr_country_flag = HM_USA_path_junta
+		clr_country_flag = HM_USA_path_red
+		clr_country_flag = HM_USA_path_clique
+		clr_country_flag = HM_USA_path_syndicate
+		clr_country_flag = HM_USA_path_cult
+		set_country_flag = HM_USA_path_fascist
+		if = {
+			limit = {
+				has_idea = HM_USA_disobedient_military
+			}
+			remove_ideas = HM_USA_disobedient_military
+		}
+		if = {
+			limit = {
+				has_idea = HM_USA_grumbling_officers
+			}
+			remove_ideas = HM_USA_grumbling_officers
+		}
+	}
+
+	set_popularities = {
+		fascism = 48
+		national_socialist = 12
+		conservative = 12
+		democratic = 10
+		authoritarian_democracy = 8
+		fundamentalist = 7
+		occult = 3
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+}
+
+HM_USA_takeover_red = {
+	hidden_effect = {
+		HM_USA_end_crisis = yes
+		HM_USA_enter_stage2 = yes # HM stages
+		clr_country_flag = HM_USA_path_democracy
+		clr_country_flag = HM_USA_path_junta
+		clr_country_flag = HM_USA_path_fascist
+		clr_country_flag = HM_USA_path_clique
+		clr_country_flag = HM_USA_path_syndicate
+		clr_country_flag = HM_USA_path_cult
+		set_country_flag = HM_USA_path_red
+		if = {
+			limit = {
+				has_idea = HM_USA_disobedient_military
+			}
+			remove_ideas = HM_USA_disobedient_military
+		}
+		if = {
+			limit = {
+				has_idea = HM_USA_grumbling_officers
+			}
+			remove_ideas = HM_USA_grumbling_officers
+		}
+	}
+
+	set_popularities = {
+		communism = 55
+		democratic_socialist = 15
+		progressive = 10
+		democratic = 8
+		anarchist = 7
+		conservative = 3
+		occult = 2
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+}
+
+HM_USA_takeover_clique = {
+	hidden_effect = {
+		HM_USA_end_crisis = yes
+		HM_USA_enter_stage2 = yes # HM stages
+		clr_country_flag = HM_USA_path_democracy
+		clr_country_flag = HM_USA_path_junta
+		clr_country_flag = HM_USA_path_fascist
+		clr_country_flag = HM_USA_path_red
+		clr_country_flag = HM_USA_path_syndicate
+		clr_country_flag = HM_USA_path_cult
+		set_country_flag = HM_USA_path_clique
+		if = {
+			limit = {
+				has_idea = HM_USA_disobedient_military
+			}
+			remove_ideas = HM_USA_disobedient_military
+		}
+		if = {
+			limit = {
+				has_idea = HM_USA_grumbling_officers
+			}
+			remove_ideas = HM_USA_grumbling_officers
+		}
+	}
+
+	set_popularities = {
+		neutrality = 50
+		authoritarian_democracy = 20
+		conservative = 12
+		democratic = 12
+		occult = 6
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	add_political_power = 150
+	activate_mission = HM_USA_clique_mission
+	if = {
+		limit = {
+			has_active_mission = HM_USA_case_mob
+		}
+		add_days_mission_timeout = {
+			mission = HM_USA_case_mob
+			days = 90
+		}
+	}
+
+	if = {
+		limit = {
+			has_active_mission = HM_USA_case_occult
+		}
+		add_days_mission_timeout = {
+			mission = HM_USA_case_occult
+			days = 90
+		}
+	}
+
+}
+
+HM_USA_takeover_syndicate = {
+	hidden_effect = {
+		HM_USA_end_crisis = yes
+		HM_USA_enter_stage2 = yes # HM stages
+		clr_country_flag = HM_USA_path_democracy
+		clr_country_flag = HM_USA_path_junta
+		clr_country_flag = HM_USA_path_fascist
+		clr_country_flag = HM_USA_path_red
+		clr_country_flag = HM_USA_path_clique
+		clr_country_flag = HM_USA_path_cult
+		set_country_flag = HM_USA_path_syndicate
+		if = {
+			limit = {
+				has_idea = HM_USA_disobedient_military
+			}
+			remove_ideas = HM_USA_disobedient_military
+		}
+		if = {
+			limit = {
+				has_idea = HM_USA_grumbling_officers
+			}
+			remove_ideas = HM_USA_grumbling_officers
+		}
+		if = {
+			limit = {
+				has_active_mission = HM_USA_case_mob
+			}
+			remove_mission = HM_USA_case_mob
+		}
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_USA_organized_crime
+		}
+		remove_ideas = HM_USA_organized_crime
+	}
+
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_USA_syndicate_party_long
+		name = HM_USA_syndicate_party
+	}
+
+	promote_character = {
+		character = HM_USA_luciano
+		ideology = oligarchism
+	}
+
+}
+
+HM_USA_takeover_cult = {
+	hidden_effect = {
+		HM_USA_end_crisis = yes
+		HM_USA_enter_stage2 = yes # HM stages
+		clr_country_flag = HM_USA_path_democracy
+		clr_country_flag = HM_USA_path_junta
+		clr_country_flag = HM_USA_path_fascist
+		clr_country_flag = HM_USA_path_red
+		clr_country_flag = HM_USA_path_clique
+		clr_country_flag = HM_USA_path_syndicate
+		set_country_flag = HM_USA_path_cult
+		if = {
+			limit = {
+				has_active_mission = HM_USA_case_occult
+			}
+			remove_mission = HM_USA_case_occult
+		}
+	}
+
+	set_popularities = {
+		occult = 55
+		neutrality = 15
+		fundamentalist = 10
+		anomalous = 8
+		democratic = 6
+		conservative = 6
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_USA_rising_occultism
+		}
+		remove_ideas = HM_USA_rising_occultism
+	}
+
+}
+
+HM_USA_daily_check = {
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+			NOT = {
+				has_country_flag = HM_USA_crisis_over
+			}
+			power_balance_value = {
+				id = HM_USA_legitimacy
+				value < -0.79
+			}
+		}
+		set_country_flag = HM_USA_crisis_over
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_USA_army_purged
+				}
+			}
+			country_event = {
+				id = hm_usa.1
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = HM_USA_reds_purged
+				NOT = {
+					has_country_flag = HM_USA_fascists_purged
+				}
+			}
+			country_event = {
+				id = hm_usa.2
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = HM_USA_fascists_purged
+				NOT = {
+					has_country_flag = HM_USA_reds_purged
+				}
+			}
+			country_event = {
+				id = hm_usa.3
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = HM_USA_reds_purged
+				has_country_flag = HM_USA_fascists_purged
+			}
+			country_event = {
+				id = hm_usa.4
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = {
+					HM_USA_fascists > HM_USA_reds
+				}
+			}
+			country_event = {
+				id = hm_usa.3
+			}
+		}
+		else = {
+			country_event = {
+				id = hm_usa.2
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+			NOT = {
+				has_country_flag = HM_USA_crisis_over
+			}
+			NOT = {
+				has_country_flag = HM_USA_army_purged
+			}
+			has_country_flag = HM_USA_reds_purged
+			has_country_flag = HM_USA_fascists_purged
+			power_balance_value = {
+				id = HM_USA_legitimacy
+				value > 0.79
+			}
+		}
+		set_country_flag = HM_USA_crisis_over
+		country_event = {
+			id = hm_usa.5
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_USA_path_junta
+			NOT = {
+				has_country_flag = HM_USA_generals_secure
+			}
+			check_variable = {
+				HM_USA_agency > 99
+			}
+		}
+		set_country_flag = HM_USA_generals_secure
+		country_event = {
+			id = hm_usa.6
+		}
+	}
+
+	if = {
+		limit = {
+			BLA = {
+				has_war_with = CSA
+			}
+			NOT = {
+				has_country_flag = HM_USA_see_bwar
+			}
+		}
+		set_country_flag = HM_USA_see_bwar
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	else_if = {
+		limit = {
+			has_country_flag = HM_USA_see_bwar
+			NOT = {
+				BLA = {
+					has_war_with = CSA
+				}
+			}
+		}
+		clr_country_flag = HM_USA_see_bwar
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			OR = {
+				FMM = {
+					has_war_with = CSD
+				}
+				FMM = {
+					has_war_with = SRF
+				}
+				CSD = {
+					has_war_with = SRF
+				}
+			}
+			NOT = {
+				has_country_flag = HM_USA_see_fwar
+			}
+		}
+		set_country_flag = HM_USA_see_fwar
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	else_if = {
+		limit = {
+			has_country_flag = HM_USA_see_fwar
+			NOT = {
+				OR = {
+					FMM = {
+						has_war_with = CSD
+					}
+					FMM = {
+						has_war_with = SRF
+					}
+					CSD = {
+						has_war_with = SRF
+					}
+				}
+			}
+		}
+		clr_country_flag = HM_USA_see_fwar
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_USA_volunteers_idea
+			NOT = {
+				BLA = {
+					has_war_with = CSA
+				}
+			}
+			NOT = {
+				OR = {
+					FMM = {
+						has_war_with = CSD
+					}
+					FMM = {
+						has_war_with = SRF
+					}
+					CSD = {
+						has_war_with = SRF
+					}
+				}
+			}
+		}
+		remove_ideas = HM_USA_volunteers_idea
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_USA_helped_BLA
+			NOT = {
+				has_country_flag = HM_USA_done_BLA
+			}
+			NOT = {
+				BLA = {
+					has_war_with = CSA
+				}
+			}
+		}
+		set_country_flag = HM_USA_done_BLA
+		if = {
+			limit = {
+				country_exists = BLA
+			}
+			country_event = {
+				id = hm_usa.12
+			}
+		}
+		else = {
+			country_event = {
+				id = hm_usa.15
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_USA_helped_FMM
+			NOT = {
+				has_country_flag = HM_USA_done_FMM
+			}
+			NOT = {
+				FMM = {
+					OR = {
+						has_war_with = CSD
+						has_war_with = SRF
+					}
+				}
+			}
+		}
+		set_country_flag = HM_USA_done_FMM
+		if = {
+			limit = {
+				country_exists = FMM
+			}
+			country_event = {
+				id = hm_usa.13
+			}
+		}
+		else = {
+			country_event = {
+				id = hm_usa.15
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_USA_helped_CSD
+			NOT = {
+				has_country_flag = HM_USA_done_CSD
+			}
+			NOT = {
+				CSD = {
+					OR = {
+						has_war_with = FMM
+						has_war_with = SRF
+					}
+				}
+			}
+		}
+		set_country_flag = HM_USA_done_CSD
+		if = {
+			limit = {
+				country_exists = CSD
+			}
+			country_event = {
+				id = hm_usa.14
+			}
+		}
+		else = {
+			country_event = {
+				id = hm_usa.15
+			}
+		}
+	}
+
+}
+

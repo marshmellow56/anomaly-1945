@@ -1,0 +1,53 @@
+# horror: the four tracks of Anomalous Creature Warfare
+creature_pack = {
+	name = DOCTRINE_TRACK_CREATURE_PACK
+	background = "GFX_grand_battleplan_bg"
+	icon = "GFX_doctrine_milestone_creature_pack"
+	icon_frame = "GFX_doctrine_decor_land"
+	mastery = {
+		multiplier = 1
+		categories = {
+			category_anomalous_creatures
+		}
+	}
+}
+
+creature_hunt = {
+	name = DOCTRINE_TRACK_CREATURE_HUNT
+	background = "GFX_mob_warfare_bg"
+	icon = "GFX_doctrine_milestone_creature_hunt"
+	icon_frame = "GFX_doctrine_decor_land"
+	mastery = {
+		multiplier = 1
+		categories = {
+			category_anomalous_creatures
+		}
+	}
+}
+
+creature_giants = {
+	name = DOCTRINE_TRACK_CREATURE_GIANTS
+	background = "GFX_sup_firepower_bg"
+	icon = "GFX_doctrine_milestone_creature_giants"
+	icon_frame = "GFX_doctrine_decor_land"
+	mastery = {
+		multiplier = 1
+		categories = {
+			category_anomalous_creatures
+		}
+	}
+}
+
+creature_dread = {
+	name = DOCTRINE_TRACK_CREATURE_DREAD
+	background = "GFX_tac_operation_bg"
+	icon = "GFX_doctrine_milestone_creature_dread"
+	icon_frame = "GFX_doctrine_decor_land"
+	mastery = {
+		multiplier = 0.7
+		categories = {
+			category_anomalous_creatures
+		}
+	}
+}
+

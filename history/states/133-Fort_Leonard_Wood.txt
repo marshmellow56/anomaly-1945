@@ -1,0 +1,26 @@
+state={
+	id=133
+	name="STATE_133"
+	resources={
+		steel=2
+	}
+
+	history={
+		owner = FLW
+		add_core_of = FLW
+		victory_points = { 472 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 2
+		}
+	}
+
+	provinces={
+		472 
+	}
+	manpower=120000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

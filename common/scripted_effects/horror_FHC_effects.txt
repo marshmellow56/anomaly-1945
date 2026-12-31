@@ -1,0 +1,215 @@
+# The Fort Hood Clique overhaul. Built by kit/build_kit.py
+HM_FHC_take_council = {
+	hidden_effect = {
+		clr_country_flag = HM_FHC_path_iron
+		clr_country_flag = HM_FHC_path_union
+		clr_country_flag = HM_FHC_path_pan
+		set_country_flag = HM_FHC_path_council
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_iron_idea
+		}
+		remove_ideas = HM_FHC_rule_iron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_union_idea
+		}
+		remove_ideas = HM_FHC_rule_union_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_pan_idea
+		}
+		remove_ideas = HM_FHC_rule_pan_idea
+	}
+
+	add_ideas = HM_FHC_rule_council_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_FHC_party_TheColonelsCouncil
+		name = HM_FHC_party_TheColonelsCouncil
+	}
+
+}
+
+HM_FHC_take_iron = {
+	hidden_effect = {
+		clr_country_flag = HM_FHC_path_council
+		clr_country_flag = HM_FHC_path_union
+		clr_country_flag = HM_FHC_path_pan
+		set_country_flag = HM_FHC_path_iron
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_council_idea
+		}
+		remove_ideas = HM_FHC_rule_council_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_union_idea
+		}
+		remove_ideas = HM_FHC_rule_union_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_pan_idea
+		}
+		remove_ideas = HM_FHC_rule_pan_idea
+	}
+
+	add_ideas = HM_FHC_rule_iron_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_FHC_iron
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_FHC_party_TheIronColumn
+		name = HM_FHC_party_TheIronColumn
+	}
+
+	promote_character = {
+		character = HM_FHC_tillery
+		ideology = guided_democracy
+	}
+
+}
+
+HM_FHC_take_union = {
+	hidden_effect = {
+		clr_country_flag = HM_FHC_path_council
+		clr_country_flag = HM_FHC_path_iron
+		clr_country_flag = HM_FHC_path_pan
+		set_country_flag = HM_FHC_path_union
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_council_idea
+		}
+		remove_ideas = HM_FHC_rule_council_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_iron_idea
+		}
+		remove_ideas = HM_FHC_rule_iron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_pan_idea
+		}
+		remove_ideas = HM_FHC_rule_pan_idea
+	}
+
+	add_ideas = HM_FHC_rule_union_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_FHC_union
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_FHC_party_ArmyoftheConstitution
+		name = HM_FHC_party_ArmyoftheConstitution
+	}
+
+	promote_character = {
+		character = HM_FHC_whitlock
+		ideology = liberalism
+	}
+
+}
+
+HM_FHC_take_pan = {
+	hidden_effect = {
+		clr_country_flag = HM_FHC_path_council
+		clr_country_flag = HM_FHC_path_iron
+		clr_country_flag = HM_FHC_path_union
+		set_country_flag = HM_FHC_path_pan
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_council_idea
+		}
+		remove_ideas = HM_FHC_rule_council_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_iron_idea
+		}
+		remove_ideas = HM_FHC_rule_iron_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FHC_rule_union_idea
+		}
+		remove_ideas = HM_FHC_rule_union_idea
+	}
+
+	add_ideas = HM_FHC_rule_pan_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_FHC_panther
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_FHC_party_The761st
+		name = HM_FHC_party_The761st
+	}
+
+	promote_character = {
+		character = HM_FHC_grant
+		ideology = progressivism
+	}
+
+}
+

@@ -1,0 +1,387 @@
+# The Slaughterhouse Clan overhaul. Built by kit/build_kit.py
+characters = {
+	HM_SHC_lyle = {
+		name = HM_SHC_lyle
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_SHC_lyle_political_advisor
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_SHC_mama = {
+		name = HM_SHC_mama
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_13
+				small = GFX_portrait_generic_europe_female_13_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_13
+				small = GFX_portrait_generic_europe_female_13_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_13
+				small = GFX_portrait_generic_europe_female_13_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_SHC_mama_political_advisor
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_SHC_bigboy = {
+		name = HM_SHC_bigboy
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_SHC_bigboy_high_command
+			ledger = army
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { offensive_doctrine }
+			skill = 4
+			attack_skill = 6
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_SHC_dell = {
+		name = HM_SHC_dell
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 5
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_SHC_deputy = {
+		name = HM_SHC_deputy
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_SHC_deputy_army_chief
+			ledger = army
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { army_chief_drill_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_SHC_faye = {
+		name = HM_SHC_faye
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_SHC_faye_theorist
+			ledger = army
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_SHC_m_uncle = {
+		name = HM_SHC_m_uncle
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_13
+				small = GFX_portrait_generic_europe_male_13_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_SHC_m_uncle_political_advisor
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { quartermaster_general }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_SHC_m_aunt = {
+		name = HM_SHC_m_aunt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_14
+				small = GFX_portrait_generic_europe_female_14_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_14
+				small = GFX_portrait_generic_europe_female_14_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_14
+				small = GFX_portrait_generic_europe_female_14_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_SHC_m_aunt_political_advisor
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_SHC_m_gas = {
+		name = HM_SHC_m_gas
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_SHC_m_gas_political_advisor
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { head_of_intelligence }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_SHC_m_twin = {
+		name = HM_SHC_m_twin
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_SHC_m_twin_high_command
+			ledger = army
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { army_commando_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_SHC_m_mech = {
+		name = HM_SHC_m_mech
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_SHC_m_mech_political_advisor
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { armaments_organizer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_SHC_m_hunt = {
+		name = HM_SHC_m_hunt
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_SHC_m_hunt_theorist
+			ledger = army
+			allowed = {
+				original_tag = SHC
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

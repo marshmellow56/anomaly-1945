@@ -1,0 +1,32 @@
+# Meters over the decisions of IPC. Built by kit/kbars.py
+scripted_gui = {
+	HM_IPC_coast_ui = {
+		context_type = decision_category
+		window_name = "HM_IPC_coast_ui_window"
+
+		properties = {
+			bar_dem = {
+				frame = HM_IPC_bar_dem
+			}
+			bar_red = {
+				frame = HM_IPC_bar_red
+			}
+			bar_chi = {
+				frame = HM_IPC_bar_chi
+			}
+			bar_kem = {
+				frame = HM_IPC_bar_kem
+			}
+		}
+	}
+	HM_IPC_ward_ui = {
+		context_type = decision_category
+		window_name = "HM_IPC_ward_ui_window"
+
+		properties = {
+			bar_leak = {
+				frame = HM_IPC_bar_leak
+			}
+		}
+	}
+}

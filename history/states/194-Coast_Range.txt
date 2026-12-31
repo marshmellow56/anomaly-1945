@@ -1,0 +1,29 @@
+state={
+	id=194
+	name="STATE_194"
+	resources={
+		aluminium=1
+	}
+
+	history={
+		owner = BFT
+		add_core_of = BFT
+		victory_points = { 102 3 }
+		buildings = {
+			dockyard = 2
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			102 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		102 1110 2748 2838 4430 6879 6923 6928 6940 
+	}
+	manpower=130000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

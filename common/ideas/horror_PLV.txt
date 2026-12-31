@@ -1,0 +1,742 @@
+# Pleasant Valley overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_PLV_looks_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.15
+				planning_speed = -0.25
+				training_time_factor = 0.2
+				industrial_capacity_factory = -0.15
+			}
+		}
+		HM_PLV_looksb_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.075
+				planning_speed = -0.125
+				training_time_factor = 0.1
+				industrial_capacity_factory = -0.075
+			}
+		}
+		HM_PLV_nice_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.2
+				army_org_factor = -0.15
+				experience_gain_army_factor = -0.2
+				army_attack_against_major_factor = -0.1
+			}
+		}
+		HM_PLV_niceb_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.1
+				army_org_factor = -0.075
+				experience_gain_army_factor = -0.1
+				army_attack_against_major_factor = -0.05
+			}
+		}
+		HM_PLV_map_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.3
+				local_resources_factor = -0.4
+				trade_opinion_factor = -0.25
+				army_speed_factor = -0.15
+			}
+		}
+		HM_PLV_mapb_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.15
+				local_resources_factor = -0.2
+				trade_opinion_factor = -0.125
+				army_speed_factor = -0.075
+			}
+		}
+		HM_PLV_lawns_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_speed_factor = -0.10
+				enemy_attrition = 0.10
+				required_garrison_factor = -0.30
+			}
+		}
+		HM_PLV_smile_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.15
+				foreign_subversive_activites = -0.40
+				anomalous_drift = 0.02
+			}
+		}
+		HM_PLV_rule_mayor_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				compliance_growth = 0.3
+				drift_defence_factor = 0.4
+				weekly_manpower = 100
+			}
+		}
+		HM_PLV_rule_hoa_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.1
+				army_defence_factor = 0.1
+				required_garrison_factor = -0.3
+				political_power_factor = -0.1
+			}
+		}
+		HM_PLV_rule_dev_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				equipment_capture_factor = 0.15
+				production_speed_buildings_factor = 0.2
+				stability_factor = -0.05
+			}
+		}
+		HM_PLV_rule_wake_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				breakthrough_factor = 0.1
+				experience_gain_army_factor = 0.15
+				army_morale_factor = 0.08
+			}
+		}
+		HM_PLV_p_milk_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_PLV_p_scho_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				experience_gain_army_factor = 0.1
+				army_morale_factor = 0.08
+			}
+		}
+		HM_PLV_p_cass_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.1
+				foreign_subversive_activites = -0.2
+			}
+		}
+		HM_PLV_ma_2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.2
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_PLV_ma_3_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.08
+				army_morale_factor = 0.1
+				foreign_subversive_activites = -0.25
+			}
+		}
+		HM_PLV_ma_5_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				conscription_factor = 0.1
+			}
+		}
+		HM_PLV_ma_4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 250
+				compliance_growth = 0.25
+				enemy_attrition = 0.08
+				army_defence_factor = 0.08
+			}
+		}
+		HM_PLV_ho_2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.2
+				recon_factor = 0.15
+			}
+		}
+		HM_PLV_ho_3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.12
+				army_org_factor = 0.05
+			}
+		}
+		HM_PLV_ho_5_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.06
+			}
+		}
+		HM_PLV_ho_4_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.12
+				army_attack_against_major_factor = 0.12
+				max_dig_in_factor = 0.2
+				compliance_growth = 0.15
+			}
+		}
+		HM_PLV_de_2_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				army_defence_factor = 0.06
+			}
+		}
+		HM_PLV_de_3_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.15
+				army_speed_factor = 0.08
+			}
+		}
+		HM_PLV_de_5_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.15
+				recon_factor = 0.1
+			}
+		}
+		HM_PLV_de_4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.1
+				industrial_capacity_factory = 0.1
+				compliance_growth = 0.2
+				army_speed_factor = 0.05
+			}
+		}
+		HM_PLV_wa_2_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				experience_gain_army_factor = 0.15
+				army_attack_factor = 0.08
+				training_time_factor = -0.15
+			}
+		}
+		HM_PLV_wa_3_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.12
+				army_speed_factor = 0.06
+			}
+		}
+		HM_PLV_wa_5_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.1
+				special_forces_attack_factor = 0.1
+			}
+		}
+		HM_PLV_wa_4_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.1
+				army_attack_against_major_factor = 0.12
+				army_morale_factor = 0.1
+			}
+		}
+		HM_PLV_e_gar_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_conversion_speed = 0.2
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		HM_PLV_e_sup_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.15
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_PLV_e_gas_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.4
+				base_fuel_gain_factor = 0.2
+			}
+		}
+		HM_PLV_e_tele_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				foreign_subversive_activites = -0.2
+				factory_energy_consumption = -0.15
+			}
+		}
+		HM_PLV_e_bake_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_PLV_e_cap_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				production_factory_max_efficiency_factor = 0.08
+				production_factory_efficiency_gain_factor = 0.12
+			}
+		}
+		HM_PLV_m_fen2_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.1
+				army_core_defence_factor = 0.12
+			}
+		}
+		HM_PLV_m_vis2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				motorized_attack_factor = 0.15
+			}
+		}
+		HM_PLV_m_coa_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.2
+				army_org_regain = 0.15
+				army_morale_factor = 0.08
+			}
+		}
+		HM_PLV_m_dad_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+			}
+		}
+		HM_PLV_m_tro_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.15
+				recon_factor = 0.2
+				attrition = -0.15
+			}
+		}
+		HM_PLV_a_pap_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.25
+				enemy_army_bonus_air_superiority_factor = -0.1
+				recon_factor = 0.15
+			}
+		}
+		HM_PLV_m_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				army_defence_factor = 0.1
+				army_org_factor = 0.1
+				army_morale_factor = 0.12
+			}
+		}
+		HM_PLV_c_pet_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.06
+			}
+		}
+		HM_PLV_c_thea_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.08
+				war_support_factor = 0.04
+			}
+		}
+		HM_PLV_w_ang_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.04
+				army_attack_against_major_factor = 0.06
+			}
+		}
+		HM_PLV_w_mil_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.2
+			}
+		}
+		HM_PLV_w_tim_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.06
+			}
+		}
+		HM_PLV_t_drill_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				conscription_factor = 0.1
+				war_support_factor = 0.05
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,132 @@
+# horror: anomalous armor. The file name starts with z so that it is read after the base game has made its tank variants
+equipments = {
+	living_light_tank_chassis = {
+		abbreviation = "aat"
+		derived_variant_name = living_light_tank_equipment
+		visual_level = 2
+		year = 1946
+		archetype = light_tank_chassis
+		parent = light_tank_chassis_3
+		priority = 2000
+		module_slots = inherit
+		maximum_speed = 8
+		build_cost_ic = 3.45
+		reliability = 1.4
+		armor_value = 35
+		resources = {
+			steel = 2
+			chromium = 1
+		}
+		module_add_stats_multiplier = {
+			soft_attack = 0.2
+			hard_attack = 0.2
+			air_attack = 0.2
+		}
+	}
+
+	living_light_tank_equipment = {
+		year = 1946
+		archetype = light_tank_chassis
+		parent = light_tank_equipment_3
+		priority = 10
+		visual_level = 2
+		is_convertable = yes
+		maximum_speed = 15
+		reliability = 0.85
+		defense = 7
+		breakthrough = 55
+		armor_value = 42
+		soft_attack = 26
+		hard_attack = 11
+		ap_attack = 57
+		build_cost_ic = 11.5
+		resources = { steel = 4 }
+	}
+
+	living_medium_tank_chassis = {
+		abbreviation = "abt"
+		derived_variant_name = living_medium_tank_equipment
+		visual_level = 2
+		year = 1947
+		archetype = medium_tank_chassis
+		parent = medium_tank_chassis_3
+		priority = 2000
+		module_slots = inherit
+		maximum_speed = 7
+		build_cost_ic = 4.89
+		reliability = 1.3
+		armor_value = 70
+		resources = {
+			steel = 2
+			chromium = 1
+		}
+		module_add_stats_multiplier = {
+			soft_attack = 0.2
+			hard_attack = 0.2
+			air_attack = 0.2
+		}
+	}
+
+	living_medium_tank_equipment = {
+		year = 1947
+		archetype = medium_tank_chassis
+		parent = medium_tank_equipment_3
+		priority = 10
+		visual_level = 2
+		is_convertable = yes
+		maximum_speed = 11
+		reliability = 0.85
+		defense = 11
+		breakthrough = 79
+		armor_value = 126
+		soft_attack = 38
+		hard_attack = 29
+		ap_attack = 105
+		build_cost_ic = 16.1
+		resources = { tungsten = 2 steel = 4 }
+	}
+
+	living_heavy_tank_chassis = {
+		abbreviation = "act"
+		derived_variant_name = living_heavy_tank_equipment
+		visual_level = 2
+		year = 1948
+		archetype = heavy_tank_chassis
+		parent = heavy_tank_chassis_3
+		priority = 2000
+		module_slots = inherit
+		maximum_speed = 6
+		build_cost_ic = 13.8
+		reliability = 1.3
+		armor_value = 105
+		resources = {
+			steel = 3
+			chromium = 1
+		}
+		module_add_stats_multiplier = {
+			soft_attack = 0.2
+			hard_attack = 0.2
+			air_attack = 0.2
+		}
+	}
+
+	living_heavy_tank_equipment = {
+		year = 1948
+		archetype = heavy_tank_chassis
+		parent = heavy_tank_equipment_3
+		priority = 10
+		visual_level = 2
+		is_convertable = yes
+		maximum_speed = 7
+		reliability = 0.85
+		defense = 11
+		breakthrough = 80
+		armor_value = 182
+		soft_attack = 42
+		hard_attack = 48
+		ap_attack = 151
+		build_cost_ic = 34.5
+		resources = { steel = 4 chromium = 3 }
+	}
+
+}

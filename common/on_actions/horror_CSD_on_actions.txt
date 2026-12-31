@@ -1,0 +1,30 @@
+# The Committee for Self-Defense overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_global_flag = HM_CSD_yards
+					}
+				}
+				set_global_flag = HM_CSD_yards
+				95 = {
+					if = {
+						limit = {
+							is_owned_by = CSD
+						}
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = dockyard
+							level = 2
+							instant_build = yes
+						}
+					}
+				}
+			}
+		}
+	}
+
+}
+

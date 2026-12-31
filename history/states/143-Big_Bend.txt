@@ -1,0 +1,27 @@
+state={
+	id=143
+	name="STATE_143"
+	resources={
+		tungsten=6
+		chromium=6
+	}
+
+	history={
+		owner = TEX
+		add_core_of = TEX
+		victory_points = { 396 5 }
+		victory_points = { 12 1 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		12 396 1871 2304 2492 3082 3148 3263 4481 4850 8402 8420 8433 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

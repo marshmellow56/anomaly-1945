@@ -1,0 +1,437 @@
+# Nez Perce overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_NPZ_prob1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.45
+				conscription_factor = -0.15
+				stability_factor = -0.08
+			}
+		}
+		HM_NPZ_prob1b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.225
+				conscription_factor = -0.075
+				stability_factor = -0.04
+			}
+		}
+		HM_NPZ_prob2_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = -0.25
+				consumer_goods_factor = 0.06
+				production_speed_buildings_factor = -0.15
+			}
+		}
+		HM_NPZ_prob2b_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = -0.125
+				consumer_goods_factor = 0.03
+				production_speed_buildings_factor = -0.075
+			}
+		}
+		HM_NPZ_rule_a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				consumer_goods_factor = -0.04
+				industrial_capacity_factory = 0.06
+				research_speed_factor = 0.04
+			}
+		}
+		HM_NPZ_rule_b_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				consumer_goods_factor = -0.04
+				defensive_war_stability_factor = 0.2
+				research_speed_factor = -0.04
+			}
+		}
+		HM_NPZ_rule_c_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+				enemy_attrition = 0.08
+				required_garrison_factor = -0.2
+				command_power_gain_mult = -0.1
+			}
+		}
+		HM_NPZ_rule_d_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.2
+				monthly_population = 0.3
+				industrial_capacity_factory = 0.06
+				command_power_gain_mult = -0.1
+			}
+		}
+		HM_NPZ_rule_e_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.15
+				army_attack_factor = 0.08
+				weekly_manpower = 80
+				stability_factor = -0.06
+			}
+		}
+		HM_NPZ_m1_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.1
+				army_speed_factor = 0.05
+			}
+		}
+		HM_NPZ_m2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				out_of_supply_factor = -0.15
+				attrition = -0.1
+				recon_factor = 0.1
+			}
+		}
+		HM_NPZ_m3_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_local_supplies = -0.15
+				enemy_attrition = 0.08
+			}
+		}
+		HM_NPZ_m4_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.08
+				initiative_factor = 0.1
+			}
+		}
+		HM_NPZ_s1_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.15
+				army_speed_factor = 0.1
+			}
+		}
+		HM_NPZ_s2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				out_of_supply_factor = -0.2
+				recon_factor = 0.12
+				attrition = -0.12
+			}
+		}
+		HM_NPZ_s3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_NPZ_a2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				conscription_factor = 0.1
+			}
+		}
+		HM_NPZ_a3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				trade_opinion_factor = 0.25
+				research_speed_factor = 0.06
+			}
+		}
+		HM_NPZ_b2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.08
+				recon_factor = 0.15
+			}
+		}
+		HM_NPZ_b3_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.3
+				army_morale_factor = 0.1
+				army_core_defence_factor = 0.1
+			}
+		}
+		HM_NPZ_c2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				trade_opinion_factor = 0.2
+			}
+		}
+		HM_NPZ_c3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+				army_speed_factor = 0.1
+				out_of_supply_factor = -0.2
+			}
+		}
+		HM_NPZ_d2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				propaganda_mission_factor = 0.2
+				war_support_factor = 0.06
+				foreign_subversive_activites = -0.15
+			}
+		}
+		HM_NPZ_d3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				stability_factor = 0.08
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_NPZ_e2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				stability_factor = -0.04
+			}
+		}
+		HM_NPZ_e3_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.2
+				weekly_manpower = 80
+				enemy_army_speed_factor = -0.08
+			}
+		}
+		HM_NPZ_union_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.15
+				army_morale_factor = 0.1
+				political_power_factor = 0.1
+			}
+		}
+		HM_NPZ_n3_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				sickness_chance = -0.25
+				casualty_trickleback = 0.12
+				monthly_population = 0.1
+			}
+		}
+		HM_NPZ_n4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.2
+				stability_factor = 0.05
+			}
+		}
+	}
+
+}
+

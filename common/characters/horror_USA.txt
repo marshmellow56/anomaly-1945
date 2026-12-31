@@ -1,0 +1,2265 @@
+# The United States overhaul. Built by usa/build_usa.py
+characters = {
+	HM_USA_truman = {
+		name = HM_USA_truman
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_truman
+				small = GFX_portrait_HM_USA_truman_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_truman
+				small = GFX_portrait_HM_USA_truman_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_truman
+				small = GFX_portrait_HM_USA_truman_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_dewey = {
+		name = HM_USA_dewey
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_dewey
+				small = GFX_portrait_HM_USA_dewey_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_dewey
+				small = GFX_portrait_HM_USA_dewey_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_dewey
+				small = GFX_portrait_HM_USA_dewey_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_wallace = {
+		name = HM_USA_wallace
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_wallace
+				small = GFX_portrait_HM_USA_wallace_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_wallace
+				small = GFX_portrait_HM_USA_wallace_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_wallace
+				small = GFX_portrait_HM_USA_wallace_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_thomas = {
+		name = HM_USA_thomas
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_thomas
+				small = GFX_portrait_HM_USA_thomas_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_thomas
+				small = GFX_portrait_HM_USA_thomas_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_thomas
+				small = GFX_portrait_HM_USA_thomas_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_macarthur = {
+		name = HM_USA_macarthur
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_macarthur
+				small = GFX_portrait_HM_USA_macarthur_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_macarthur
+				small = GFX_portrait_HM_USA_macarthur_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_macarthur
+				small = GFX_portrait_HM_USA_macarthur_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { media_personality war_hero offensive_doctrine }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_pelley = {
+		name = HM_USA_pelley
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_pelley
+				small = GFX_portrait_HM_USA_pelley_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_pelley
+				small = GFX_portrait_HM_USA_pelley_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_pelley
+				small = GFX_portrait_HM_USA_pelley_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_kuhn = {
+		name = HM_USA_kuhn
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_kuhn
+				small = GFX_portrait_HM_USA_kuhn_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_kuhn
+				small = GFX_portrait_HM_USA_kuhn_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_kuhn
+				small = GFX_portrait_HM_USA_kuhn_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_browder = {
+		name = HM_USA_browder
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_browder
+				small = GFX_portrait_HM_USA_browder_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_browder
+				small = GFX_portrait_HM_USA_browder_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_browder
+				small = GFX_portrait_HM_USA_browder_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_buffett = {
+		name = HM_USA_buffett
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_buffett
+				small = GFX_portrait_HM_USA_buffett_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_buffett
+				small = GFX_portrait_HM_USA_buffett_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_buffett
+				small = GFX_portrait_HM_USA_buffett_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_hoover = {
+		name = HM_USA_hoover
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_hoover
+				small = GFX_portrait_HM_USA_hoover_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_hoover
+				small = GFX_portrait_HM_USA_hoover_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_hoover
+				small = GFX_portrait_HM_USA_hoover_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_bonaparte = {
+		name = HM_USA_bonaparte
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_bonaparte
+				small = GFX_portrait_HM_USA_bonaparte_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_bonaparte
+				small = GFX_portrait_HM_USA_bonaparte_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_bonaparte
+				small = GFX_portrait_HM_USA_bonaparte_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_parsons = {
+		name = HM_USA_parsons
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_parsons
+				small = GFX_portrait_HM_USA_parsons_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_parsons
+				small = GFX_portrait_HM_USA_parsons_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_parsons
+				small = GFX_portrait_HM_USA_parsons_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_luciano = {
+		name = HM_USA_luciano
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_luciano
+				small = GFX_portrait_HM_USA_luciano_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_luciano
+				small = GFX_portrait_HM_USA_luciano_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_luciano
+				small = GFX_portrait_HM_USA_luciano_small
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_day = {
+		name = HM_USA_day
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_day
+				small = GFX_portrait_HM_USA_day_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_day
+				small = GFX_portrait_HM_USA_day_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_day
+				small = GFX_portrait_HM_USA_day_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_glksmith = {
+		name = HM_USA_glksmith
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_glksmith
+				small = GFX_portrait_HM_USA_glksmith_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_glksmith
+				small = GFX_portrait_HM_USA_glksmith_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_glksmith
+				small = GFX_portrait_HM_USA_glksmith_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_anomaly = {
+		name = HM_USA_anomaly
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_anomaly
+				small = GFX_portrait_HM_USA_anomaly_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_anomaly
+				small = GFX_portrait_HM_USA_anomaly_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_anomaly
+				small = GFX_portrait_HM_USA_anomaly_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_acheson = {
+		name = HM_USA_acheson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_acheson
+				small = GFX_portrait_HM_USA_acheson_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_acheson
+				small = GFX_portrait_HM_USA_acheson_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_acheson
+				small = GFX_portrait_HM_USA_acheson_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_USA_acheson_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+
+	HM_USA_hopkins = {
+		name = HM_USA_hopkins
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_hopkins
+				small = GFX_portrait_HM_USA_hopkins_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_hopkins
+				small = GFX_portrait_HM_USA_hopkins_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_hopkins
+				small = GFX_portrait_HM_USA_hopkins_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_USA_hopkins_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			available = {
+				is_democratic_ideology = yes
+			}
+			traits = { compassionate_gentleman }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_USA_stimson = {
+		name = HM_USA_stimson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_stimson
+				small = GFX_portrait_HM_USA_stimson_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_stimson
+				small = GFX_portrait_HM_USA_stimson_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_stimson
+				small = GFX_portrait_HM_USA_stimson_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_USA_stimson_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			traits = { armaments_organizer }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_USA_morgenthau = {
+		name = HM_USA_morgenthau
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_morgenthau
+				small = GFX_portrait_HM_USA_morgenthau_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_morgenthau
+				small = GFX_portrait_HM_USA_morgenthau_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_morgenthau
+				small = GFX_portrait_HM_USA_morgenthau_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_USA_morgenthau_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			available = {
+				is_democratic_ideology = yes
+			}
+			traits = { financial_expert }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+
+	HM_USA_perkins = {
+		name = HM_USA_perkins
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_perkins
+				small = GFX_portrait_HM_USA_perkins_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_perkins
+				small = GFX_portrait_HM_USA_perkins_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_perkins
+				small = GFX_portrait_HM_USA_perkins_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_USA_perkins_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			available = {
+				is_democratic_ideology = yes
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_USA_ickes = {
+		name = HM_USA_ickes
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_ickes
+				small = GFX_portrait_HM_USA_ickes_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_ickes
+				small = GFX_portrait_HM_USA_ickes_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_ickes
+				small = GFX_portrait_HM_USA_ickes_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_USA_ickes_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 8
+			}
+		}
+	}
+
+	HM_USA_byrnes = {
+		name = HM_USA_byrnes
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_byrnes
+				small = GFX_portrait_HM_USA_byrnes_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_byrnes
+				small = GFX_portrait_HM_USA_byrnes_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_byrnes
+				small = GFX_portrait_HM_USA_byrnes_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_USA_byrnes_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			traits = { backroom_backstabber }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	HM_USA_taft = {
+		name = HM_USA_taft
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_taft
+				small = GFX_portrait_HM_USA_taft_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_taft
+				small = GFX_portrait_HM_USA_taft_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_taft
+				small = GFX_portrait_HM_USA_taft_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_USA_taft_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			available = {
+				OR = {
+					has_government = conservative
+					has_government = libertarian
+					has_government = democratic
+				}
+			}
+			traits = { ideological_crusader }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	HM_USA_donovan = {
+		name = HM_USA_donovan
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_donovan
+				small = GFX_portrait_HM_USA_donovan_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_donovan
+				small = GFX_portrait_HM_USA_donovan_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_donovan
+				small = GFX_portrait_HM_USA_donovan_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_USA_donovan_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			traits = { head_of_intelligence }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	HM_USA_lindbergh = {
+		name = HM_USA_lindbergh
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_lindbergh
+				small = GFX_portrait_HM_USA_lindbergh_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_lindbergh
+				small = GFX_portrait_HM_USA_lindbergh_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_lindbergh
+				small = GFX_portrait_HM_USA_lindbergh_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_USA_lindbergh_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			available = {
+				NOT = {
+					is_left_wing_ideology = yes
+				}
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	HM_USA_coughlin = {
+		name = HM_USA_coughlin
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_coughlin
+				small = GFX_portrait_HM_USA_coughlin_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_coughlin
+				small = GFX_portrait_HM_USA_coughlin_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_coughlin
+				small = GFX_portrait_HM_USA_coughlin_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_USA_coughlin_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			available = {
+				NOT = {
+					is_left_wing_ideology = yes
+				}
+				NOT = {
+					has_country_flag = HM_USA_fascists_purged
+				}
+			}
+			traits = { fascist_demagogue }
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+
+	HM_USA_foster = {
+		name = HM_USA_foster
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_foster
+				small = GFX_portrait_HM_USA_foster_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_foster
+				small = GFX_portrait_HM_USA_foster_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_foster
+				small = GFX_portrait_HM_USA_foster_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_USA_foster_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			available = {
+				NOT = {
+					is_right_wing_ideology = yes
+				}
+				NOT = {
+					has_country_flag = HM_USA_reds_purged
+				}
+			}
+			traits = { communist_revolutionary }
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+
+	HM_USA_lansky = {
+		name = HM_USA_lansky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_lansky
+				small = GFX_portrait_HM_USA_lansky_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_lansky
+				small = GFX_portrait_HM_USA_lansky_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_lansky
+				small = GFX_portrait_HM_USA_lansky_small
+			}
+		}
+		advisor = {
+			cost = 75
+			slot = political_advisor
+			idea_token = HM_USA_lansky_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			visible = {
+				has_country_flag = HM_USA_path_syndicate
+			}
+			available = {
+				has_country_flag = HM_USA_path_syndicate
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_USA_costello = {
+		name = HM_USA_costello
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_costello
+				small = GFX_portrait_HM_USA_costello_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_costello
+				small = GFX_portrait_HM_USA_costello_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_costello
+				small = GFX_portrait_HM_USA_costello_small
+			}
+		}
+		advisor = {
+			cost = 75
+			slot = political_advisor
+			idea_token = HM_USA_costello_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			visible = {
+				has_country_flag = HM_USA_path_syndicate
+			}
+			available = {
+				has_country_flag = HM_USA_path_syndicate
+			}
+			traits = { prince_of_terror }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_USA_kaiser = {
+		name = HM_USA_kaiser
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_kaiser
+				small = GFX_portrait_HM_USA_kaiser_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_kaiser
+				small = GFX_portrait_HM_USA_kaiser_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_kaiser
+				small = GFX_portrait_HM_USA_kaiser_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_USA_kaiser_political_advisor
+			allowed = {
+				original_tag = USA
+			}
+			available = {
+				NOT = {
+					has_government = communism
+				}
+			}
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 7
+			}
+		}
+	}
+
+	HM_USA_marshall = {
+		name = HM_USA_marshall
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_marshall
+				small = GFX_portrait_HM_USA_marshall_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_marshall
+				small = GFX_portrait_HM_USA_marshall_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_marshall
+				small = GFX_portrait_HM_USA_marshall_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = army_chief
+			idea_token = HM_USA_marshall_army_chief
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { army_chief_organizational_3 }
+			ai_will_do = {
+				factor = 6
+			}
+		}
+		field_marshal = {
+			traits = { politically_connected organisational_leader logistics_wizard }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 5
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_eisenhower = {
+		name = HM_USA_eisenhower
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_eisenhower
+				small = GFX_portrait_HM_USA_eisenhower_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_eisenhower
+				small = GFX_portrait_HM_USA_eisenhower_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_eisenhower
+				small = GFX_portrait_HM_USA_eisenhower_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { media_personality organisational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 5
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_bradley = {
+		name = HM_USA_bradley
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_bradley
+				small = GFX_portrait_HM_USA_bradley_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_bradley
+				small = GFX_portrait_HM_USA_bradley_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_bradley
+				small = GFX_portrait_HM_USA_bradley_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_USA_bradley_army_chief
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { army_chief_morale_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer infantry_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_patton = {
+		name = HM_USA_patton
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_patton
+				small = GFX_portrait_HM_USA_patton_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_patton
+				small = GFX_portrait_HM_USA_patton_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_patton
+				small = GFX_portrait_HM_USA_patton_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = high_command
+			idea_token = HM_USA_patton_high_command
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { army_armored_3 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless armor_officer war_hero panzer_leader }
+			skill = 5
+			attack_skill = 6
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_hodges = {
+		name = HM_USA_hodges
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_hodges
+				small = GFX_portrait_HM_USA_hodges_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_hodges
+				small = GFX_portrait_HM_USA_hodges_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_hodges
+				small = GFX_portrait_HM_USA_hodges_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_USA_hodges_high_command
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer trait_cautious }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_clark = {
+		name = HM_USA_clark
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_clark
+				small = GFX_portrait_HM_USA_clark_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_clark
+				small = GFX_portrait_HM_USA_clark_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_clark
+				small = GFX_portrait_HM_USA_clark_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_stilwell = {
+		name = HM_USA_stilwell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_stilwell
+				small = GFX_portrait_HM_USA_stilwell_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_stilwell
+				small = GFX_portrait_HM_USA_stilwell_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_stilwell
+				small = GFX_portrait_HM_USA_stilwell_small
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader jungle_rat }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_krueger = {
+		name = HM_USA_krueger
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_krueger
+				small = GFX_portrait_HM_USA_krueger_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_krueger
+				small = GFX_portrait_HM_USA_krueger_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_krueger
+				small = GFX_portrait_HM_USA_krueger_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer infantry_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_ridgway = {
+		name = HM_USA_ridgway
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_ridgway
+				small = GFX_portrait_HM_USA_ridgway_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_ridgway
+				small = GFX_portrait_HM_USA_ridgway_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_ridgway
+				small = GFX_portrait_HM_USA_ridgway_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_USA_ridgway_high_command
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			traits = { air_airborne_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist commando }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_gavin = {
+		name = HM_USA_gavin
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_gavin
+				small = GFX_portrait_HM_USA_gavin_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_gavin
+				small = GFX_portrait_HM_USA_gavin_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_gavin
+				small = GFX_portrait_HM_USA_gavin_small
+			}
+		}
+		advisor = {
+			cost = 50
+			slot = high_command
+			idea_token = HM_USA_gavin_high_command
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { army_commando_1 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = { brave commando }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_collins = {
+		name = HM_USA_collins
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_collins
+				small = GFX_portrait_HM_USA_collins_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_collins
+				small = GFX_portrait_HM_USA_collins_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_collins
+				small = GFX_portrait_HM_USA_collins_small
+			}
+		}
+		advisor = {
+			cost = 50
+			slot = army_chief
+			idea_token = HM_USA_collins_army_chief
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { army_chief_offensive_1 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer trickster }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_truscott = {
+		name = HM_USA_truscott
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_truscott
+				small = GFX_portrait_HM_USA_truscott_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_truscott
+				small = GFX_portrait_HM_USA_truscott_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_truscott
+				small = GFX_portrait_HM_USA_truscott_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_USA_truscott_high_command
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { army_regrouping_2 }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer ranger }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_davis = {
+		name = HM_USA_davis
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_davis
+				small = GFX_portrait_HM_USA_davis_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_davis
+				small = GFX_portrait_HM_USA_davis_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_davis
+				small = GFX_portrait_HM_USA_davis_small
+			}
+		}
+		advisor = {
+			cost = 50
+			slot = high_command
+			idea_token = HM_USA_davis_high_command
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { army_artillery_1 }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+
+	HM_USA_groves = {
+		name = HM_USA_groves
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_groves
+				small = GFX_portrait_HM_USA_groves_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_groves
+				small = GFX_portrait_HM_USA_groves_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_groves
+				small = GFX_portrait_HM_USA_groves_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_USA_groves_high_command
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { army_logistics_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_USA_devers = {
+		name = HM_USA_devers
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_devers
+				small = GFX_portrait_HM_USA_devers_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_devers
+				small = GFX_portrait_HM_USA_devers_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_devers
+				small = GFX_portrait_HM_USA_devers_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_USA_devers_theorist
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_ward = {
+		name = HM_USA_ward
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_ward
+				small = GFX_portrait_HM_USA_ward_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_ward
+				small = GFX_portrait_HM_USA_ward_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_ward
+				small = GFX_portrait_HM_USA_ward_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_USA_ward_theorist
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { superior_firepower_expert }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_USA_king = {
+		name = HM_USA_king
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_king
+				small = GFX_portrait_HM_USA_king_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_king
+				small = GFX_portrait_HM_USA_king_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_king
+				small = GFX_portrait_HM_USA_king_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = navy_chief
+			idea_token = HM_USA_king_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = USA
+			}
+			traits = { navy_chief_decisive_battle_3 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer caustic_personality superior_tactician }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_leahy = {
+		name = HM_USA_leahy
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_leahy
+				small = GFX_portrait_HM_USA_leahy_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_leahy
+				small = GFX_portrait_HM_USA_leahy_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_leahy
+				small = GFX_portrait_HM_USA_leahy_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_USA_leahy_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = USA
+			}
+			traits = { navy_chief_reform_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_USA_nimitz = {
+		name = HM_USA_nimitz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_nimitz
+				small = GFX_portrait_HM_USA_nimitz_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_nimitz
+				small = GFX_portrait_HM_USA_nimitz_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_nimitz
+				small = GFX_portrait_HM_USA_nimitz_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = navy_chief
+			idea_token = HM_USA_nimitz_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = USA
+			}
+			traits = { navy_chief_naval_aviation_3 }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		navy_leader = {
+			traits = { gentlemanly superior_tactician submarine_officer }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 5
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_halsey = {
+		name = HM_USA_halsey
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_halsey
+				small = GFX_portrait_HM_USA_halsey_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_halsey
+				small = GFX_portrait_HM_USA_halsey_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_halsey
+				small = GFX_portrait_HM_USA_halsey_small
+			}
+		}
+		navy_leader = {
+			traits = { bold aviation_enthusiast air_controller }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 2
+			maneuvering_skill = 4
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_spruance = {
+		name = HM_USA_spruance
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_spruance
+				small = GFX_portrait_HM_USA_spruance_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_spruance
+				small = GFX_portrait_HM_USA_spruance_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_spruance
+				small = GFX_portrait_HM_USA_spruance_small
+			}
+		}
+		navy_leader = {
+			traits = { cruiser_officer superior_tactician }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			maneuvering_skill = 4
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_mitscher = {
+		name = HM_USA_mitscher
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_mitscher
+				small = GFX_portrait_HM_USA_mitscher_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_mitscher
+				small = GFX_portrait_HM_USA_mitscher_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_mitscher
+				small = GFX_portrait_HM_USA_mitscher_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_USA_mitscher_high_command
+			ledger = navy
+			allowed = {
+				original_tag = USA
+			}
+			traits = { navy_carrier_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { carrier_officer air_controller }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 4
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_kinkaid = {
+		name = HM_USA_kinkaid
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_kinkaid
+				small = GFX_portrait_HM_USA_kinkaid_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_kinkaid
+				small = GFX_portrait_HM_USA_kinkaid_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_kinkaid
+				small = GFX_portrait_HM_USA_kinkaid_small
+			}
+		}
+		advisor = {
+			cost = 50
+			slot = high_command
+			idea_token = HM_USA_kinkaid_high_command
+			ledger = navy
+			allowed = {
+				original_tag = USA
+			}
+			traits = { navy_amphibious_assault_1 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader = {
+			traits = { cruiser_officer fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_lockwood = {
+		name = HM_USA_lockwood
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_lockwood
+				small = GFX_portrait_HM_USA_lockwood_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_lockwood
+				small = GFX_portrait_HM_USA_lockwood_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_lockwood
+				small = GFX_portrait_HM_USA_lockwood_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_USA_lockwood_high_command
+			ledger = navy
+			allowed = {
+				original_tag = USA
+			}
+			traits = { navy_submarine_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader = {
+			traits = { submarine_officer seawolf }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_USA_yarnell = {
+		name = HM_USA_yarnell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_yarnell
+				small = GFX_portrait_HM_USA_yarnell_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_yarnell
+				small = GFX_portrait_HM_USA_yarnell_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_yarnell
+				small = GFX_portrait_HM_USA_yarnell_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_USA_yarnell_theorist
+			ledger = navy
+			allowed = {
+				original_tag = USA
+			}
+			traits = { naval_aviation_pioneer }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+
+	HM_USA_arnold = {
+		name = HM_USA_arnold
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_arnold
+				small = GFX_portrait_HM_USA_arnold_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_arnold
+				small = GFX_portrait_HM_USA_arnold_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_arnold
+				small = GFX_portrait_HM_USA_arnold_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = air_chief
+			idea_token = HM_USA_arnold_air_chief
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			traits = { air_chief_reform_3 }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_USA_spaatz = {
+		name = HM_USA_spaatz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_spaatz
+				small = GFX_portrait_HM_USA_spaatz_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_spaatz
+				small = GFX_portrait_HM_USA_spaatz_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_spaatz
+				small = GFX_portrait_HM_USA_spaatz_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_USA_spaatz_air_chief
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			traits = { air_chief_all_weather_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_USA_lemay = {
+		name = HM_USA_lemay
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_lemay
+				small = GFX_portrait_HM_USA_lemay_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_lemay
+				small = GFX_portrait_HM_USA_lemay_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_lemay
+				small = GFX_portrait_HM_USA_lemay_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = high_command
+			idea_token = HM_USA_lemay_high_command
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			traits = { air_strategic_bombing_3 }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+
+	HM_USA_doolittle = {
+		name = HM_USA_doolittle
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_doolittle
+				small = GFX_portrait_HM_USA_doolittle_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_doolittle
+				small = GFX_portrait_HM_USA_doolittle_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_doolittle
+				small = GFX_portrait_HM_USA_doolittle_small
+			}
+		}
+		advisor = {
+			cost = 50
+			slot = air_chief
+			idea_token = HM_USA_doolittle_air_chief
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			traits = { air_chief_night_operations_1 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_USA_chennault = {
+		name = HM_USA_chennault
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_chennault
+				small = GFX_portrait_HM_USA_chennault_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_chennault
+				small = GFX_portrait_HM_USA_chennault_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_chennault
+				small = GFX_portrait_HM_USA_chennault_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_USA_chennault_high_command
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			traits = { air_air_superiority_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_USA_quesada = {
+		name = HM_USA_quesada
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_quesada
+				small = GFX_portrait_HM_USA_quesada_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_quesada
+				small = GFX_portrait_HM_USA_quesada_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_quesada
+				small = GFX_portrait_HM_USA_quesada_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_USA_quesada_high_command
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			traits = { air_close_air_support_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_USA_kenney = {
+		name = HM_USA_kenney
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_kenney
+				small = GFX_portrait_HM_USA_kenney_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_kenney
+				small = GFX_portrait_HM_USA_kenney_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_kenney
+				small = GFX_portrait_HM_USA_kenney_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_USA_kenney_high_command
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			traits = { air_tactical_bombing_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	HM_USA_oppenheimer = {
+		name = HM_USA_oppenheimer
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_oppenheimer
+				small = GFX_portrait_HM_USA_oppenheimer_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_oppenheimer
+				small = GFX_portrait_HM_USA_oppenheimer_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_oppenheimer
+				small = GFX_portrait_HM_USA_oppenheimer_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_USA_oppenheimer_theorist
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			research_bonus = {
+				nuclear = 0.15
+			}
+			traits = { nuclear_scientist }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+
+	HM_USA_goddard = {
+		name = HM_USA_goddard
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_goddard
+				small = GFX_portrait_HM_USA_goddard_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_goddard
+				small = GFX_portrait_HM_USA_goddard_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_goddard
+				small = GFX_portrait_HM_USA_goddard_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_USA_goddard_theorist
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			research_bonus = {
+				rocketry = 0.15
+			}
+			traits = { rocket_scientist }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	HM_USA_bush = {
+		name = HM_USA_bush
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_bush
+				small = GFX_portrait_HM_USA_bush_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_bush
+				small = GFX_portrait_HM_USA_bush_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_bush
+				small = GFX_portrait_HM_USA_bush_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_USA_bush_theorist
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_USA_karman = {
+		name = HM_USA_karman
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_karman
+				small = GFX_portrait_HM_USA_karman_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_karman
+				small = GFX_portrait_HM_USA_karman_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_karman
+				small = GFX_portrait_HM_USA_karman_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_USA_karman_theorist
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			traits = { air_warfare_theorist }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+
+	HM_USA_seversky = {
+		name = HM_USA_seversky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_seversky
+				small = GFX_portrait_HM_USA_seversky_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_seversky
+				small = GFX_portrait_HM_USA_seversky_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_seversky
+				small = GFX_portrait_HM_USA_seversky_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_USA_seversky_theorist
+			ledger = air
+			allowed = {
+				original_tag = USA
+			}
+			traits = { air_warfare_theorist }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+
+	HM_USA_einstein = {
+		name = HM_USA_einstein
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_einstein
+				small = GFX_portrait_HM_USA_einstein_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_einstein
+				small = GFX_portrait_HM_USA_einstein_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_einstein
+				small = GFX_portrait_HM_USA_einstein_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_USA_einstein_theorist
+			ledger = army
+			allowed = {
+				original_tag = USA
+			}
+			traits = { nuclear_enthusiast }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	HM_USA_stevenson = {
+		name = HM_USA_stevenson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_stevenson
+				small = GFX_portrait_HM_USA_stevenson_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_stevenson
+				small = GFX_portrait_HM_USA_stevenson_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_stevenson
+				small = GFX_portrait_HM_USA_stevenson_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_follette = {
+		name = HM_USA_follette
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_follette
+				small = GFX_portrait_HM_USA_follette_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_follette
+				small = GFX_portrait_HM_USA_follette_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_follette
+				small = GFX_portrait_HM_USA_follette_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_USA_randolph = {
+		name = HM_USA_randolph
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_USA_randolph
+				small = GFX_portrait_HM_USA_randolph_small
+			}
+			army = {
+				large = GFX_portrait_HM_USA_randolph
+				small = GFX_portrait_HM_USA_randolph_small
+			}
+			navy = {
+				large = GFX_portrait_HM_USA_randolph
+				small = GFX_portrait_HM_USA_randolph_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+}
+

@@ -1,0 +1,57 @@
+# Anomaly 1945: AI democracies act on their war goals, and the small ones without a story tree go after hostile neighbours.
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = yes
+					is_democratic_ideology = yes
+					is_subject = no
+					has_war = no
+				}
+				# a war goal in hand is used, unless the enemy is clearly stronger
+				every_other_country = {
+					limit = {
+						NOT = { has_country_flag = HM_dem_target_@ROOT }
+						NOT = { is_in_faction_with = ROOT }
+						ROOT = {
+							has_wargoal_against = PREV
+							strength_ratio = { tag = PREV ratio > 0.8 }
+						}
+					}
+					set_country_flag = HM_dem_target_@ROOT
+					ROOT = {
+						add_ai_strategy = { type = conquer id = PREV value = 100 }
+						add_ai_strategy = { type = declare_war id = PREV value = 200 }
+					}
+				}
+				# small democracies on the generic tree
+				if = {
+					limit = {
+						has_focus_tree = generic_focus
+						NOT = { original_tag = RMG }
+						date > 1946.12.31
+					}
+					random = {
+						chance = 10
+						random_neighbor_country = {
+							limit = {
+								NOT = { tag = BTW }
+								NOT = { is_democratic_ideology = yes }
+								is_subject = no
+								is_in_faction = no
+								ROOT = {
+									NOT = { has_wargoal_against = PREV }
+									strength_ratio = { tag = PREV ratio > 1.2 }
+								}
+							}
+							ROOT = {
+								create_wargoal = { type = annex_everything target = PREV }
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

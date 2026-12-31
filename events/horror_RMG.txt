@@ -1,0 +1,2381 @@
+# Colorado Command overhaul. Built by kit/build_kit.py
+add_namespace = hm_rmg
+country_event = {
+	id = hm_rmg.1
+	title = hm_rmg.1.t
+	desc = hm_rmg.1.d
+	picture = GFX_report_event_PRC_mao_in_cave
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.1.a
+		ai_chance = {
+			base = 50
+		}
+		capital_scope = {
+			add_resource = {
+				type = steel
+				amount = 8
+			}
+			add_resource = {
+				type = tungsten
+				amount = 4
+			}
+		}
+		custom_effect_tooltip = HM_RMG_carts_up20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_carts = 20
+			}
+			clamp_variable = {
+				var = HM_RMG_carts
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.1.b
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = HM_RMG_trust_up20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 20
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		capital_scope = {
+			add_resource = {
+				type = steel
+				amount = 4
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.5
+	title = hm_rmg.5.t
+	desc = hm_rmg.5.d
+	picture = GFX_report_event_FIN_petsamo_mine
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.5.a
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_RMG_noise_up12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = 12
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+		add_tech_bonus = {
+			name = HM_RMG_industry
+			bonus = 1.0
+			uses = 1
+			category = industry
+		}
+	}
+
+	option = {
+		name = hm_rmg.5.b
+		ai_chance = {
+			base = 35
+		}
+		add_manpower = 12000
+		add_stability = 0.04
+		custom_effect_tooltip = HM_RMG_trust_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 5
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.5.c
+		ai_chance = {
+			base = 25
+		}
+		custom_effect_tooltip = HM_RMG_trust_up15_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 15
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		add_tech_bonus = {
+			name = HM_RMG_research
+			bonus = 1.0
+			uses = 2
+			category = electronics
+		}
+		add_manpower = -40
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.3
+	title = hm_rmg.3.t
+	desc = hm_rmg.3.d
+	picture = GFX_report_event_bunker_01
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.3.a
+		ai_chance = {
+			base = 50
+		}
+		add_tech_bonus = {
+			name = HM_RMG_research
+			bonus = 1.0
+			uses = 2
+			category = electronics
+			category = industry
+		}
+		add_stability = -0.03
+		custom_effect_tooltip = HM_RMG_trust_down8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = -8
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.3.b
+		ai_chance = {
+			base = 50
+		}
+		add_stability = 0.05
+		custom_effect_tooltip = HM_RMG_trust_up12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 12
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_RMG_noise_down10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = -10
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.4
+	title = hm_rmg.4.t
+	desc = hm_rmg.4.d
+	picture = GFX_report_event_FIN_petsamo_mine
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.4.a
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_RMG_trust_up25_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 25
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = 0.06
+	}
+
+	option = {
+		name = hm_rmg.4.b
+		ai_chance = {
+			base = 40
+		}
+		add_ideas = HM_RMG_t_warm_idea
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+		}
+		custom_effect_tooltip = HM_RMG_noise_up20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = 20
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_RMG_trust_down15_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = -15
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.6
+	title = hm_rmg.6.t
+	desc = hm_rmg.6.d
+	picture = GFX_report_event_PRC_mao_in_cave
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.6.a
+		ai_chance = {
+			base = 40
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_RMG_template_LanternBattalion
+				}
+			}
+			set_country_flag = HM_RMG_template_LanternBattalion
+			division_template = {
+				name = "Lantern Battalion"
+				regiments = {
+					infantry = {
+						x = 0
+						y = 0
+					}
+					infantry = {
+						x = 0
+						y = 1
+					}
+					infantry = {
+						x = 0
+						y = 2
+					}
+					infantry = {
+						x = 0
+						y = 3
+					}
+					infantry = {
+						x = 1
+						y = 0
+					}
+					infantry = {
+						x = 1
+						y = 1
+					}
+					infantry = {
+						x = 1
+						y = 2
+					}
+					infantry = {
+						x = 1
+						y = 3
+					}
+				}
+				support = {
+					engineer = {
+						x = 0
+						y = 0
+					}
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				ROOT = {
+					has_full_control_of_state = PREV
+				}
+			}
+			create_unit = {
+				division = "name = \"1st Lantern Battalion\" division_template = \"Lantern Battalion\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+			create_unit = {
+				division = "name = \"2nd Lantern Battalion\" division_template = \"Lantern Battalion\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+			create_unit = {
+				division = "name = \"3rd Lantern Battalion\" division_template = \"Lantern Battalion\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+		}
+		add_manpower = 15000
+	}
+
+	option = {
+		name = hm_rmg.6.b
+		ai_chance = {
+			base = 30
+		}
+		add_tech_bonus = {
+			name = HM_RMG_research
+			bonus = 1.0
+			uses = 3
+			category = electronics
+			category = nuclear
+		}
+		add_research_slot = 1
+	}
+
+	option = {
+		name = hm_rmg.6.c
+		ai_chance = {
+			base = 30
+		}
+		custom_effect_tooltip = HM_RMG_trust_up30_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 30
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = 0.08
+		capital_scope = {
+			add_resource = {
+				type = aluminium
+				amount = 12
+			}
+			add_resource = {
+				type = chromium
+				amount = 8
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.7
+	title = hm_rmg.7.t
+	desc = hm_rmg.7.d
+	picture = GFX_report_event_FIN_petsamo_mine
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.7.a
+		ai_chance = {
+			base = 55
+		}
+		add_ideas = HM_RMG_f_sleep_idea
+		custom_effect_tooltip = HM_RMG_trust_up30_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 30
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		hidden_effect = {
+			set_variable = {
+				HM_RMG_noise = 0
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.7.b
+		ai_chance = {
+			base = 30
+		}
+		add_ideas = HM_RMG_f_fed_idea
+		custom_effect_tooltip = HM_RMG_carts_down40_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_carts = -40
+			}
+			clamp_variable = {
+				var = HM_RMG_carts
+				min = 0
+				max = 100
+			}
+		}
+		capital_scope = {
+			add_extra_state_shared_building_slots = 6
+			add_building_construction = {
+				type = arms_factory
+				level = 5
+				instant_build = yes
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.7.c
+		ai_chance = {
+			base = 15
+		}
+		add_ideas = HM_RMG_f_wake_idea
+		custom_effect_tooltip = HM_RMG_trust_down100_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = -100
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_RMG_wake_tt
+		hidden_effect = {
+			every_country = {
+				limit = {
+					any_owned_state = {
+						HM_region_west = yes
+					}
+					NOT = {
+						tag = ROOT
+					}
+				}
+				add_stability = -0.12
+				random_owned_controlled_state = {
+					limit = {
+						infrastructure > 1
+					}
+					damage_building = {
+						type = infrastructure
+						damage = 2
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						arms_factory > 0
+					}
+					damage_building = {
+						type = arms_factory
+						damage = 2
+					}
+				}
+			}
+		}
+		add_nuclear_bombs = 1
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.8
+	title = hm_rmg.8.t
+	desc = hm_rmg.8.d
+	picture = GFX_report_event_bunker_01
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.8.a
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = HM_RMG_noise_down35_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = -35
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+		add_political_power = -25
+	}
+
+	option = {
+		name = hm_rmg.8.b
+		ai_chance = {
+			base = 25
+		}
+		custom_effect_tooltip = HM_RMG_noise_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = 8
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.05
+		add_manpower = -1500
+		custom_effect_tooltip = HM_RMG_carts_up20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_carts = 20
+			}
+			clamp_variable = {
+				var = HM_RMG_carts
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.8.c
+		trigger = {
+			check_variable = {
+				HM_RMG_trust > 19
+			}
+		}
+		ai_chance = {
+			base = 25
+		}
+		custom_effect_tooltip = HM_RMG_trust_down20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = -20
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_RMG_noise_down30_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = -30
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.9
+	title = hm_rmg.9.t
+	desc = hm_rmg.9.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.9.a
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_RMG_noise_down50_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = -50
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+		add_manpower = -2000
+		add_political_power = -40
+		custom_effect_tooltip = HM_RMG_trust_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 10
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.9.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_RMG_noise_down60_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = -60
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+		add_manpower = -6000
+		add_stability = -0.08
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.11
+	title = hm_rmg.11.t
+	desc = hm_rmg.11.d
+	picture = GFX_report_event_bunker_01
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.11.a
+		ai_chance = {
+			base = 55
+		}
+		add_tech_bonus = {
+			name = HM_RMG_research
+			bonus = 1.0
+			uses = 2
+			category = industry
+			category = electronics
+		}
+		custom_effect_tooltip = HM_RMG_carts_up15_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_carts = 15
+			}
+			clamp_variable = {
+				var = HM_RMG_carts
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.11.b
+		ai_chance = {
+			base = 45
+		}
+		custom_effect_tooltip = HM_RMG_trust_up12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 12
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		army_experience = 20
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.12
+	title = hm_rmg.12.t
+	desc = hm_rmg.12.d
+	picture = GFX_report_event_generic_truck
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.12.a
+		ai_chance = {
+			base = 70
+		}
+		add_equipment_to_stockpile = {
+			type = motorized_equipment_1
+			amount = 900
+		}
+		custom_effect_tooltip = HM_RMG_noise_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = 5
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.12.b
+		ai_chance = {
+			base = 30
+		}
+		add_tech_bonus = {
+			name = HM_RMG_research
+			bonus = 1.0
+			uses = 1
+			category = nuclear
+		}
+		add_stability = -0.02
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.13
+	title = hm_rmg.13.t
+	desc = hm_rmg.13.d
+	picture = GFX_report_event_generic_read_write
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.13.a
+		ai_chance = {
+			base = 60
+		}
+		add_tech_bonus = {
+			name = armor_bonus
+			bonus = 1.0
+			uses = 2
+			category = armor
+		}
+		army_experience = 15
+	}
+
+	option = {
+		name = hm_rmg.13.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_RMG_rep_up15_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 15
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+		add_manpower = -12
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.14
+	title = hm_rmg.14.t
+	desc = hm_rmg.14.d
+	picture = GFX_report_event_generic_soldiers_surrendering
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.14.a
+		ai_chance = {
+			base = 45
+		}
+		add_manpower = 1300
+		add_stability = 0.02
+		custom_effect_tooltip = HM_RMG_noise_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = 5
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.14.b
+		ai_chance = {
+			base = 55
+		}
+		custom_effect_tooltip = HM_RMG_trust_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 8
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		army_experience = 20
+		add_manpower = -13
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.15
+	title = hm_rmg.15.t
+	desc = hm_rmg.15.d
+	picture = GFX_report_event_generic_funeral
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.15.a
+		ai_chance = {
+			base = 60
+		}
+		add_stability = -0.03
+		custom_effect_tooltip = HM_RMG_noise_down10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = -10
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.15.b
+		ai_chance = {
+			base = 40
+		}
+		add_war_support = 0.05
+		add_manpower = -40
+		army_experience = 25
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.230
+	title = hm_rmg.230.t
+	desc = hm_rmg.230.d
+	picture = GFX_report_event_generic_handshake
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.230.a
+		ai_chance = {
+			base = 100
+		}
+		custom_effect_tooltip = HM_RMG_sign_tt
+		hidden_effect = {
+			if = {
+				limit = {
+					HM_colorado_open = yes
+				}
+				HM_join_colorado = yes
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.230.b
+		ai_chance = {
+			base = 0
+		}
+		add_political_power = 25
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.40
+	title = hm_rmg.40.t
+	desc = hm_rmg.40.d
+	picture = GFX_report_event_generic_parliament
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.40.a
+		ai_chance = {
+			base = 60
+		}
+		if = {
+			limit = {
+				country_exists = TEX
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = TEX
+					}
+				}
+				diplomatic_relation = {
+					country = TEX
+					relation = non_aggression_pact
+					active = yes
+				}
+			}
+			add_opinion_modifier = {
+				target = TEX
+				modifier = HM_friendly
+			}
+			reverse_add_opinion_modifier = {
+				target = TEX
+				modifier = HM_friendly
+			}
+		}
+		custom_effect_tooltip = HM_RMG_rep_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 5
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.40.b
+		ai_chance = {
+			base = 25
+		}
+		custom_effect_tooltip = HM_RMG_rep_up20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 20
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.06
+		}
+	}
+
+	option = {
+		name = hm_rmg.40.c
+		ai_chance = {
+			base = 15
+		}
+		add_war_support = 0.05
+		if = {
+			limit = {
+				country_exists = TEX
+			}
+			TEX = {
+				add_stability = -0.08
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.41
+	title = hm_rmg.41.t
+	desc = hm_rmg.41.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.41.a
+		ai_chance = {
+			base = 50
+		}
+		if = {
+			limit = {
+				country_exists = TEX
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = TEX
+					}
+				}
+				diplomatic_relation = {
+					country = TEX
+					relation = non_aggression_pact
+					active = yes
+				}
+			}
+			add_opinion_modifier = {
+				target = TEX
+				modifier = HM_friendly
+			}
+			reverse_add_opinion_modifier = {
+				target = TEX
+				modifier = HM_friendly
+			}
+		}
+		add_command_power = 20
+	}
+
+	option = {
+		name = hm_rmg.41.b
+		ai_chance = {
+			base = 35
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_south_idea
+			days = 240
+		}
+		custom_effect_tooltip = HM_RMG_rep_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 8
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.41.c
+		ai_chance = {
+			base = 15
+		}
+		add_manpower = -800
+		add_political_power = 40
+		custom_effect_tooltip = HM_RMG_rep_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 10
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.42
+	title = hm_rmg.42.t
+	desc = hm_rmg.42.d
+	picture = GFX_report_event_generic_rally2
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.42.a
+		ai_chance = {
+			base = 45
+		}
+		add_manpower = 14000
+		add_stability = 0.03
+		custom_effect_tooltip = HM_RMG_rep_up12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 12
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.42.b
+		ai_chance = {
+			base = 25
+		}
+		if = {
+			limit = {
+				country_exists = TEX
+			}
+			TEX = {
+				add_stability = -0.08
+			}
+		}
+		if = {
+			limit = {
+				country_exists = TEX
+			}
+			TEX = {
+				add_stability = -0.08
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -900
+		}
+		custom_effect_tooltip = HM_RMG_rep_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 8
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.43
+	title = hm_rmg.43.t
+	desc = hm_rmg.43.d
+	picture = GFX_report_event_generic_communist_militia
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.43.a
+		ai_chance = {
+			base = 40
+		}
+		add_stability = -0.03
+		add_political_power = 30
+		custom_effect_tooltip = HM_RMG_rep_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 5
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.43.b
+		ai_chance = {
+			base = 40
+		}
+		add_political_power = -40
+		add_stability = 0.05
+		custom_effect_tooltip = HM_RMG_carts_up15_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_carts = 15
+			}
+			clamp_variable = {
+				var = HM_RMG_carts
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.43.c
+		ai_chance = {
+			base = 20
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_south_idea
+			days = 240
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.44
+	title = hm_rmg.44.t
+	desc = hm_rmg.44.d
+	picture = GFX_report_event_generic_stock_traders
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.44.a
+		ai_chance = {
+			base = 60
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_oil_idea
+			days = 365
+		}
+		custom_effect_tooltip = HM_RMG_carts_down5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_carts = -5
+			}
+			clamp_variable = {
+				var = HM_RMG_carts
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.44.b
+		ai_chance = {
+			base = 25
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_oil_idea
+			days = 200
+		}
+		custom_effect_tooltip = HM_RMG_noise_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = 5
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+		add_political_power = 25
+	}
+
+	option = {
+		name = hm_rmg.44.c
+		ai_chance = {
+			base = 15
+		}
+		custom_effect_tooltip = HM_RMG_rep_up12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 12
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_RMG_trust_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 5
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.45
+	title = hm_rmg.45.t
+	desc = hm_rmg.45.d
+	picture = GFX_report_event_generic_panzer_attack
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.45.a
+		ai_chance = {
+			base = 60
+		}
+		if = {
+			limit = {
+				country_exists = FHC
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = FHC
+					}
+				}
+				diplomatic_relation = {
+					country = FHC
+					relation = non_aggression_pact
+					active = yes
+				}
+			}
+			add_opinion_modifier = {
+				target = FHC
+				modifier = HM_friendly
+			}
+			reverse_add_opinion_modifier = {
+				target = FHC
+				modifier = HM_friendly
+			}
+		}
+		custom_effect_tooltip = HM_RMG_rep_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 8
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 400
+		}
+	}
+
+	option = {
+		name = hm_rmg.45.b
+		ai_chance = {
+			base = 15
+		}
+		custom_effect_tooltip = HM_RMG_rep_up15_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 15
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+		if = {
+			limit = {
+				country_exists = FHC
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = FHC
+					}
+				}
+				diplomatic_relation = {
+					country = FHC
+					relation = non_aggression_pact
+					active = yes
+				}
+			}
+			add_opinion_modifier = {
+				target = FHC
+				modifier = HM_friendly
+			}
+			reverse_add_opinion_modifier = {
+				target = FHC
+				modifier = HM_friendly
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.46
+	title = hm_rmg.46.t
+	desc = hm_rmg.46.d
+	picture = GFX_report_event_generic_rally
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.46.a
+		ai_chance = {
+			base = 35
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_south_idea
+			days = 300
+		}
+		custom_effect_tooltip = HM_RMG_rep_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 10
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.47
+	title = hm_rmg.47.t
+	desc = hm_rmg.47.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.47.a
+		ai_chance = {
+			base = 55
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_south_idea
+			days = 365
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				NOT = {
+					has_state_flag = HM_RMG_quar
+				}
+				any_neighbor_state = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+				}
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = {
+					all_provinces = yes
+					limit_to_border = yes
+				}
+			}
+			hidden_effect = {
+				set_state_flag = HM_RMG_quar
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				NOT = {
+					has_state_flag = HM_RMG_quar
+				}
+				any_neighbor_state = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+				}
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = {
+					all_provinces = yes
+					limit_to_border = yes
+				}
+			}
+			hidden_effect = {
+				set_state_flag = HM_RMG_quar
+			}
+		}
+		add_political_power = -20
+	}
+
+	option = {
+		name = hm_rmg.47.b
+		ai_chance = {
+			base = 15
+		}
+		add_tech_bonus = {
+			name = HM_RMG_research
+			bonus = 1.0
+			uses = 1
+			category = electronics
+			category = nuclear
+		}
+		add_stability = -0.05
+		custom_effect_tooltip = HM_RMG_noise_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = 10
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.48
+	title = hm_rmg.48.t
+	desc = hm_rmg.48.d
+	picture = GFX_report_event_german_troops
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.48.a
+		ai_chance = {
+			base = 35
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_south_idea
+			days = 365
+		}
+		army_experience = 20
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.49
+	title = hm_rmg.49.t
+	desc = hm_rmg.49.d
+	picture = GFX_report_event_generic_handshake
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.49.a
+		ai_chance = {
+			base = 65
+		}
+		if = {
+			limit = {
+				country_exists = RRG
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = RRG
+					}
+				}
+				diplomatic_relation = {
+					country = RRG
+					relation = non_aggression_pact
+					active = yes
+				}
+			}
+			add_opinion_modifier = {
+				target = RRG
+				modifier = HM_friendly
+			}
+			reverse_add_opinion_modifier = {
+				target = RRG
+				modifier = HM_friendly
+			}
+		}
+		if = {
+			limit = {
+				country_exists = CMN
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = CMN
+					}
+				}
+				diplomatic_relation = {
+					country = CMN
+					relation = non_aggression_pact
+					active = yes
+				}
+			}
+			add_opinion_modifier = {
+				target = CMN
+				modifier = HM_friendly
+			}
+			reverse_add_opinion_modifier = {
+				target = CMN
+				modifier = HM_friendly
+			}
+		}
+		if = {
+			limit = {
+				country_exists = ACT
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = ACT
+					}
+				}
+				diplomatic_relation = {
+					country = ACT
+					relation = non_aggression_pact
+					active = yes
+				}
+			}
+			add_opinion_modifier = {
+				target = ACT
+				modifier = HM_friendly
+			}
+			reverse_add_opinion_modifier = {
+				target = ACT
+				modifier = HM_friendly
+			}
+		}
+		add_stability = 0.05
+		add_political_power = 40
+	}
+
+	option = {
+		name = hm_rmg.49.b
+		ai_chance = {
+			base = 35
+		}
+		add_equipment_to_stockpile = {
+			type = motorized_equipment_1
+			amount = 300
+		}
+		custom_effect_tooltip = HM_RMG_rep_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 10
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.51
+	title = hm_rmg.51.t
+	desc = hm_rmg.51.d
+	picture = GFX_report_event_soldiers_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.51.a
+		ai_chance = {
+			base = 35
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				NOT = {
+					has_state_flag = HM_RMG_west
+				}
+				any_neighbor_state = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+				}
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = {
+					all_provinces = yes
+					limit_to_border = yes
+				}
+			}
+			hidden_effect = {
+				set_state_flag = HM_RMG_west
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				NOT = {
+					has_state_flag = HM_RMG_west
+				}
+				any_neighbor_state = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+				}
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = {
+					all_provinces = yes
+					limit_to_border = yes
+				}
+			}
+			hidden_effect = {
+				set_state_flag = HM_RMG_west
+			}
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_west_idea
+			days = 365
+		}
+	}
+
+	option = {
+		name = hm_rmg.51.b
+		ai_chance = {
+			base = 15
+		}
+		add_political_power = 40
+		add_war_support = 0.04
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.52
+	title = hm_rmg.52.t
+	desc = hm_rmg.52.d
+	picture = GFX_report_event_generic_strike
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.52.a
+		ai_chance = {
+			base = 45
+		}
+		if = {
+			limit = {
+				country_exists = CLA
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = CLA
+					}
+				}
+				diplomatic_relation = {
+					country = CLA
+					relation = non_aggression_pact
+					active = yes
+				}
+			}
+			add_opinion_modifier = {
+				target = CLA
+				modifier = HM_friendly
+			}
+			reverse_add_opinion_modifier = {
+				target = CLA
+				modifier = HM_friendly
+			}
+		}
+		add_stability = 0.02
+		custom_effect_tooltip = HM_RMG_rep_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 8
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.52.b
+		ai_chance = {
+			base = 35
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_west_idea
+			days = 300
+		}
+		custom_effect_tooltip = HM_RMG_rep_up12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 12
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.53
+	title = hm_rmg.53.t
+	desc = hm_rmg.53.d
+	picture = GFX_report_event_generic_parliament
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.53.a
+		ai_chance = {
+			base = 70
+		}
+		if = {
+			limit = {
+				country_exists = CAG
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = CAG
+					}
+				}
+				diplomatic_relation = {
+					country = CAG
+					relation = non_aggression_pact
+					active = yes
+				}
+			}
+			add_opinion_modifier = {
+				target = CAG
+				modifier = HM_friendly
+			}
+			reverse_add_opinion_modifier = {
+				target = CAG
+				modifier = HM_friendly
+			}
+		}
+		add_tech_bonus = {
+			name = HM_RMG_research
+			bonus = 1.0
+			uses = 1
+			category = electronics
+		}
+	}
+
+	option = {
+		name = hm_rmg.53.b
+		ai_chance = {
+			base = 30
+		}
+		add_stability = 0.04
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.54
+	title = hm_rmg.54.t
+	desc = hm_rmg.54.d
+	picture = GFX_report_event_generic_rifles
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.54.a
+		ai_chance = {
+			base = 60
+		}
+		if = {
+			limit = {
+				country_exists = JKS
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = JKS
+					}
+				}
+				diplomatic_relation = {
+					country = JKS
+					relation = non_aggression_pact
+					active = yes
+				}
+			}
+			add_opinion_modifier = {
+				target = JKS
+				modifier = HM_friendly
+			}
+			reverse_add_opinion_modifier = {
+				target = JKS
+				modifier = HM_friendly
+			}
+		}
+		add_political_power = 25
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.55
+	title = hm_rmg.55.t
+	desc = hm_rmg.55.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.55.a
+		ai_chance = {
+			base = 50
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_west_idea
+			days = 365
+		}
+		add_stability = -0.02
+		custom_effect_tooltip = HM_RMG_rep_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 5
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.55.b
+		ai_chance = {
+			base = 10
+		}
+		add_tech_bonus = {
+			name = HM_RMG_research
+			bonus = 1.0
+			uses = 2
+			category = electronics
+		}
+		custom_effect_tooltip = HM_RMG_noise_up20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = 20
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.06
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.56
+	title = hm_rmg.56.t
+	desc = hm_rmg.56.d
+	picture = GFX_report_event_generic_calm_farmers
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.56.a
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = HM_RMG_rep_up15_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 15
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+		army_experience = 10
+	}
+
+	option = {
+		name = hm_rmg.56.b
+		ai_chance = {
+			base = 30
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_west_idea
+			days = 365
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				NOT = {
+					has_state_flag = HM_RMG_plv
+				}
+				any_neighbor_state = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+				}
+			}
+			add_building_construction = {
+				type = bunker
+				level = 1
+				instant_build = yes
+				province = {
+					all_provinces = yes
+					limit_to_border = yes
+				}
+			}
+			hidden_effect = {
+				set_state_flag = HM_RMG_plv
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				NOT = {
+					has_state_flag = HM_RMG_plv
+				}
+				any_neighbor_state = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+				}
+			}
+			add_building_construction = {
+				type = bunker
+				level = 1
+				instant_build = yes
+				province = {
+					all_provinces = yes
+					limit_to_border = yes
+				}
+			}
+			hidden_effect = {
+				set_state_flag = HM_RMG_plv
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.57
+	title = hm_rmg.57.t
+	desc = hm_rmg.57.d
+	picture = GFX_report_event_generic_battle
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.57.a
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = HM_RMG_rep_up12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 12
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+		add_political_power = 20
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.58
+	title = hm_rmg.58.t
+	desc = hm_rmg.58.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.58.a
+		ai_chance = {
+			base = 65
+		}
+		hidden_effect = {
+			if = {
+				limit = {
+					ORG = {
+						owns_state = 41
+						owns_state = 28
+					}
+				}
+				if = {
+					limit = {
+						country_exists = ORG
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_war_with = ORG
+							}
+						}
+						diplomatic_relation = {
+							country = ORG
+							relation = non_aggression_pact
+							active = yes
+						}
+					}
+					add_opinion_modifier = {
+						target = ORG
+						modifier = HM_friendly
+					}
+					reverse_add_opinion_modifier = {
+						target = ORG
+						modifier = HM_friendly
+					}
+				}
+			}
+			if = {
+				limit = {
+					WAG = {
+						owns_state = 41
+						owns_state = 28
+					}
+				}
+				if = {
+					limit = {
+						country_exists = WAG
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_war_with = WAG
+							}
+						}
+						diplomatic_relation = {
+							country = WAG
+							relation = non_aggression_pact
+							active = yes
+						}
+					}
+					add_opinion_modifier = {
+						target = WAG
+						modifier = HM_friendly
+					}
+					reverse_add_opinion_modifier = {
+						target = WAG
+						modifier = HM_friendly
+					}
+				}
+			}
+			if = {
+				limit = {
+					PAF = {
+						owns_state = 41
+						owns_state = 28
+					}
+				}
+				if = {
+					limit = {
+						country_exists = PAF
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_war_with = PAF
+							}
+						}
+						diplomatic_relation = {
+							country = PAF
+							relation = non_aggression_pact
+							active = yes
+						}
+					}
+					add_opinion_modifier = {
+						target = PAF
+						modifier = HM_friendly
+					}
+					reverse_add_opinion_modifier = {
+						target = PAF
+						modifier = HM_friendly
+					}
+				}
+			}
+		}
+		custom_effect_tooltip = HM_RMG_rep_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 10
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_rmg.58.b
+		ai_chance = {
+			base = 35
+		}
+		capital_scope = {
+			add_resource = {
+				type = aluminium
+				amount = 14
+			}
+		}
+		custom_effect_tooltip = HM_RMG_rep_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 5
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.59
+	title = hm_rmg.59.t
+	desc = hm_rmg.59.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.59.a
+		ai_chance = {
+			base = 55
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_west_idea
+			days = 365
+		}
+		add_political_power = -20
+		custom_effect_tooltip = HM_RMG_rep_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_rep = 10
+			}
+			clamp_variable = {
+				var = HM_RMG_rep
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.60
+	title = hm_rmg.60.t
+	desc = hm_rmg.60.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.60.a
+		ai_chance = {
+			base = 55
+		}
+		capital_scope = {
+			add_building_construction = {
+				type = anti_air_building
+				level = 3
+				instant_build = yes
+			}
+		}
+		add_timed_idea = {
+			idea = HM_RMG_t_west_idea
+			days = 365
+		}
+	}
+
+	option = {
+		name = hm_rmg.60.b
+		ai_chance = {
+			base = 10
+		}
+		custom_effect_tooltip = HM_RMG_trust_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_trust = 10
+			}
+			clamp_variable = {
+				var = HM_RMG_trust
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_RMG_noise_down10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RMG_noise = -10
+			}
+			clamp_variable = {
+				var = HM_RMG_noise
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rmg.202
+	title = hm_rmg.202.t
+	desc = hm_rmg.202.d
+	picture = GFX_report_event_bunker_01
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rmg.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

@@ -1,0 +1,124 @@
+# Sinarquista Union overhaul. Built by kit/build_kit.py
+characters = {
+	HM_SNQ_l1 = {
+		name = HM_SNQ_l1
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_Salvador_Abascal
+				small = GFX_portrait_MEX_Salvador_Abascal_small
+			}
+			army = {
+				large = GFX_portrait_MEX_Salvador_Abascal
+				small = GFX_portrait_MEX_Salvador_Abascal_small
+			}
+			navy = {
+				large = GFX_portrait_MEX_Salvador_Abascal
+				small = GFX_portrait_MEX_Salvador_Abascal_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SNQ_l2 = {
+		name = HM_SNQ_l2
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_jesus_degollado_guizar
+				small = GFX_portrait_MEX_jesus_degollado_guizar_small
+			}
+			army = {
+				large = GFX_portrait_MEX_jesus_degollado_guizar
+				small = GFX_portrait_MEX_jesus_degollado_guizar_small
+			}
+			navy = {
+				large = GFX_portrait_MEX_jesus_degollado_guizar
+				small = GFX_portrait_MEX_jesus_degollado_guizar_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SNQ_l3 = {
+		name = HM_SNQ_l3
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_Luis_Maria_Martinez
+				small = GFX_portrait_MEX_Luis_Maria_Martinez_small
+			}
+			army = {
+				large = GFX_portrait_MEX_Luis_Maria_Martinez
+				small = GFX_portrait_MEX_Luis_Maria_Martinez_small
+			}
+			navy = {
+				large = GFX_portrait_MEX_Luis_Maria_Martinez
+				small = GFX_portrait_MEX_Luis_Maria_Martinez_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SNQ_l4 = {
+		name = HM_SNQ_l4
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_3
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+			army = {
+				large = GFX_Portrait_South_America_Generic_3
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+			navy = {
+				large = GFX_Portrait_South_America_Generic_3
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SNQ_l5 = {
+		name = HM_SNQ_l5
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+}
+

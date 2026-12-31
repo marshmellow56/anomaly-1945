@@ -1,0 +1,32 @@
+state={
+	id=78
+	name="STATE_78"
+	resources={
+		steel=2
+		tungsten=1
+	}
+	history={
+		owner = SLI
+		add_core_of = SLI
+		victory_points = { 8561 10 }
+		victory_points = { 8579 2 }
+		victory_points = { 5140 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 5
+			8561 = {
+				naval_base = 5
+			}
+		}
+	}
+
+	provinces={
+		2871 3502 3728 5140 8561 8573 8579 8585 8597 9617 9618 
+	}
+	manpower=2000000
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}
+# fewer civilian factories

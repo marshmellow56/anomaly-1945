@@ -1,0 +1,8 @@
+# The Hidebehind overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = { }
+	}
+
+}
+

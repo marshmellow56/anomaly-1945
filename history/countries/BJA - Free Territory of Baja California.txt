@@ -1,0 +1,74 @@
+capital = 259
+
+oob = "horror_BJA"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 5
+
+set_politics = {
+	ruling_party = libertarian
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	libertarian = 50
+	conservative = 30
+	anarchist = 20
+}
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	basic_train = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+		}
+	}
+}
+add_manpower = 9000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 900
+	producer = BJA
+}
+# <<< horror start setup
+
+add_ideas = limited_conscription # start law
+
+# >>> horror BJA people and politics
+set_politics = {
+	ruling_party = libertarian
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	libertarian = 62
+	anarchist = 24
+	authoritarian_democracy = 12
+	anomalous = 2
+}
+
+recruit_character = HM_BJA_l1
+recruit_character = HM_BJA_l3
+add_ideas = { HM_BJA_prob1_idea HM_BJA_prob2_idea }
+# <<< horror BJA people and politics

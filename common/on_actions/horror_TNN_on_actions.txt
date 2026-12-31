@@ -1,0 +1,27 @@
+# The Town with No Name overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = TNN
+				}
+				TNN = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_TNN_started
+							}
+						}
+						set_country_flag = HM_TNN_started
+						set_variable = {
+							HM_TNN_names = 10
+						}
+					}
+				}
+			}
+		}
+	}
+
+}
+

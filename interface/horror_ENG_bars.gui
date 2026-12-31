@@ -1,0 +1,23 @@
+# Meters over the decisions of ENG. Built by kit/kbars.py
+guiTypes = {
+	containerWindowType = {
+		name = "HM_ENG_dom_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 54 }
+
+		instantTextBoxType = {
+			name = "txt_concord"
+			position = { x = 20 y = 6 }
+			font = "hoi_18mbs"
+			text = "HM_ENG_bar_concord_txt"
+			format = left
+			maxWidth = 470
+			maxHeight = 20
+		}
+		iconType = {
+			name = "bar_concord"
+			spriteType = "GFX_horror_bar_blue"
+			position = { x = 20 y = 27 }
+		}
+	}
+}

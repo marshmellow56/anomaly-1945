@@ -1,0 +1,27 @@
+state={
+	id=110
+	name="STATE_110"
+	resources={
+		aluminium=8
+		tungsten=2
+	}
+
+	history={
+		owner = NDW
+		add_core_of = NDW
+		victory_points = { 2875 5 }
+		victory_points = { 7764 1 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		412 1053 1985 2352 2875 3078 3264 3573 3698 4654 5023 5366 5655 7713 7732 7734 7751 7764 7789 7801 7807 7907 14922 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

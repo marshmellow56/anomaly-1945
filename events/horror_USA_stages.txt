@@ -1,0 +1,18 @@
+# United States stage changes. Written by usa_stages.py
+add_namespace = hm_usa_stage
+country_event = {
+	id = hm_usa_stage.2
+	title = hm_usa_stage.2.t
+	desc = hm_usa_stage.2.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = { name = hm_usa_stage.2.a }
+}
+country_event = {
+	id = hm_usa_stage.3
+	title = hm_usa_stage.3.t
+	desc = hm_usa_stage.3.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = { name = hm_usa_stage.3.a }
+}

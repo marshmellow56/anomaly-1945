@@ -1,0 +1,224 @@
+# Anderson's New Raiders overhaul. Built by kit/build_kit.py
+add_namespace = hm_tmd
+country_event = {
+	id = hm_tmd.11
+	title = hm_tmd.11.t
+	desc = hm_tmd.11.d
+	picture = GFX_report_event_generic_defensive_preparations
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tmd.11.a
+		ai_chance = {
+			base = 45
+		}
+		custom_effect_tooltip = HM_TMD_fame_down35_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TMD_fame = -35
+			}
+			clamp_variable = {
+				var = HM_TMD_fame
+				min = 0
+				max = 100
+			}
+		}
+		add_manpower = -2500
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -500
+		}
+	}
+
+	option = {
+		name = hm_tmd.11.b
+		ai_chance = {
+			base = 35
+		}
+		custom_effect_tooltip = HM_TMD_fame_up10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TMD_fame = 10
+			}
+			clamp_variable = {
+				var = HM_TMD_fame
+				min = 0
+				max = 100
+			}
+		}
+		add_manpower = -5000
+		army_experience = 30
+		add_war_support = 0.06
+	}
+
+	option = {
+		name = hm_tmd.11.c
+		ai_chance = {
+			base = 20
+		}
+		custom_effect_tooltip = HM_TMD_loot_down45_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TMD_loot = -45
+			}
+			clamp_variable = {
+				var = HM_TMD_loot
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_TMD_fame_down25_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TMD_fame = -25
+			}
+			clamp_variable = {
+				var = HM_TMD_fame
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_tmd.12
+	title = hm_tmd.12.t
+	desc = hm_tmd.12.d
+	picture = GFX_report_event_generic_rifles
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tmd.12.a
+		ai_chance = {
+			base = 60
+		}
+		add_stability = 0.05
+		add_manpower = 1000
+	}
+
+	option = {
+		name = hm_tmd.12.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_TMD_fame_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TMD_fame = 8
+			}
+			clamp_variable = {
+				var = HM_TMD_fame
+				min = 0
+				max = 100
+			}
+		}
+		add_political_power = 30
+	}
+
+}
+
+country_event = {
+	id = hm_tmd.220
+	title = hm_tmd.220.t
+	desc = hm_tmd.220.d
+	picture = GFX_report_event_generic_peaceful_annexation
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_tmd.220.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_tmd.220.b
+		ai_chance = {
+			base = 50
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_tmd.202
+	title = hm_tmd.202.t
+	desc = hm_tmd.202.d
+	picture = GFX_report_event_generic_rally2
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tmd.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_tmd.203
+	title = hm_tmd.203.t
+	desc = hm_tmd.203.d
+	picture = GFX_report_event_soldiers_marching
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_tmd.203.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

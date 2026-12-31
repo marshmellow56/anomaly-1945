@@ -1,0 +1,3 @@
+﻿l_english:
+ DIPLOMACY_TOO_LOW_TENSION_OTHER: "Factions cannot be joined from this screen. $WHO|U$ can join one through focuses, decisions and events."
+ DIPLOMACY_NOT_ENOUGH_IDEOLOGY_POPULARITY: "Factions cannot be joined from this screen, only through focuses, decisions and events."

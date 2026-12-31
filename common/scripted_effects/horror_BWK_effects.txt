@@ -1,0 +1,149 @@
+# The Billiwhack Monster overhaul. Built by kit/build_kit.py
+HM_BWK_take_bell = {
+	hidden_effect = {
+		clr_country_flag = HM_BWK_path_club
+		clr_country_flag = HM_BWK_path_court
+		set_country_flag = HM_BWK_path_bell
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BWK_rule_club_idea
+		}
+		remove_ideas = HM_BWK_rule_club_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BWK_rule_court_idea
+		}
+		remove_ideas = HM_BWK_rule_court_idea
+	}
+
+	add_ideas = HM_BWK_rule_bell_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_BWK_bell
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_BWK_party_TheBelledHerd
+		name = HM_BWK_party_TheBelledHerd
+	}
+
+}
+
+HM_BWK_take_club = {
+	hidden_effect = {
+		clr_country_flag = HM_BWK_path_bell
+		clr_country_flag = HM_BWK_path_court
+		set_country_flag = HM_BWK_path_club
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BWK_rule_bell_idea
+		}
+		remove_ideas = HM_BWK_rule_bell_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BWK_rule_court_idea
+		}
+		remove_ideas = HM_BWK_rule_court_idea
+	}
+
+	add_ideas = HM_BWK_rule_club_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_BWK_club
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_BWK_party_TheKingdomoftheClub
+		name = HM_BWK_party_TheKingdomoftheClub
+	}
+
+}
+
+HM_BWK_take_court = {
+	hidden_effect = {
+		clr_country_flag = HM_BWK_path_bell
+		clr_country_flag = HM_BWK_path_club
+		set_country_flag = HM_BWK_path_court
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BWK_rule_bell_idea
+		}
+		remove_ideas = HM_BWK_rule_bell_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BWK_rule_club_idea
+		}
+		remove_ideas = HM_BWK_rule_club_idea
+	}
+
+	add_ideas = HM_BWK_rule_court_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_BWK_court
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_BWK_party_TheCourtoftheWild
+		name = HM_BWK_party_TheCourtoftheWild
+	}
+
+}
+
+HM_BWK_bars = {
+	set_variable = {
+		HM_BWK_bar_files = HM_BWK_files
+	}
+
+	multiply_variable = {
+		HM_BWK_bar_files = 0.2000
+	}
+
+	round_variable = HM_BWK_bar_files
+	add_to_variable = {
+		HM_BWK_bar_files = 1
+	}
+
+	clamp_variable = {
+		var = HM_BWK_bar_files
+		min = 1
+		max = 21
+	}
+
+}
+

@@ -1,0 +1,30 @@
+state={
+	id=117
+	name="STATE_117"
+	resources={
+		aluminium=20
+		steel=14
+		coal=6
+	}
+
+	history={
+		owner = APP
+		add_core_of = APP
+		victory_points = { 7828 5 }
+		victory_points = { 5914 5 }
+		victory_points = { 5376 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 2
+		}
+	}
+
+	provinces={
+		611 1304 1396 1718 1994 2231 2294 2528 3053 3312 3714 4181 4577 4699 5222 5337 5376 5620 5797 5914 7671 7689 7695 7696 7698 7718 7733 7740 7777 7795 7805 7812 7821 7828 7849 7854 14917 
+	}
+	manpower=1250000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

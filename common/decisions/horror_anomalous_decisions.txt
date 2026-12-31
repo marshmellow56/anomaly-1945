@@ -1,0 +1,1883 @@
+# horror: one decision for each anomalous nation that can be beaten. Built by dec24/anom
+HM_containment_category = {
+	HM_capture_ALM = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = ALM } }
+		visible = {
+			has_country_flag = HM_beat_ALM
+			NOT = { has_global_flag = HM_captured_ALM }
+		}
+		available = {
+			OR = {
+				controls_state = 137
+				any_subject_country = { controls_state = 137 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_ALM
+				NOT = {
+					OR = {
+						controls_state = 137
+						any_subject_country = { controls_state = 137 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				55 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_aquatic = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_ALM
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				45 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_BCY = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = BCY } }
+		visible = {
+			has_country_flag = HM_beat_BCY
+			NOT = { has_global_flag = HM_captured_BCY }
+		}
+		available = {
+			OR = {
+				controls_state = 237
+				any_subject_country = { controls_state = 237 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_BCY
+				NOT = {
+					OR = {
+						controls_state = 237
+						any_subject_country = { controls_state = 237 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				40 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_BCY_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_BCY
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				60 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_BDG = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = BDG } }
+		visible = {
+			has_country_flag = HM_beat_BDG
+			NOT = { has_global_flag = HM_captured_BDG }
+		}
+		available = {
+			OR = {
+				controls_state = 209
+				any_subject_country = { controls_state = 209 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_BDG
+				NOT = {
+					OR = {
+						controls_state = 209
+						any_subject_country = { controls_state = 209 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				60 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_BDG_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_BDG
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				40 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_BFT = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = BFT } }
+		visible = {
+			has_country_flag = HM_beat_BFT
+			NOT = { has_global_flag = HM_captured_BFT }
+		}
+		available = {
+			OR = {
+				controls_state = 194
+				any_subject_country = { controls_state = 194 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_BFT
+				NOT = {
+					OR = {
+						controls_state = 194
+						any_subject_country = { controls_state = 194 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				40 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_large = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_BFT
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				60 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_BHM = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = BHM } }
+		visible = {
+			has_country_flag = HM_beat_BHM
+			NOT = { has_global_flag = HM_captured_BHM }
+		}
+		available = {
+			OR = {
+				controls_state = 114
+				any_subject_country = { controls_state = 114 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_BHM
+				NOT = {
+					OR = {
+						controls_state = 114
+						any_subject_country = { controls_state = 114 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_BHM_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_BHM
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				50 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_BLM = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = BLM } }
+		visible = {
+			has_country_flag = HM_beat_BLM
+			NOT = { has_global_flag = HM_captured_BLM }
+		}
+		available = {
+			OR = {
+				controls_state = 202
+				any_subject_country = { controls_state = 202 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_BLM
+				NOT = {
+					OR = {
+						controls_state = 202
+						any_subject_country = { controls_state = 202 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				55 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_aquatic = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_BLM
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				45 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_BNZ = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = BNZ } }
+		visible = {
+			has_country_flag = HM_beat_BNZ
+			NOT = { has_global_flag = HM_captured_BNZ }
+		}
+		available = {
+			OR = {
+				controls_state = 205
+				any_subject_country = { controls_state = 205 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_BNZ
+				NOT = {
+					OR = {
+						controls_state = 205
+						any_subject_country = { controls_state = 205 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				65 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_BNZ_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_BNZ
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				35 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_BTW = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = BTW } }
+		visible = {
+			has_country_flag = HM_beat_BTW
+			NOT = { has_global_flag = HM_captured_BTW }
+		}
+		available = {
+			OR = {
+				controls_state = 83
+				any_subject_country = { controls_state = 83 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_BTW
+				NOT = {
+					OR = {
+						controls_state = 83
+						any_subject_country = { controls_state = 83 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_BTW_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_BTW
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				50 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_BWK = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = BWK } }
+		visible = {
+			has_country_flag = HM_beat_BWK
+			NOT = { has_global_flag = HM_captured_BWK }
+		}
+		available = {
+			OR = {
+				controls_state = 219
+				any_subject_country = { controls_state = 219 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_BWK
+				NOT = {
+					OR = {
+						controls_state = 219
+						any_subject_country = { controls_state = 219 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				40 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_BWK_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_BWK
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				60 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_CBR = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = CBR } }
+		visible = {
+			has_country_flag = HM_beat_CBR
+			NOT = { has_global_flag = HM_captured_CBR }
+		}
+		available = {
+			OR = {
+				controls_state = 146
+				any_subject_country = { controls_state = 146 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_CBR
+				NOT = {
+					OR = {
+						controls_state = 146
+						any_subject_country = { controls_state = 146 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				45 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_fast = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_CBR
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				55 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_CRB = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = CRB } }
+		visible = {
+			has_country_flag = HM_beat_CRB
+			NOT = { has_global_flag = HM_captured_CRB }
+		}
+		available = {
+			OR = {
+				controls_state = 101
+				any_subject_country = { controls_state = 101 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_CRB
+				NOT = {
+					OR = {
+						controls_state = 101
+						any_subject_country = { controls_state = 101 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				60 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_aquatic = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_CRB
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				40 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_DET = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = DET } }
+		visible = {
+			has_country_flag = HM_beat_DET
+			NOT = { has_global_flag = HM_captured_DET }
+		}
+		available = {
+			OR = {
+				controls_state = 107
+				any_subject_country = { controls_state = 107 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_DET
+				NOT = {
+					OR = {
+						controls_state = 107
+						any_subject_country = { controls_state = 107 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				55 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_DET_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_DET
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				45 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_EYE = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = EYE } }
+		visible = {
+			has_country_flag = HM_beat_EYE
+			NOT = { has_global_flag = HM_captured_EYE }
+		}
+		available = {
+			OR = {
+				controls_state = 167
+				any_subject_country = { controls_state = 167 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_EYE
+				NOT = {
+					OR = {
+						controls_state = 167
+						any_subject_country = { controls_state = 167 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				60 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_creatures = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_EYE
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				40 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_FAC = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = FAC } }
+		visible = {
+			has_country_flag = HM_beat_FAC
+			NOT = { has_global_flag = HM_captured_FAC }
+		}
+		available = {
+			OR = {
+				controls_state = 169
+				any_subject_country = { controls_state = 169 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_FAC
+				NOT = {
+					OR = {
+						controls_state = 169
+						any_subject_country = { controls_state = 169 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_large = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_FAC
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				50 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_FGC = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = FGC } }
+		visible = {
+			has_country_flag = HM_beat_FGC
+			NOT = { has_global_flag = HM_captured_FGC }
+		}
+		available = {
+			OR = {
+				controls_state = 111
+				any_subject_country = { controls_state = 111 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_FGC
+				NOT = {
+					OR = {
+						controls_state = 111
+						any_subject_country = { controls_state = 111 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				60 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_FGC_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_FGC
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				40 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_FTN = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = FTN } }
+		visible = {
+			has_country_flag = HM_beat_FTN
+			NOT = { has_global_flag = HM_captured_FTN }
+		}
+		available = {
+			OR = {
+				controls_state = 106
+				any_subject_country = { controls_state = 106 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_FTN
+				NOT = {
+					OR = {
+						controls_state = 106
+						any_subject_country = { controls_state = 106 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				45 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_creatures = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_FTN
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				55 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_HBM = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = HBM } }
+		visible = {
+			has_country_flag = HM_beat_HBM
+			NOT = { has_global_flag = HM_captured_HBM }
+		}
+		available = {
+			OR = {
+				controls_state = 239
+				any_subject_country = { controls_state = 239 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_HBM
+				NOT = {
+					OR = {
+						controls_state = 239
+						any_subject_country = { controls_state = 239 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				55 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_aerial = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_HBM
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				45 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_HDB = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = HDB } }
+		visible = {
+			has_country_flag = HM_beat_HDB
+			NOT = { has_global_flag = HM_captured_HDB }
+		}
+		available = {
+			OR = {
+				controls_state = 238
+				any_subject_country = { controls_state = 238 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_HDB
+				NOT = {
+					OR = {
+						controls_state = 238
+						any_subject_country = { controls_state = 238 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_HDB_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_HDB
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				50 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_HOR = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = HOR } }
+		visible = {
+			has_country_flag = HM_beat_HOR
+			NOT = { has_global_flag = HM_captured_HOR }
+		}
+		available = {
+			OR = {
+				controls_state = 113
+				any_subject_country = { controls_state = 113 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_HOR
+				NOT = {
+					OR = {
+						controls_state = 113
+						any_subject_country = { controls_state = 113 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				60 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_fast = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_HOR
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				40 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_LHP = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = LHP } }
+		visible = {
+			has_country_flag = HM_beat_LHP
+			NOT = { has_global_flag = HM_captured_LHP }
+		}
+		available = {
+			OR = {
+				controls_state = 116
+				any_subject_country = { controls_state = 116 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_LHP
+				NOT = {
+					OR = {
+						controls_state = 116
+						any_subject_country = { controls_state = 116 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				55 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_LHP_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_LHP
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				45 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_LLO = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = LLO } }
+		visible = {
+			has_country_flag = HM_beat_LLO
+			NOT = { has_global_flag = HM_captured_LLO }
+		}
+		available = {
+			OR = {
+				controls_state = 103
+				any_subject_country = { controls_state = 103 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_LLO
+				NOT = {
+					OR = {
+						controls_state = 103
+						any_subject_country = { controls_state = 103 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				40 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_LLO_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_LLO
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				60 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_LMU = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = LMU } }
+		visible = {
+			has_country_flag = HM_beat_LMU
+			NOT = { has_global_flag = HM_captured_LMU }
+		}
+		available = {
+			OR = {
+				controls_state = 222
+				any_subject_country = { controls_state = 222 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_LMU
+				NOT = {
+					OR = {
+						controls_state = 222
+						any_subject_country = { controls_state = 222 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_capture_research_LMU = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_LMU
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				50 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_LWM = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = LWM } }
+		visible = {
+			has_country_flag = HM_beat_LWM
+			NOT = { has_global_flag = HM_captured_LWM }
+		}
+		available = {
+			OR = {
+				controls_state = 147
+				any_subject_country = { controls_state = 147 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_LWM
+				NOT = {
+					OR = {
+						controls_state = 147
+						any_subject_country = { controls_state = 147 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_LWM_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_LWM
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				50 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_MTN = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = MTN } }
+		visible = {
+			has_country_flag = HM_beat_MTN
+			NOT = { has_global_flag = HM_captured_MTN }
+		}
+		available = {
+			OR = {
+				controls_state = 186
+				any_subject_country = { controls_state = 186 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_MTN
+				NOT = {
+					OR = {
+						controls_state = 186
+						any_subject_country = { controls_state = 186 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				40 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_large = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_MTN
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				60 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_NDW = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = NDW } }
+		visible = {
+			has_country_flag = HM_beat_NDW
+			NOT = { has_global_flag = HM_captured_NDW }
+		}
+		available = {
+			OR = {
+				controls_state = 110
+				any_subject_country = { controls_state = 110 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_NDW
+				NOT = {
+					OR = {
+						controls_state = 110
+						any_subject_country = { controls_state = 110 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				45 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_large = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_NDW
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				55 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_NGD = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = NGD } }
+		visible = {
+			has_country_flag = HM_beat_NGD
+			NOT = { has_global_flag = HM_captured_NGD }
+		}
+		available = {
+			OR = {
+				controls_state = 112
+				any_subject_country = { controls_state = 112 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_NGD
+				NOT = {
+					OR = {
+						controls_state = 112
+						any_subject_country = { controls_state = 112 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				60 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_NGD_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_NGD
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				40 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_OJV = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = OJV } }
+		visible = {
+			has_country_flag = HM_beat_OJV
+			NOT = { has_global_flag = HM_captured_OJV }
+		}
+		available = {
+			OR = {
+				controls_state = 220
+				any_subject_country = { controls_state = 220 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_OJV
+				NOT = {
+					OR = {
+						controls_state = 220
+						any_subject_country = { controls_state = 220 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				55 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_OJV_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_OJV
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				45 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_PLV = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = PLV } }
+		visible = {
+			has_country_flag = HM_beat_PLV
+			NOT = { has_global_flag = HM_captured_PLV }
+		}
+		available = {
+			OR = {
+				controls_state = 199
+				any_subject_country = { controls_state = 199 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_PLV
+				NOT = {
+					OR = {
+						controls_state = 199
+						any_subject_country = { controls_state = 199 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				45 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_PLV_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_PLV
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				55 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_RGR = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = RGR } }
+		visible = {
+			has_country_flag = HM_beat_RGR
+			NOT = { has_global_flag = HM_captured_RGR }
+		}
+		available = {
+			OR = {
+				controls_state = 183
+				any_subject_country = { controls_state = 183 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_RGR
+				NOT = {
+					OR = {
+						controls_state = 183
+						any_subject_country = { controls_state = 183 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				55 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_fast = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_RGR
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				45 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_ROW = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = ROW } }
+		visible = {
+			has_country_flag = HM_beat_ROW
+			NOT = { has_global_flag = HM_captured_ROW }
+		}
+		available = {
+			OR = {
+				controls_state = 70
+				any_subject_country = { controls_state = 70 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_ROW
+				NOT = {
+					OR = {
+						controls_state = 70
+						any_subject_country = { controls_state = 70 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				60 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_creatures = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_ROW
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				40 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_SKA = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = SKA } }
+		visible = {
+			has_country_flag = HM_beat_SKA
+			NOT = { has_global_flag = HM_captured_SKA }
+		}
+		available = {
+			OR = {
+				controls_state = 240
+				any_subject_country = { controls_state = 240 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_SKA
+				NOT = {
+					OR = {
+						controls_state = 240
+						any_subject_country = { controls_state = 240 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				65 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_creatures = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_SKA
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				35 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_SLP = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = SLP } }
+		visible = {
+			has_country_flag = HM_beat_SLP
+			NOT = { has_global_flag = HM_captured_SLP }
+		}
+		available = {
+			OR = {
+				controls_state = 187
+				any_subject_country = { controls_state = 187 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_SLP
+				NOT = {
+					OR = {
+						controls_state = 187
+						any_subject_country = { controls_state = 187 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				60 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_capture_research_SLP = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_SLP
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				40 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_SPT = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = SPT } }
+		visible = {
+			has_country_flag = HM_beat_SPT
+			NOT = { has_global_flag = HM_captured_SPT }
+		}
+		available = {
+			OR = {
+				controls_state = 221
+				any_subject_country = { controls_state = 221 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_SPT
+				NOT = {
+					OR = {
+						controls_state = 221
+						any_subject_country = { controls_state = 221 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				45 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_aerial = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_SPT
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				55 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_THB = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = THB } }
+		visible = {
+			has_country_flag = HM_beat_THB
+			NOT = { has_global_flag = HM_captured_THB }
+		}
+		available = {
+			OR = {
+				controls_state = 193
+				any_subject_country = { controls_state = 193 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_THB
+				NOT = {
+					OR = {
+						controls_state = 193
+						any_subject_country = { controls_state = 193 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				45 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_aerial = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_THB
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				55 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_TNN = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = TNN } }
+		visible = {
+			has_country_flag = HM_beat_TNN
+			NOT = { has_global_flag = HM_captured_TNN }
+		}
+		available = {
+			OR = {
+				controls_state = 241
+				any_subject_country = { controls_state = 241 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_TNN
+				NOT = {
+					OR = {
+						controls_state = 241
+						any_subject_country = { controls_state = 241 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_TNN_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_TNN
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				50 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_VMV = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = VMV } }
+		visible = {
+			has_country_flag = HM_beat_VMV
+			NOT = { has_global_flag = HM_captured_VMV }
+		}
+		available = {
+			OR = {
+				controls_state = 207
+				any_subject_country = { controls_state = 207 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_VMV
+				NOT = {
+					OR = {
+						controls_state = 207
+						any_subject_country = { controls_state = 207 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				60 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_capture_research_VMV = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_VMV
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				40 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_VLL = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = VLL } }
+		visible = {
+			has_country_flag = HM_beat_VLL
+			NOT = { has_global_flag = HM_captured_VLL }
+		}
+		available = {
+			OR = {
+				controls_state = 261
+				any_subject_country = { controls_state = 261 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_VLL
+				NOT = {
+					OR = {
+						controls_state = 261
+						any_subject_country = { controls_state = 261 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				45 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_VLL_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_VLL
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				55 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_MTL = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = MTL } }
+		visible = {
+			has_country_flag = HM_beat_MTL
+			NOT = { has_global_flag = HM_captured_MTL }
+		}
+		available = {
+			OR = {
+				controls_state = 262
+				any_subject_country = { controls_state = 262 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_MTL
+				NOT = {
+					OR = {
+						controls_state = 262
+						any_subject_country = { controls_state = 262 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_MTL_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_MTL
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				50 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_TCX = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = TCX } }
+		visible = {
+			has_country_flag = HM_beat_TCX
+			NOT = { has_global_flag = HM_captured_TCX }
+		}
+		available = {
+			OR = {
+				controls_state = 263
+				any_subject_country = { controls_state = 263 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_TCX
+				NOT = {
+					OR = {
+						controls_state = 263
+						any_subject_country = { controls_state = 263 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				50 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					add_ideas = HM_captured_TCX_idea
+					hidden_effect = {
+						set_global_flag = HM_captured_TCX
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				50 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	HM_capture_WLD = {
+		icon = GFX_decision_HM_capture
+		cost = 40
+		days_remove = 60
+		days_re_enable = 90
+		allowed = { NOT = { original_tag = WLD } }
+		visible = {
+			has_country_flag = HM_beat_WLD
+			NOT = { has_global_flag = HM_captured_WLD }
+		}
+		available = {
+			OR = {
+				controls_state = 185
+				any_subject_country = { controls_state = 185 }
+			}
+			has_manpower > 2000
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = HM_captured_WLD
+				NOT = {
+					OR = {
+						controls_state = 185
+						any_subject_country = { controls_state = 185 }
+					}
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+				60 = {
+					modifier = {
+						factor = 2
+						has_tech = anomalous_enhancements
+					}
+					HM_get_creatures = yes
+					hidden_effect = {
+						set_global_flag = HM_captured_WLD
+						country_event = { id = horror_containment.1 }
+					}
+				}
+				40 = { HM_capture_failed = yes }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+}

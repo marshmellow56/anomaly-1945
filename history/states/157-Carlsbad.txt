@@ -1,0 +1,26 @@
+state={
+	id=157
+	name="STATE_157"
+	resources={
+		oil=4
+		aluminium=1
+	}
+
+	history={
+		owner = SLF
+		add_core_of = SLF
+		victory_points = { 8236 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		231 2270 8236 8252 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

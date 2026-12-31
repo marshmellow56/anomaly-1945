@@ -1,0 +1,32 @@
+state={
+	id=57
+	name="STATE_57"
+	resources={
+		oil=1
+		coal=1
+	}
+
+	history={
+		owner = NBG
+		add_core_of = NBG
+		victory_points = { 7393 10 }
+		victory_points = { 5743 2 }
+		victory_points = { 3268 2 }
+		victory_points = { 2021 2 }
+		victory_points = { 3846 1 }
+		victory_points = { 2967 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		152 331 709 734 873 963 1116 1277 1342 1619 1766 1824 1867 1921 2021 2327 2896 2944 2967 3042 3115 3268 3326 3341 3609 3630 3846 4289 4299 4319 4323 4354 4598 4643 4825 4943 5079 5178 5285 5329 5743 5754 7183 7198 7205 7217 7218 7260 7263 7307 7309 7330 7344 7349 7359 7368 7378 7393 7401 7427 7447 7451 7454 7463 7466 7487 
+	}
+	manpower=550000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

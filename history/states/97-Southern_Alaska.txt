@@ -1,0 +1,50 @@
+state={
+	id=97
+	name="STATE_97"
+	resources={
+		oil=8
+		coal=12
+		chromium=12
+		steel=10
+		tungsten=2
+	}
+
+	history={
+		owner = SOV
+		add_core_of = SOV
+		victory_points = { 2857 15 }
+		victory_points = { 640 5 }
+		victory_points = { 1269 3 }
+		victory_points = { 627 2 }
+		victory_points = { 9527 1 }
+		victory_points = { 3852 1 }
+		victory_points = { 86 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 3
+			dockyard = 1
+			air_base = 6
+			anti_air_building = 2
+			2857 = {
+				naval_base = 5
+			}
+			86 = {
+				naval_base = 1
+			}
+			640 = {
+				naval_base = 1
+			}
+			1269 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		86 92 107 594 627 640 650 664 675 717 751 753 782 820 822 927 960 997 1013 1019 1064 1117 1174 1201 1269 1318 1433 1470 1673 1698 1878 1919 1990 2342 2413 2442 2472 2545 2617 2784 2857 3100 3280 3438 3507 3658 3841 3852 3984 4171 4174 4455 4478 4564 5036 5044 5144 5325 5669 5847 5868 5887 5941 6073 6102 6120 6128 6140 6156 6162 6164 6167 6170 6176 6180 6184 9527 9535 9536 9540 9541 9542 9543 9544 9545 9547 9549 9551 9554 9556 9557 9558 9560 9561 9562 9563 9564 9566 9568 9569 9570 9571 14553 14564 14602 14648 14662 14663 
+	}
+	manpower=1260000
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,543 @@
+# Anderson's New Raiders overhaul. Built by kit/build_kit.py
+characters = {
+	HM_TMD_anderson = {
+		name = HM_TMD_anderson
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { cavalry_leader }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_TMD_kirby = {
+		name = HM_TMD_kirby
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_12
+				small = GFX_portrait_generic_europe_male_12_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_12
+				small = GFX_portrait_generic_europe_male_12_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_12
+				small = GFX_portrait_generic_europe_male_12_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_TMD_kirby_political_advisor
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TMD_magee = {
+		name = HM_TMD_magee
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_TMD_archie = {
+		name = HM_TMD_archie
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_1
+				small = GFX_Portrait_USA_Generic_land_1_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_TMD_archie_high_command
+			ledger = army
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { army_cavalry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_TMD_josie = {
+		name = HM_TMD_josie
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_TMD_josie_theorist
+			ledger = army
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TMD_fletch = {
+		name = HM_TMD_fletch
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_06
+				small = GFX_portrait_generic_europe_male_06_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_TMD_fletch_political_advisor
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TMD_cobb = {
+		name = HM_TMD_cobb
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_TMD_cobb_army_chief
+			ledger = army
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { army_chief_offensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_TMD_sabine = {
+		name = HM_TMD_sabine
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_navy_1
+				small = GFX_Portrait_USA_Generic_navy_1_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_navy_1
+				small = GFX_Portrait_USA_Generic_navy_1_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_navy_1
+				small = GFX_Portrait_USA_Generic_navy_1_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_TMD_sabine_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { navy_chief_commerce_raiding_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { blockade_runner }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 4
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_TMD_kellum = {
+		name = HM_TMD_kellum
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_TMD_kellum_political_advisor
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TMD_m_reeve = {
+		name = HM_TMD_m_reeve
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_TMD_m_reeve_political_advisor
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { fascist_demagogue }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TMD_m_lacy = {
+		name = HM_TMD_m_lacy
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_06
+				small = GFX_portrait_generic_europe_female_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_06
+				small = GFX_portrait_generic_europe_female_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_06
+				small = GFX_portrait_generic_europe_female_06_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_TMD_m_lacy_political_advisor
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { head_of_intelligence }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TMD_m_hogg = {
+		name = HM_TMD_m_hogg
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_TMD_m_hogg_political_advisor
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TMD_m_tull = {
+		name = HM_TMD_m_tull
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_TMD_m_tull_theorist
+			ledger = army
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TMD_m_wren = {
+		name = HM_TMD_m_wren
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_australia_male_02
+				small = GFX_portrait_generic_australia_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_australia_male_02
+				small = GFX_portrait_generic_australia_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_australia_male_02
+				small = GFX_portrait_generic_australia_male_02_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_TMD_m_wren_air_chief
+			ledger = air
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { air_chief_ground_support_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TMD_m_quarles = {
+		name = HM_TMD_m_quarles
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_TMD_m_quarles_high_command
+			ledger = army
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { army_commando_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TMD_m_pike = {
+		name = HM_TMD_m_pike
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_TMD_m_pike_high_command
+			ledger = army
+			allowed = {
+				original_tag = TMD
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

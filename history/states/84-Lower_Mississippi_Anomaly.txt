@@ -1,0 +1,30 @@
+state={
+	id=84
+	name="STATE_84"
+	resources={
+		oil=4
+		aluminium=4
+	}
+
+	history={
+		owner = BTW
+		add_core_of = BTW
+		victory_points = { 4737 15 }
+		victory_points = { 4905 5 }
+		victory_points = { 8220 3 }
+		victory_points = { 8090 2 }
+		victory_points = { 2410 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		684 947 2004 2018 2410 2935 3111 3810 4200 4212 4410 4737 4846 4905 4981 5587 5618 5665 5693 5731 7905 8005 8022 8052 8068 8090 8104 8108 8120 8205 8220 
+	}
+	manpower=1300000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

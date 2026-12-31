@@ -1,0 +1,8 @@
+﻿l_english:
+ infantry_weapons: "World War II Weapons"
+ infantry_weapons_desc: "The rifles, submachine guns and grenades left over from the war. There are plenty of them, and every armory in America still has crates in the back."
+ infantry_equipment_0: "World War II Infantry Equipment"
+ infantry_equipment_0_short: "WWII Eq."
+ infantry_equipment_0_desc: "War surplus rifles and kit from 1939 onward. Good enough to hold a line with."
+ interwar_artillery: "World War II Artillery"
+ interwar_artillery_desc: "The field guns and howitzers most armies fought the war with."

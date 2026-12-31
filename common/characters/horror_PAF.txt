@@ -1,0 +1,216 @@
+# Portland Anti-Fascist Organization overhaul. Built by kit/build_kit.py
+characters = {
+	HM_PAF_kowalski = {
+		name = HM_PAF_kowalski
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_01
+				small = GFX_portrait_generic_europe_female_01_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_01
+				small = GFX_portrait_generic_europe_female_01_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_01
+				small = GFX_portrait_generic_europe_female_01_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_PAF_kowalski_political_advisor
+			allowed = {
+				original_tag = PAF
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PAF_barlow = {
+		name = HM_PAF_barlow
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_PAF_feld = {
+		name = HM_PAF_feld
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_PAF_feld_political_advisor
+			allowed = {
+				original_tag = PAF
+			}
+			traits = { communist_revolutionary }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PAF_gaines = {
+		name = HM_PAF_gaines
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_PAF_gaines
+				small = GFX_portrait_HM_PAF_gaines_small
+			}
+			army = {
+				large = GFX_portrait_HM_PAF_gaines
+				small = GFX_portrait_HM_PAF_gaines_small
+			}
+			navy = {
+				large = GFX_portrait_HM_PAF_gaines
+				small = GFX_portrait_HM_PAF_gaines_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_PAF_gaines_political_advisor
+			allowed = {
+				original_tag = PAF
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PAF_moreno = {
+		name = HM_PAF_moreno
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_PAF_moreno_high_command
+			ledger = army
+			allowed = {
+				original_tag = PAF
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { inspirational_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_PAF_adler = {
+		name = HM_PAF_adler
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_09
+				small = GFX_portrait_generic_europe_female_09_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_PAF_adler_theorist
+			ledger = army
+			allowed = {
+				original_tag = PAF
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,32 @@
+state={
+	id=120
+	name="STATE_120"
+	resources={
+		coal=20
+		steel=2
+	}
+
+	history={
+		owner = APP
+		add_core_of = APP
+		victory_points = { 898 10 }
+		victory_points = { 7633 2 }
+		victory_points = { 7423 2 }
+		victory_points = { 1250 2 }
+		victory_points = { 7280 1 }
+		victory_points = { 5289 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		184 287 358 855 898 1108 1182 1250 1979 2072 2237 2552 2685 2763 3077 3181 3907 4616 4705 4841 4883 5063 5187 5284 5289 5407 5860 7280 7302 7304 7327 7338 7387 7397 7420 7421 7423 7443 7502 7523 7535 7551 7574 7577 7582 7597 7599 7600 7604 7616 7633 
+	}
+	manpower=900000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

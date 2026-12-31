@@ -1,0 +1,288 @@
+# The California State Government overhaul. Built by kit/build_kit.py
+HM_CAG_take_warren = {
+	hidden_effect = {
+		clr_country_flag = HM_CAG_path_know
+		clr_country_flag = HM_CAG_path_olson
+		clr_country_flag = HM_CAG_path_epic
+		clr_country_flag = HM_CAG_path_council
+		set_country_flag = HM_CAG_path_warren
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_know_idea
+		}
+		remove_ideas = HM_CAG_rule_know_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_olson_idea
+		}
+		remove_ideas = HM_CAG_rule_olson_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_epic_idea
+		}
+		remove_ideas = HM_CAG_rule_epic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_council_idea
+		}
+		remove_ideas = HM_CAG_rule_council_idea
+	}
+
+	add_ideas = HM_CAG_rule_warren_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_CAG_party_WarrenRepublicans
+		name = HM_CAG_party_WarrenRepublicans
+	}
+
+}
+
+HM_CAG_take_know = {
+	hidden_effect = {
+		clr_country_flag = HM_CAG_path_warren
+		clr_country_flag = HM_CAG_path_olson
+		clr_country_flag = HM_CAG_path_epic
+		clr_country_flag = HM_CAG_path_council
+		set_country_flag = HM_CAG_path_know
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_warren_idea
+		}
+		remove_ideas = HM_CAG_rule_warren_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_olson_idea
+		}
+		remove_ideas = HM_CAG_rule_olson_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_epic_idea
+		}
+		remove_ideas = HM_CAG_rule_epic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_council_idea
+		}
+		remove_ideas = HM_CAG_rule_council_idea
+	}
+
+	add_ideas = HM_CAG_rule_know_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_CAG_party_KnowlandRepublicans
+		name = HM_CAG_party_KnowlandRepublicans
+	}
+
+}
+
+HM_CAG_take_olson = {
+	hidden_effect = {
+		clr_country_flag = HM_CAG_path_warren
+		clr_country_flag = HM_CAG_path_know
+		clr_country_flag = HM_CAG_path_epic
+		clr_country_flag = HM_CAG_path_council
+		set_country_flag = HM_CAG_path_olson
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_warren_idea
+		}
+		remove_ideas = HM_CAG_rule_warren_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_know_idea
+		}
+		remove_ideas = HM_CAG_rule_know_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_epic_idea
+		}
+		remove_ideas = HM_CAG_rule_epic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_council_idea
+		}
+		remove_ideas = HM_CAG_rule_council_idea
+	}
+
+	add_ideas = HM_CAG_rule_olson_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_CAG_party_CaliforniaDemocrats
+		name = HM_CAG_party_CaliforniaDemocrats
+	}
+
+}
+
+HM_CAG_take_epic = {
+	hidden_effect = {
+		clr_country_flag = HM_CAG_path_warren
+		clr_country_flag = HM_CAG_path_know
+		clr_country_flag = HM_CAG_path_olson
+		clr_country_flag = HM_CAG_path_council
+		set_country_flag = HM_CAG_path_epic
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_warren_idea
+		}
+		remove_ideas = HM_CAG_rule_warren_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_know_idea
+		}
+		remove_ideas = HM_CAG_rule_know_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_olson_idea
+		}
+		remove_ideas = HM_CAG_rule_olson_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_council_idea
+		}
+		remove_ideas = HM_CAG_rule_council_idea
+	}
+
+	add_ideas = HM_CAG_rule_epic_idea
+	add_popularity = {
+		ideology = democratic_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic_socialist
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_CAG_coop
+	set_party_name = {
+		ideology = democratic_socialist
+		long_name = HM_CAG_party_EPICDemocrats
+		name = HM_CAG_party_EPICDemocrats
+	}
+
+}
+
+HM_CAG_take_council = {
+	hidden_effect = {
+		clr_country_flag = HM_CAG_path_warren
+		clr_country_flag = HM_CAG_path_know
+		clr_country_flag = HM_CAG_path_olson
+		clr_country_flag = HM_CAG_path_epic
+		set_country_flag = HM_CAG_path_council
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_warren_idea
+		}
+		remove_ideas = HM_CAG_rule_warren_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_know_idea
+		}
+		remove_ideas = HM_CAG_rule_know_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_olson_idea
+		}
+		remove_ideas = HM_CAG_rule_olson_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CAG_rule_epic_idea
+		}
+		remove_ideas = HM_CAG_rule_epic_idea
+	}
+
+	add_ideas = HM_CAG_rule_council_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_CAG_council
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_CAG_party_SacramentoEmergencyCouncil
+		name = HM_CAG_party_SacramentoEmergencyCouncil
+	}
+
+}
+

@@ -1,0 +1,1449 @@
+# Jordan Valley Basques overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_JVB_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = JVB
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_JVB_pol_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 1570
+	}
+
+	focus = {
+		id = HM_JVB_m1
+		icon = GFX_focus_generic_phone
+		x = 1
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_m1_idea
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_JVB_m2
+		icon = GFX_focus_generic_radio_communication
+		prerequisite = {
+			focus = HM_JVB_m1
+		}
+		x = 2
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_JVB_prob2_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_JVB_prob2_idea
+					add_idea = HM_JVB_prob2b_idea
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = radar_station
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = radar_station
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_JVB_m2_idea
+		}
+	}
+
+	focus = {
+		id = HM_JVB_m3
+		icon = GFX_focus_generic_cryptologic_bomb
+		prerequisite = {
+			focus = HM_JVB_m1
+		}
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_m3_idea
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = HM_JVB_m4
+		icon = GFX_focus_generic_military_academy
+		prerequisite = {
+			focus = HM_JVB_m2
+		}
+		prerequisite = {
+			focus = HM_JVB_m3
+		}
+		x = 1
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_JVB_prob2_idea
+				}
+				remove_ideas = HM_JVB_prob2_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_JVB_prob2b_idea
+				}
+				remove_ideas = HM_JVB_prob2b_idea
+			}
+			add_ideas = HM_JVB_m4_idea
+		}
+	}
+
+	focus = {
+		id = HM_JVB_n1
+		icon = GFX_focus_generic_forest_brothers
+		prerequisite = {
+			focus = HM_JVB_m4
+		}
+		x = 1
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_n1_idea
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_JVB_n2
+		icon = GFX_focus_generic_hill_training
+		prerequisite = {
+			focus = HM_JVB_n1
+		}
+		x = 1
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_n2_idea
+		}
+	}
+
+	focus = {
+		id = HM_JVB_n3
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_JVB_n2
+		}
+		x = 0
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_n3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_JVB_template_Mendigoizale
+					}
+				}
+				set_country_flag = HM_JVB_template_Mendigoizale
+				division_template = {
+					name = "Mendigoizale"
+					regiments = {
+						mountaineers = {
+							x = 0
+							y = 0
+						}
+						mountaineers = {
+							x = 0
+							y = 1
+						}
+						mountaineers = {
+							x = 0
+							y = 2
+						}
+						mountaineers = {
+							x = 1
+							y = 0
+						}
+						mountaineers = {
+							x = 1
+							y = 1
+						}
+						mountaineers = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Mendigoizale\" division_template = \"Mendigoizale\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_JVB_n4
+		icon = GFX_focus_generic_mountain_troops
+		prerequisite = {
+			focus = HM_JVB_n2
+		}
+		x = 2
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_JVB_template_CampTenders
+					}
+				}
+				set_country_flag = HM_JVB_template_CampTenders
+				division_template = {
+					name = "Camp Tenders"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Camp Tenders\" division_template = \"Camp Tenders\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1.0
+				uses = 1
+				category = cat_special_forces_generic
+			}
+			add_ideas = HM_JVB_n4_idea
+		}
+	}
+
+	focus = {
+		id = HM_JVB_pol_root
+		icon = GFX_focus_generic_sheep
+		x = 6
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_pol_root_idea
+			add_political_power = 40
+		}
+	}
+
+	focus = {
+		id = HM_JVB_a1
+		icon = GFX_focus_generic_vote
+		prerequisite = {
+			focus = HM_JVB_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_JVB_b1
+			focus = HM_JVB_c1
+		}
+		x = 8
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_JVB_take_a = yes
+			if = {
+				limit = {
+					has_idea = HM_JVB_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_JVB_prob1_idea
+					add_idea = HM_JVB_prob1b_idea
+				}
+			}
+			add_stability = 0.06
+			add_political_power = 30
+		}
+	}
+
+	focus = {
+		id = HM_JVB_a2
+		icon = GFX_focus_generic_national_security
+		prerequisite = {
+			focus = HM_JVB_a1
+		}
+		x = 8
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_a2_idea
+			add_manpower = 3000
+		}
+	}
+
+	focus = {
+		id = HM_JVB_a3
+		icon = GFX_focus_generic_freedom_council
+		prerequisite = {
+			focus = HM_JVB_a2
+		}
+		x = 8
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_JVB_nearunion_tt
+			hidden_effect = {
+				HM_join_union_near = yes
+			}
+			add_ideas = HM_JVB_a3_idea
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = HM_JVB_b1
+		icon = GFX_focus_generic_court
+		prerequisite = {
+			focus = HM_JVB_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_JVB_a1
+			focus = HM_JVB_c1
+		}
+		x = 6
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			HM_JVB_take_b = yes
+			if = {
+				limit = {
+					has_idea = HM_JVB_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_JVB_prob1_idea
+					add_idea = HM_JVB_prob1b_idea
+				}
+			}
+			add_stability = 0.06
+		}
+	}
+
+	focus = {
+		id = HM_JVB_b2
+		icon = GFX_focus_generic_currency_reforms
+		prerequisite = {
+			focus = HM_JVB_b1
+		}
+		x = 6
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_b2_idea
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = HM_JVB_b3
+		icon = GFX_focus_generic_treaty
+		prerequisite = {
+			focus = HM_JVB_b2
+		}
+		x = 6
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_JVB_nearunion_tt
+			hidden_effect = {
+				HM_join_union_near = yes
+			}
+			add_ideas = HM_JVB_b3_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_JVB_c1
+		icon = GFX_focus_generic_military_dictatorship
+		prerequisite = {
+			focus = HM_JVB_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_JVB_a1
+			focus = HM_JVB_b1
+		}
+		x = 4
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			HM_JVB_take_c = yes
+			if = {
+				limit = {
+					has_idea = HM_JVB_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_JVB_prob1_idea
+					add_idea = HM_JVB_prob1b_idea
+				}
+			}
+			add_political_power = 40
+			add_war_support = 0.04
+		}
+	}
+
+	focus = {
+		id = HM_JVB_c2
+		icon = GFX_focus_generic_conference
+		prerequisite = {
+			focus = HM_JVB_c1
+		}
+		x = 4
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_c2_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_JVB_c2
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_JVB_c2
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_JVB_c3
+		icon = GFX_focus_generic_soldier_salute
+		prerequisite = {
+			focus = HM_JVB_c2
+		}
+		x = 4
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_c3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_JVB_template_Mendigoizale
+					}
+				}
+				set_country_flag = HM_JVB_template_Mendigoizale
+				division_template = {
+					name = "Mendigoizale"
+					regiments = {
+						mountaineers = {
+							x = 0
+							y = 0
+						}
+						mountaineers = {
+							x = 0
+							y = 1
+						}
+						mountaineers = {
+							x = 0
+							y = 2
+						}
+						mountaineers = {
+							x = 1
+							y = 0
+						}
+						mountaineers = {
+							x = 1
+							y = 1
+						}
+						mountaineers = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Mendigoizale\" division_template = \"Mendigoizale\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_JVB_union
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_JVB_a3
+			focus = HM_JVB_b3
+			focus = HM_JVB_c3
+		}
+		x = 6
+		y = 4
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_JVB_prob1_idea
+				}
+				remove_ideas = HM_JVB_prob1_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_JVB_prob1b_idea
+				}
+				remove_ideas = HM_JVB_prob1b_idea
+			}
+			add_political_power = 75
+			add_ideas = HM_JVB_union_idea
+			add_manpower = 4000
+		}
+	}
+
+	focus = {
+		id = HM_JVB_s1
+		icon = GFX_focus_generic_hydroelectric_energy
+		prerequisite = {
+			focus = HM_JVB_union
+		}
+		x = 6
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_s1_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_JVB_s2
+		icon = GFX_focus_generic_farmland
+		prerequisite = {
+			focus = HM_JVB_s1
+		}
+		x = 7
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_s2_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_JVB_s3
+		icon = GFX_focus_generic_mass_production
+		prerequisite = {
+			focus = HM_JVB_s1
+		}
+		x = 5
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_JVB_s3_idea
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HM_JVB_w1
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_JVB_s2
+			focus = HM_JVB_s3
+		}
+		x = 7
+		y = 7
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = HCR
+					NOT = {
+						has_war_with = HCR
+					}
+					NOT = {
+						HCR = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = HCR
+				}
+				has_war_with = HCR
+				HCR = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = HCR
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { HCR = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = HCR ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = HCR
+					NOT = {
+						has_war_with = HCR
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = HCR
+				}
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_JVB_w2
+		icon = GFX_focus_generic_provoke_border_clashes
+		prerequisite = {
+			focus = HM_JVB_s2
+			focus = HM_JVB_s3
+		}
+		x = 5
+		y = 7
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = BMM
+					NOT = {
+						has_war_with = BMM
+					}
+					NOT = {
+						BMM = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = BMM
+				}
+				has_war_with = BMM
+				BMM = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = BMM
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { BMM = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = BMM ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = BMM
+					NOT = {
+						has_war_with = BMM
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BMM
+				}
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_JVB_reg1
+		icon = GFX_focus_generic_home_defense
+		prerequisite = {
+			focus = HM_JVB_w1
+		}
+		prerequisite = {
+			focus = HM_JVB_w2
+		}
+		x = 6
+		y = 8
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
+			HM_dealt_HCR = yes # conquest lock
+			HM_dealt_BMM = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			custom_effect_tooltip = HM_JVB_claim_S_OR_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 41
+						}
+					}
+					add_state_claim = 41
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 136
+						}
+					}
+					add_state_claim = 136
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 191
+						}
+					}
+					add_state_claim = 191
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 192
+						}
+					}
+					add_state_claim = 192
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 193
+						}
+					}
+					add_state_claim = 193
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 194
+						}
+					}
+					add_state_claim = 194
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 209
+						}
+					}
+					add_state_claim = 209
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 210
+						}
+					}
+					add_state_claim = 210
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 211
+						}
+					}
+					add_state_claim = 211
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 233
+						}
+					}
+					add_state_claim = 233
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 234
+						}
+					}
+					add_state_claim = 234
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 235
+						}
+					}
+					add_state_claim = 235
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 236
+						}
+					}
+					add_state_claim = 236
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 237
+						}
+					}
+					add_state_claim = 237
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 242
+						}
+					}
+					add_state_claim = 242
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 243
+						}
+					}
+					add_state_claim = 243
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 244
+						}
+					}
+					add_state_claim = 244
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 245
+						}
+					}
+					add_state_claim = 245
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 246
+						}
+					}
+					add_state_claim = 246
+				}
+			}
+			custom_effect_tooltip = HM_JVB_goals_S_OR_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						any_owned_state = {
+							HM_region_s_or = yes
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_JVB_reg2
+		icon = GFX_focus_generic_annex_country_2
+		prerequisite = {
+			focus = HM_JVB_reg1
+		}
+		x = 6
+		y = 9
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_s_or = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_JVB_need_S_OR_tt
+				41 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				136 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				191 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				192 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				193 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				194 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				209 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				210 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				211 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				233 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				234 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				235 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				236 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				237 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				242 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				243 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				244 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				245 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				246 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_open_breakthrough_state = yes
+			custom_effect_tooltip = HM_JVB_core_S_OR_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = {
+							HM_region_s_or = yes
+						}
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						HM_region_s_or = yes
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+					add_core_of = ROOT
+				}
+			}
+			add_stability = 0.08
+			add_political_power = 100
+			add_manpower = 8000
+		}
+	}
+
+	focus = {
+		id = HM_JVB_own
+		icon = GFX_focus_generic_league_of_nations
+		prerequisite = {
+			focus = HM_JVB_reg2
+		}
+		x = 6
+		y = 10
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_JVB_av_human_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_free_hand_tt
+			hidden_effect = {
+				HM_take_free_hand = yes
+			}
+			add_political_power = 100
+			add_war_support = 0.05
+		}
+	}
+
+}
+

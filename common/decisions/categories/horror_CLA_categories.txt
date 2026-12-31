@@ -1,0 +1,28 @@
+# The California Liberation Army overhaul. Built by kit/build_kit.py
+HM_CLA_front_category = {
+	icon = GFX_decision_category_generic_communist_revolution
+	priority = 95
+	allowed = {
+		original_tag = CLA
+	}
+
+	visible = {
+		has_country_flag = HM_CLA_started
+	}
+
+}
+
+HM_CLA_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = CLA
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

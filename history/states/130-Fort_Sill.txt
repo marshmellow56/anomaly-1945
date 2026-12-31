@@ -1,0 +1,26 @@
+state={
+	id=130
+	name="STATE_130"
+	resources={
+		oil=2
+	}
+
+	history={
+		owner = FSL
+		add_core_of = FSL
+		victory_points = { 7971 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 3
+		}
+	}
+
+	provinces={
+		7971 
+	}
+	manpower=120000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,25 @@
+state={
+	id=168
+	name="STATE_168"
+	resources={
+		tungsten=1
+	}
+
+	history={
+		owner = NPZ
+		add_core_of = NPZ
+		victory_points = { 6897 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		3113 4176 5303 6897 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

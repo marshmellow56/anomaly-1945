@@ -1,0 +1,146 @@
+# The United States overhaul. Built by usa/build_usa.py
+HM_USA_legitimacy_category = {
+	icon = GFX_decision_category_power_struggle
+	priority = 100
+	allowed = {
+		original_tag = USA
+	}
+
+	visible = {
+		has_power_balance = {
+			id = HM_USA_legitimacy
+		}
+	}
+
+}
+
+HM_USA_threats_category = {
+	icon = GFX_decision_category_generic_crisis
+	priority = 95
+	allowed = {
+		original_tag = USA
+	}
+
+	visible = {
+		OR = {
+			has_power_balance = {
+			id = HM_USA_legitimacy
+		}
+			OR = {
+			AND = {
+				NOT = {
+					has_country_flag = HM_USA_mob_broken
+				}
+				NOT = {
+					has_country_flag = HM_USA_path_syndicate
+				}
+			}
+			AND = {
+				NOT = {
+					has_country_flag = HM_USA_occult_broken
+				}
+				NOT = {
+					has_country_flag = HM_USA_path_cult
+				}
+			}
+		}
+		}
+	}
+
+}
+
+HM_USA_army_category = {
+	icon = GFX_decision_category_army_reform
+	priority = 90
+	allowed = {
+		original_tag = USA
+	}
+
+	visible = {
+		OR = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+			has_country_flag = HM_USA_army_purged
+		}
+	}
+
+}
+
+HM_USA_agency_category = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 90
+	allowed = {
+		original_tag = USA
+	}
+
+	visible = {
+		has_country_flag = HM_USA_path_junta
+		NOT = {
+			has_country_flag = HM_USA_generals_secure
+		}
+	}
+
+}
+
+HM_USA_clique_category = {
+	icon = GFX_decision_category_infiltration
+	priority = 110
+	allowed = {
+		original_tag = USA
+	}
+
+	visible = {
+		has_country_flag = HM_USA_path_clique
+	}
+
+}
+
+HM_USA_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = USA
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+
+HM_USA_reunion_category = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 85
+	allowed = {
+		original_tag = USA
+	}
+
+	visible = {
+		OR = {
+			has_completed_focus = HM_USA_rec_black
+			has_completed_focus = HM_USA_rec_flo
+			has_completed_focus = HM_USA_csa_root
+		}
+	}
+
+}
+
+HM_USA_south_category = {
+	icon = GFX_decision_category_generic_crisis
+	priority = 84
+	allowed = {
+		original_tag = USA
+	}
+
+	visible = {
+		NOT = { has_government = fascism } NOT = { has_government = national_socialist }
+		OR = {
+			AND = { country_exists = BLA BLA = { has_war_with = CSA } NOT = { has_war_with = BLA } }
+			OR = { FMM = { has_war_with = CSD } FMM = { has_war_with = SRF } CSD = { has_war_with = SRF } }
+		}
+	}
+
+}
+

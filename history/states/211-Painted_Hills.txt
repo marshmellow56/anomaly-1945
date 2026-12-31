@@ -1,0 +1,25 @@
+state={
+	id=211
+	name="STATE_211"
+	resources={
+		chromium=2
+	}
+
+	history={
+		owner = JDM
+		add_core_of = JDM
+		victory_points = { 6982 3 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		6960 6982 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

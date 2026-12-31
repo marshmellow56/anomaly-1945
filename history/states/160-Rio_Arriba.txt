@@ -1,0 +1,26 @@
+state={
+	id=160
+	name="STATE_160"
+	resources={
+		tungsten=2
+		coal=1
+	}
+
+	history={
+		owner = PBL
+		add_core_of = PBL
+		victory_points = { 7857 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		157 2126 3785 4930 7857 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

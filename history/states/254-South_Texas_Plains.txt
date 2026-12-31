@@ -1,0 +1,30 @@
+state={
+	id=254
+	name="STATE_254"
+	resources={
+		oil=6
+		tungsten=4
+	}
+
+	history={
+		owner = TEX
+		add_core_of = TEX
+		victory_points = { 4586 15 }
+		victory_points = { 3106 2 }
+		victory_points = { 8432 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 4
+			anti_air_building = 1
+		}
+	}
+
+	provinces={
+		1511 1859 2415 2931 3106 3706 3802 4586 5117 8417 8419 8428 8432 
+	}
+	manpower=420000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,52 @@
+# Free Territory of Baja California overhaul. Built by kit/build_kit.py
+characters = {
+	HM_BJA_l1 = {
+		name = HM_BJA_l1
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_abelardo_rodriguez
+				small = GFX_portrait_MEX_abelardo_rodriguez_small
+			}
+			army = {
+				large = GFX_portrait_MEX_abelardo_rodriguez
+				small = GFX_portrait_MEX_abelardo_rodriguez_small
+			}
+			navy = {
+				large = GFX_portrait_MEX_abelardo_rodriguez
+				small = GFX_portrait_MEX_abelardo_rodriguez_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BJA_l3 = {
+		name = HM_BJA_l3
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_land_3
+				small = GFX_Portrait_South_America_Generic_land_3_small
+			}
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_3
+				small = GFX_Portrait_South_America_Generic_land_3_small
+			}
+			navy = {
+				large = GFX_Portrait_South_America_Generic_land_3
+				small = GFX_Portrait_South_America_Generic_land_3_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+}
+

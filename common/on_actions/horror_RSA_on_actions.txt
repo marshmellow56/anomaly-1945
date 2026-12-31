@@ -1,0 +1,69 @@
+# The Reichskommissariat overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = RSA
+				}
+				RSA = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_RSA_started
+							}
+						}
+						set_country_flag = HM_RSA_started
+						set_country_flag = HM_RSA_phase1
+						set_variable = {
+							HM_RSA_partisans = 40
+						}
+						set_variable = {
+							HM_RSA_ss = 25
+						}
+						set_variable = {
+							HM_RSA_service = 0
+						}
+						set_variable = {
+							HM_RSA_artifacts = 0
+						}
+						set_variable = {
+							HM_RSA_studied = 0
+						}
+						set_power_balance = {
+							id = HM_RSA_balance
+							set_default = yes
+						}
+						country_event = {
+							id = hm_rsa.1
+							days = 2
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = RSA
+				}
+				RSA = {
+					HM_RSA_bars = yes
+				}
+			}
+		}
+	}
+
+	on_daily_RSA = {
+		effect = {
+			HM_RSA_daily = yes
+			HM_RSA_bars = yes
+		}
+	}
+
+	on_weekly_RSA = {
+		effect = {
+			HM_RSA_weekly = yes
+		}
+	}
+
+}
+

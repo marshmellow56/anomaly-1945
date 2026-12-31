@@ -1,0 +1,32 @@
+state={
+	id=112
+	name="STATE_112"
+	resources={
+		steel=12
+		aluminium=8
+		tungsten=4
+		rubber=4
+	}
+
+	history={
+		owner = NGD
+		add_core_of = NGD
+		victory_points = { 2726 15 }
+		victory_points = { 8246 5 }
+		victory_points = { 1699 2 }
+		victory_points = { 8314 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		39 129 140 270 299 372 429 453 711 727 990 1100 1400 1408 1507 1534 1699 1822 2117 2382 2561 2726 2842 3092 3586 3614 3624 3801 3910 4487 4655 4837 4902 5074 5281 5340 5448 5533 5968 8091 8095 8117 8143 8157 8159 8172 8173 8181 8193 8215 8222 8246 8254 8256 8274 8285 8302 8311 8314 
+	}
+	manpower=350000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

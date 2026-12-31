@@ -1,0 +1,21 @@
+state={
+	id=227
+	name="STATE_227"
+
+	history={
+		owner = IPC
+		add_core_of = IPC
+		victory_points = { 5 2 }
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		5 
+	}
+	manpower=35000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

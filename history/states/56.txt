@@ -1,0 +1,33 @@
+state={
+	id=56
+	name="STATE_56"
+	resources={
+		aluminium=24
+		oil=8
+		coal=1
+	}
+
+	history={
+		owner = AKG
+		add_core_of = AKG
+		victory_points = { 2872 10 }
+		victory_points = { 7918 3 }
+		victory_points = { 8126 2 }
+		victory_points = { 8004 2 }
+		victory_points = { 3045 2 }
+		victory_points = { 7831 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		428 513 561 1002 1018 1568 1730 1738 2457 2504 2633 2693 2872 2933 3045 3051 3052 3056 3072 3224 3259 3335 3562 3645 3893 3900 3961 4288 4358 4426 4476 4485 4618 4840 4986 5246 7793 7799 7814 7817 7827 7831 7836 7853 7866 7874 7887 7888 7893 7900 7902 7904 7913 7918 7929 7935 7959 7963 7968 7977 7992 8004 8010 8030 8059 8060 8070 8080 8084 8101 8126 14925 
+	}
+	manpower=1300000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

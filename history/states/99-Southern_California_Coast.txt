@@ -1,0 +1,31 @@
+state={
+	id=99
+	name="STATE_99"
+	resources={
+		tungsten=1
+	}
+
+	history={
+		owner = MBR
+		add_core_of = MBR
+		add_claim_by = IPC
+		add_claim_by = CLA
+		victory_points = { 2751 2 }
+		victory_points = { 8145 2 }
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			air_base = 4
+			2751 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces={
+		645 1273 2751 3354 4987 5007 5858 8123 8145 8156 8163 14932 
+	}
+	manpower=160000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,62 @@
+# The Second Republic of Texas overhaul. Built by kit/build_kit.py
+HM_TEX_vote_category = {
+	icon = GFX_decision_category_generic_democracy
+	priority = 100
+	allowed = {
+		original_tag = TEX
+	}
+
+	visible = {
+		has_country_flag = HM_TEX_campaign
+		NOT = {
+			has_country_flag = HM_TEX_elected
+		}
+	}
+
+}
+
+HM_TEX_house_category = {
+	icon = GFX_decision_category_power_struggle
+	priority = 95
+	allowed = {
+		original_tag = TEX
+	}
+
+	visible = {
+		has_country_flag = HM_TEX_elected
+	}
+
+}
+
+HM_TEX_road_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 90
+	allowed = {
+		original_tag = TEX
+	}
+
+	visible = {
+		has_country_flag = HM_TEX_stage2
+		OR = {
+			has_country_flag = HM_TEX_openemp
+			has_country_flag = HM_TEX_openmid
+			has_country_flag = HM_TEX_openfre
+		}
+	}
+
+}
+
+HM_TEX_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = TEX
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

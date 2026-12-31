@@ -1,0 +1,28 @@
+# The Republic of the Rio Grande overhaul. Built by kit/build_kit.py
+HM_RRG_front_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 95
+	allowed = {
+		original_tag = RRG
+	}
+
+	visible = {
+		has_country_flag = HM_RRG_started
+	}
+
+}
+
+HM_RRG_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = RRG
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

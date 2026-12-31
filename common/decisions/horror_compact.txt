@@ -1,0 +1,20 @@
+# The road to Colorado and the road to Washington. Built by dec23/compact.py
+HM_compact = {
+	HM_compact_allies = {
+		icon = GFX_decision_generic_form_nation
+		cost = 25
+		visible = {
+			HM_allies_open = yes
+		}
+		available = {
+			HM_allies_near = yes
+			has_war = no
+		}
+		complete_effect = {
+			HM_join_the_allies = yes
+		}
+		ai_will_do = {
+			factor = 20
+		}
+	}
+}

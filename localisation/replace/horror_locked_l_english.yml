@@ -1,0 +1,7 @@
+﻿l_english:
+ HM_DJG_locked:0 "No Roads In"
+ HM_DJG_locked_desc:0 "The cities from Guatemala to Caracas went quiet in one winter. Planes that fly over see trees where the maps show streets. Nothing comes out, and the armies that went in have not been heard from."
+ HM_SLI_locked:0 "No Answer from the Harbor"
+ HM_SLI_locked_desc:0 "The lighthouses are lit and the church bells keep time, but no radio on the islands has answered since the Shift. Boats that land there are found drifting a week later, clean and empty."
+ HM_DJG_locked_rule:0 "The Deep Jungle cannot be invaded."
+ HM_SLI_locked_rule:0 "The Silent Islands cannot be invaded."

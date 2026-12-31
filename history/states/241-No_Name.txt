@@ -1,0 +1,26 @@
+state={
+	id=241
+	name="STATE_241"
+	resources={
+		tungsten=6
+		steel=4
+	}
+
+	history={
+		owner = TNN
+		add_core_of = TNN
+		victory_points = { 5936 3 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		4739 5936 2730 
+	}
+	manpower=9000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

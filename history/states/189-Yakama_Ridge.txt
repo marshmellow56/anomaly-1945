@@ -1,0 +1,23 @@
+state={
+	id=189
+	name="STATE_189"
+	resources={
+		aluminium=1
+	}
+
+	history={
+		owner = YKM
+		add_core_of = YKM
+		victory_points = { 6835 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		6835 
+	}
+	manpower=10000
+	state_category=pastoral
+	buildings_max_level_factor=1.000
+}

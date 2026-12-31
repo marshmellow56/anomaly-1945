@@ -1,0 +1,28 @@
+state={
+	id=184
+	name="STATE_184"
+	resources={
+		oil=10
+	}
+
+	history={
+		owner = VDU
+		add_core_of = VDU
+		victory_points = { 8394 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			8394 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		2389 2407 2887 8383 8393 8394 8399 8412 9598 14936 
+	}
+	manpower=150000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,25 @@
+state={
+	id=208
+	name="STATE_208"
+	resources={
+		coal=3
+	}
+
+	history={
+		owner = FHM
+		add_core_of = FHM
+		victory_points = { 4228 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		876 2319 4228 7341 
+	}
+	manpower=150000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

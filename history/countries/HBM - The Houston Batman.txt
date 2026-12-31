@@ -1,0 +1,81 @@
+capital = 239
+
+oob = "horror_HBM"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 0
+
+set_politics = {
+	ruling_party = anomalous
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	anomalous = 100
+}
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	basic_train = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+		}
+	}
+}
+add_manpower = 25000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 1200
+	producer = HBM
+}
+# <<< horror start setup
+
+# >>> horror HBM people and politics
+set_politics = {
+	ruling_party = anomalous
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anomalous = 100
+}
+
+add_ideas = { HM_HBM_day_idea HM_HBM_dark_idea }
+# <<< horror HBM people and politics
+add_ideas = limited_conscription # start law
+
+
+# >>> horror anomaly leader
+recruit_character = HM_HBM_leader
+# <<< horror anomaly leader
+
+# >>> horror anomalous start
+set_technology = {
+	anomalous_creatures = 1
+	aerial_anomalies = 1
+	aquatic_anomalies = 1
+}
+set_grand_doctrine = anomalous_creature_warfare
+HM_anom_designs_aquatic_anomalies = yes
+# <<< horror anomalous start

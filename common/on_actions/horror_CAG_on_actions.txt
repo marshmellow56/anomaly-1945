@@ -1,0 +1,45 @@
+# The California State Government overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = CAG
+				}
+				CAG = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_CAG_started
+							}
+						}
+						set_country_flag = HM_CAG_started
+						set_variable = {
+							HM_CAG_votes = 10
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_weekly_CAG = {
+		effect = {
+			if = {
+				limit = {
+					has_stability > 0.45
+				}
+				add_to_variable = {
+					HM_CAG_votes = 1
+				}
+				clamp_variable = {
+					var = HM_CAG_votes
+					min = 0
+					max = 100
+				}
+			}
+		}
+	}
+
+}
+

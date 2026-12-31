@@ -1,0 +1,29 @@
+state={
+	id=190
+	name="STATE_190"
+	resources={
+		aluminium=12
+		tungsten=2
+		steel=2
+	}
+
+	history={
+		owner = ARC
+		add_core_of = ARC
+		victory_points = { 3058 15 }
+		victory_points = { 3274 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 3
+			air_base = 3
+		}
+	}
+
+	provinces={
+		2044 3058 3274 3379 4247 5344 6649 6680 6707 6714 6740 6746 6758 
+	}
+	manpower=320000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

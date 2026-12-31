@@ -1,0 +1,46 @@
+# The window in which the Cult of the Scarlet God calls one of the servants. Built by dec25/window.py
+scripted_gui = {
+	HM_SCG_servants_ui = {
+		context_type = player_context
+		window_name = "HM_SCG_servants_window"
+
+		visible = {
+			has_country_flag = HM_SCG_choosing
+		}
+
+		effects = {
+			call_needle_click = {
+				clr_country_flag = HM_SCG_choosing
+				set_country_flag = HM_SCG_got_needle
+				HM_SCG_take_needle = yes
+			}
+			call_bride_click = {
+				clr_country_flag = HM_SCG_choosing
+				set_country_flag = HM_SCG_got_bride
+				HM_SCG_take_bride = yes
+			}
+			call_butch_click = {
+				clr_country_flag = HM_SCG_choosing
+				set_country_flag = HM_SCG_got_butch
+				HM_SCG_take_butch = yes
+			}
+			call_hands_click = {
+				clr_country_flag = HM_SCG_choosing
+				set_country_flag = HM_SCG_got_hands
+				HM_SCG_take_hands = yes
+			}
+			call_choir_click = {
+				clr_country_flag = HM_SCG_choosing
+				set_country_flag = HM_SCG_got_choir
+				HM_SCG_take_choir = yes
+			}
+			call_tallow_click = {
+				clr_country_flag = HM_SCG_choosing
+				set_country_flag = HM_SCG_got_tallow
+				HM_SCG_take_tallow = yes
+			}
+		}
+
+		ai_enabled = { always = no }
+	}
+}

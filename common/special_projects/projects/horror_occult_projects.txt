@@ -1,0 +1,166 @@
+# horror: projects of the Occult Research Center. The first two have to be finished before the others open.
+
+sp_occult_containment_protocols = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.small
+	prototype_time = sp_time.prototype.short
+
+	allowed = {
+		has_dlc = "Gotterdammerung"
+	}
+
+	ai_will_do = {
+		base = 20
+	}
+
+	project_output = {
+		country_effects = {
+			HM_get_containment = yes
+		}
+	}
+}
+
+sp_occult_anomalous_weapon_integration = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		has_dlc = "Gotterdammerung"
+	}
+
+	resource_cost = {
+		resources = {
+			steel = 4
+		}
+	}
+
+	ai_will_do = {
+		base = 20
+	}
+
+	project_output = {
+		country_effects = {
+			HM_get_anomalous_infantry = yes
+		}
+	}
+}
+
+sp_occult_anomalous_enhancements = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		has_dlc = "Gotterdammerung"
+	}
+
+	special_project_parent = {
+		sp_occult_containment_protocols
+		sp_occult_anomalous_weapon_integration
+	}
+
+	ai_will_do = {
+		base = 15
+	}
+
+	project_output = {
+		country_effects = {
+			HM_get_enhancements = yes
+		}
+	}
+}
+
+sp_occult_living_armor = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		has_dlc = "Gotterdammerung"
+	}
+
+	special_project_parent = {
+		sp_occult_containment_protocols
+		sp_occult_anomalous_weapon_integration
+	}
+
+	resource_cost = {
+		resources = {
+			steel = 8
+		}
+	}
+
+	ai_will_do = {
+		base = 15
+	}
+
+	project_output = {
+		country_effects = {
+			HM_get_living_armor = yes
+		}
+	}
+}
+
+sp_occult_flying_anomaly_training = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		has_dlc = "Gotterdammerung"
+	}
+
+	special_project_parent = {
+		sp_occult_containment_protocols
+		sp_occult_anomalous_weapon_integration
+	}
+
+	ai_will_do = {
+		base = 12
+	}
+
+	project_output = {
+		country_effects = {
+			HM_get_aerial = yes
+		}
+	}
+}
+
+sp_occult_water_anomaly_training = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		has_dlc = "Gotterdammerung"
+	}
+
+	special_project_parent = {
+		sp_occult_containment_protocols
+		sp_occult_anomalous_weapon_integration
+	}
+
+	ai_will_do = {
+		base = 8
+	}
+
+	project_output = {
+		country_effects = {
+			HM_get_aquatic = yes
+		}
+	}
+}
+

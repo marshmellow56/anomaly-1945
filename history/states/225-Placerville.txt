@@ -1,0 +1,21 @@
+state={
+	id=225
+	name="STATE_225"
+
+	history={
+		owner = CAG
+		add_core_of = CAG
+		victory_points = { 7496 2 }
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		7496 
+	}
+	manpower=30000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

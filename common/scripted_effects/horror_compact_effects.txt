@@ -1,0 +1,112 @@
+# Joining Colorado Command, or the Allies. Built by dec23/compact.py
+HM_join_the_allies = {
+	hidden_effect = {
+		if = {
+			limit = { is_in_faction = yes is_faction_leader = yes }
+			every_other_country = {
+				limit = { is_in_faction_with = ROOT }
+				set_country_flag = HM_comes_along
+			}
+			dismantle_faction = yes
+		}
+		else_if = {
+			limit = { is_in_faction = yes }
+			leave_faction = yes
+		}
+	}
+	USA = {
+		if = {
+			limit = { is_in_faction = no }
+			create_faction_from_template = { template = HM_faction_template_allies name = HM_allies_faction icon = GFX_faction_icon_allies }
+		}
+		if = {
+			limit = { is_faction_leader = yes }
+			add_to_faction = ROOT
+		}
+	}
+	hidden_effect = {
+		every_other_country = {
+			limit = { has_country_flag = HM_comes_along }
+			if = {
+				limit = { is_in_faction = no NOT = { has_war_with = USA } }
+				USA = {
+					if = {
+						limit = { is_faction_leader = yes }
+						add_to_faction = PREV
+					}
+				}
+			}
+			clr_country_flag = HM_comes_along
+		}
+	}
+}
+HM_join_colorado = {
+	if = {
+		limit = { RMG = { is_in_faction_with = USA } }
+		HM_join_the_allies = yes
+	}
+	else = {
+		hidden_effect = {
+			# a leader hands its alliance to another member first
+			if = {
+				limit = { is_in_faction = yes is_faction_leader = yes }
+				if = {
+					limit = { any_other_country = { is_in_faction_with = ROOT is_subject = no } }
+					random_other_country = {
+						limit = { is_in_faction_with = ROOT is_subject = no }
+						set_faction_leader = yes
+					}
+					leave_faction = yes
+				}
+				else = { dismantle_faction = yes }
+			}
+			else_if = {
+				limit = { is_in_faction = yes }
+				leave_faction = yes
+			}
+		}
+		RMG = {
+			if = {
+				limit = { is_in_faction = no }
+				create_faction_from_template = { template = HM_faction_template_west name = HM_WLV_west_faction icon = GFX_faction_logo_generic }
+			}
+			if = {
+				limit = { is_faction_leader = yes }
+				add_to_faction = ROOT
+			}
+		}
+		hidden_effect = { news_event = { id = hm_compact.1 hours = 6 } }
+	}
+}
+# loyal to the Union: the Compact for those who may sign it, then the Allies, and otherwise the road stays open (HM_compact decision)
+HM_join_union = {
+	if = {
+		limit = { HM_colorado_open = yes }
+		HM_join_colorado = yes
+	}
+	else_if = {
+		limit = { HM_allies_near = yes }
+		HM_join_the_allies = yes
+	}
+	else = {
+		set_country_flag = HM_loyal
+	}
+}
+# the same again, under the name that the smaller trees use
+HM_join_union_near = {
+	if = {
+		limit = { HM_colorado_near = yes }
+		HM_join_colorado = yes
+	}
+	else_if = {
+		limit = { HM_allies_near = yes }
+		HM_join_the_allies = yes
+	}
+	else = {
+		set_country_flag = HM_loyal
+	}
+}
+# Colorado Command goes into the Allies with everyone who followed it
+HM_colorado_joins_allies = {
+	HM_join_the_allies = yes
+}

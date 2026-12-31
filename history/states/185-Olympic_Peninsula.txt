@@ -1,0 +1,32 @@
+state={
+	id=185
+	name="STATE_185"
+	resources={
+		tungsten=1
+		steel=1
+	}
+
+	history={
+		owner = WLD
+		add_core_of = WLD
+		victory_points = { 5713 3 }
+		victory_points = { 6681 1 }
+		victory_points = { 2208 1 }
+		buildings = {
+			dockyard = 2
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			5713 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		957 2208 4936 5028 5713 5796 6654 6659 6681 6708 
+	}
+	manpower=145000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

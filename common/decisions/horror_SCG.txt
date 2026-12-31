@@ -1,0 +1,772 @@
+# The Cult of the Scarlet God overhaul. Built by kit/build_kit.py
+HM_SCG_altar_category = {
+	HM_SCG_ritual_again = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_SCG_choosing
+		}
+		complete_effect = {
+			country_event = { id = hm_scg.240 }
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_SCG_off1 = {
+		icon = GFX_decision_generic_arrest
+		cost = 10
+		fire_only_once = no
+		state_target = any_controlled_state
+		on_map_mode = map_and_decisions_view
+		target_trigger = {
+			FROM = {
+				state_population_k > 40
+			}
+		}
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_SCG_off1_tt
+			hidden_effect = {
+				FROM = {
+					add_manpower = -10000
+				}
+			}
+			custom_effect_tooltip = HM_SCG_sac_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 15
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_SCG_off2 = {
+		icon = GFX_decision_generic_arrest
+		cost = 25
+		fire_only_once = no
+		state_target = any_controlled_state
+		on_map_mode = map_and_decisions_view
+		target_trigger = {
+			FROM = {
+				state_population_k > 200
+			}
+		}
+		days_re_enable = 90
+		visible = {
+			has_country_flag = HM_SCG_pit
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_SCG_off2_tt
+			hidden_effect = {
+				FROM = {
+					add_manpower = -60000
+				}
+			}
+			custom_effect_tooltip = HM_SCG_sac_up60_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 60
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			add_stability = -0.01
+		}
+		ai_will_do = {
+			factor = 14
+		}
+	}
+
+	HM_SCG_pris = {
+		icon = GFX_decision_generic_army_support
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = {
+			has_war = yes
+			command_power > 15
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SCG_sac_up40_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 40
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			add_command_power = -15
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_SCG_prev = {
+		icon = GFX_decision_generic_brainwash
+		cost = 30
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_SCG_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SCG_stage2
+						}
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SCG_stage3
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 40
+		days_re_enable = 120
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_SCG_sac_up40_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 40
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			FROM = {
+				add_stability = -0.06
+				add_manpower = -5000
+				add_popularity = {
+					ideology = occult
+					popularity = 0.10
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_SCG_final = {
+		icon = GFX_decision_generic_form_nation
+		cost = 50
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_SCG_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SCG_stage2
+						}
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_SCG_stage3
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 180
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_sac_least150_req
+				NOT = {
+					check_variable = {
+						HM_SCG_sac < 150
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SCG_sac_down150_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = -150
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			FROM = {
+				country_event = {
+					id = hm_scg.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 0
+				has_country_flag = HM_SCG_served
+				NOT = {
+					has_country_flag = HM_SCG_path_god_
+				}
+			}
+		}
+	}
+
+	HM_SCG_mir = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 180
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_sac_least100_req
+				NOT = {
+					check_variable = {
+						HM_SCG_sac < 100
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SCG_sac_down100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = -100
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			add_timed_idea = {
+				idea = HM_SCG_t_mir_idea
+				days = 120
+			}
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 0
+				has_country_flag = HM_SCG_served
+				NOT = {
+					has_country_flag = HM_SCG_path_god_
+				}
+			}
+		}
+	}
+
+	HM_SCG_cast = {
+		icon = GFX_decision_generic_reorganize_irregulars
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 180
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_sac_least50_req
+				NOT = {
+					check_variable = {
+						HM_SCG_sac < 50
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SCG_sac_down50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = -50
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			add_manpower = 20000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_TheFaithful
+					}
+				}
+				set_country_flag = HM_SCG_template_TheFaithful
+				division_template = {
+					name = "The Faithful"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Faithful\" division_template = \"The Faithful\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 0
+				has_country_flag = HM_SCG_served
+				NOT = {
+					has_country_flag = HM_SCG_path_god_
+				}
+			}
+		}
+	}
+
+	HM_SCG_set = {
+		icon = GFX_decision_generic_construction
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_sac_least75_req
+				NOT = {
+					check_variable = {
+						HM_SCG_sac < 75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SCG_sac_down75_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = -75
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 0
+				has_country_flag = HM_SCG_served
+				NOT = {
+					has_country_flag = HM_SCG_path_god_
+				}
+			}
+		}
+	}
+
+	HM_SCG_summon = {
+		icon = GFX_decision_generic_ignite_civil_war
+		cost = 100
+		fire_only_once = yes
+		visible = {
+			has_completed_focus = HM_SCG_r_door
+			NOT = {
+				has_country_flag = HM_SCG_path_god_
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_sac_least1000_req
+				NOT = {
+					check_variable = {
+						HM_SCG_sac < 1000
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_SCG_sac_down1000_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = -1000
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			HM_SCG_take_god_ = yes
+			country_event = {
+				id = hm_scg.241
+			}
+		}
+		ai_will_do = {
+			factor = 200
+		}
+	}
+
+}
+
+HM_SCG_test_category = {
+	HM_SCG_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SCG_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_SCG_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SCG_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SCG_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_SCG_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SCG_test_path_needle = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SCG_path_needle
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_SCG_take_needle = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SCG_test_path_bride = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SCG_path_bride
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_SCG_take_bride = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SCG_test_path_butch = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SCG_path_butch
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_SCG_take_butch = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SCG_test_path_hands = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SCG_path_hands
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_SCG_take_hands = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SCG_test_path_choir = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SCG_path_choir
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_SCG_take_choir = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SCG_test_path_tallow = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SCG_path_tallow
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_SCG_take_tallow = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SCG_test_path_god_ = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_SCG_path_god_
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_SCG_take_god_ = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SCG_test_sac = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_SCG_sac_up500_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 500
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_SCG_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

@@ -1,0 +1,28 @@
+state={
+	id=86
+	name="STATE_86"
+	resources={
+		steel=90
+	}
+
+	history={
+		owner = USA
+		add_core_of = USA
+		victory_points = { 3400 10 }
+		victory_points = { 4516 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		101 1297 1674 2094 2804 3191 3400 3593 3962 4516 4866 5006 5231 6698 14509 14510 14887 14896 
+	}
+	manpower=250000
+	state_category=town
+	buildings_max_level_factor=1.000
+}
+# fewer civilian factories

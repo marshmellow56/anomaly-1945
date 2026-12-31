@@ -1,0 +1,84 @@
+# horror: parts of swimming anomalies. They can be put on ordinary ships as well
+equipment_modules = {
+	limit = { has_dlc = "Man the Guns" }
+
+	anomaly_swim_light = {
+		abbreviation = "aea"
+		category = light_ship_engine
+		sfx = sfx_ui_sd_module_engine
+		add_stats = { fuel_consumption = 0.5 }
+		multiply_stats = { naval_speed = 0.22 build_cost_ic = 0.1 surface_visibility = -0.1 }
+	}
+
+	anomaly_swim_sub = {
+		abbreviation = "aeb"
+		category = sub_ship_engine
+		sfx = sfx_ui_sd_module_engine
+		add_stats = { fuel_consumption = 0.5 }
+		multiply_stats = { naval_speed = 0.2 build_cost_ic = 0.1 sub_visibility = -0.15 }
+	}
+
+	anomaly_swim_heavy = {
+		abbreviation = "aec"
+		category = heavy_ship_engine
+		sfx = sfx_ui_sd_module_engine
+		add_stats = { fuel_consumption = 4 }
+		multiply_stats = { naval_speed = 0.45 build_cost_ic = 0.12 }
+	}
+
+	anomaly_jaws = {
+		abbreviation = "aja"
+		category = ship_light_battery
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { lg_attack = 2.2 build_cost_ic = 120 }
+		add_average_stats = { lg_armor_piercing = 3 }
+	}
+
+	anomaly_great_jaws = {
+		abbreviation = "ajb"
+		category = ship_heavy_battery
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { hg_attack = 21 build_cost_ic = 1450 }
+		multiply_stats = { naval_speed = -0.04 }
+		add_average_stats = { hg_armor_piercing = 38 }
+		add_equipment_type = capital_ship
+	}
+
+	anomaly_tendrils = {
+		abbreviation = "atd"
+		category = ship_torpedo
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { torpedo_attack = 28 build_cost_ic = 130 naval_torpedo_hit_chance_factor = 0.02 }
+	}
+
+	anomaly_tendrils_sub = {
+		abbreviation = "ats"
+		category = ship_torpedo_sub
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { torpedo_attack = 19 build_cost_ic = 100 naval_torpedo_hit_chance_factor = 0.015 }
+	}
+
+	anomaly_spines = {
+		abbreviation = "asp"
+		category = ship_anti_air
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { anti_air_attack = 4 build_cost_ic = 110 }
+		add_equipment_type = anti_air
+	}
+
+	anomaly_lure = {
+		abbreviation = "alu"
+		category = ship_sonar
+		sfx = sfx_ui_sd_module_sonar
+		add_stats = { sub_detection = 13 surface_detection = 3 build_cost_ic = 60 }
+	}
+
+	anomaly_carapace = {
+		abbreviation = "acp"
+		category = ship_heavy_armor
+		sfx = sfx_ui_sd_module_sonar
+		add_stats = { armor_value = 34 naval_torpedo_enemy_critical_chance_factor = -0.15 naval_torpedo_damage_reduction_factor = 0.15 }
+		multiply_stats = { max_strength = 0.12 build_cost_ic = 0.12 naval_speed = -0.03 }
+	}
+
+}

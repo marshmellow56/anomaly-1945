@@ -1,0 +1,296 @@
+# horror: what the special projects of Unit 731 and of the Bureau give. Built by dec26/projects.py
+
+HM_sp_give_hounds = {
+	if = {
+		limit = { NOT = { has_country_flag = HM_sp_hounds_template } }
+		set_country_flag = HM_sp_hounds_template
+		division_template = {
+			name = "Kennel Regiment"
+			regiments = {
+				bio_hound = { x = 0 y = 0 }
+				bio_hound = { x = 0 y = 1 }
+				bio_hound = { x = 0 y = 2 }
+				bio_hound = { x = 1 y = 0 }
+				bio_hound = { x = 1 y = 1 }
+				bio_hound = { x = 1 y = 2 }
+			}
+		}
+	}
+	add_equipment_to_stockpile = {
+		type = living_weapon_equipment_1
+		amount = 300
+		producer = ROOT
+	}
+}
+
+HM_sp_give_walkers = {
+	if = {
+		limit = { NOT = { has_country_flag = HM_sp_walkers_template } }
+		set_country_flag = HM_sp_walkers_template
+		division_template = {
+			name = "Column of the Waking"
+			regiments = {
+				bio_walker = { x = 0 y = 0 }
+				bio_walker = { x = 0 y = 1 }
+				bio_walker = { x = 0 y = 2 }
+				bio_walker = { x = 1 y = 0 }
+				bio_walker = { x = 1 y = 1 }
+				bio_walker = { x = 1 y = 2 }
+				bio_walker = { x = 2 y = 0 }
+				bio_walker = { x = 2 y = 1 }
+				bio_walker = { x = 2 y = 2 }
+			}
+		}
+	}
+	add_equipment_to_stockpile = {
+		type = living_weapon_equipment_1
+		amount = 400
+		producer = ROOT
+	}
+}
+
+HM_sp_give_tall = {
+	if = {
+		limit = { NOT = { has_country_flag = HM_sp_tall_template } }
+		set_country_flag = HM_sp_tall_template
+		division_template = {
+			name = "Tall Patients Regiment"
+			regiments = {
+				bio_giant = { x = 0 y = 0 }
+				bio_giant = { x = 0 y = 1 }
+				bio_giant = { x = 0 y = 2 }
+				bio_walker = { x = 1 y = 0 }
+				bio_walker = { x = 1 y = 1 }
+				bio_walker = { x = 1 y = 2 }
+			}
+		}
+	}
+	add_equipment_to_stockpile = {
+		type = living_weapon_equipment_2
+		amount = 400
+		producer = ROOT
+	}
+}
+
+HM_sp_give_agents = {
+	if = {
+		limit = { NOT = { has_country_flag = HM_sp_agents_template } }
+		set_country_flag = HM_sp_agents_template
+		division_template = {
+			name = "Special Agents Regiment"
+			regiments = {
+				bureau_agent = { x = 0 y = 0 }
+				bureau_agent = { x = 0 y = 1 }
+				bureau_agent = { x = 0 y = 2 }
+				bureau_agent = { x = 1 y = 0 }
+				bureau_agent = { x = 1 y = 1 }
+				bureau_agent = { x = 1 y = 2 }
+			}
+		}
+	}
+	add_equipment_to_stockpile = {
+		type = infantry_equipment
+		amount = 1500
+		producer = ROOT
+	}
+}
+
+HM_sp_give_vessel = {
+	if = {
+		limit = { has_country_flag = HM_IPC_god_kalai }
+		add_ideas = HM_IPC_sp_vessel_kalai
+	}
+	if = {
+		limit = { has_country_flag = HM_IPC_god_gozu }
+		add_ideas = HM_IPC_sp_vessel_gozu
+	}
+	if = {
+		limit = { has_country_flag = HM_IPC_god_nergal }
+		add_ideas = HM_IPC_sp_vessel_nergal
+	}
+}
+
+HM_sp_breakthrough = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		add_breakthrough_points = {
+			specialization = specialization_occult
+			value = 1
+		}
+	}
+}
+
+HM_sp_open_u731_shells = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_IPC_un_c1_project_tt
+	}
+	else = {
+		add_equipment_to_stockpile = {
+			type = artillery_equipment
+			amount = 200
+			producer = ROOT
+		}
+	}
+}
+
+HM_sp_open_u731_suits = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_IPC_un_c6_project_tt
+	}
+	else = {
+		add_ideas = HM_IPC_sp_suits
+	}
+}
+
+HM_sp_open_u731_spray = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_IPC_un_c3_project_tt
+	}
+	else = {
+		set_country_flag = HM_sp_spray
+		air_experience = 25
+		custom_effect_tooltip = HM_sp_tt_opens_the_decision_yellow_rain
+	}
+}
+
+HM_sp_open_u731_strain = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_IPC_un_r2_project_tt
+	}
+	else = {
+		set_country_flag = HM_sp_strain
+		custom_effect_tooltip = HM_sp_tt_opens_the_decision_the_cheerful_sickness
+	}
+}
+
+HM_sp_open_u731_fleas = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_IPC_un_r9_project_tt
+	}
+	else = {
+		set_country_flag = HM_sp_fleas
+		custom_effect_tooltip = HM_sp_tt_opens_the_decision_the_autumn_wind
+	}
+}
+
+HM_sp_open_u731_hounds = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_IPC_un_r5_project_tt
+	}
+	else = {
+		add_tech_bonus = {
+			name = HM_anomalous_research_bonus
+			bonus = 0.5
+			uses = 1
+			category = cat_anomalous
+		}
+	}
+}
+
+HM_sp_open_u731_walkers = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_IPC_un_r6_project_tt
+	}
+	else = {
+		add_tech_bonus = {
+			name = HM_anomalous_research_bonus
+			bonus = 0.5
+			uses = 1
+			category = cat_anomalous
+		}
+	}
+}
+
+HM_sp_open_u731_tall = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_IPC_un_r10_project_tt
+	}
+	else = {
+		add_tech_bonus = {
+			name = HM_anomalous_research_bonus
+			bonus = 0.5
+			uses = 1
+			category = cat_anomalous
+		}
+	}
+}
+
+HM_sp_open_u731_vessel = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_IPC_un_g8_project_tt
+	}
+	else = {
+		HM_sp_give_vessel = yes
+	}
+}
+
+HM_sp_open_hoover_files = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_USA_cli_files_project_tt
+	}
+	else = {
+		add_ideas = HM_USA_sp_engine
+		set_country_flag = HM_sp_files
+		custom_effect_tooltip = HM_sp_tt__the_decision_a_letter_from_the_director
+	}
+}
+
+HM_sp_open_hoover_agents = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_USA_cli_occ2_project_tt
+	}
+	else = {
+		add_tech_bonus = {
+			name = HM_anomalous_research_bonus
+			bonus = 0.5
+			uses = 1
+			category = cat_anomalous
+		}
+	}
+}
+
+HM_sp_open_hoover_voice = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_USA_cli_press_project_tt
+	}
+	else = {
+		add_ideas = HM_USA_sp_voice
+		set_country_flag = HM_sp_voice
+		custom_effect_tooltip = HM_sp_tt_opens_the_decision_a_tune_for_the_enemy
+	}
+}
+
+HM_sp_open_hoover_double = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_USA_cli_world_project_tt
+	}
+	else = {
+		set_country_flag = HM_sp_double
+		custom_effect_tooltip = HM_sp_tt_opens_the_decision_replace_a_minister
+	}
+}
+
+HM_sp_open_hoover_hand = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HM_USA_cli_end_project_tt
+	}
+	else = {
+		add_ideas = HM_USA_sp_hand
+		set_country_flag = HM_sp_hand
+		custom_effect_tooltip = HM_sp_tt_opens_the_decision_one_telephone_call
+	}
+}

@@ -1,0 +1,5297 @@
+# The Cult of the Scarlet God overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_SCG_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = SCG
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_SCG_pol_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 2090
+	}
+
+	focus = {
+		id = HM_SCG_pol_root
+		icon = GFX_focus_HM_SCG_sermon
+		x = 11
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			add_political_power = 75
+			custom_effect_tooltip = HM_SCG_sac_up25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 25
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_p_gate
+		icon = GFX_focus_generic_home_defense
+		prerequisite = {
+			focus = HM_SCG_pol_root
+		}
+		x = 7
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_SCG_p_gate
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_SCG_p_gate
+				}
+			}
+			add_ideas = HM_SCG_p_gate_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_p_cast
+		icon = GFX_focus_generic_immigration
+		prerequisite = {
+			focus = HM_SCG_pol_root
+		}
+		x = 11
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_manpower = 12000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_TheFaithful
+					}
+				}
+				set_country_flag = HM_SCG_template_TheFaithful
+				division_template = {
+					name = "The Faithful"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Faithful\" division_template = \"The Faithful\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+			custom_effect_tooltip = HM_SCG_sac_up25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 25
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_p_ward
+		icon = GFX_focus_generic_field_hostpital
+		prerequisite = {
+			focus = HM_SCG_pol_root
+		}
+		x = 15
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_flesh_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_SCG_flesh_idea
+					add_idea = HM_SCG_fleshb_idea
+				}
+			}
+			add_political_power = 40
+		}
+	}
+
+	focus = {
+		id = HM_SCG_p_page
+		icon = GFX_focus_generic_printing_press
+		prerequisite = {
+			focus = HM_SCG_p_gate
+			focus = HM_SCG_p_cast
+		}
+		x = 9
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_dream_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_SCG_dream_idea
+					add_idea = HM_SCG_dreamb_idea
+				}
+			}
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = HM_SCG_p_prop
+		icon = GFX_focus_generic_sabotage
+		prerequisite = {
+			focus = HM_SCG_p_cast
+			focus = HM_SCG_p_ward
+		}
+		x = 13
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_arms_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_SCG_arms_idea
+					add_idea = HM_SCG_armsb_idea
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_p_prev
+		icon = GFX_focus_generic_happy_cheer
+		prerequisite = {
+			focus = HM_SCG_p_page
+		}
+		prerequisite = {
+			focus = HM_SCG_p_prop
+		}
+		x = 11
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			custom_effect_tooltip = HM_SCG_sac_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 50
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_p_ritual
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = {
+			focus = HM_SCG_p_prev
+		}
+		x = 11
+		y = 4
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 80
+		}
+		completion_reward = {
+			if = {
+				limit = { is_ai = yes }
+				country_event = { id = hm_scg.240 }
+			}
+			else = {
+				hidden_effect = { set_country_flag = HM_SCG_choosing }
+			}
+			custom_effect_tooltip = HM_SCG_p_ritual_say_tt
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_1
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_SCG_p_ritual
+		}
+		x = 11
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_av_is_needle_tt
+				has_country_flag = HM_SCG_got_needle
+			}
+		}
+		allow_branch = {
+			OR = {
+				has_country_flag = HM_SCG_got_needle
+			}
+		}
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_dream_idea
+				}
+				remove_ideas = HM_SCG_dream_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_dreamb_idea
+				}
+				remove_ideas = HM_SCG_dreamb_idea
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PinRegiment
+					}
+				}
+				set_country_flag = HM_SCG_template_PinRegiment
+				division_template = {
+					name = "Pin Regiment"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						recon = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Pin Regiment\" division_template = \"Pin Regiment\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_tai
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_SCG_n_1
+		}
+		x = 4
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 30
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_tai_idea
+			custom_effect_tooltip = HM_SCG_sac_up25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 25
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_pit
+		icon = GFX_focus_generic_mining_industry
+		prerequisite = {
+			focus = HM_SCG_n_1
+		}
+		x = 8
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			set_country_flag = HM_SCG_pit
+			custom_effect_tooltip = HM_SCG_n_pit_say_tt
+			add_ideas = HM_SCG_n_pit_idea
+			custom_effect_tooltip = HM_SCG_sac_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 50
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_hand
+		icon = GFX_focus_generic_advanced_military_studies
+		prerequisite = {
+			focus = HM_SCG_n_1
+		}
+		x = 14
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_hand_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PinRegiment
+					}
+				}
+				set_country_flag = HM_SCG_template_PinRegiment
+				division_template = {
+					name = "Pin Regiment"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						recon = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_thr
+		icon = GFX_focus_generic_phone
+		prerequisite = {
+			focus = HM_SCG_n_1
+		}
+		x = 18
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 30
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_thr_idea
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_lis
+		icon = GFX_focus_generic_fascist_propaganda
+		prerequisite = {
+			focus = HM_SCG_n_tai
+		}
+		x = 3
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_lis_idea
+			add_manpower = 6000
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_sch
+		icon = GFX_focus_generic_education
+		prerequisite = {
+			focus = HM_SCG_n_tai
+		}
+		x = 5
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_sch_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PinRegiment
+					}
+				}
+				set_country_flag = HM_SCG_template_PinRegiment
+				division_template = {
+					name = "Pin Regiment"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						recon = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Pin Regiment\" division_template = \"Pin Regiment\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_lot
+		icon = GFX_focus_generic_election
+		prerequisite = {
+			focus = HM_SCG_n_pit
+		}
+		x = 8
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_SCG_sac_up75_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 75
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			add_ideas = HM_SCG_n_lot_idea
+			add_stability = -0.03
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_pins
+		icon = GFX_goal_generic_small_arms
+		prerequisite = {
+			focus = HM_SCG_n_hand
+		}
+		x = 13
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_pins_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_pain
+		icon = GFX_focus_generic_military_dictatorship
+		prerequisite = {
+			focus = HM_SCG_n_hand
+		}
+		x = 15
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_pain_idea
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_wks
+		icon = GFX_focus_generic_steel_mill
+		prerequisite = {
+			focus = HM_SCG_n_thr
+		}
+		x = 18
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_SCG_n_wks_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_sil
+		icon = GFX_focus_generic_national_security
+		prerequisite = {
+			focus = HM_SCG_n_lis
+		}
+		prerequisite = {
+			focus = HM_SCG_n_sch
+		}
+		x = 4
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_sil_idea
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_moon
+		icon = GFX_focus_generic_nighttime_bombing
+		prerequisite = {
+			focus = HM_SCG_n_lot
+		}
+		x = 8
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			set_country_flag = HM_SCG_moon
+			custom_effect_tooltip = HM_SCG_n_moon_say_tt
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_reg
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = {
+			focus = HM_SCG_n_pins
+		}
+		prerequisite = {
+			focus = HM_SCG_n_pain
+		}
+		x = 14
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PinRegiment
+					}
+				}
+				set_country_flag = HM_SCG_template_PinRegiment
+				division_template = {
+					name = "Pin Regiment"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						recon = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Pin Regiment\" division_template = \"Pin Regiment\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_SCG_n_reg_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_sur
+		icon = GFX_focus_generic_field_hostpital
+		prerequisite = {
+			focus = HM_SCG_n_wks
+		}
+		x = 18
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_flesh_idea
+				}
+				remove_ideas = HM_SCG_flesh_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_fleshb_idea
+				}
+				remove_ideas = HM_SCG_fleshb_idea
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PerfectedBattalion
+					}
+				}
+				set_country_flag = HM_SCG_template_PerfectedBattalion
+				division_template = {
+					name = "Perfected Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						field_hospital = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+			add_ideas = HM_SCG_n_sur_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_pro
+		icon = GFX_focus_generic_soldier_salute
+		prerequisite = {
+			focus = HM_SCG_n_sil
+		}
+		prerequisite = {
+			focus = HM_SCG_n_moon
+		}
+		x = 6
+		y = 9
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_pro_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PinRegiment
+					}
+				}
+				set_country_flag = HM_SCG_template_PinRegiment
+				division_template = {
+					name = "Pin Regiment"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						recon = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Pin Regiment\" division_template = \"Pin Regiment\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+			custom_effect_tooltip = HM_SCG_sac_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 50
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_poi
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_SCG_n_reg
+		}
+		x = 14
+		y = 9
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_poi_idea
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.0
+				uses = 2
+				category = infantry_weapons
+			}
+			army_experience = 30
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_loo
+		icon = GFX_focus_generic_mass_production
+		prerequisite = {
+			focus = HM_SCG_n_sur
+		}
+		x = 18
+		y = 9
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_loo_idea
+			add_manpower = 30000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PerfectedBattalion
+					}
+				}
+				set_country_flag = HM_SCG_template_PerfectedBattalion
+				division_template = {
+					name = "Perfected Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						field_hospital = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Perfected Battalion\" division_template = \"Perfected Battalion\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_n_cap
+		icon = GFX_focus_generic_court
+		prerequisite = {
+			focus = HM_SCG_n_pro
+		}
+		prerequisite = {
+			focus = HM_SCG_n_poi
+		}
+		prerequisite = {
+			focus = HM_SCG_n_loo
+		}
+		x = 11
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 70
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_n_cap_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PinRegiment
+					}
+				}
+				set_country_flag = HM_SCG_template_PinRegiment
+				division_template = {
+					name = "Pin Regiment"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						recon = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = { # fewer
+					division = "name = \"1st Pin Regiment\" division_template = \"Pin Regiment\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Pin Regiment\" division_template = \"Pin Regiment\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PerfectedBattalion
+					}
+				}
+				set_country_flag = HM_SCG_template_PerfectedBattalion
+				division_template = {
+					name = "Perfected Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						field_hospital = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+			}
+			custom_effect_tooltip = HM_SCG_sac_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 100
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_s_bri
+		icon = GFX_focus_generic_royal_wedding
+		prerequisite = {
+			focus = HM_SCG_p_ritual
+		}
+		x = 5
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_av_is_bride_tt
+				has_country_flag = HM_SCG_got_bride
+			}
+		}
+		allow_branch = {
+			OR = {
+				has_country_flag = HM_SCG_got_bride
+			}
+		}
+		offset = {
+			x = 6
+			trigger = {
+				has_country_flag = HM_SCG_got_bride
+			}
+		}
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_dream_idea
+				}
+				remove_ideas = HM_SCG_dream_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_dreamb_idea
+				}
+				remove_ideas = HM_SCG_dreamb_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_flesh_idea
+				}
+				remove_ideas = HM_SCG_flesh_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_fleshb_idea
+				}
+				remove_ideas = HM_SCG_fleshb_idea
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_Bridesmaids
+					}
+				}
+				set_country_flag = HM_SCG_template_Bridesmaids
+				division_template = {
+					name = "Bridesmaids"
+					regiments = {
+						mountaineers = {
+							x = 0
+							y = 0
+						}
+						mountaineers = {
+							x = 0
+							y = 1
+						}
+						mountaineers = {
+							x = 0
+							y = 2
+						}
+						mountaineers = {
+							x = 1
+							y = 0
+						}
+						mountaineers = {
+							x = 1
+							y = 1
+						}
+						mountaineers = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = { # fewer
+					division = "name = \"1st Bridesmaids\" division_template = \"Bridesmaids\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Bridesmaids\" division_template = \"Bridesmaids\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_SCG_s_bri_idea
+			custom_effect_tooltip = HM_SCG_sac_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 100
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_s_but
+		icon = GFX_focus_generic_tank_assault
+		prerequisite = {
+			focus = HM_SCG_p_ritual
+		}
+		x = 7
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_av_is_butch_tt
+				has_country_flag = HM_SCG_got_butch
+			}
+		}
+		allow_branch = {
+			OR = {
+				has_country_flag = HM_SCG_got_butch
+			}
+		}
+		offset = {
+			x = 4
+			trigger = {
+				has_country_flag = HM_SCG_got_butch
+			}
+		}
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_dream_idea
+				}
+				remove_ideas = HM_SCG_dream_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_dreamb_idea
+				}
+				remove_ideas = HM_SCG_dreamb_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_flesh_idea
+				}
+				remove_ideas = HM_SCG_flesh_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_fleshb_idea
+				}
+				remove_ideas = HM_SCG_fleshb_idea
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_TheColdRoomCrew
+					}
+				}
+				set_country_flag = HM_SCG_template_TheColdRoomCrew
+				division_template = {
+					name = "The Cold Room Crew"
+					regiments = {
+						light_armor = {
+							x = 0
+							y = 0
+						}
+						light_armor = {
+							x = 0
+							y = 1
+						}
+						motorized = {
+							x = 1
+							y = 0
+						}
+						motorized = {
+							x = 1
+							y = 1
+						}
+						motorized = {
+							x = 1
+							y = 2
+						}
+						motorized = {
+							x = 2
+							y = 0
+						}
+						motorized = {
+							x = 2
+							y = 1
+						}
+						motorized = {
+							x = 2
+							y = 2
+						}
+					}
+					support = {
+						maintenance_company = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Cold Room Crew\" division_template = \"The Cold Room Crew\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 400
+			}
+			add_ideas = HM_SCG_s_but_idea
+			custom_effect_tooltip = HM_SCG_sac_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 100
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_s_han
+		icon = GFX_focus_generic_population_growth
+		prerequisite = {
+			focus = HM_SCG_p_ritual
+		}
+		x = 9
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_av_is_hands_tt
+				has_country_flag = HM_SCG_got_hands
+			}
+		}
+		allow_branch = {
+			OR = {
+				has_country_flag = HM_SCG_got_hands
+			}
+		}
+		offset = {
+			x = 2
+			trigger = {
+				has_country_flag = HM_SCG_got_hands
+			}
+		}
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_dream_idea
+				}
+				remove_ideas = HM_SCG_dream_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_dreamb_idea
+				}
+				remove_ideas = HM_SCG_dreamb_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_flesh_idea
+				}
+				remove_ideas = HM_SCG_flesh_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_fleshb_idea
+				}
+				remove_ideas = HM_SCG_fleshb_idea
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_TheCrawl
+					}
+				}
+				set_country_flag = HM_SCG_template_TheCrawl
+				division_template = {
+					name = "The Crawl"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 0
+							y = 4
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 4
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = { # fewer
+					division = "name = \"1st The Crawl\" division_template = \"The Crawl\" start_experience_factor = 0.3"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd The Crawl\" division_template = \"The Crawl\" start_experience_factor = 0.3"
+					owner = ROOT
+				}
+			}
+			add_manpower = 40000
+			add_ideas = HM_SCG_s_han_idea
+			custom_effect_tooltip = HM_SCG_sac_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 100
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_s_cho
+		icon = GFX_focus_generic_battleship_guns
+		prerequisite = {
+			focus = HM_SCG_p_ritual
+		}
+		x = 13
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_av_is_choir_tt
+				has_country_flag = HM_SCG_got_choir
+			}
+		}
+		allow_branch = {
+			OR = {
+				has_country_flag = HM_SCG_got_choir
+			}
+		}
+		offset = {
+			x = -2
+			trigger = {
+				has_country_flag = HM_SCG_got_choir
+			}
+		}
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_dream_idea
+				}
+				remove_ideas = HM_SCG_dream_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_dreamb_idea
+				}
+				remove_ideas = HM_SCG_dreamb_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_flesh_idea
+				}
+				remove_ideas = HM_SCG_flesh_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_fleshb_idea
+				}
+				remove_ideas = HM_SCG_fleshb_idea
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PipeBattery
+					}
+				}
+				set_country_flag = HM_SCG_template_PipeBattery
+				division_template = {
+					name = "Pipe Battery"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						artillery_brigade = {
+							x = 2
+							y = 0
+						}
+						artillery_brigade = {
+							x = 2
+							y = 1
+						}
+						artillery_brigade = {
+							x = 2
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						artillery = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Pipe Battery\" division_template = \"Pipe Battery\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 300
+			}
+			add_ideas = HM_SCG_s_cho_idea
+			custom_effect_tooltip = HM_SCG_sac_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 100
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_s_tal
+		icon = GFX_focus_generic_electrification
+		prerequisite = {
+			focus = HM_SCG_p_ritual
+		}
+		x = 15
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_av_is_tallow_tt
+				has_country_flag = HM_SCG_got_tallow
+			}
+		}
+		allow_branch = {
+			OR = {
+				has_country_flag = HM_SCG_got_tallow
+			}
+		}
+		offset = {
+			x = -4
+			trigger = {
+				has_country_flag = HM_SCG_got_tallow
+			}
+		}
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_dream_idea
+				}
+				remove_ideas = HM_SCG_dream_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_dreamb_idea
+				}
+				remove_ideas = HM_SCG_dreamb_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_flesh_idea
+				}
+				remove_ideas = HM_SCG_flesh_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_fleshb_idea
+				}
+				remove_ideas = HM_SCG_fleshb_idea
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_WaxGuard
+					}
+				}
+				set_country_flag = HM_SCG_template_WaxGuard
+				division_template = {
+					name = "Wax Guard"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						field_hospital = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = { # fewer
+					division = "name = \"1st Wax Guard\" division_template = \"Wax Guard\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Wax Guard\" division_template = \"Wax Guard\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_SCG_s_tal_idea
+			add_fuel = 15000
+			custom_effect_tooltip = HM_SCG_sac_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 100
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_r_door
+		icon = GFX_focus_HM_SCG_door
+		prerequisite = {
+			focus = HM_SCG_n_cap
+			focus = HM_SCG_s_bri
+			focus = HM_SCG_s_but
+			focus = HM_SCG_s_han
+			focus = HM_SCG_s_cho
+			focus = HM_SCG_s_tal
+		}
+		x = 11
+		y = 11
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_need_CALIF_tt
+				54 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				98 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				99 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				195 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				196 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				197 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				198 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				109 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				100 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				108 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				212 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				213 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				214 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				215 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				216 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				217 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				218 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		offset = {
+			y = -5
+			trigger = {
+				has_country_flag = HM_SCG_short
+			}
+		}
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_SCG_sac_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 50
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			custom_effect_tooltip = HM_SCG_r_door_say_tt
+		}
+	}
+
+	focus = {
+		id = HM_SCG_go_1
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_SCG_r_door
+		}
+		x = 11
+		y = 12
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_av_godhere_tt
+				has_country_flag = HM_SCG_path_god_
+			}
+		}
+		offset = {
+			y = -5
+			trigger = {
+				has_country_flag = HM_SCG_short
+			}
+		}
+		ai_will_do = {
+			factor = 80
+		}
+		completion_reward = {
+			add_political_power = 200
+			add_war_support = 0.10
+			add_ideas = HM_SCG_go_1_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_go_2
+		icon = GFX_focus_generic_cas_aircraft
+		prerequisite = {
+			focus = HM_SCG_go_1
+		}
+		x = 8
+		y = 13
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		offset = {
+			y = -5
+			trigger = {
+				has_country_flag = HM_SCG_short
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_go_2_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_go_3
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_SCG_go_1
+		}
+		x = 14
+		y = 13
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		offset = {
+			y = -5
+			trigger = {
+				has_country_flag = HM_SCG_short
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_go_3_idea
+			add_manpower = 40000
+		}
+	}
+
+	focus = {
+		id = HM_SCG_go_4
+		icon = GFX_focus_generic_nuclear_development
+		prerequisite = {
+			focus = HM_SCG_go_2
+		}
+		prerequisite = {
+			focus = HM_SCG_go_3
+		}
+		x = 11
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		offset = {
+			y = -5
+			trigger = {
+				has_country_flag = HM_SCG_short
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_go_4_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PerfectedBattalion
+					}
+				}
+				set_country_flag = HM_SCG_template_PerfectedBattalion
+				division_template = {
+					name = "Perfected Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						field_hospital = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = { # fewer
+					division = "name = \"1st Perfected Battalion\" division_template = \"Perfected Battalion\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Perfected Battalion\" division_template = \"Perfected Battalion\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_e_root
+		icon = GFX_goal_generic_production
+		x = 28
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 40
+		}
+	}
+
+	focus = {
+		id = HM_SCG_e_lum
+		icon = GFX_focus_generic_modernize_industry
+		prerequisite = {
+			focus = HM_SCG_e_root
+		}
+		x = 25
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_e_lit
+		icon = GFX_focus_generic_electrification
+		prerequisite = {
+			focus = HM_SCG_e_root
+		}
+		x = 31
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_e_lit_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_e_real
+		icon = GFX_focus_generic_steel_mill
+		prerequisite = {
+			focus = HM_SCG_e_lum
+		}
+		x = 26
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_arms_idea
+				}
+				remove_ideas = HM_SCG_arms_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_SCG_armsb_idea
+				}
+				remove_ideas = HM_SCG_armsb_idea
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_e_lab
+		icon = GFX_focus_generic_advanced_military_studies
+		prerequisite = {
+			focus = HM_SCG_e_lit
+		}
+		x = 30
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_tech_bonus = {
+				name = HM_SCG_research
+				bonus = 1.0
+				uses = 1
+				category = electronics
+				category = rocketry
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_e_nit
+		icon = GFX_focus_generic_mine_warfare
+		prerequisite = {
+			focus = HM_SCG_e_real
+		}
+		x = 24
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_e_nit_idea
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 120
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_e_pal
+		icon = GFX_focus_generic_mass_production
+		prerequisite = {
+			focus = HM_SCG_e_real
+		}
+		prerequisite = {
+			focus = HM_SCG_e_lab
+		}
+		x = 28
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_e_pal_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_e_cat
+		icon = GFX_focus_generic_coffee
+		prerequisite = {
+			focus = HM_SCG_e_lab
+		}
+		x = 32
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_e_cat_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_e_cap
+		icon = GFX_goal_generic_production2
+		prerequisite = {
+			focus = HM_SCG_e_nit
+		}
+		prerequisite = {
+			focus = HM_SCG_e_pal
+		}
+		prerequisite = {
+			focus = HM_SCG_e_cat
+		}
+		x = 28
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_e_cap_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_root
+		icon = GFX_goal_generic_construct_military
+		x = 42
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			HM_learn_creature_warfare = yes
+			army_experience = 25
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 800
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_face
+		icon = GFX_focus_generic_field_hostpital
+		prerequisite = {
+			focus = HM_SCG_m_root
+		}
+		x = 37
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_SCG_flesh_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_SCG_flesh_idea
+					add_idea = HM_SCG_fleshb_idea
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PerfectedBattalion
+					}
+				}
+				set_country_flag = HM_SCG_template_PerfectedBattalion
+				division_template = {
+					name = "Perfected Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						field_hospital = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+			add_ideas = HM_SCG_m_face_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_stu
+		icon = GFX_focus_generic_mountain_training
+		prerequisite = {
+			focus = HM_SCG_m_root
+		}
+		x = 42
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_StairwayGuard
+					}
+				}
+				set_country_flag = HM_SCG_template_StairwayGuard
+				division_template = {
+					name = "Stairway Guard"
+					regiments = {
+						mountaineers = {
+							x = 0
+							y = 0
+						}
+						mountaineers = {
+							x = 0
+							y = 1
+						}
+						motorized = {
+							x = 1
+							y = 0
+						}
+						motorized = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Stairway Guard\" division_template = \"Stairway Guard\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_SCG_m_stu_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_hor
+		icon = GFX_goal_generic_cavalry
+		prerequisite = {
+			focus = HM_SCG_m_root
+		}
+		x = 47
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_RedRiders
+					}
+				}
+				set_country_flag = HM_SCG_template_RedRiders
+				division_template = {
+					name = "Red Riders"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+						cavalry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Red Riders\" division_template = \"Red Riders\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_SCG_m_hor_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_axe
+		icon = GFX_focus_generic_subjugation
+		prerequisite = {
+			focus = HM_SCG_m_face
+		}
+		x = 36
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_m_axe_idea
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_vig
+		icon = GFX_focus_generic_radio_communication
+		prerequisite = {
+			focus = HM_SCG_m_face
+		}
+		x = 38
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_m_vig_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_gun
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = {
+			focus = HM_SCG_m_stu
+		}
+		x = 41
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 150
+			}
+			add_ideas = HM_SCG_m_gun_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_rob
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = {
+			focus = HM_SCG_m_stu
+		}
+		x = 43
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_m_rob_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_TheFaithful
+					}
+				}
+				set_country_flag = HM_SCG_template_TheFaithful
+				division_template = {
+					name = "The Faithful"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Faithful\" division_template = \"The Faithful\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_run
+		icon = GFX_focus_generic_motor_cycle
+		prerequisite = {
+			focus = HM_SCG_m_hor
+		}
+		x = 47
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 250
+			}
+			add_ideas = HM_SCG_m_run_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_con
+		icon = GFX_focus_generic_military_academy
+		prerequisite = {
+			focus = HM_SCG_m_axe
+			focus = HM_SCG_m_vig
+		}
+		prerequisite = {
+			focus = HM_SCG_m_gun
+			focus = HM_SCG_m_rob
+		}
+		x = 42
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_m_con_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PerfectedBattalion
+					}
+				}
+				set_country_flag = HM_SCG_template_PerfectedBattalion
+				division_template = {
+					name = "Perfected Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						field_hospital = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Perfected Battalion\" division_template = \"Perfected Battalion\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_tan
+		icon = GFX_focus_generic_air_bases
+		prerequisite = {
+			focus = HM_SCG_m_run
+		}
+		x = 47
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 2
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 3
+					instant_build = yes
+				}
+			}
+			air_experience = 25
+			add_tech_bonus = {
+				name = air_bonus
+				bonus = 1.0
+				uses = 2
+				category = light_fighter
+				category = cas_bomber
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_a_two
+		icon = GFX_focus_generic_swooping_falcon
+		prerequisite = {
+			focus = HM_SCG_m_tan
+		}
+		x = 47
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_doctrine = new_battlefield_support
+					}
+				}
+				add_doctrine_cost_reduction = { name = HM_doc_new_battlefield_support cost_reduction = 0.5 uses = 1 category = air_doctrine } add_mastery_bonus = { name = HM_doc_new_battlefield_support bonus = 0.25 days = 365 grand_doctrine = new_battlefield_support }
+			}
+			else = {
+				air_experience = 50
+			}
+			add_ideas = HM_SCG_a_two_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_m_cap
+		icon = GFX_focus_generic_soldier_salute
+		prerequisite = {
+			focus = HM_SCG_m_con
+		}
+		x = 42
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_SCG_m_cap_idea
+			army_experience = 30
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_SCG_template_PerfectedBattalion
+					}
+				}
+				set_country_flag = HM_SCG_template_PerfectedBattalion
+				division_template = {
+					name = "Perfected Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+					support = {
+						field_hospital = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Perfected Battalion\" division_template = \"Perfected Battalion\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+			custom_effect_tooltip = HM_SCG_sac_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 50
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_c_root
+		icon = GFX_focus_generic_spread_fascism
+		x = 58
+		y = 0
+		cost = 7
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_SCG_p_ritual
+		}
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_SCG_expand_tt
+			hidden_effect = {
+				set_country_flag = HM_SCG_stage2
+				mark_focus_tree_layout_dirty = yes
+			}
+			hidden_effect = {
+				country_event = {
+					id = hm_scg.202
+					days = 1
+				}
+			}
+			custom_effect_tooltip = HM_SCG_claim_CALIF_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 54
+						}
+					}
+					add_state_claim = 54
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 98
+						}
+					}
+					add_state_claim = 98
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 99
+						}
+					}
+					add_state_claim = 99
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 195
+						}
+					}
+					add_state_claim = 195
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 196
+						}
+					}
+					add_state_claim = 196
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 197
+						}
+					}
+					add_state_claim = 197
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 198
+						}
+					}
+					add_state_claim = 198
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 109
+						}
+					}
+					add_state_claim = 109
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 100
+						}
+					}
+					add_state_claim = 100
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 108
+						}
+					}
+					add_state_claim = 108
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 212
+						}
+					}
+					add_state_claim = 212
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 213
+						}
+					}
+					add_state_claim = 213
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 214
+						}
+					}
+					add_state_claim = 214
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 215
+						}
+					}
+					add_state_claim = 215
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 216
+						}
+					}
+					add_state_claim = 216
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 217
+						}
+					}
+					add_state_claim = 217
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 218
+						}
+					}
+					add_state_claim = 218
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 219
+						}
+					}
+					add_state_claim = 219
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 220
+						}
+					}
+					add_state_claim = 220
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 221
+						}
+					}
+					add_state_claim = 221
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 222
+						}
+					}
+					add_state_claim = 222
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 223
+						}
+					}
+					add_state_claim = 223
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 224
+						}
+					}
+					add_state_claim = 224
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 225
+						}
+					}
+					add_state_claim = 225
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 226
+						}
+					}
+					add_state_claim = 226
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 227
+						}
+					}
+					add_state_claim = 227
+				}
+			}
+			add_war_support = 0.05
+			custom_effect_tooltip = HM_SCG_sac_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 50
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_c_la
+		icon = GFX_focus_generic_urban_training
+		prerequisite = {
+			focus = HM_SCG_c_root
+		}
+		x = 54
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = CLA
+					NOT = {
+						has_war_with = CLA
+					}
+					NOT = {
+						CLA = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = CLA
+				}
+				has_war_with = CLA
+				CLA = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = CLA
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { CLA = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = CLA ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = CLA
+					NOT = {
+						has_war_with = CLA
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CLA
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_c_pl
+		icon = GFX_focus_generic_low_cost_housing
+		prerequisite = {
+			focus = HM_SCG_c_root
+		}
+		x = 58
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = PLV
+					NOT = {
+						has_war_with = PLV
+					}
+					NOT = {
+						PLV = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = CAG
+					NOT = {
+						has_war_with = CAG
+					}
+					NOT = {
+						CAG = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = PLV
+				}
+				has_war_with = PLV
+				PLV = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = CAG
+				}
+				has_war_with = CAG
+				CAG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = PLV
+		will_lead_to_war_with = CAG
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { PLV = { is_in_faction = yes } CAG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = PLV ratio < 0.5 } strength_ratio = { tag = CAG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = PLV
+					NOT = {
+						has_war_with = PLV
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PLV
+				}
+			}
+			if = {
+				limit = {
+					country_exists = CAG
+					NOT = {
+						has_war_with = CAG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CAG
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_c_odd
+		icon = GFX_focus_generic_befriend_mapuche
+		prerequisite = {
+			focus = HM_SCG_c_root
+		}
+		x = 62
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = BWK
+					NOT = {
+						has_war_with = BWK
+					}
+					NOT = {
+						BWK = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = OJV
+					NOT = {
+						has_war_with = OJV
+					}
+					NOT = {
+						OJV = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = SPT
+					NOT = {
+						has_war_with = SPT
+					}
+					NOT = {
+						SPT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = BWK
+				}
+				has_war_with = BWK
+				BWK = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = OJV
+				}
+				has_war_with = OJV
+				OJV = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = SPT
+				}
+				has_war_with = SPT
+				SPT = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = BWK
+		will_lead_to_war_with = OJV
+		will_lead_to_war_with = SPT
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { BWK = { is_in_faction = yes } OJV = { is_in_faction = yes } SPT = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = BWK ratio < 0.5 } strength_ratio = { tag = OJV ratio < 0.5 } strength_ratio = { tag = SPT ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = BWK
+					NOT = {
+						has_war_with = BWK
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BWK
+				}
+			}
+			if = {
+				limit = {
+					country_exists = OJV
+					NOT = {
+						has_war_with = OJV
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = OJV
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SPT
+					NOT = {
+						has_war_with = SPT
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = SPT
+				}
+			}
+			add_ideas = HM_SCG_c_odd_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_c_bow
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = {
+			focus = HM_SCG_c_la
+		}
+		x = 53
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_CLA = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_av_harbor_tt
+				any_owned_state = {
+					naval_base > 0
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+					naval_base > 0
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			navy_experience = 20
+			add_tech_bonus = {
+				name = HM_SCG_navy
+				bonus = 1.0
+				uses = 1
+				category = dd_tech
+				category = ss_tech
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_c_sf
+		icon = GFX_focus_generic_western_pacific
+		prerequisite = {
+			focus = HM_SCG_c_la
+			focus = HM_SCG_c_pl
+		}
+		x = 57
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			if = { limit = { has_completed_focus = HM_SCG_c_la } HM_dealt_CLA = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_SCG_c_pl } HM_dealt_CAG = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_SCG_c_pl } HM_dealt_PLV = yes } # conquest lock
+			OR = {
+				AND = {
+					country_exists = IPC
+					NOT = {
+						has_war_with = IPC
+					}
+					NOT = {
+						IPC = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = IPC
+				}
+				has_war_with = IPC
+				IPC = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = IPC
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { IPC = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = IPC ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = IPC
+					NOT = {
+						has_war_with = IPC
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = IPC
+				}
+			}
+			add_ideas = HM_SCG_c_sf_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_c_nor
+		icon = GFX_focus_generic_mountain_training
+		prerequisite = {
+			focus = HM_SCG_c_pl
+			focus = HM_SCG_c_odd
+		}
+		x = 61
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			if = { limit = { has_completed_focus = HM_SCG_c_pl } HM_dealt_CAG = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_SCG_c_pl } HM_dealt_PLV = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_SCG_c_odd } HM_dealt_BWK = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_SCG_c_odd } HM_dealt_OJV = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_SCG_c_odd } HM_dealt_SPT = yes } # conquest lock
+			OR = {
+				AND = {
+					country_exists = JKS
+					NOT = {
+						has_war_with = JKS
+					}
+					NOT = {
+						JKS = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = BRW
+					NOT = {
+						has_war_with = BRW
+					}
+					NOT = {
+						BRW = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = MBR
+					NOT = {
+						has_war_with = MBR
+					}
+					NOT = {
+						MBR = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = JKS
+				}
+				has_war_with = JKS
+				JKS = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = BRW
+				}
+				has_war_with = BRW
+				BRW = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = MBR
+				}
+				has_war_with = MBR
+				MBR = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = JKS
+		will_lead_to_war_with = BRW
+		will_lead_to_war_with = MBR
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { JKS = { is_in_faction = yes } BRW = { is_in_faction = yes } MBR = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = JKS ratio < 0.5 } strength_ratio = { tag = BRW ratio < 0.5 } strength_ratio = { tag = MBR ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = JKS
+					NOT = {
+						has_war_with = JKS
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = JKS
+				}
+			}
+			if = {
+				limit = {
+					country_exists = BRW
+					NOT = {
+						has_war_with = BRW
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BRW
+				}
+			}
+			if = {
+				limit = {
+					country_exists = MBR
+					NOT = {
+						has_war_with = MBR
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = MBR
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_c_und
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_SCG_c_odd
+		}
+		x = 64
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			HM_dealt_BWK = yes # conquest lock
+			HM_dealt_OJV = yes # conquest lock
+			HM_dealt_SPT = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = LMU
+					NOT = {
+						has_war_with = LMU
+					}
+					NOT = {
+						LMU = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = KWS
+					NOT = {
+						has_war_with = KWS
+					}
+					NOT = {
+						KWS = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = LMU
+				}
+				has_war_with = LMU
+				LMU = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = KWS
+				}
+				has_war_with = KWS
+				KWS = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = LMU
+		will_lead_to_war_with = KWS
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { LMU = { is_in_faction = yes } KWS = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = LMU ratio < 0.5 } strength_ratio = { tag = KWS ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = LMU
+					NOT = {
+						has_war_with = LMU
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = LMU
+				}
+			}
+			if = {
+				limit = {
+					country_exists = KWS
+					NOT = {
+						has_war_with = KWS
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = KWS
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_c_core
+		icon = GFX_focus_generic_annex_country
+		prerequisite = {
+			focus = HM_SCG_c_sf
+		}
+		prerequisite = {
+			focus = HM_SCG_c_nor
+		}
+		x = 59
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_IPC = yes # conquest lock
+			HM_dealt_BRW = yes # conquest lock
+			HM_dealt_JKS = yes # conquest lock
+			HM_dealt_MBR = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_need_CALIF_tt
+				54 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				98 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				99 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				195 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				196 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				197 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				198 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				109 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				100 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				108 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				212 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				213 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				214 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				215 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				216 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				217 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				218 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_SCG_core_CALIF_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						HM_region_calif = yes
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+					add_core_of = ROOT
+				}
+			}
+			add_stability = 0.08
+			add_political_power = 100
+			custom_effect_tooltip = HM_SCG_sac_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 100
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+			custom_effect_tooltip = HM_SCG_expand_tt
+			hidden_effect = {
+				set_country_flag = HM_SCG_open3
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_c_dre
+		icon = GFX_focus_generic_population_growth
+		prerequisite = {
+			focus = HM_SCG_c_nor
+		}
+		prerequisite = {
+			focus = HM_SCG_c_und
+		}
+		x = 63
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		available = { # conquest lock
+			HM_dealt_BRW = yes # conquest lock
+			HM_dealt_JKS = yes # conquest lock
+			HM_dealt_MBR = yes # conquest lock
+			HM_dealt_KWS = yes # conquest lock
+			HM_dealt_LMU = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			add_manpower = 50000
+			add_ideas = HM_SCG_c_dre_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_w_root
+		icon = GFX_focus_generic_railroad
+		x = 76
+		y = 0
+		cost = 7
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		allow_branch = {
+			has_country_flag = HM_SCG_open3
+		}
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_SCG_expand_tt
+			hidden_effect = {
+				set_country_flag = HM_SCG_stage3
+				mark_focus_tree_layout_dirty = yes
+			}
+			hidden_effect = {
+				country_event = {
+					id = hm_scg.203
+					days = 1
+				}
+			}
+			custom_effect_tooltip = HM_SCG_claim_COAST_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 41
+						}
+					}
+					add_state_claim = 41
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 28
+						}
+					}
+					add_state_claim = 28
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 135
+						}
+					}
+					add_state_claim = 135
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 105
+						}
+					}
+					add_state_claim = 105
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 190
+						}
+					}
+					add_state_claim = 190
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 187
+						}
+					}
+					add_state_claim = 187
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 186
+						}
+					}
+					add_state_claim = 186
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 188
+						}
+					}
+					add_state_claim = 188
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 189
+						}
+					}
+					add_state_claim = 189
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 191
+						}
+					}
+					add_state_claim = 191
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 193
+						}
+					}
+					add_state_claim = 193
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 194
+						}
+					}
+					add_state_claim = 194
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 210
+						}
+					}
+					add_state_claim = 210
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 211
+						}
+					}
+					add_state_claim = 211
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 136
+						}
+					}
+					add_state_claim = 136
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 192
+						}
+					}
+					add_state_claim = 192
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 185
+						}
+					}
+					add_state_claim = 185
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 228
+						}
+					}
+					add_state_claim = 228
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 229
+						}
+					}
+					add_state_claim = 229
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 230
+						}
+					}
+					add_state_claim = 230
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 231
+						}
+					}
+					add_state_claim = 231
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 232
+						}
+					}
+					add_state_claim = 232
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 233
+						}
+					}
+					add_state_claim = 233
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 234
+						}
+					}
+					add_state_claim = 234
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 235
+						}
+					}
+					add_state_claim = 235
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 236
+						}
+					}
+					add_state_claim = 236
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 237
+						}
+					}
+					add_state_claim = 237
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 238
+						}
+					}
+					add_state_claim = 238
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 242
+						}
+					}
+					add_state_claim = 242
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 243
+						}
+					}
+					add_state_claim = 243
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 244
+						}
+					}
+					add_state_claim = 244
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 245
+						}
+					}
+					add_state_claim = 245
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 246
+						}
+					}
+					add_state_claim = 246
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 209
+						}
+					}
+					add_state_claim = 209
+				}
+			}
+			custom_effect_tooltip = HM_SCG_sac_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 50
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_w_ang
+		icon = GFX_focus_generic_africa_defense
+		prerequisite = {
+			focus = HM_SCG_w_root
+		}
+		x = 72
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = ARC
+					NOT = {
+						has_war_with = ARC
+					}
+					NOT = {
+						ARC = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = WAG
+					NOT = {
+						has_war_with = WAG
+					}
+					NOT = {
+						WAG = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = ORG
+					NOT = {
+						has_war_with = ORG
+					}
+					NOT = {
+						ORG = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = ARC
+				}
+				has_war_with = ARC
+				ARC = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = WAG
+				}
+				has_war_with = WAG
+				WAG = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = ORG
+				}
+				has_war_with = ORG
+				ORG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = ARC
+		will_lead_to_war_with = WAG
+		will_lead_to_war_with = ORG
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { ARC = { is_in_faction = yes } WAG = { is_in_faction = yes } ORG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = ARC ratio < 0.5 } strength_ratio = { tag = WAG ratio < 0.5 } strength_ratio = { tag = ORG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = ARC
+					NOT = {
+						has_war_with = ARC
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ARC
+				}
+			}
+			if = {
+				limit = {
+					country_exists = WAG
+					NOT = {
+						has_war_with = WAG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = WAG
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ORG
+					NOT = {
+						has_war_with = ORG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ORG
+				}
+			}
+			add_ideas = HM_SCG_w_ang_idea
+		}
+	}
+
+	focus = {
+		id = HM_SCG_w_pal
+		icon = GFX_focus_generic_modernize_industry
+		prerequisite = {
+			focus = HM_SCG_w_ang
+		}
+		x = 71
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
+			HM_dealt_ARC = yes # conquest lock
+			HM_dealt_ORG = yes # conquest lock
+			HM_dealt_WAG = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			custom_effect_tooltip = HM_SCG_goals_COAST_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = HM_SCG_sac_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_SCG_sac = 50
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+				HM_SCG_bars = yes
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_w_atm
+		icon = GFX_focus_generic_nuclear_development
+		prerequisite = {
+			focus = HM_SCG_w_ang
+		}
+		x = 75
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		available = { # conquest lock
+			HM_dealt_ARC = yes # conquest lock
+			HM_dealt_ORG = yes # conquest lock
+			HM_dealt_WAG = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			add_research_slot = 1
+			add_tech_bonus = {
+				name = HM_SCG_research
+				bonus = 1.0
+				uses = 2
+				category = nuclear
+				category = rocketry
+			}
+		}
+	}
+
+	focus = {
+		id = HM_SCG_w_cst
+		icon = GFX_focus_generic_annex_country
+		prerequisite = {
+			focus = HM_SCG_w_pal
+		}
+		prerequisite = {
+			focus = HM_SCG_w_atm
+		}
+		x = 72
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_coast = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_need_COAST_tt
+				41 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				28 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_SCG_core_COAST_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						HM_region_coast = yes
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+					add_core_of = ROOT
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_SCG_own
+		icon = GFX_focus_generic_league_of_nations
+		prerequisite = {
+			focus = HM_SCG_w_cst
+		}
+		x = 72
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_SCG_av_human_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_free_hand_tt
+			hidden_effect = {
+				HM_take_free_hand = yes
+			}
+			add_political_power = 100
+			add_war_support = 0.05
+		}
+	}
+
+}
+

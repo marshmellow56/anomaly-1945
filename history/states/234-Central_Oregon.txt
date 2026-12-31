@@ -1,0 +1,24 @@
+state={
+	id=234
+	name="STATE_234"
+
+	history={
+		owner = DLC
+		add_core_of = DLC
+		add_claim_by = ORG
+		victory_points = { 4146 3 }
+		victory_points = { 7003 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		415 1846 2028 4146 6973 7003 
+	}
+	manpower=30000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

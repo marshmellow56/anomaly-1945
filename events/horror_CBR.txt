@@ -1,0 +1,216 @@
+# The Chupacabra overhaul. Built by kit/build_kit.py
+add_namespace = hm_cbr
+country_event = {
+	id = hm_cbr.220
+	title = hm_cbr.220.t
+	desc = hm_cbr.220.d
+	picture = GFX_report_event_generic_calm_farmers
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_cbr.220.a
+		ai_chance = {
+			base = 45
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_cbr.220.b
+		ai_chance = {
+			base = 55
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_cbr.11
+	title = hm_cbr.11.t
+	desc = hm_cbr.11.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_cbr.11.a
+		ai_chance = {
+			base = 50
+		}
+		add_manpower = -5000
+		add_stability = -0.05
+		custom_effect_tooltip = HM_CBR_blood_up20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CBR_blood = 20
+			}
+			clamp_variable = {
+				var = HM_CBR_blood
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_cbr.11.b
+		ai_chance = {
+			base = 30
+		}
+		custom_effect_tooltip = HM_CBR_brood_down25_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CBR_brood = -25
+			}
+			clamp_variable = {
+				var = HM_CBR_brood
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_CBR_blood_up30_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CBR_blood = 30
+			}
+			clamp_variable = {
+				var = HM_CBR_blood
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.03
+	}
+
+	option = {
+		name = hm_cbr.11.c
+		ai_chance = {
+			base = 20
+		}
+		add_stability = -0.10
+		army_experience = 15
+		custom_effect_tooltip = HM_CBR_blood_up12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CBR_blood = 12
+			}
+			clamp_variable = {
+				var = HM_CBR_blood
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_cbr.12
+	title = hm_cbr.12.t
+	desc = hm_cbr.12.d
+	picture = GFX_report_event_generic_research_lab
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_cbr.12.a
+		ai_chance = {
+			base = 55
+		}
+		add_stability = 0.06
+		add_political_power = 30
+	}
+
+	option = {
+		name = hm_cbr.12.b
+		ai_chance = {
+			base = 45
+		}
+		add_tech_bonus = {
+			name = HM_CBR_research
+			bonus = 1.0
+			uses = 1
+			category = industry
+			category = electronics
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_cbr.202
+	title = hm_cbr.202.t
+	desc = hm_cbr.202.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_cbr.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_cbr.203
+	title = hm_cbr.203.t
+	desc = hm_cbr.203.d
+	picture = GFX_report_event_soldiers_marching
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_cbr.203.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

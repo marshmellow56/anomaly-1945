@@ -1,0 +1,25 @@
+air_wings = {
+	37 = {
+		small_plane_airframe_1 = { owner = "USA" amount = 75 version_name = "Fighter" }
+		small_plane_cas_airframe_1 = { owner = "USA" amount = 30 version_name = "Attack Plane" }
+		medium_plane_airframe_1 = { owner = "USA" amount = 25 version_name = "Medium Bomber" }
+		small_plane_naval_bomber_airframe_1 = { owner = "USA" amount = 60 version_name = "Torpedo Bomber" }
+		cv_small_plane_airframe_1 = { owner = "USA" amount = 60 version_name = "Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = "USA" amount = 60 version_name = "Carrier Torpedo Bomber" }
+	}
+	43 = {
+		small_plane_airframe_1 = { owner = "USA" amount = 75 version_name = "Fighter" }
+		small_plane_cas_airframe_1 = { owner = "USA" amount = 30 version_name = "Attack Plane" }
+		medium_plane_airframe_1 = { owner = "USA" amount = 25 version_name = "Medium Bomber" }
+	}
+	48 = {
+		small_plane_airframe_1 = { owner = "USA" amount = 75 version_name = "Fighter" }
+		small_plane_cas_airframe_1 = { owner = "USA" amount = 30 version_name = "Attack Plane" }
+		medium_plane_airframe_1 = { owner = "USA" amount = 25 version_name = "Medium Bomber" }
+	}
+	51 = {
+		small_plane_airframe_1 = { owner = "USA" amount = 75 version_name = "Fighter" }
+		small_plane_cas_airframe_1 = { owner = "USA" amount = 30 version_name = "Attack Plane" }
+		medium_plane_airframe_1 = { owner = "USA" amount = 25 version_name = "Medium Bomber" }
+	}
+}

@@ -1,0 +1,83 @@
+# The Reichskommissariat overhaul. Built by kit/build_kit.py
+HM_RSA_coast_category = {
+	scripted_gui = HM_RSA_coast_ui
+	icon = GFX_decision_category_power_struggle
+	priority = 100
+	allowed = {
+		original_tag = RSA
+	}
+
+	visible = {
+		NOT = {
+			has_country_flag = HM_RSA_path_rebel
+		}
+		NOT = {
+			has_country_flag = HM_RSA_turning
+		}
+		OR = {
+			NOT = {
+				has_country_flag = HM_RSA_coast_quiet
+			}
+			AND = {
+				NOT = {
+					has_country_flag = HM_RSA_ss_broken
+				}
+				NOT = {
+					has_country_flag = HM_RSA_ss_rule
+				}
+			}
+			has_country_flag = HM_RSA_phase1
+		}
+	}
+
+}
+
+HM_RSA_council_category = {
+	icon = GFX_decision_category_power_struggle
+	priority = 95
+	allowed = {
+		original_tag = RSA
+	}
+
+	visible = {
+		NOT = {
+			has_country_flag = HM_RSA_path_rebel
+		}
+		NOT = {
+			has_country_flag = HM_RSA_turning
+		}
+		has_country_flag = HM_RSA_phase1
+	}
+
+}
+
+HM_RSA_division_category = {
+	icon = GFX_decision_category_generic_industry
+	priority = 90
+	allowed = {
+		original_tag = RSA
+	}
+
+	visible = {
+		has_completed_focus = HM_RSA_dv_root
+		NOT = {
+			has_country_flag = HM_RSA_path_rebel
+		}
+	}
+
+}
+
+HM_RSA_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = RSA
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

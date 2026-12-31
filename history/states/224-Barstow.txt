@@ -1,0 +1,26 @@
+state={
+	id=224
+	name="STATE_224"
+	resources={
+		steel=1
+	}
+
+	history={
+		owner = BRW
+		add_core_of = BRW
+		add_claim_by = CAG
+		victory_points = { 7923 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		7923 
+	}
+	manpower=25000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

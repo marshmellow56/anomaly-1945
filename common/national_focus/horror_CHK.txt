@@ -1,0 +1,1407 @@
+# Cherokee Nation overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_CHK_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = CHK
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_CHK_pol_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 1440
+	}
+
+	focus = {
+		id = HM_CHK_pol_root
+		icon = GFX_focus_generic_printing_press
+		x = 5
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			add_political_power = 60
+			add_ideas = HM_CHK_pol_root_idea
+		}
+	}
+
+	focus = {
+		id = HM_CHK_a1
+		icon = GFX_focus_generic_vote
+		prerequisite = {
+			focus = HM_CHK_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_CHK_b1
+			focus = HM_CHK_c1
+			focus = HM_CHK_d1
+			focus = HM_CHK_e1
+			focus = HM_CHK_f1
+		}
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_CHK_take_a = yes
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_CHK_prob1_idea
+					add_idea = HM_CHK_prob1b_idea
+				}
+			}
+			add_stability = 0.06
+			add_political_power = 30
+		}
+	}
+
+	focus = {
+		id = HM_CHK_a2
+		icon = GFX_focus_generic_home_defense
+		prerequisite = {
+			focus = HM_CHK_a1
+		}
+		x = 0
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_a2_idea
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = HM_CHK_a3
+		icon = GFX_focus_generic_military_dictatorship
+		prerequisite = {
+			focus = HM_CHK_a2
+		}
+		x = 0
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_CHK_nearunion_tt
+			hidden_effect = {
+				HM_join_union_near = yes
+			}
+			add_ideas = HM_CHK_a3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_CHK_template_CherokeeMountedRifles
+					}
+				}
+				set_country_flag = HM_CHK_template_CherokeeMountedRifles
+				division_template = {
+					name = "Cherokee Mounted Rifles"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+						cavalry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Cherokee Mounted Rifles\" division_template = \"Cherokee Mounted Rifles\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_CHK_b1
+		icon = GFX_focus_generic_court
+		prerequisite = {
+			focus = HM_CHK_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_CHK_a1
+			focus = HM_CHK_c1
+			focus = HM_CHK_d1
+			focus = HM_CHK_e1
+			focus = HM_CHK_f1
+		}
+		x = 2
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			HM_CHK_take_b = yes
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_CHK_prob1_idea
+					add_idea = HM_CHK_prob1b_idea
+				}
+			}
+			add_stability = 0.06
+		}
+	}
+
+	focus = {
+		id = HM_CHK_b2
+		icon = GFX_focus_generic_forest_brothers
+		prerequisite = {
+			focus = HM_CHK_b1
+		}
+		x = 2
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_b2_idea
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HM_CHK_b3
+		icon = GFX_focus_generic_sympathetic_judges
+		prerequisite = {
+			focus = HM_CHK_b2
+		}
+		x = 2
+		y = 4
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_b3_idea
+			add_political_power = 75
+		}
+	}
+
+	focus = {
+		id = HM_CHK_c1
+		icon = GFX_focus_generic_universal_suffrage
+		prerequisite = {
+			focus = HM_CHK_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_CHK_a1
+			focus = HM_CHK_b1
+			focus = HM_CHK_d1
+			focus = HM_CHK_e1
+			focus = HM_CHK_f1
+		}
+		x = 4
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			HM_CHK_take_c = yes
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_CHK_prob1_idea
+					add_idea = HM_CHK_prob1b_idea
+				}
+			}
+			add_stability = 0.06
+			add_political_power = 30
+		}
+	}
+
+	focus = {
+		id = HM_CHK_c2
+		icon = GFX_focus_generic_freedom_council
+		prerequisite = {
+			focus = HM_CHK_c1
+		}
+		x = 4
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_c2_idea
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = HM_CHK_c3
+		icon = GFX_focus_generic_treaty
+		prerequisite = {
+			focus = HM_CHK_c2
+		}
+		x = 4
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_CHK_nearunion_tt
+			hidden_effect = {
+				HM_join_union_near = yes
+			}
+			add_ideas = HM_CHK_c3_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_CHK_d1
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		prerequisite = {
+			focus = HM_CHK_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_CHK_a1
+			focus = HM_CHK_b1
+			focus = HM_CHK_c1
+			focus = HM_CHK_e1
+			focus = HM_CHK_f1
+		}
+		x = 6
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 6
+		}
+		completion_reward = {
+			HM_CHK_take_d = yes
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_CHK_prob1_idea
+					add_idea = HM_CHK_prob1b_idea
+				}
+			}
+			add_stability = 0.05
+			add_manpower = 2000
+		}
+	}
+
+	focus = {
+		id = HM_CHK_d2
+		icon = GFX_focus_generic_self_management
+		prerequisite = {
+			focus = HM_CHK_d1
+		}
+		x = 6
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_d2_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_CHK_d3
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		prerequisite = {
+			focus = HM_CHK_d2
+		}
+		x = 6
+		y = 4
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_d3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_CHK_template_CherokeeMountedRifles
+					}
+				}
+				set_country_flag = HM_CHK_template_CherokeeMountedRifles
+				division_template = {
+					name = "Cherokee Mounted Rifles"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+						cavalry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Cherokee Mounted Rifles\" division_template = \"Cherokee Mounted Rifles\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_CHK_e1
+		icon = GFX_focus_generic_fascist_propaganda
+		prerequisite = {
+			focus = HM_CHK_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_CHK_a1
+			focus = HM_CHK_b1
+			focus = HM_CHK_c1
+			focus = HM_CHK_d1
+			focus = HM_CHK_f1
+		}
+		x = 8
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			HM_CHK_take_e = yes
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_CHK_prob1_idea
+					add_idea = HM_CHK_prob1b_idea
+				}
+			}
+			add_war_support = 0.08
+		}
+	}
+
+	focus = {
+		id = HM_CHK_e2
+		icon = GFX_focus_generic_conference
+		prerequisite = {
+			focus = HM_CHK_e1
+		}
+		x = 8
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_e2_idea
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+			}
+		}
+	}
+
+	focus = {
+		id = HM_CHK_e3
+		icon = GFX_focus_generic_spread_fascism
+		prerequisite = {
+			focus = HM_CHK_e2
+		}
+		x = 8
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_e3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_CHK_template_CherokeeMountedRifles
+					}
+				}
+				set_country_flag = HM_CHK_template_CherokeeMountedRifles
+				division_template = {
+					name = "Cherokee Mounted Rifles"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+						cavalry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Cherokee Mounted Rifles\" division_template = \"Cherokee Mounted Rifles\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_CHK_f1
+		icon = GFX_focus_generic_national_security
+		prerequisite = {
+			focus = HM_CHK_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_CHK_a1
+			focus = HM_CHK_b1
+			focus = HM_CHK_c1
+			focus = HM_CHK_d1
+			focus = HM_CHK_e1
+		}
+		x = 10
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 3
+		}
+		completion_reward = {
+			HM_CHK_take_f = yes
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_CHK_prob1_idea
+					add_idea = HM_CHK_prob1b_idea
+				}
+			}
+			add_war_support = 0.05
+			add_stability = -0.03
+		}
+	}
+
+	focus = {
+		id = HM_CHK_f2
+		icon = GFX_focus_generic_nighttime_bombing
+		prerequisite = {
+			focus = HM_CHK_f1
+		}
+		x = 10
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_f2_idea
+			add_manpower = 4000
+		}
+	}
+
+	focus = {
+		id = HM_CHK_f3
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_CHK_f2
+		}
+		x = 10
+		y = 4
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_f3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_CHK_template_CompanyoftheFortyFifth
+					}
+				}
+				set_country_flag = HM_CHK_template_CompanyoftheFortyFifth
+				division_template = {
+					name = "Company of the Forty-Fifth"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						artillery_brigade = {
+							x = 2
+							y = 0
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Company of the Forty-Fifth\" division_template = \"Company of the Forty-Fifth\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_CHK_union
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_CHK_a3
+			focus = HM_CHK_b3
+			focus = HM_CHK_c3
+			focus = HM_CHK_d3
+			focus = HM_CHK_e3
+			focus = HM_CHK_f3
+		}
+		x = 5
+		y = 5
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob1_idea
+				}
+				remove_ideas = HM_CHK_prob1_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob1b_idea
+				}
+				remove_ideas = HM_CHK_prob1b_idea
+			}
+			add_political_power = 75
+			add_ideas = HM_CHK_union_idea
+			add_manpower = 5000
+		}
+	}
+
+	focus = {
+		id = HM_CHK_w1
+		icon = GFX_focus_generic_provoke_border_clashes
+		prerequisite = {
+			focus = HM_CHK_union
+		}
+		x = 5
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = OKG
+					NOT = {
+						has_war_with = OKG
+					}
+					NOT = {
+						OKG = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = OKG
+				}
+				has_war_with = OKG
+				OKG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = OKG
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { OKG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = OKG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = OKG
+					NOT = {
+						has_war_with = OKG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = OKG
+				}
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_CHK_reg1
+		icon = GFX_goal_generic_major_war
+		prerequisite = {
+			focus = HM_CHK_w1
+		}
+		x = 5
+		y = 7
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
+			HM_dealt_OKG = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			custom_effect_tooltip = HM_CHK_claim_S_OK_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 61
+						}
+					}
+					add_state_claim = 61
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 130
+						}
+					}
+					add_state_claim = 130
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 152
+						}
+					}
+					add_state_claim = 152
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 153
+						}
+					}
+					add_state_claim = 153
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 154
+						}
+					}
+					add_state_claim = 154
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 155
+						}
+					}
+					add_state_claim = 155
+				}
+			}
+			custom_effect_tooltip = HM_CHK_goals_S_OK_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						any_owned_state = {
+							HM_region_s_ok = yes
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_CHK_reg2
+		icon = GFX_focus_generic_annex_country_2
+		prerequisite = {
+			focus = HM_CHK_reg1
+		}
+		x = 5
+		y = 8
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_s_ok = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_CHK_need_S_OK_tt
+				61 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				130 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				152 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				153 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				154 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				155 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_open_breakthrough_state = yes
+			custom_effect_tooltip = HM_CHK_core_S_OK_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = {
+							HM_region_s_ok = yes
+						}
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						HM_region_s_ok = yes
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+					add_core_of = ROOT
+				}
+			}
+			add_stability = 0.08
+			add_political_power = 100
+			add_manpower = 8000
+		}
+	}
+
+	focus = {
+		id = HM_CHK_own
+		icon = GFX_focus_generic_league_of_nations
+		prerequisite = {
+			focus = HM_CHK_reg2
+		}
+		x = 5
+		y = 9
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CHK_av_human_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_free_hand_tt
+			hidden_effect = {
+				HM_take_free_hand = yes
+			}
+			add_political_power = 100
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_CHK_m1
+		icon = GFX_focus_generic_public_works
+		x = 12
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 40
+		}
+	}
+
+	focus = {
+		id = HM_CHK_m2
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_CHK_m1
+		}
+		x = 13
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob2_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_CHK_prob2_idea
+					add_idea = HM_CHK_prob2b_idea
+				}
+			}
+			add_research_slot = 1
+			add_tech_bonus = {
+				name = HM_CHK_research
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+
+	focus = {
+		id = HM_CHK_m3
+		icon = GFX_focus_generic_field_hostpital
+		prerequisite = {
+			focus = HM_CHK_m2
+		}
+		x = 12
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_m3_idea
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = HM_CHK_m4
+		icon = GFX_focus_generic_low_cost_housing
+		prerequisite = {
+			focus = HM_CHK_m3
+		}
+		x = 13
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob2_idea
+				}
+				remove_ideas = HM_CHK_prob2_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_CHK_prob2b_idea
+				}
+				remove_ideas = HM_CHK_prob2b_idea
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_CHK_m4_idea
+			add_manpower = 5000
+		}
+	}
+
+	focus = {
+		id = HM_CHK_n1
+		icon = GFX_focus_generic_radio_communication
+		x = 16
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_n1_idea
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_CHK_n2
+		icon = GFX_focus_generic_phone
+		prerequisite = {
+			focus = HM_CHK_n1
+		}
+		x = 17
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_n2_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_CHK_n3
+		icon = GFX_focus_generic_cryptologic_bomb
+		prerequisite = {
+			focus = HM_CHK_n1
+		}
+		x = 15
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_n3_idea
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = HM_CHK_n4
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_CHK_n3
+		}
+		x = 15
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_n4_idea
+		}
+	}
+
+	focus = {
+		id = HM_CHK_s1
+		icon = GFX_focus_generic_education
+		x = 20
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_s1_idea
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = HM_CHK_s2
+		icon = GFX_focus_generic_rubber
+		prerequisite = {
+			focus = HM_CHK_s1
+		}
+		x = 19
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_s2_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_CHK_s3
+		icon = GFX_focus_generic_happy_cheer
+		prerequisite = {
+			focus = HM_CHK_s1
+		}
+		x = 21
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_CHK_s3_idea
+			add_political_power = 50
+		}
+	}
+
+}
+

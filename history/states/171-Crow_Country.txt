@@ -1,0 +1,26 @@
+state={
+	id=171
+	name="STATE_171"
+	resources={
+		coal=4
+		chromium=2
+	}
+
+	history={
+		owner = CRW
+		add_core_of = CRW
+		victory_points = { 5282 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		1253 1372 2206 4842 5282 5491 6914 6957 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

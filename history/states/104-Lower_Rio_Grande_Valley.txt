@@ -1,0 +1,28 @@
+state={
+	id=104
+	name="STATE_104"
+	resources={
+		oil=3
+	}
+
+	history={
+		owner = RRG
+		add_core_of = RRG
+		victory_points = { 1133 5 }
+		victory_points = { 8542 2 }
+		victory_points = { 1826 1 }
+		victory_points = { 8520 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		663 1133 1826 2975 4129 4906 8520 8534 8542 8547 8548 14939 
+	}
+	manpower=265000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

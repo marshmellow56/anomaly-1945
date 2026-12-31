@@ -1,0 +1,230 @@
+# The Skunk Ape overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_SKA_smell_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.15
+				political_power_factor = -0.3
+				conscription_factor = -0.35
+				trade_opinion_factor = -0.25
+			}
+		}
+		HM_SKA_smellb_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.075
+				political_power_factor = -0.15
+				conscription_factor = -0.175
+				trade_opinion_factor = -0.125
+			}
+		}
+		HM_SKA_flood_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.3
+				production_speed_buildings_factor = -0.3
+				army_speed_factor = -0.15
+				supply_consumption_factor = 0.15
+			}
+		}
+		HM_SKA_floodb_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.15
+				production_speed_buildings_factor = -0.15
+				army_speed_factor = -0.075
+				supply_consumption_factor = 0.075
+			}
+		}
+		HM_SKA_rule_troop_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.5
+				enemy_attrition = 0.1
+				recon_factor = 0.2
+				sickness_chance = -0.25
+			}
+		}
+		HM_SKA_rule_bull_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.12
+				breakthrough_factor = 0.12
+				army_strength_factor = 0.08
+				stability_factor = -0.05
+			}
+		}
+		HM_SKA_p_bea_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.2
+				consumer_goods_factor = -0.05
+			}
+		}
+		HM_SKA_p_roa_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_to_others = -25
+				enemy_army_speed_factor = -0.08
+				propaganda_mission_factor = 0.2
+			}
+		}
+		HM_SKA_p_cap_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.2
+				army_core_defence_factor = 0.12
+				sickness_chance = -0.2
+			}
+		}
+		HM_SKA_e_boat_idea = {
+			picture = generic_naval_invasion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				river_crossing_factor = 0.25
+				supply_consumption_factor = -0.12
+			}
+		}
+		HM_SKA_e_mil_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.3
+			}
+		}
+		HM_SKA_e_cap_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+			}
+		}
+		HM_SKA_m_wind_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.1
+				breakthrough_factor = 0.1
+				max_dig_in_factor = 0.15
+			}
+		}
+		HM_SKA_m_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				equipment_capture_factor = 0.15
+				army_org_factor = 0.08
+			}
+		}
+		HM_SKA_c_thi_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.1
+			}
+		}
+	}
+
+}
+

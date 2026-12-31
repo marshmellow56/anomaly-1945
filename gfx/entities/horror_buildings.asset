@@ -1,0 +1,22 @@
+# horror: the Occult Research Center on the map, with the model of the land warfare facility
+entity = {
+	name = "building_occult_facility"
+	pdxmesh = "building_land_facility"
+
+	default_state = "idle"
+	state = { name = "idle"
+		event = { time = 0.1 node="lamp" particle = "lamp_yellow_particle" }
+	}
+}
+
+entity = {
+	name = "building_occult_facility_destroyed"
+	pdxmesh = "building_land_facility_destroyed"
+
+	default_state = "destroyed"
+	state = { name = "destroyed"
+		event = { time = 0.1 node="smoke" particle = "bunker_smoke_effect" }
+		event = { time = 0.1 node="fire1" particle = "ship_damaged_smoke_particle" }
+		event = { time = 0.1 node="fire2" particle = "ship_damaged_smoke_particle" }
+	}
+}

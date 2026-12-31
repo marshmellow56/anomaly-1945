@@ -1,0 +1,28 @@
+state={
+	id=62
+	name="STATE_62"
+	resources={
+		tungsten=1
+		aluminium=2
+	}
+
+	history={
+		owner = CSA
+		add_core_of = CSA
+		victory_points = { 5680 10 }
+		victory_points = { 5497 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 2
+		}
+	}
+
+	provinces={
+		30 380 1224 1315 1379 1573 1967 2051 2118 2269 2370 2781 3133 3208 3664 3761 4534 4619 4898 5163 5497 5579 5622 5625 5647 5680 7775 7778 7796 7800 7803 7809 7819 7822 7835 7837 7839 7843 7850 7861 7862 7881 7889 7947 
+	}
+	manpower=1100000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

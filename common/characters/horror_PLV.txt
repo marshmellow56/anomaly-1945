@@ -1,0 +1,406 @@
+# Pleasant Valley overhaul. Built by kit/build_kit.py
+characters = {
+	HM_PLV_dorothy = {
+		name = HM_PLV_dorothy
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_PLV_dorothy
+				small = GFX_portrait_HM_PLV_dorothy_small
+			}
+			army = {
+				large = GFX_portrait_HM_PLV_dorothy
+				small = GFX_portrait_HM_PLV_dorothy_small
+			}
+			navy = {
+				large = GFX_portrait_HM_PLV_dorothy
+				small = GFX_portrait_HM_PLV_dorothy_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_PLV_dorothy_political_advisor
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PLV_greene = {
+		name = HM_PLV_greene
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_PLV_greene
+				small = GFX_portrait_HM_PLV_greene_small
+			}
+			army = {
+				large = GFX_portrait_HM_PLV_greene
+				small = GFX_portrait_HM_PLV_greene_small
+			}
+			navy = {
+				large = GFX_portrait_HM_PLV_greene
+				small = GFX_portrait_HM_PLV_greene_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_PLV_greene_political_advisor
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PLV_birch = {
+		name = HM_PLV_birch
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_02
+				small = GFX_portrait_generic_europe_male_02_small
+			}
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_PLV_coach = {
+		name = HM_PLV_coach
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_PLV_coach
+				small = GFX_portrait_HM_PLV_coach_small
+			}
+			army = {
+				large = GFX_portrait_HM_PLV_coach
+				small = GFX_portrait_HM_PLV_coach_small
+			}
+			navy = {
+				large = GFX_portrait_HM_PLV_coach
+				small = GFX_portrait_HM_PLV_coach_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_PLV_coach_high_command
+			ledger = army
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { army_regrouping_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { inspirational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_PLV_skip = {
+		name = HM_PLV_skip
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_PLV_skip
+				small = GFX_portrait_HM_PLV_skip_small
+			}
+			army = {
+				large = GFX_portrait_HM_PLV_skip
+				small = GFX_portrait_HM_PLV_skip_small
+			}
+			navy = {
+				large = GFX_portrait_HM_PLV_skip
+				small = GFX_portrait_HM_PLV_skip_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_PLV_skip_theorist
+			ledger = army
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PLV_m_mailman = {
+		name = HM_PLV_m_mailman
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_05
+				small = GFX_portrait_generic_europe_male_05_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_PLV_m_mailman_political_advisor
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { head_of_intelligence }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PLV_m_grocer = {
+		name = HM_PLV_m_grocer
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_PLV_m_grocer_political_advisor
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { quartermaster_general }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PLV_m_librar = {
+		name = HM_PLV_m_librar
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_12
+				small = GFX_portrait_generic_europe_female_12_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_12
+				small = GFX_portrait_generic_europe_female_12_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_12
+				small = GFX_portrait_generic_europe_female_12_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_PLV_m_librar_political_advisor
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PLV_m_pastor = {
+		name = HM_PLV_m_pastor
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_PLV_m_pastor_political_advisor
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PLV_m_teach = {
+		name = HM_PLV_m_teach
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_02
+				small = GFX_portrait_generic_europe_female_02_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_PLV_m_teach_theorist
+			ledger = army
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { superior_firepower_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PLV_m_scout = {
+		name = HM_PLV_m_scout
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_2
+				small = GFX_Portrait_USA_Generic_land_2_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_PLV_m_scout_army_chief
+			ledger = army
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { army_chief_morale_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PLV_m_crop = {
+		name = HM_PLV_m_crop
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_australia_male_03
+				small = GFX_portrait_generic_australia_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_australia_male_03
+				small = GFX_portrait_generic_australia_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_australia_male_03
+				small = GFX_portrait_generic_australia_male_03_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_PLV_m_crop_air_chief
+			ledger = air
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { air_chief_ground_support_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_PLV_m_fire = {
+		name = HM_PLV_m_fire
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_PLV_m_fire_high_command
+			ledger = army
+			allowed = {
+				original_tag = PLV
+			}
+			traits = { army_entrenchment_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

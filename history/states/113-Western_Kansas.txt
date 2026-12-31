@@ -1,0 +1,30 @@
+state={
+	id=113
+	name="STATE_113"
+	resources={
+		oil=10
+	}
+
+	history={
+		owner = HOR
+		add_core_of = HOR
+		victory_points = { 3700 5 }
+		victory_points = { 219 3 }
+		victory_points = { 7711 2 }
+		victory_points = { 1972 2 }
+		victory_points = { 5896 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		155 219 239 313 474 496 621 1376 1586 1742 1785 1972 2155 2184 2562 2569 2711 2759 2923 3032 3075 3448 3495 3581 3700 4665 4755 4818 5409 5613 5896 7489 7550 7569 7603 7607 7621 7643 7681 7704 7707 7711 7712 7738 7754 7771 7782 
+	}
+	manpower=500000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

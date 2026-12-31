@@ -1,0 +1,209 @@
+capital = 148
+
+oob = "horror_SHC"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 0
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	neutrality = 100
+}
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	support_weapons = 1
+	paratroopers = 1
+	marines = 1
+	tech_mountaineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	basic_train = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	mechanical_computing = 1
+	basic_fortification_tech = 1
+	coastal_fort_tech_1 = 1
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		armor_tech_1 = 1
+		engine_tech_1 = 1
+	}
+	else = {
+		set_technology = {
+			gwtank = 1
+			basic_light_tank = 1
+			improved_light_tank = 1
+			basic_heavy_tank = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = {
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		sonar = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		basic_cruiser_armor_scheme = 1
+		early_ship_hull_heavy = 1
+		basic_ship_hull_heavy = 1
+		basic_heavy_armor_scheme = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_light_shell = 1
+		basic_heavy_battery = 1
+		basic_heavy_shell = 1
+		basic_torpedo = 1
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		mtg_transport = 1
+	}
+	else = {
+		set_technology = {
+			early_destroyer = 1
+			basic_destroyer = 1
+			early_light_cruiser = 1
+			basic_light_cruiser = 1
+			early_heavy_cruiser = 1
+			basic_heavy_cruiser = 1
+			early_battlecruiser = 1
+			early_battleship = 1
+			basic_battleship = 1
+			early_carrier = 1
+			basic_carrier = 1
+			early_submarine = 1
+			basic_submarine = 1
+			transport = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		bba_early_transport_plane = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		iw_medium_airframe = 1
+		basic_medium_airframe = 1
+		iw_large_airframe = 1
+		basic_large_airframe = 1
+		early_bombs = 1
+		armor_piercing_bombs = 1
+		air_torpedoe_1 = 1
+		aa_lmg = 1
+		engines_1 = 1
+		engines_2 = 1
+		range_improvements = 1
+		aircraft_construction = 1
+	}
+	else = {
+		set_technology = {
+			early_transport_plane = 1
+			early_fighter = 1
+			cv_early_fighter = 1
+			fighter1 = 1
+			cv_fighter1 = 1
+			CAS1 = 1
+			cv_CAS1 = 1
+			naval_bomber1 = 1
+			cv_naval_bomber1 = 1
+			early_bomber = 1
+			heavy_fighter1 = 1
+			tactical_bomber1 = 1
+			strategic_bomber1 = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "La Resistance" }
+	set_technology = {
+		armored_car1 = 1
+	}
+}
+add_manpower = 8000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_1
+	amount = 200
+	producer = SHC
+}
+# <<< horror start setup
+
+# >>> horror SHC people and politics
+set_politics = {
+	ruling_party = anomalous
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anomalous = 72
+	libertarian = 14
+	occult = 8
+	neutrality = 6
+}
+
+recruit_character = HM_SHC_lyle
+recruit_character = HM_SHC_mama
+recruit_character = HM_SHC_bigboy
+recruit_character = HM_SHC_dell
+recruit_character = HM_SHC_deputy
+recruit_character = HM_SHC_faye
+recruit_character = HM_SHC_m_uncle
+recruit_character = HM_SHC_m_aunt
+recruit_character = HM_SHC_m_gas
+recruit_character = HM_SHC_m_twin
+recruit_character = HM_SHC_m_mech
+recruit_character = HM_SHC_m_hunt
+add_ideas = { HM_SHC_small_idea HM_SHC_smell_idea HM_SHC_saw_idea HM_SHC_house_idea }
+set_major = yes
+# <<< horror SHC people and politics
+add_ideas = limited_conscription # start law
+
+
+# >>> horror anomaly leader
+recruit_character = HM_SHC_leader
+# <<< horror anomaly leader
+
+# >>> horror anomalous start
+set_technology = {
+	anomalous_creatures = 1
+}
+# <<< horror anomalous start

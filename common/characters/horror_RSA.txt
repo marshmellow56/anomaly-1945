@@ -1,0 +1,1453 @@
+# The Reichskommissariat overhaul. Built by kit/build_kit.py
+characters = {
+	HM_RSA_rundstedt = {
+		name = HM_RSA_rundstedt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_gerd_von_rundstedt
+				small = GFX_portrait_GER_gerd_von_rundstedt_small
+			}
+			army = {
+				large = GFX_portrait_GER_gerd_von_rundstedt
+				small = GFX_portrait_GER_gerd_von_rundstedt_small
+			}
+			navy = {
+				large = GFX_portrait_GER_gerd_von_rundstedt
+				small = GFX_portrait_GER_gerd_von_rundstedt_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { defensive_doctrine career_officer }
+			skill = 5
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 5
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_donitz = {
+		name = HM_RSA_donitz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_karl_donitz
+				small = GFX_portrait_GER_karl_donitz_small
+			}
+			army = {
+				large = GFX_portrait_GER_karl_donitz
+				small = GFX_portrait_GER_karl_donitz_small
+			}
+			navy = {
+				large = GFX_portrait_GER_karl_donitz
+				small = GFX_portrait_GER_karl_donitz_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_RSA_donitz_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = RSA
+			}
+			traits = { navy_chief_commerce_raiding_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_louis = {
+		name = HM_RSA_louis
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_louis
+				small = GFX_portrait_HM_RSA_louis_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_louis
+				small = GFX_portrait_HM_RSA_louis_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_louis
+				small = GFX_portrait_HM_RSA_louis_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_best = {
+		name = HM_RSA_best
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_best
+				small = GFX_portrait_HM_RSA_best_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_best
+				small = GFX_portrait_HM_RSA_best_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_best
+				small = GFX_portrait_HM_RSA_best_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_wiligut = {
+		name = HM_RSA_wiligut
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_wiligut
+				small = GFX_portrait_HM_RSA_wiligut_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_wiligut
+				small = GFX_portrait_HM_RSA_wiligut_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_wiligut
+				small = GFX_portrait_HM_RSA_wiligut_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_allfather = {
+		name = HM_RSA_allfather
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_allfather
+				small = GFX_portrait_HM_RSA_allfather_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_allfather
+				small = GFX_portrait_HM_RSA_allfather_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_allfather
+				small = GFX_portrait_HM_RSA_allfather_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_puller = {
+		name = HM_RSA_puller
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_puller
+				small = GFX_portrait_HM_RSA_puller_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_puller
+				small = GFX_portrait_HM_RSA_puller_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_puller
+				small = GFX_portrait_HM_RSA_puller_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_darden = {
+		name = HM_RSA_darden
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_darden
+				small = GFX_portrait_HM_RSA_darden_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_darden
+				small = GFX_portrait_HM_RSA_darden_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_darden
+				small = GFX_portrait_HM_RSA_darden_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_daniels = {
+		name = HM_RSA_daniels
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_daniels
+				small = GFX_portrait_HM_RSA_daniels_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_daniels
+				small = GFX_portrait_HM_RSA_daniels_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_daniels
+				small = GFX_portrait_HM_RSA_daniels_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_johns = {
+		name = HM_RSA_johns
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_johns
+				small = GFX_portrait_HM_RSA_johns_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_johns
+				small = GFX_portrait_HM_RSA_johns_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_johns
+				small = GFX_portrait_HM_RSA_johns_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_beal = {
+		name = HM_RSA_beal
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_beal
+				small = GFX_portrait_HM_RSA_beal_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_beal
+				small = GFX_portrait_HM_RSA_beal_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_beal
+				small = GFX_portrait_HM_RSA_beal_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_moranda = {
+		name = HM_RSA_moranda
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_moranda
+				small = GFX_portrait_HM_RSA_moranda_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_moranda
+				small = GFX_portrait_HM_RSA_moranda_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_moranda
+				small = GFX_portrait_HM_RSA_moranda_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_barth = {
+		name = HM_RSA_barth
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_07
+				small = GFX_portrait_generic_europe_male_07_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_wendt = {
+		name = HM_RSA_wendt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_14
+				small = GFX_portrait_generic_europe_male_14_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RSA_blaskowitz = {
+		name = HM_RSA_blaskowitz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_portrait_GER_johannes_blaskowitz_small
+			}
+			army = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_portrait_GER_johannes_blaskowitz_small
+			}
+			navy = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_portrait_GER_johannes_blaskowitz_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_RSA_blaskowitz_army_chief
+			ledger = army
+			allowed = {
+				original_tag = RSA
+			}
+			traits = { army_chief_defensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_kesselring = {
+		name = HM_RSA_kesselring
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_albert_kesselring
+				small = GFX_portrait_GER_albert_kesselring_small
+			}
+			army = {
+				large = GFX_portrait_GER_albert_kesselring
+				small = GFX_portrait_GER_albert_kesselring_small
+			}
+			navy = {
+				large = GFX_portrait_GER_albert_kesselring
+				small = GFX_portrait_GER_albert_kesselring_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_RSA_kesselring_high_command
+			ledger = army
+			allowed = {
+				original_tag = RSA
+			}
+			traits = { army_regrouping_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { offensive_doctrine career_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_manteuffel = {
+		name = HM_RSA_manteuffel
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_hasso_von_manteuffel
+				small = GFX_portrait_GER_hasso_von_manteuffel_small
+			}
+			army = {
+				large = GFX_portrait_GER_hasso_von_manteuffel
+				small = GFX_portrait_GER_hasso_von_manteuffel_small
+			}
+			navy = {
+				large = GFX_portrait_GER_hasso_von_manteuffel
+				small = GFX_portrait_GER_hasso_von_manteuffel_small
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_nehring = {
+		name = HM_RSA_nehring
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_walther_nehring
+				small = GFX_portrait_GER_walther_nehring_small
+			}
+			army = {
+				large = GFX_portrait_GER_walther_nehring
+				small = GFX_portrait_GER_walther_nehring_small
+			}
+			navy = {
+				large = GFX_portrait_GER_walther_nehring
+				small = GFX_portrait_GER_walther_nehring_small
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader trait_reckless }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_heinrici = {
+		name = HM_RSA_heinrici
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_gotthard_heinrici
+				small = GFX_portrait_GER_gotthard_heinrici_small
+			}
+			army = {
+				large = GFX_portrait_GER_gotthard_heinrici
+				small = GFX_portrait_GER_gotthard_heinrici_small
+			}
+			navy = {
+				large = GFX_portrait_GER_gotthard_heinrici
+				small = GFX_portrait_GER_gotthard_heinrici_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious career_officer }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_hausser = {
+		name = HM_RSA_hausser
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_paul_hausser
+				small = GFX_portrait_GER_paul_hausser_small
+			}
+			army = {
+				large = GFX_portrait_GER_paul_hausser
+				small = GFX_portrait_GER_paul_hausser_small
+			}
+			navy = {
+				large = GFX_portrait_GER_paul_hausser
+				small = GFX_portrait_GER_paul_hausser_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_RSA_hausser_high_command
+			ledger = army
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_ss_broken
+				}
+			}
+			traits = { army_armored_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader harsh_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_kammler = {
+		name = HM_RSA_kammler
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_kammler
+				small = GFX_portrait_HM_RSA_kammler_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_kammler
+				small = GFX_portrait_HM_RSA_kammler_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_kammler
+				small = GFX_portrait_HM_RSA_kammler_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_RSA_kammler_political_advisor
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_ss_broken
+				}
+			}
+			traits = { armaments_organizer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_sievers = {
+		name = HM_RSA_sievers
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_RSA_sievers
+				small = GFX_portrait_HM_RSA_sievers_small
+			}
+			army = {
+				large = GFX_portrait_HM_RSA_sievers
+				small = GFX_portrait_HM_RSA_sievers_small
+			}
+			navy = {
+				large = GFX_portrait_HM_RSA_sievers
+				small = GFX_portrait_HM_RSA_sievers_small
+			}
+		}
+		advisor = {
+			cost = 75
+			slot = political_advisor
+			idea_token = HM_RSA_sievers_political_advisor
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_ss_broken
+				}
+			}
+			traits = { fascist_demagogue }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_speer = {
+		name = HM_RSA_speer
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_albert_speer
+				small = GFX_portrait_GER_albert_speer_small
+			}
+			army = {
+				large = GFX_portrait_GER_albert_speer
+				small = GFX_portrait_GER_albert_speer_small
+			}
+			navy = {
+				large = GFX_portrait_GER_albert_speer
+				small = GFX_portrait_GER_albert_speer_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_RSA_speer_political_advisor
+			allowed = {
+				original_tag = RSA
+			}
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_braun = {
+		name = HM_RSA_braun
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_wernher_von_braun
+				small = GFX_portrait_GER_wernher_von_braun_small
+			}
+			army = {
+				large = GFX_portrait_GER_wernher_von_braun
+				small = GFX_portrait_GER_wernher_von_braun_small
+			}
+			navy = {
+				large = GFX_portrait_GER_wernher_von_braun
+				small = GFX_portrait_GER_wernher_von_braun_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_RSA_braun_political_advisor
+			allowed = {
+				original_tag = RSA
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_ardenne = {
+		name = HM_RSA_ardenne
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_manfred_von_ardenne
+				small = GFX_portrait_GER_manfred_von_ardenne_small
+			}
+			army = {
+				large = GFX_portrait_GER_manfred_von_ardenne
+				small = GFX_portrait_GER_manfred_von_ardenne_small
+			}
+			navy = {
+				large = GFX_portrait_GER_manfred_von_ardenne
+				small = GFX_portrait_GER_manfred_von_ardenne_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_RSA_ardenne_political_advisor
+			allowed = {
+				original_tag = RSA
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_kammhuber = {
+		name = HM_RSA_kammhuber
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_ernsteberhard_hell
+				small = GFX_portrait_GER_ernsteberhard_hell_small
+			}
+			army = {
+				large = GFX_portrait_GER_ernsteberhard_hell
+				small = GFX_portrait_GER_ernsteberhard_hell_small
+			}
+			navy = {
+				large = GFX_portrait_GER_ernsteberhard_hell
+				small = GFX_portrait_GER_ernsteberhard_hell_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_RSA_kammhuber_air_chief
+			ledger = air
+			allowed = {
+				original_tag = RSA
+			}
+			traits = { air_chief_reform_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_carls = {
+		name = HM_RSA_carls
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_rolf_carls
+				small = GFX_portrait_GER_rolf_carls_small
+			}
+			army = {
+				large = GFX_portrait_GER_rolf_carls
+				small = GFX_portrait_GER_rolf_carls_small
+			}
+			navy = {
+				large = GFX_portrait_GER_rolf_carls
+				small = GFX_portrait_GER_rolf_carls_small
+			}
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_weichs = {
+		name = HM_RSA_weichs
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_maximilian_von_weichs
+				small = GFX_portrait_GER_maximilian_von_weichs_small
+			}
+			army = {
+				large = GFX_portrait_GER_maximilian_von_weichs
+				small = GFX_portrait_GER_maximilian_von_weichs_small
+			}
+			navy = {
+				large = GFX_portrait_GER_maximilian_von_weichs
+				small = GFX_portrait_GER_maximilian_von_weichs_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_RSA_weichs_army_chief
+			ledger = army
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { army_chief_planning_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_hoth = {
+		name = HM_RSA_hoth
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_hermann_hoth
+				small = GFX_portrait_GER_hermann_hoth_small
+			}
+			army = {
+				large = GFX_portrait_GER_hermann_hoth
+				small = GFX_portrait_GER_hermann_hoth_small
+			}
+			navy = {
+				large = GFX_portrait_GER_hermann_hoth
+				small = GFX_portrait_GER_hermann_hoth_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_RSA_hoth_high_command
+			ledger = army
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { army_cavalry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_reinhardt = {
+		name = HM_RSA_reinhardt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_georghans_reinhardt
+				small = GFX_portrait_GER_georghans_reinhardt_small
+			}
+			army = {
+				large = GFX_portrait_GER_georghans_reinhardt
+				small = GFX_portrait_GER_georghans_reinhardt_small
+			}
+			navy = {
+				large = GFX_portrait_GER_georghans_reinhardt
+				small = GFX_portrait_GER_georghans_reinhardt_small
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader career_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_schulz = {
+		name = HM_RSA_schulz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_friedrich_schulz
+				small = GFX_portrait_GER_friedrich_schulz_small
+			}
+			army = {
+				large = GFX_portrait_GER_friedrich_schulz
+				small = GFX_portrait_GER_friedrich_schulz_small
+			}
+			navy = {
+				large = GFX_portrait_GER_friedrich_schulz
+				small = GFX_portrait_GER_friedrich_schulz_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_RSA_schulz_high_command
+			ledger = army
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { army_entrenchment_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious infantry_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_dietrich = {
+		name = HM_RSA_dietrich
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_sepp_dietrich
+				small = GFX_portrait_GER_sepp_dietrich_small
+			}
+			army = {
+				large = GFX_portrait_GER_sepp_dietrich
+				small = GFX_portrait_GER_sepp_dietrich_small
+			}
+			navy = {
+				large = GFX_portrait_GER_sepp_dietrich
+				small = GFX_portrait_GER_sepp_dietrich_small
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader trait_reckless }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_steiner = {
+		name = HM_RSA_steiner
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ger_felix_steiner
+				small = GFX_portrait_GER_felix_steiner_small
+			}
+			army = {
+				large = GFX_portrait_ger_felix_steiner
+				small = GFX_portrait_GER_felix_steiner_small
+			}
+			navy = {
+				large = GFX_portrait_ger_felix_steiner
+				small = GFX_portrait_GER_felix_steiner_small
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_thoma = {
+		name = HM_RSA_thoma
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_wilhelm_ritter_von_thoma
+				small = GFX_portrait_ger_wilhelm_ritter_von_thoma_small
+			}
+			army = {
+				large = GFX_portrait_GER_wilhelm_ritter_von_thoma
+				small = GFX_portrait_ger_wilhelm_ritter_von_thoma_small
+			}
+			navy = {
+				large = GFX_portrait_GER_wilhelm_ritter_von_thoma
+				small = GFX_portrait_ger_wilhelm_ritter_von_thoma_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_RSA_thoma_theorist
+			ledger = army
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { desert_fox }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_boehm = {
+		name = HM_RSA_boehm
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_hermann_boehm
+				small = GFX_portrait_GER_hermann_boehm_small
+			}
+			army = {
+				large = GFX_portrait_GER_hermann_boehm
+				small = GFX_portrait_GER_hermann_boehm_small
+			}
+			navy = {
+				large = GFX_portrait_GER_hermann_boehm
+				small = GFX_portrait_GER_hermann_boehm_small
+			}
+		}
+		navy_leader = {
+			traits = { gentlemanly }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_saalwachter = {
+		name = HM_RSA_saalwachter
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_alfred_saalwachter
+				small = GFX_portrait_GER_alfred_saalwachter_small
+			}
+			army = {
+				large = GFX_portrait_GER_alfred_saalwachter
+				small = GFX_portrait_GER_alfred_saalwachter_small
+			}
+			navy = {
+				large = GFX_portrait_GER_alfred_saalwachter
+				small = GFX_portrait_GER_alfred_saalwachter_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_RSA_saalwachter_high_command
+			ledger = navy
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { navy_submarine_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { ironside }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			maneuvering_skill = 2
+			coordination_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_RSA_leeb = {
+		name = HM_RSA_leeb
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_wilhelm_ritter_von_leeb
+				small = GFX_portrait_GER_wilhelm_ritter_von_leeb_small
+			}
+			army = {
+				large = GFX_portrait_GER_wilhelm_ritter_von_leeb
+				small = GFX_portrait_GER_wilhelm_ritter_von_leeb_small
+			}
+			navy = {
+				large = GFX_portrait_GER_wilhelm_ritter_von_leeb
+				small = GFX_portrait_GER_wilhelm_ritter_von_leeb_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_RSA_leeb_theorist
+			ledger = army
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { grand_battle_plan_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_walter = {
+		name = HM_RSA_walter
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_hellmuth_walter
+				small = GFX_portrait_GER_hellmuth_walter_small
+			}
+			army = {
+				large = GFX_portrait_GER_hellmuth_walter
+				small = GFX_portrait_GER_hellmuth_walter_small
+			}
+			navy = {
+				large = GFX_portrait_GER_hellmuth_walter
+				small = GFX_portrait_GER_hellmuth_walter_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_RSA_walter_theorist
+			ledger = navy
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { submarine_specialist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_tank = {
+		name = HM_RSA_tank
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_kurt_tank
+				small = GFX_portrait_GER_kurt_tank_small
+			}
+			army = {
+				large = GFX_portrait_GER_kurt_tank
+				small = GFX_portrait_GER_kurt_tank_small
+			}
+			navy = {
+				large = GFX_portrait_GER_kurt_tank
+				small = GFX_portrait_GER_kurt_tank_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_RSA_tank_theorist
+			ledger = air
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { close_air_support_proponent }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_heisenberg = {
+		name = HM_RSA_heisenberg
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_werner_heisenberg
+				small = GFX_portrait_GER_werner_heisenberg_small
+			}
+			army = {
+				large = GFX_portrait_GER_werner_heisenberg
+				small = GFX_portrait_GER_werner_heisenberg_small
+			}
+			navy = {
+				large = GFX_portrait_GER_werner_heisenberg
+				small = GFX_portrait_GER_werner_heisenberg_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_RSA_heisenberg_theorist
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { nuclear_enthusiast }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_neurath = {
+		name = HM_RSA_neurath
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_konstantin_von_neurath
+				small = GFX_portrait_GER_konstantin_von_neurath_small
+			}
+			army = {
+				large = GFX_portrait_GER_konstantin_von_neurath
+				small = GFX_portrait_GER_konstantin_von_neurath_small
+			}
+			navy = {
+				large = GFX_portrait_GER_konstantin_von_neurath
+				small = GFX_portrait_GER_konstantin_von_neurath_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_RSA_neurath_political_advisor
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_warlimont = {
+		name = HM_RSA_warlimont
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_walter_warlimont
+				small = GFX_portrait_GER_walter_warlimont_small
+			}
+			army = {
+				large = GFX_portrait_GER_walter_warlimont
+				small = GFX_portrait_GER_walter_warlimont_small
+			}
+			navy = {
+				large = GFX_portrait_GER_walter_warlimont
+				small = GFX_portrait_GER_walter_warlimont_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_RSA_warlimont_political_advisor
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { quartermaster_general }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_zuse = {
+		name = HM_RSA_zuse
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_konrad_zuse
+				small = GFX_portrait_GER_konrad_zuse_small
+			}
+			army = {
+				large = GFX_portrait_GER_konrad_zuse
+				small = GFX_portrait_GER_konrad_zuse_small
+			}
+			navy = {
+				large = GFX_portrait_GER_konrad_zuse
+				small = GFX_portrait_GER_konrad_zuse_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_RSA_zuse_political_advisor
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { mastermind_code_cracker }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_porsche = {
+		name = HM_RSA_porsche
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_ferdinand_porsche
+				small = GFX_portrait_GER_ferdinand_porsche_small
+			}
+			army = {
+				large = GFX_portrait_GER_ferdinand_porsche
+				small = GFX_portrait_GER_ferdinand_porsche_small
+			}
+			navy = {
+				large = GFX_portrait_GER_ferdinand_porsche
+				small = GFX_portrait_GER_ferdinand_porsche_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_RSA_porsche_political_advisor
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { technocrat }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_RSA_krebs = {
+		name = HM_RSA_krebs
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_hans_krebs
+				small = GFX_portrait_GER_hans_krebs_small
+			}
+			army = {
+				large = GFX_portrait_GER_hans_krebs
+				small = GFX_portrait_GER_hans_krebs_small
+			}
+			navy = {
+				large = GFX_portrait_GER_hans_krebs
+				small = GFX_portrait_GER_hans_krebs_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_RSA_krebs_high_command
+			ledger = army
+			allowed = {
+				original_tag = RSA
+			}
+			available = {
+				NOT = {
+					has_country_flag = HM_RSA_path_rebel
+				}
+			}
+			traits = { army_logistics_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,8 @@
+# The last focus of a tree: war goals and factions are open again. Built by dec24/limits.py
+HM_take_free_hand = {
+	set_country_flag = HM_free_hand
+	set_rule = {
+		can_create_factions = yes
+		can_not_declare_war = no
+	}
+}

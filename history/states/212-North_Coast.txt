@@ -1,0 +1,30 @@
+state={
+	id=212
+	name="STATE_212"
+	resources={
+		rubber=2
+	}
+
+	history={
+		owner = IPC
+		add_core_of = IPC
+		victory_points = { 3489 3 }
+		victory_points = { 7521 2 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 1
+			3489 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		868 969 1643 1912 2312 3489 3987 5576 5748 5883 7221 7298 7495 7521 
+	}
+	manpower=130000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

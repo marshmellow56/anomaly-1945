@@ -1,0 +1,391 @@
+# Wyoming State Government overhaul. Built by kit/build_kit.py
+HM_WYG_take_a = {
+	hidden_effect = {
+		clr_country_flag = HM_WYG_path_b
+		clr_country_flag = HM_WYG_path_c
+		clr_country_flag = HM_WYG_path_d
+		clr_country_flag = HM_WYG_path_e
+		clr_country_flag = HM_WYG_path_f
+		set_country_flag = HM_WYG_path_a
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_b_idea
+		}
+		remove_ideas = HM_WYG_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_c_idea
+		}
+		remove_ideas = HM_WYG_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_d_idea
+		}
+		remove_ideas = HM_WYG_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_e_idea
+		}
+		remove_ideas = HM_WYG_rule_e_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_f_idea
+		}
+		remove_ideas = HM_WYG_rule_f_idea
+	}
+
+	add_ideas = HM_WYG_rule_a_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_WYG_party_TheStockGrowers
+		name = HM_WYG_party_TheStockGrowers
+	}
+
+}
+
+HM_WYG_take_b = {
+	hidden_effect = {
+		clr_country_flag = HM_WYG_path_a
+		clr_country_flag = HM_WYG_path_c
+		clr_country_flag = HM_WYG_path_d
+		clr_country_flag = HM_WYG_path_e
+		clr_country_flag = HM_WYG_path_f
+		set_country_flag = HM_WYG_path_b
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_a_idea
+		}
+		remove_ideas = HM_WYG_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_c_idea
+		}
+		remove_ideas = HM_WYG_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_d_idea
+		}
+		remove_ideas = HM_WYG_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_e_idea
+		}
+		remove_ideas = HM_WYG_rule_e_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_f_idea
+		}
+		remove_ideas = HM_WYG_rule_f_idea
+	}
+
+	add_ideas = HM_WYG_rule_b_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_WYG_party_NellieRosssPeople
+		name = HM_WYG_party_NellieRosssPeople
+	}
+
+}
+
+HM_WYG_take_c = {
+	hidden_effect = {
+		clr_country_flag = HM_WYG_path_a
+		clr_country_flag = HM_WYG_path_b
+		clr_country_flag = HM_WYG_path_d
+		clr_country_flag = HM_WYG_path_e
+		clr_country_flag = HM_WYG_path_f
+		set_country_flag = HM_WYG_path_c
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_a_idea
+		}
+		remove_ideas = HM_WYG_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_b_idea
+		}
+		remove_ideas = HM_WYG_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_d_idea
+		}
+		remove_ideas = HM_WYG_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_e_idea
+		}
+		remove_ideas = HM_WYG_rule_e_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_f_idea
+		}
+		remove_ideas = HM_WYG_rule_f_idea
+	}
+
+	add_ideas = HM_WYG_rule_c_idea
+	add_popularity = {
+		ideology = communism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = communism
+		long_name = HM_WYG_party_TheRockSpringsMiners
+		name = HM_WYG_party_TheRockSpringsMiners
+	}
+
+}
+
+HM_WYG_take_d = {
+	hidden_effect = {
+		clr_country_flag = HM_WYG_path_a
+		clr_country_flag = HM_WYG_path_b
+		clr_country_flag = HM_WYG_path_c
+		clr_country_flag = HM_WYG_path_e
+		clr_country_flag = HM_WYG_path_f
+		set_country_flag = HM_WYG_path_d
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_a_idea
+		}
+		remove_ideas = HM_WYG_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_b_idea
+		}
+		remove_ideas = HM_WYG_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_c_idea
+		}
+		remove_ideas = HM_WYG_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_e_idea
+		}
+		remove_ideas = HM_WYG_rule_e_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_f_idea
+		}
+		remove_ideas = HM_WYG_rule_f_idea
+	}
+
+	add_ideas = HM_WYG_rule_d_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_WYG_party_TheGovernorsRangeDetectives
+		name = HM_WYG_party_TheGovernorsRangeDetectives
+	}
+
+}
+
+HM_WYG_take_e = {
+	hidden_effect = {
+		clr_country_flag = HM_WYG_path_a
+		clr_country_flag = HM_WYG_path_b
+		clr_country_flag = HM_WYG_path_c
+		clr_country_flag = HM_WYG_path_d
+		clr_country_flag = HM_WYG_path_f
+		set_country_flag = HM_WYG_path_e
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_a_idea
+		}
+		remove_ideas = HM_WYG_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_b_idea
+		}
+		remove_ideas = HM_WYG_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_c_idea
+		}
+		remove_ideas = HM_WYG_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_d_idea
+		}
+		remove_ideas = HM_WYG_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_f_idea
+		}
+		remove_ideas = HM_WYG_rule_f_idea
+	}
+
+	add_ideas = HM_WYG_rule_e_idea
+	add_popularity = {
+		ideology = fascism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = fascism
+		long_name = HM_WYG_party_TheJohnsonCountyInvaders
+		name = HM_WYG_party_TheJohnsonCountyInvaders
+	}
+
+}
+
+HM_WYG_take_f = {
+	hidden_effect = {
+		clr_country_flag = HM_WYG_path_a
+		clr_country_flag = HM_WYG_path_b
+		clr_country_flag = HM_WYG_path_c
+		clr_country_flag = HM_WYG_path_d
+		clr_country_flag = HM_WYG_path_e
+		set_country_flag = HM_WYG_path_f
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_a_idea
+		}
+		remove_ideas = HM_WYG_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_b_idea
+		}
+		remove_ideas = HM_WYG_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_c_idea
+		}
+		remove_ideas = HM_WYG_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_d_idea
+		}
+		remove_ideas = HM_WYG_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WYG_rule_e_idea
+		}
+		remove_ideas = HM_WYG_rule_e_idea
+	}
+
+	add_ideas = HM_WYG_rule_f_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_WYG_party_TheJackalope
+		name = HM_WYG_party_TheJackalope
+	}
+
+}
+

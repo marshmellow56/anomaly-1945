@@ -1,0 +1,260 @@
+# horror: what can happen while a prototype of Unit 731 or of the Bureau is tested. Built by dec26/projects.py
+
+sp_u731_notes = {
+	fire_only_once = no
+	threshold = {
+		min = 0
+		max = 100
+	}
+	weight = {
+		base = 1
+	}
+	option = {
+		token = sp_u731_notes_1
+		iteration_output = {
+			scientist_effects = {
+				add_scientist_xp = {
+					experience = constant:sp_scientist_xp_gain.medium
+					specialization = specialization_occult
+				}
+			}
+		}
+	}
+}
+
+sp_u731_advance = {
+	fire_only_once = no
+	threshold = {
+		min = 0
+		max = 80
+	}
+	weight = {
+		base = 1
+	}
+	option = {
+		token = sp_u731_advance_1
+		iteration_output = {
+			country_effects = {
+				FROM = { add_project_progress_ratio = constant:sp_progress.gain.low }
+			}
+		}
+	}
+}
+
+sp_u731_volunteers = {
+	fire_only_once = no
+	threshold = {
+		min = 0
+		max = 100
+	}
+	weight = {
+		base = 0.8
+	}
+	option = {
+		token = sp_u731_volunteers_1
+		iteration_output = {
+			country_effects = {
+				add_manpower = -4000
+				add_stability = -0.01
+				FROM = { add_project_progress_ratio = constant:sp_progress.gain.medium }
+			}
+		}
+	}
+	option = {
+		token = sp_u731_volunteers_2
+		iteration_output = {
+			country_effects = {
+				add_political_power = -15
+			}
+			scientist_effects = {
+				add_scientist_xp = {
+					experience = constant:sp_scientist_xp_gain.low
+					specialization = specialization_occult
+				}
+			}
+		}
+	}
+}
+
+sp_u731_breach = {
+	fire_only_once = no
+	threshold = {
+		min = 0
+		max = 100
+	}
+	weight = {
+		base = 0.8
+	}
+	option = {
+		token = sp_u731_breach_1
+		iteration_output = {
+			country_effects = {
+				add_manpower = -1500
+				custom_effect_tooltip = HM_IPC_sp_leak_up5_tt
+				hidden_effect = {
+					add_to_variable = { HM_IPC_leak = 5 }
+					clamp_variable = {
+						var = HM_IPC_leak
+						min = 0
+						max = 100
+					}
+					HM_IPC_bars = yes
+				}
+			}
+		}
+	}
+	option = {
+		token = sp_u731_breach_2
+		iteration_output = {
+			country_effects = {
+				custom_effect_tooltip = HM_IPC_sp_leak_up15_tt
+				hidden_effect = {
+					add_to_variable = { HM_IPC_leak = 15 }
+					clamp_variable = {
+						var = HM_IPC_leak
+						min = 0
+						max = 100
+					}
+					HM_IPC_bars = yes
+				}
+				FROM = { add_project_progress_ratio = constant:sp_progress.gain.medium }
+			}
+		}
+	}
+}
+
+sp_u731_range = {
+	fire_only_once = no
+	threshold = {
+		min = 0
+		max = 100
+	}
+	weight = {
+		base = 0.8
+	}
+	option = {
+		token = sp_u731_range_1
+		iteration_output = {
+			country_effects = {
+				add_manpower = -800
+			}
+			scientist_effects = {
+				add_scientist_xp = {
+					experience = constant:sp_scientist_xp_gain.medium
+					specialization = specialization_occult
+				}
+			}
+		}
+	}
+	option = {
+		token = sp_u731_range_2
+		iteration_output = {
+			country_effects = {
+				add_equipment_to_stockpile = { type = artillery_equipment amount = -40 producer = ROOT }
+				FROM = { add_project_progress_ratio = constant:sp_progress.gain.medium }
+			}
+		}
+	}
+}
+
+sp_hoover_memo = {
+	fire_only_once = no
+	threshold = {
+		min = 0
+		max = 100
+	}
+	weight = {
+		base = 1
+	}
+	option = {
+		token = sp_hoover_memo_1
+		iteration_output = {
+			scientist_effects = {
+				add_scientist_xp = {
+					experience = constant:sp_scientist_xp_gain.medium
+					specialization = specialization_occult
+				}
+			}
+		}
+	}
+}
+
+sp_hoover_advance = {
+	fire_only_once = no
+	threshold = {
+		min = 0
+		max = 80
+	}
+	weight = {
+		base = 1
+	}
+	option = {
+		token = sp_hoover_advance_1
+		iteration_output = {
+			country_effects = {
+				FROM = { add_project_progress_ratio = constant:sp_progress.gain.low }
+			}
+		}
+	}
+}
+
+sp_hoover_senator = {
+	fire_only_once = no
+	threshold = {
+		min = 0
+		max = 100
+	}
+	weight = {
+		base = 0.8
+	}
+	option = {
+		token = sp_hoover_senator_1
+		iteration_output = {
+			country_effects = {
+				add_political_power = 30
+				add_stability = -0.02
+			}
+		}
+	}
+	option = {
+		token = sp_hoover_senator_2
+		iteration_output = {
+			country_effects = {
+				add_political_power = -30
+				FROM = { add_project_progress_ratio = constant:sp_progress.gain.medium }
+			}
+		}
+	}
+}
+
+sp_hoover_vault = {
+	fire_only_once = no
+	threshold = {
+		min = 0
+		max = 100
+	}
+	weight = {
+		base = 0.8
+	}
+	option = {
+		token = sp_hoover_vault_1
+		iteration_output = {
+			scientist_effects = {
+				add_scientist_xp = {
+					experience = constant:sp_scientist_xp_gain.low
+					specialization = specialization_occult
+				}
+			}
+		}
+	}
+	option = {
+		token = sp_hoover_vault_2
+		iteration_output = {
+			country_effects = {
+				add_manpower = -300
+				FROM = { add_project_progress_ratio = constant:sp_progress.gain.medium }
+			}
+		}
+	}
+}
+

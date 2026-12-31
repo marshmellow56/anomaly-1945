@@ -1,0 +1,12 @@
+﻿l_english:
+ HM_breakthrough_category: "Occult Breakthroughs"
+ HM_breakthrough_category_desc: "Our researchers know which questions to ask next, and what it will cost to have them answered. After one breakthrough they need time to write it down before they can begin on another."
+ HM_breakthrough_manpower: "Send In the Volunteers"
+ HM_breakthrough_manpower_desc: "The doctors need people to stand in the room while it happens. The families will be told that it was a training accident."
+ HM_breakthrough_stability: "Test It on a Town"
+ HM_breakthrough_stability_desc: "The apparatus is set up on the edge of a small town and left running for a week. The neighboring towns have noticed that no one answers the telephone there."
+ HM_breakthrough_power: "Open the Sealed Archives"
+ HM_breakthrough_power_desc: "Judges, bishops and museum directors have to be persuaded to hand over what they keep in their cellars."
+ HM_breakthrough_wait_tt: "Our researchers are not still busy with the last breakthrough"
+ HM_open_breakthrough_tt: "Unlocks the §YOccult Breakthroughs§! decisions: manpower, stability or political power can be spent on a breakthrough in §YOccult Research§!."
+ HM_open_breakthrough_state_tt: "If we have an §YOccult Research Center§!, unlocks the §YOccult Breakthroughs§! decisions: manpower, stability or political power can be spent on a breakthrough in §YOccult Research§!."

@@ -1,0 +1,19 @@
+units = {
+	fleet = {
+		name = "The Brood"
+		naval_base = 7278
+		task_force = {
+			name = "Battle Force"
+			location = 7278
+			ship = { name = "The Great Claw" definition = heavy_cruiser start_experience_factor = 0.30 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = CRB version_name = "Heavy Cruiser" } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 7278
+			ship = { name = "Broodling 1" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CRB version_name = "Fleet Submarine" } } }
+			ship = { name = "Broodling 2" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CRB version_name = "Fleet Submarine" } } }
+			ship = { name = "Broodling 3" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CRB version_name = "Fleet Submarine" } } }
+			ship = { name = "Broodling 4" definition = submarine start_experience_factor = 0.30 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CRB version_name = "Fleet Submarine" } } }
+		}
+	}
+}

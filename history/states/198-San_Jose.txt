@@ -1,0 +1,25 @@
+state={
+	id=198
+	name="STATE_198"
+	resources={
+		tungsten=1
+	}
+
+	history={
+		owner = CLA
+		add_core_of = CLA
+		victory_points = { 7653 5 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		7653 
+	}
+	manpower=180000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

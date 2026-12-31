@@ -1,0 +1,84 @@
+# La Llorona overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = LLO
+				}
+				LLO = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_LLO_started
+							}
+						}
+						set_country_flag = HM_LLO_started
+						set_variable = {
+							HM_LLO_tears = 25
+						}
+						set_variable = {
+							HM_LLO_kids = 8
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_weekly_LLO = {
+		effect = {
+			add_to_variable = {
+				HM_LLO_tears = 1
+			}
+			clamp_variable = {
+				var = HM_LLO_tears
+				min = 0
+				max = 100
+			}
+			if = {
+				limit = {
+					check_variable = {
+						HM_LLO_kids > 14
+					}
+				}
+				add_manpower = 300
+			}
+			if = {
+				limit = {
+					check_variable = {
+						HM_LLO_kids > 29
+					}
+					has_country_flag = HM_LLO_path_weep
+				}
+				add_to_variable = {
+					HM_LLO_tears = 1
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_boy
+					}
+					has_completed_focus = HM_LLO_p_gonz
+				}
+				set_country_flag = HM_LLO_boy
+				country_event = {
+					id = hm_llo.11
+					days = 45
+				}
+				country_event = {
+					id = hm_llo.12
+					days = 160
+				}
+			}
+		}
+	}
+
+}
+

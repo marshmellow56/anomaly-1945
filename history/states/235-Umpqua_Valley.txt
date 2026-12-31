@@ -1,0 +1,23 @@
+state={
+	id=235
+	name="STATE_235"
+	resources={
+		chromium=1
+	}
+
+	history={
+		owner = ORG
+		add_core_of = ORG
+		victory_points = { 1810 2 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		817 1810 2841 4105 7034 7036 7065 7067 
+	}
+	manpower=45000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

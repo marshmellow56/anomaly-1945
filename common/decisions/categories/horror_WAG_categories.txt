@@ -1,0 +1,28 @@
+# Washington State Government overhaul. Built by kit/build_kit.py
+HM_WAG_nw_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 95
+	allowed = {
+		original_tag = WAG
+	}
+
+	visible = {
+		has_country_flag = HM_WAG_started
+	}
+
+}
+
+HM_WAG_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = WAG
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

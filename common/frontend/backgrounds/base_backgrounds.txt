@@ -1,0 +1,8 @@
+# Anomaly 1945 main menu and loading screen art. Replaces vanilla's list, so no DLC backgrounds show.
+# load_5 = main menu art (glowing-eyed figures). Images live in gfx/loadingscreens (1920x1440, the 16:9 middle band is what most screens show).
+load_5 = {}
+load_1 = {}
+load_2 = {}
+load_3 = {}
+load_4 = {}
+load_6 = {}

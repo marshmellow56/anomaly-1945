@@ -1,0 +1,35 @@
+state={
+	id=64
+	name="STATE_64"
+	resources={
+		coal=4
+		steel=2
+	}
+
+	history={
+		owner = USA
+		add_core_of = USA
+		victory_points = { 7467 10 }
+		victory_points = { 2587 2 }
+		victory_points = { 7469 1 }
+		victory_points = { 4626 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 4
+			anti_air_building = 1
+			7469 = {
+				naval_base = 2
+			}
+		}
+	}
+
+	provinces={
+		179 1444 2012 2587 3449 3509 3625 3847 4272 4273 4626 4701 4748 5300 5784 5799 5863 5961 7322 7353 7366 7373 7374 7388 7404 7425 7441 7461 7467 7469 7485 7517 7539 7559 7572 14906 14912 
+	}
+	manpower=1600000
+	state_category=city
+	buildings_max_level_factor=1.000
+}
+# fewer civilian factories

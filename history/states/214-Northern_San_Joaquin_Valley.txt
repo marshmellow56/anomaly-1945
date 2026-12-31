@@ -1,0 +1,26 @@
+state={
+	id=214
+	name="STATE_214"
+	resources={
+		oil=4
+		chromium=2
+	}
+
+	history={
+		owner = CAG
+		add_core_of = CAG
+		victory_points = { 5649 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		1483 2036 2066 2394 2659 3565 3665 3884 4057 4302 4523 4554 4955 5085 5541 5649 7567 7619 7636 7646 7678 7706 
+	}
+	manpower=330000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

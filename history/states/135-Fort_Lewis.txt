@@ -1,0 +1,30 @@
+state={
+	id=135
+	name="STATE_135"
+	resources={
+		steel=1
+		aluminium=1
+	}
+
+	history={
+		owner = FLS
+		add_core_of = FLS
+		victory_points = { 6738 5 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 5
+			6738 = {
+				naval_base = 2
+			}
+		}
+	}
+
+	provinces={
+		6738 
+	}
+	manpower=150000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

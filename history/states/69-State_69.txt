@@ -1,0 +1,34 @@
+state={
+	id=69
+	name="STATE_69"
+	resources={
+		coal=26
+		rubber=8
+		oil=2
+	}
+
+	history={
+		owner = USA
+		add_core_of = USA
+		victory_points = { 2122 10 }
+		victory_points = { 7588 5 }
+		victory_points = { 4890 3 }
+		victory_points = { 4799 3 }
+		victory_points = { 5851 1 }
+		victory_points = { 2884 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 3
+		}
+	}
+
+	provinces={
+		60 584 631 993 1138 1437 1571 1675 1741 1962 2122 2320 2321 2680 2712 2790 2884 3129 3503 3655 3705 3902 4084 4471 4625 4799 4824 4890 4997 5002 5082 5637 5640 5654 5851 5905 5913 7456 7490 7493 7500 7519 7524 7546 7580 7588 7623 7638 7639 7642 7644 7657 7662 7668 7682 7683 7694 14915 
+	}
+	manpower=2250000
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}
+# fewer civilian factories

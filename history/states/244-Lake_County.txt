@@ -1,0 +1,24 @@
+state={
+	id=244
+	name="STATE_244"
+
+	history={
+		owner = HDC
+		add_core_of = HDC
+		add_claim_by = ORG
+		victory_points = { 4421 3 }
+		victory_points = { 696 1 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		569 696 2548 3473 3490 4421 4999 5801 7043 7044 7073 
+	}
+	manpower=14000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

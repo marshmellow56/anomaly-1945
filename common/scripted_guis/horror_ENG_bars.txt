@@ -1,0 +1,13 @@
+# Meters over the decisions of ENG. Built by kit/kbars.py
+scripted_gui = {
+	HM_ENG_dom_ui = {
+		context_type = decision_category
+		window_name = "HM_ENG_dom_ui_window"
+
+		properties = {
+			bar_concord = {
+				frame = HM_ENG_bar_concord
+			}
+		}
+	}
+}

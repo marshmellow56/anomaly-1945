@@ -1,0 +1,35 @@
+state={
+	id=50
+	name="STATE_50"
+	resources={
+		steel=4
+		aluminium=2
+	}
+
+	history={
+		owner = USA
+		add_core_of = USA
+		victory_points = { 7057 15 }
+		victory_points = { 1164 5 }
+		victory_points = { 1405 2 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 2
+			air_base = 4
+			anti_air_building = 2
+			7057 = {
+				naval_base = 4
+			}
+		}
+	}
+
+	provinces={
+		1164 1341 1405 3784 5595 5681 5846 7023 7042 7057 7162 7194 
+	}
+	manpower=4110000
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}
+# fewer civilian factories

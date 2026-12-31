@@ -1,0 +1,30 @@
+state={
+	id=46
+	name="STATE_46"
+	resources={
+		tungsten=1
+		coal=1
+	}
+
+	history={
+		owner = SDG
+		add_core_of = SDG
+		victory_points = { 2409 10 }
+		victory_points = { 5790 2 }
+		victory_points = { 337 2 }
+		victory_points = { 862 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		120 165 337 862 977 1078 1114 1550 1651 1993 2409 2837 2914 3174 3506 3926 4113 4186 4672 4975 5154 5357 5790 5791 6979 7041 7061 7082 7148 
+	}
+	manpower=420000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

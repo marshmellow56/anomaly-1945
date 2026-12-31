@@ -1,0 +1,396 @@
+# The Committee for Self-Defense overhaul. Built by kit/build_kit.py
+characters = {
+	HM_CSD_gaines = {
+		name = HM_CSD_gaines
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_02
+				small = GFX_portrait_generic_africa_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_02
+				small = GFX_portrait_generic_africa_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_02
+				small = GFX_portrait_generic_africa_male_02_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { trait_engineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CSD_moore = {
+		name = HM_CSD_moore
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_04
+				small = GFX_portrait_generic_africa_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_04
+				small = GFX_portrait_generic_africa_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_04
+				small = GFX_portrait_generic_africa_male_04_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSD_bethune = {
+		name = HM_CSD_bethune
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_female_03
+				small = GFX_portrait_generic_africa_female_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_female_03
+				small = GFX_portrait_generic_africa_female_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_female_03
+				small = GFX_portrait_generic_africa_female_03_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSD_browder = {
+		name = HM_CSD_browder
+		portraits = {
+			civilian = {
+				large = GFX_portrait_USA_earl_browder
+				small = GFX_portrait_USA_earl_browder_small
+			}
+			army = {
+				large = GFX_portrait_USA_earl_browder
+				small = GFX_portrait_USA_earl_browder_small
+			}
+			navy = {
+				large = GFX_portrait_USA_earl_browder
+				small = GFX_portrait_USA_earl_browder_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSD_simms = {
+		name = HM_CSD_simms
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_05
+				small = GFX_portrait_generic_africa_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_05
+				small = GFX_portrait_generic_africa_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_05
+				small = GFX_portrait_generic_africa_male_05_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSD_farrell = {
+		name = HM_CSD_farrell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_06
+				small = GFX_portrait_generic_africa_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_06
+				small = GFX_portrait_generic_africa_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_06
+				small = GFX_portrait_generic_africa_male_06_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CSD_mesa = {
+		name = HM_CSD_mesa
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_02
+				small = GFX_portrait_generic_southamerica_male_02_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSD_knowles = {
+		name = HM_CSD_knowles
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_07
+				small = GFX_portrait_generic_africa_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_07
+				small = GFX_portrait_generic_africa_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_07
+				small = GFX_portrait_generic_africa_male_07_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSD_dupree = {
+		name = HM_CSD_dupree
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_08
+				small = GFX_portrait_generic_africa_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_08
+				small = GFX_portrait_generic_africa_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_08
+				small = GFX_portrait_generic_africa_male_08_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSD_ransom = {
+		name = HM_CSD_ransom
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_01
+				small = GFX_portrait_generic_africa_male_01_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_01
+				small = GFX_portrait_generic_africa_male_01_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_01
+				small = GFX_portrait_generic_africa_male_01_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSD_leah = {
+		name = HM_CSD_leah
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_female_06
+				small = GFX_portrait_generic_africa_female_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_female_06
+				small = GFX_portrait_generic_africa_female_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_female_06
+				small = GFX_portrait_generic_africa_female_06_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSD_carver = {
+		name = HM_CSD_carver
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_03
+				small = GFX_portrait_generic_africa_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_03
+				small = GFX_portrait_generic_africa_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_03
+				small = GFX_portrait_generic_africa_male_03_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CSD_carver_high_command
+			ledger = army
+			allowed = {
+				original_tag = CSD
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CSD_sands = {
+		name = HM_CSD_sands
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_05
+				small = GFX_portrait_generic_africa_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_05
+				small = GFX_portrait_generic_africa_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_05
+				small = GFX_portrait_generic_africa_male_05_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_CSD_sands_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = CSD
+			}
+			traits = { navy_chief_commerce_raiding_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { blockade_runner }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CSD_rivera = {
+		name = HM_CSD_rivera
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_04
+				small = GFX_portrait_generic_southamerica_female_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_04
+				small = GFX_portrait_generic_southamerica_female_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_04
+				small = GFX_portrait_generic_southamerica_female_04_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CSD_rivera_political_advisor
+			allowed = {
+				original_tag = CSD
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

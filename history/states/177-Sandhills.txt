@@ -1,0 +1,25 @@
+state={
+	id=177
+	name="STATE_177"
+	resources={
+		oil=1
+	}
+
+	history={
+		owner = SHR
+		add_core_of = SHR
+		victory_points = { 572 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		50 572 1793 2199 3088 3686 4103 4460 4484 4673 5091 7248 7261 7310 7346 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,396 @@
+# The Sub-Reichskommissariat Florida overhaul. Built by kit/build_kit.py
+characters = {
+	HM_SRF_lohse = {
+		name = HM_SRF_lohse
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_hinrich_lohse
+				small = GFX_portrait_GER_hinrich_lohse_small
+			}
+			army = {
+				large = GFX_portrait_GER_hinrich_lohse
+				small = GFX_portrait_GER_hinrich_lohse_small
+			}
+			navy = {
+				large = GFX_portrait_GER_hinrich_lohse
+				small = GFX_portrait_GER_hinrich_lohse_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SRF_epp = {
+		name = HM_SRF_epp
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_franz_ritter_von_epp
+				small = GFX_portrait_GER_franz_ritter_von_epp_small
+			}
+			army = {
+				large = GFX_portrait_GER_franz_ritter_von_epp
+				small = GFX_portrait_GER_franz_ritter_von_epp_small
+			}
+			navy = {
+				large = GFX_portrait_GER_franz_ritter_von_epp
+				small = GFX_portrait_GER_franz_ritter_von_epp_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SRF_ehrhardt = {
+		name = HM_SRF_ehrhardt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_hermann_ehrhardt
+				small = GFX_portrait_GER_hermann_ehrhardt_small
+			}
+			army = {
+				large = GFX_portrait_GER_hermann_ehrhardt
+				small = GFX_portrait_GER_hermann_ehrhardt_small
+			}
+			navy = {
+				large = GFX_portrait_GER_hermann_ehrhardt
+				small = GFX_portrait_GER_hermann_ehrhardt_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SRF_student = {
+		name = HM_SRF_student
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_kurt_student
+				small = GFX_portrait_GER_kurt_student_small
+			}
+			army = {
+				large = GFX_portrait_GER_kurt_student
+				small = GFX_portrait_GER_kurt_student_small
+			}
+			navy = {
+				large = GFX_portrait_GER_kurt_student
+				small = GFX_portrait_GER_kurt_student_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_SRF_falkenhorst = {
+		name = HM_SRF_falkenhorst
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_hans_von_luck
+				small = GFX_portrait_ger_hans_von_luck_small
+			}
+			army = {
+				large = GFX_portrait_GER_hans_von_luck
+				small = GFX_portrait_ger_hans_von_luck_small
+			}
+			navy = {
+				large = GFX_portrait_GER_hans_von_luck
+				small = GFX_portrait_ger_hans_von_luck_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { panzer_leader }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_SRF_seitz = {
+		name = HM_SRF_seitz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_theodor_seitz
+				small = GFX_portrait_GER_theodor_seitz_small
+			}
+			army = {
+				large = GFX_portrait_GER_theodor_seitz
+				small = GFX_portrait_GER_theodor_seitz_small
+			}
+			navy = {
+				large = GFX_portrait_GER_theodor_seitz
+				small = GFX_portrait_GER_theodor_seitz_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SRF_hermes = {
+		name = HM_SRF_hermes
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_karl_heinrich_emil_becker
+				small = GFX_portrait_GER_karl_heinrich_emil_becker_small
+			}
+			army = {
+				large = GFX_portrait_GER_karl_heinrich_emil_becker
+				small = GFX_portrait_GER_karl_heinrich_emil_becker_small
+			}
+			navy = {
+				large = GFX_portrait_GER_karl_heinrich_emil_becker
+				small = GFX_portrait_GER_karl_heinrich_emil_becker_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SRF_grote = {
+		name = HM_SRF_grote
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_eduard_grote
+				small = GFX_portrait_GER_eduard_grote_small
+			}
+			army = {
+				large = GFX_portrait_GER_eduard_grote
+				small = GFX_portrait_GER_eduard_grote_small
+			}
+			navy = {
+				large = GFX_portrait_GER_eduard_grote
+				small = GFX_portrait_GER_eduard_grote_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SRF_marchwitza = {
+		name = HM_SRF_marchwitza
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_hans_marchwitza
+				small = GFX_portrait_GER_hans_marchwitza_small
+			}
+			army = {
+				large = GFX_portrait_GER_hans_marchwitza
+				small = GFX_portrait_GER_hans_marchwitza_small
+			}
+			navy = {
+				large = GFX_portrait_GER_hans_marchwitza
+				small = GFX_portrait_GER_hans_marchwitza_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SRF_haupt = {
+		name = HM_SRF_haupt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_herbert_hans_haupt
+				small = GFX_portrait_GER_herbert_hans_haupt_small
+			}
+			army = {
+				large = GFX_portrait_GER_herbert_hans_haupt
+				small = GFX_portrait_GER_herbert_hans_haupt_small
+			}
+			navy = {
+				large = GFX_portrait_GER_herbert_hans_haupt
+				small = GFX_portrait_GER_herbert_hans_haupt_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SRF_ewers = {
+		name = HM_SRF_ewers
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_09
+				small = GFX_portrait_generic_europe_male_09_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_SRF_lutjens = {
+		name = HM_SRF_lutjens
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_wilhelm_marschall
+				small = GFX_portrait_GER_wilhelm_marschall_small
+			}
+			army = {
+				large = GFX_portrait_GER_wilhelm_marschall
+				small = GFX_portrait_GER_wilhelm_marschall_small
+			}
+			navy = {
+				large = GFX_portrait_GER_wilhelm_marschall
+				small = GFX_portrait_GER_wilhelm_marschall_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_SRF_lutjens_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = SRF
+			}
+			traits = { navy_chief_commerce_raiding_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { seawolf }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_SRF_model = {
+		name = HM_SRF_model
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_walter_model
+				small = GFX_portrait_GER_walter_model_small
+			}
+			army = {
+				large = GFX_portrait_GER_walter_model
+				small = GFX_portrait_GER_walter_model_small
+			}
+			navy = {
+				large = GFX_portrait_GER_walter_model
+				small = GFX_portrait_GER_walter_model_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_SRF_model_high_command
+			ledger = army
+			allowed = {
+				original_tag = SRF
+			}
+			traits = { army_entrenchment_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		field_marshal = {
+			traits = { defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_SRF_todt = {
+		name = HM_SRF_todt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_max_kramer
+				small = GFX_portrait_GER_max_kramer_small
+			}
+			army = {
+				large = GFX_portrait_GER_max_kramer
+				small = GFX_portrait_GER_max_kramer_small
+			}
+			navy = {
+				large = GFX_portrait_GER_max_kramer
+				small = GFX_portrait_GER_max_kramer_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_SRF_todt_political_advisor
+			allowed = {
+				original_tag = SRF
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

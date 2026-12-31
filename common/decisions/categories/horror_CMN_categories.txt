@@ -1,0 +1,28 @@
+# Comanche Nation overhaul. Built by kit/build_kit.py
+HM_CMN_llano_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 95
+	allowed = {
+		original_tag = CMN
+	}
+
+	visible = {
+		has_country_flag = HM_CMN_started
+	}
+
+}
+
+HM_CMN_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = CMN
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

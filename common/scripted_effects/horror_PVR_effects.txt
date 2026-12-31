@@ -1,0 +1,124 @@
+# Platte Valley Regulators overhaul. Built by kit/build_kit.py
+HM_PVR_take_a = {
+	hidden_effect = {
+		clr_country_flag = HM_PVR_path_b
+		clr_country_flag = HM_PVR_path_c
+		set_country_flag = HM_PVR_path_a
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PVR_rule_b_idea
+		}
+		remove_ideas = HM_PVR_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PVR_rule_c_idea
+		}
+		remove_ideas = HM_PVR_rule_c_idea
+	}
+
+	add_ideas = HM_PVR_rule_a_idea
+	add_popularity = {
+		ideology = fascism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = fascism
+		long_name = HM_PVR_party_TheRegulators
+		name = HM_PVR_party_TheRegulators
+	}
+
+}
+
+HM_PVR_take_b = {
+	hidden_effect = {
+		clr_country_flag = HM_PVR_path_a
+		clr_country_flag = HM_PVR_path_c
+		set_country_flag = HM_PVR_path_b
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PVR_rule_a_idea
+		}
+		remove_ideas = HM_PVR_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PVR_rule_c_idea
+		}
+		remove_ideas = HM_PVR_rule_c_idea
+	}
+
+	add_ideas = HM_PVR_rule_b_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_PVR_party_TheYardmaster
+		name = HM_PVR_party_TheYardmaster
+	}
+
+}
+
+HM_PVR_take_c = {
+	hidden_effect = {
+		clr_country_flag = HM_PVR_path_a
+		clr_country_flag = HM_PVR_path_b
+		set_country_flag = HM_PVR_path_c
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PVR_rule_a_idea
+		}
+		remove_ideas = HM_PVR_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PVR_rule_b_idea
+		}
+		remove_ideas = HM_PVR_rule_b_idea
+	}
+
+	add_ideas = HM_PVR_rule_c_idea
+	add_popularity = {
+		ideology = national_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = national_socialist
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = national_socialist
+		long_name = HM_PVR_party_TheBundFarm
+		name = HM_PVR_party_TheBundFarm
+	}
+
+}
+

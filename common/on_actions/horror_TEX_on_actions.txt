@@ -1,0 +1,251 @@
+# The Second Republic of Texas overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = TEX
+				}
+				TEX = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_TEX_started
+							}
+						}
+						set_country_flag = HM_TEX_started
+						set_variable = {
+							HM_TEX_votes = 5
+						}
+						set_variable = {
+							HM_TEX_ranger = 35
+						}
+						set_variable = {
+							HM_TEX_klan = 0
+						}
+						set_variable = {
+							HM_TEX_pulpit = 0
+						}
+						set_variable = {
+							HM_TEX_reds = 0
+						}
+						set_variable = {
+							HM_TEX_grip = 60
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_weekly_TEX = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = HM_TEX_elected
+					NOT = {
+						has_country_flag = HM_TEX_stage2
+					}
+					NOT = {
+						AND = {
+							country_exists = GXT
+							has_war_with = GXT
+						}
+					}
+					NOT = {
+						AND = {
+							country_exists = TMD
+							has_war_with = TMD
+						}
+					}
+				}
+				set_country_flag = HM_TEX_stage2
+				mark_focus_tree_layout_dirty = yes
+				country_event = {
+					id = hm_tex.202
+					days = 1
+				}
+				country_event = {
+					id = hm_tex.16
+					days = 60
+				}
+				country_event = {
+					id = hm_tex.17
+					days = 150
+				}
+			}
+			if = {
+				limit = {
+					has_stability < 0.40
+					NOT = {
+						OR = {
+							has_country_flag = HM_TEX_path_rang
+							has_country_flag = HM_TEX_path_guided
+						}
+					}
+				}
+				add_to_variable = {
+					HM_TEX_ranger = 1
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					has_stability > 0.65
+					NOT = {
+						OR = {
+							has_country_flag = HM_TEX_path_rang
+							has_country_flag = HM_TEX_path_guided
+						}
+					}
+				}
+				add_to_variable = {
+					HM_TEX_ranger = -1
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						AND = {
+							has_country_flag = HM_TEX_path_dies
+							OR = {
+								check_variable = {
+									HM_TEX_klan > 49
+								}
+								check_variable = {
+									HM_TEX_pulpit > 49
+								}
+							}
+						}
+						AND = {
+							has_country_flag = HM_TEX_path_rai
+							check_variable = {
+								HM_TEX_reds > 49
+							}
+						}
+					}
+					NOT = {
+						has_country_flag = HM_TEX_billed
+					}
+				}
+				set_country_flag = HM_TEX_billed
+				country_event = {
+					id = hm_tex.18
+					days = 1
+				}
+				country_event = {
+					id = hm_tex.19
+					days = 45
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_TEX_path_hal
+					NOT = {
+						has_country_flag = HM_TEX_barons
+					}
+				}
+				set_country_flag = HM_TEX_barons
+				country_event = {
+					id = hm_tex.11
+					days = 240
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_TEX_path_red
+					NOT = {
+						has_country_flag = HM_TEX_march
+					}
+				}
+				set_country_flag = HM_TEX_march
+				country_event = {
+					id = hm_tex.30
+					days = 90
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_TEX_elected
+					NOT = {
+						OR = {
+							has_country_flag = HM_TEX_path_rang
+							has_country_flag = HM_TEX_path_guided
+						}
+					}
+					check_variable = {
+						HM_TEX_ranger > 79
+					}
+					NOT = {
+						has_country_flag = HM_TEX_march2
+					}
+				}
+				set_country_flag = {
+					flag = HM_TEX_march2
+					days = 200
+					value = 1
+				}
+				country_event = {
+					id = hm_tex.30
+					days = 10
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_TEX_path_baron
+				}
+				add_to_variable = {
+					HM_TEX_grip = -1
+				}
+				clamp_variable = {
+					var = HM_TEX_grip
+					min = 0
+					max = 100
+				}
+				if = {
+					limit = {
+						has_stability < 0.45
+					}
+					add_to_variable = {
+						HM_TEX_grip = -1
+					}
+					clamp_variable = {
+						var = HM_TEX_grip
+						min = 0
+						max = 100
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							HM_TEX_grip < 20
+						}
+						NOT = {
+							has_country_flag = HM_TEX_ranch
+						}
+					}
+					set_country_flag = {
+						flag = HM_TEX_ranch
+						days = 60
+						value = 1
+					}
+					country_event = {
+						id = hm_tex.13
+						days = 5
+					}
+				}
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,30 @@
+state={
+	id=93
+	name="STATE_93"
+	resources={
+		aluminium=8
+		oil=1
+	}
+
+	history={
+		owner = CSA
+		add_core_of = CSA
+		victory_points = { 5170 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 2
+			5170 = {
+				naval_base = 4
+			}
+		}
+	}
+
+	provinces={
+		1393 5170 5176 8204 8208 8221 8257 8272 8291 8298 
+	}
+	manpower=350000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

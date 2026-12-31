@@ -1,0 +1,452 @@
+capital = 58
+
+oob = "horror_USA"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 20
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 40
+	conservative = 28
+	progressive = 8
+	democratic_socialist = 4
+	authoritarian_democracy = 5
+	communism = 5
+	fascism = 4
+	national_socialist = 1
+	libertarian = 2
+	neutrality = 1
+	occult = 1
+	fundamentalist = 1
+}
+
+# >>> horror USA people and politics
+recruit_character = HM_USA_truman
+recruit_character = HM_USA_dewey
+recruit_character = HM_USA_wallace
+recruit_character = HM_USA_thomas
+recruit_character = HM_USA_macarthur
+recruit_character = HM_USA_pelley
+recruit_character = HM_USA_kuhn
+recruit_character = HM_USA_browder
+recruit_character = HM_USA_buffett
+recruit_character = HM_USA_hoover
+recruit_character = HM_USA_bonaparte
+recruit_character = HM_USA_parsons
+recruit_character = HM_USA_luciano
+recruit_character = HM_USA_day
+recruit_character = HM_USA_glksmith
+recruit_character = HM_USA_anomaly
+recruit_character = HM_USA_acheson
+recruit_character = HM_USA_hopkins
+recruit_character = HM_USA_stimson
+recruit_character = HM_USA_morgenthau
+recruit_character = HM_USA_perkins
+recruit_character = HM_USA_ickes
+recruit_character = HM_USA_byrnes
+recruit_character = HM_USA_taft
+recruit_character = HM_USA_donovan
+recruit_character = HM_USA_lindbergh
+recruit_character = HM_USA_coughlin
+recruit_character = HM_USA_foster
+recruit_character = HM_USA_lansky
+recruit_character = HM_USA_costello
+recruit_character = HM_USA_kaiser
+recruit_character = HM_USA_marshall
+recruit_character = HM_USA_eisenhower
+recruit_character = HM_USA_bradley
+recruit_character = HM_USA_patton
+recruit_character = HM_USA_hodges
+recruit_character = HM_USA_clark
+recruit_character = HM_USA_stilwell
+recruit_character = HM_USA_krueger
+recruit_character = HM_USA_ridgway
+recruit_character = HM_USA_gavin
+recruit_character = HM_USA_collins
+recruit_character = HM_USA_truscott
+recruit_character = HM_USA_davis
+recruit_character = HM_USA_groves
+recruit_character = HM_USA_devers
+recruit_character = HM_USA_ward
+recruit_character = HM_USA_king
+recruit_character = HM_USA_leahy
+recruit_character = HM_USA_nimitz
+recruit_character = HM_USA_halsey
+recruit_character = HM_USA_spruance
+recruit_character = HM_USA_mitscher
+recruit_character = HM_USA_kinkaid
+recruit_character = HM_USA_lockwood
+recruit_character = HM_USA_yarnell
+recruit_character = HM_USA_arnold
+recruit_character = HM_USA_spaatz
+recruit_character = HM_USA_lemay
+recruit_character = HM_USA_doolittle
+recruit_character = HM_USA_chennault
+recruit_character = HM_USA_quesada
+recruit_character = HM_USA_kenney
+recruit_character = HM_USA_oppenheimer
+recruit_character = HM_USA_goddard
+recruit_character = HM_USA_bush
+recruit_character = HM_USA_karman
+recruit_character = HM_USA_seversky
+recruit_character = HM_USA_einstein
+recruit_character = HM_USA_stevenson
+recruit_character = HM_USA_follette
+recruit_character = HM_USA_randolph
+add_ideas = { HM_USA_great_depression HM_USA_collapsing_legitimacy HM_USA_red_scare HM_USA_fascist_threat HM_USA_disobedient_military HM_USA_rising_occultism HM_USA_organized_crime }
+set_variable = {
+	HM_USA_reds = 0
+}
+
+set_variable = {
+	HM_USA_fascists = 0
+}
+
+set_variable = {
+	HM_USA_army = 0
+}
+
+set_variable = {
+	HM_USA_mob = 0
+}
+
+set_variable = {
+	HM_USA_occult = 0
+}
+
+set_variable = {
+	HM_USA_agency = 25
+}
+# <<< horror USA people and politics
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	support_weapons = 1
+	paratroopers = 1
+	marines = 1
+	tech_mountaineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	basic_train = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	mechanical_computing = 1
+	basic_fortification_tech = 1
+	coastal_fort_tech_1 = 1
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		armor_tech_1 = 1
+		engine_tech_1 = 1
+	}
+	else = {
+		set_technology = {
+			gwtank = 1
+			basic_light_tank = 1
+			improved_light_tank = 1
+			basic_heavy_tank = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = {
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		sonar = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		basic_cruiser_armor_scheme = 1
+		early_ship_hull_heavy = 1
+		basic_ship_hull_heavy = 1
+		basic_heavy_armor_scheme = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_light_shell = 1
+		basic_heavy_battery = 1
+		basic_heavy_shell = 1
+		basic_torpedo = 1
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		mtg_transport = 1
+	}
+	else = {
+		set_technology = {
+			early_destroyer = 1
+			basic_destroyer = 1
+			early_light_cruiser = 1
+			basic_light_cruiser = 1
+			early_heavy_cruiser = 1
+			basic_heavy_cruiser = 1
+			early_battlecruiser = 1
+			early_battleship = 1
+			basic_battleship = 1
+			early_carrier = 1
+			basic_carrier = 1
+			early_submarine = 1
+			basic_submarine = 1
+			transport = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		bba_early_transport_plane = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		iw_medium_airframe = 1
+		basic_medium_airframe = 1
+		iw_large_airframe = 1
+		basic_large_airframe = 1
+		early_bombs = 1
+		armor_piercing_bombs = 1
+		air_torpedoe_1 = 1
+		aa_lmg = 1
+		engines_1 = 1
+		engines_2 = 1
+		range_improvements = 1
+		aircraft_construction = 1
+	}
+	else = {
+		set_technology = {
+			early_transport_plane = 1
+			early_fighter = 1
+			cv_early_fighter = 1
+			fighter1 = 1
+			cv_fighter1 = 1
+			CAS1 = 1
+			cv_CAS1 = 1
+			naval_bomber1 = 1
+			cv_naval_bomber1 = 1
+			early_bomber = 1
+			heavy_fighter1 = 1
+			tactical_bomber1 = 1
+			strategic_bomber1 = 1
+		}
+	}
+}
+if = {
+	limit = { has_dlc = "La Resistance" }
+	set_technology = {
+		armored_car1 = 1
+	}
+}
+add_manpower = 306000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_1
+	amount = 5800
+	producer = USA
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = { basic_medium_tank_chassis = 1 }
+	create_equipment_variant = { name = "M5 Stuart" type = light_tank_chassis_2 parent_version = 0 modules = { main_armament_slot = tank_small_cannon turret_type_slot = tank_light_two_man_tank_turret suspension_type_slot = tank_christie_suspension armor_type_slot = tank_riveted_armor engine_type_slot = tank_gasoline_engine special_type_slot_1 = tank_radio_1 } }
+	create_equipment_variant = { name = "M4 Sherman" type = medium_tank_chassis_1 parent_version = 0 modules = { main_armament_slot = tank_high_velocity_cannon turret_type_slot = tank_medium_three_man_tank_turret suspension_type_slot = tank_bogie_suspension armor_type_slot = tank_welded_armor engine_type_slot = tank_gasoline_engine special_type_slot_1 = tank_radio_1 } }
+	else = {
+		set_technology = { basic_medium_tank = 1 }
+	}
+}
+# <<< horror start setup
+
+# >>> horror fleets and wings
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	create_equipment_variant = {
+		name = "Fleet Carrier"
+		type = ship_hull_carrier_1
+		parent_version = 0
+		modules = {
+			fixed_ship_deck_slot_1 = ship_deck_space
+			fixed_ship_deck_slot_2 = ship_deck_space
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = carrier_ship_engine_2
+			fixed_ship_secondaries_slot = ship_secondaries_2
+			front_1_custom_slot = ship_deck_space
+		}
+	}
+	create_equipment_variant = {
+		name = "Battleship"
+		type = ship_hull_heavy_2
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = heavy_ship_engine_2
+			fixed_ship_secondaries_slot = ship_secondaries_2
+			fixed_ship_armor_slot = ship_armor_bb_2
+			front_1_custom_slot = ship_anti_air_1
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_secondaries_2
+			rear_1_custom_slot = ship_heavy_battery_2
+		}
+	}
+	create_equipment_variant = {
+		name = "Heavy Cruiser"
+		type = ship_hull_cruiser_2
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_medium_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_2
+			fixed_ship_armor_slot = ship_armor_cruiser_2
+			front_1_custom_slot = ship_medium_battery_1
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_anti_air_1
+			rear_1_custom_slot = ship_medium_battery_1
+		}
+	}
+	create_equipment_variant = {
+		name = "Light Cruiser"
+		type = ship_hull_cruiser_2
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_2
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			front_1_custom_slot = empty
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_anti_air_1
+			rear_1_custom_slot = ship_light_medium_battery_2
+		}
+	}
+	create_equipment_variant = {
+		name = "Fleet Destroyer"
+		type = ship_hull_light_2
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = ship_sonar_1
+			fixed_ship_engine_slot = light_ship_engine_2
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = ship_torpedo_1
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+	}
+	create_equipment_variant = {
+		name = "Fleet Submarine"
+		type = ship_hull_submarine_2
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_1
+			fixed_ship_engine_slot = sub_ship_engine_2
+			rear_1_custom_slot = empty
+		}
+	}
+	set_naval_oob = "horror_navy_USA_mtg"
+	else = {
+		set_naval_oob = "horror_navy_USA_legacy"
+	}
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	create_equipment_variant = {
+		name = "Fighter"
+		type = small_plane_airframe_1
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+			fixed_auxiliary_weapon_slot_1 = light_mg_2x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "Attack Plane"
+		type = small_plane_cas_airframe_1
+		modules = {
+			fixed_main_weapon_slot = small_bomb_bay
+			fixed_auxiliary_weapon_slot_1 = light_mg_2x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "Medium Bomber"
+		type = medium_plane_airframe_1
+		modules = {
+			fixed_main_weapon_slot = medium_bomb_bay
+			engine_type_slot = engine_2_2x
+			special_type_slot_1 = lmg_defense_turret
+		}
+	}
+	create_equipment_variant = {
+		name = "Torpedo Bomber"
+		type = small_plane_naval_bomber_airframe_1
+		modules = {
+			fixed_main_weapon_slot = torpedo_mounting
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "Carrier Fighter"
+		type = cv_small_plane_airframe_1
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "Carrier Torpedo Bomber"
+		type = cv_small_plane_naval_bomber_airframe_1
+		modules = {
+			fixed_main_weapon_slot = torpedo_mounting
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+	}
+	set_air_oob = "horror_air_USA_bba"
+	else = {
+		set_air_oob = "horror_air_USA_legacy"
+	}
+}
+add_manpower = 47500
+set_fuel_ratio = 0.8
+# <<< horror fleets and wings
+add_ideas = limited_conscription # start law

@@ -1,0 +1,23 @@
+# Nobody can declare war on the Deep Jungle or the Silent Islands. Countries that appear later get the truce on their first month. Built by dec23/nations.py
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				limit = { NOT = { tag = DJG } NOT = { tag = SLI } NOT = { has_country_flag = HM_locked_rule } }
+				set_country_flag = HM_locked_rule
+				if = { limit = { country_exists = DJG } hidden_effect = { set_truce = { target = DJG days = 5500 } } }
+				if = { limit = { country_exists = SLI } hidden_effect = { set_truce = { target = SLI days = 5500 } } }
+			}
+		}
+	}
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { NOT = { tag = DJG } NOT = { tag = SLI } NOT = { has_country_flag = HM_locked_rule } }
+				set_country_flag = HM_locked_rule
+				if = { limit = { country_exists = DJG } hidden_effect = { set_truce = { target = DJG days = 5500 } } }
+				if = { limit = { country_exists = SLI } hidden_effect = { set_truce = { target = SLI days = 5500 } } }
+			}
+		}
+	}
+}

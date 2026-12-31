@@ -1,0 +1,72 @@
+# British Canada overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = ENG
+				}
+				ENG = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_ENG_started
+							}
+						}
+						set_country_flag = HM_ENG_started
+						set_variable = {
+							HM_ENG_concord = 25
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ENG
+				}
+				ENG = {
+					HM_ENG_bars = yes
+				}
+			}
+		}
+	}
+
+	on_daily_ENG = {
+		effect = {
+			HM_ENG_bars = yes
+		}
+	}
+
+	on_weekly_ENG = {
+		effect = {
+			if = {
+				limit = {
+					has_completed_focus = HM_ENG_q_talk
+					NOT = {
+						has_country_flag = HM_ENG_saw10
+					}
+				}
+				set_country_flag = HM_ENG_saw10
+				country_event = {
+					id = hm_eng.10
+					days = 40
+				}
+			}
+			if = {
+				limit = {
+					has_completed_focus = HM_ENG_c_root
+					NOT = {
+						has_country_flag = HM_ENG_saw11
+					}
+				}
+				set_country_flag = HM_ENG_saw11
+				country_event = {
+					id = hm_eng.11
+					days = 25
+				}
+			}
+		}
+	}
+
+}
+

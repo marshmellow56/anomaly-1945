@@ -1,0 +1,36 @@
+state={
+	id=88
+	name="STATE_88"
+	resources={
+		aluminium=2
+		steel=1
+	}
+
+	history={
+		owner = RSA
+		add_core_of = RSA
+		victory_points = { 2255 10 }
+		victory_points = { 5248 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			anti_air_building = 1
+			2255 = {
+				naval_base = 4
+			}
+			5248 = {
+				occult_facility = 1 # horror
+			}
+		}
+	}
+
+	provinces={
+		340 1537 1543 2213 2255 3947 4610 4822 4829 5248 5297 5877 7955 8014 8034 8053 8058 8067 8073 8081 8110 8115 8127 8142 8152 8166 
+	}
+	manpower=450000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

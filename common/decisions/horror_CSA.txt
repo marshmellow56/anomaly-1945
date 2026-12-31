@@ -1,0 +1,2430 @@
+# The Confederate overhaul. Built by csa/build_csa.py
+HM_CSA_war_category = {
+	HM_CSA_colonels = {
+		icon = GFX_decision_generic_military
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_army_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_army = -10
+				}
+				clamp_variable = {
+					var = HM_CSA_army
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_CSA_people_up2_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_people = 2
+				}
+				clamp_variable = {
+					var = HM_CSA_people
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_CSA_army < 50
+				}
+			}
+			modifier = {
+				factor = 5
+				check_variable = {
+					HM_CSA_army > 75
+				}
+			}
+		}
+	}
+
+	HM_CSA_relief = {
+		icon = GFX_decision_generic_welfare
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_people_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_people = -10
+				}
+				clamp_variable = {
+					var = HM_CSA_people
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_CSA_army_up3_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_army = 3
+				}
+				clamp_variable = {
+					var = HM_CSA_army
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_CSA_people < 50
+				}
+			}
+			modifier = {
+				factor = 5
+				check_variable = {
+					HM_CSA_people > 75
+				}
+			}
+		}
+	}
+
+	HM_CSA_rally = {
+		icon = GFX_decision_generic_political_rally
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 30
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_people_down5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_people = -5
+				}
+				clamp_variable = {
+					var = HM_CSA_people
+					min = 0
+					max = 100
+				}
+			}
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 0.5
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_CSA_people < 50
+				}
+			}
+			modifier = {
+				factor = 5
+				check_variable = {
+					HM_CSA_people > 75
+				}
+			}
+		}
+	}
+
+	HM_CSA_deserters = {
+		icon = GFX_decision_generic_arrest
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_army_down6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_army = -6
+				}
+				clamp_variable = {
+					var = HM_CSA_army
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_CSA_people_up6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_people = 6
+				}
+				clamp_variable = {
+					var = HM_CSA_people
+					min = 0
+					max = 100
+				}
+			}
+			add_war_support = 0.03
+		}
+		ai_will_do = {
+			factor = 0.5
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_CSA_army < 50
+				}
+			}
+			modifier = {
+				factor = 5
+				check_variable = {
+					HM_CSA_army > 75
+				}
+			}
+		}
+	}
+
+	HM_CSA_pressgang = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_manpower = 15000
+			custom_effect_tooltip = HM_CSA_people_up8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_people = 8
+				}
+				clamp_variable = {
+					var = HM_CSA_people
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_CSA_army_down3_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_army = -3
+				}
+				clamp_variable = {
+					var = HM_CSA_army
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_blame_gen = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_people_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_people = -8
+				}
+				clamp_variable = {
+					var = HM_CSA_people
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_CSA_army_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_army = 10
+				}
+				clamp_variable = {
+					var = HM_CSA_army
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0.5
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_CSA_people < 50
+				}
+			}
+			modifier = {
+				factor = 5
+				check_variable = {
+					HM_CSA_people > 75
+				}
+			}
+		}
+	}
+
+	HM_CSA_blame_pol = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_army_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_army = -8
+				}
+				clamp_variable = {
+					var = HM_CSA_army
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_CSA_people_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_people = 10
+				}
+				clamp_variable = {
+					var = HM_CSA_people
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0.5
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_CSA_army < 50
+				}
+			}
+			modifier = {
+				factor = 5
+				check_variable = {
+					HM_CSA_army > 75
+				}
+			}
+		}
+	}
+
+	HM_CSA_rifles = {
+		icon = GFX_decision_generic_factory
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			NOT = {
+				has_completed_focus = HM_CSA_g_masters
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+			}
+			custom_effect_tooltip = HM_CSA_reich_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_reich = 10
+				}
+				clamp_variable = {
+					var = HM_CSA_reich
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	HM_CSA_guns = {
+		icon = GFX_decision_generic_factory
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			NOT = {
+				has_completed_focus = HM_CSA_g_masters
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 150
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 150
+			}
+			custom_effect_tooltip = HM_CSA_reich_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_reich = 12
+				}
+				clamp_variable = {
+					var = HM_CSA_reich
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_trucks = {
+		icon = GFX_decision_generic_factory
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			NOT = {
+				has_completed_focus = HM_CSA_g_masters
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 300
+			}
+			custom_effect_tooltip = HM_CSA_reich_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_reich = 10
+				}
+				clamp_variable = {
+					var = HM_CSA_reich
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_payback = {
+		icon = GFX_decision_generic_consumer_goods
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_reich_above0_req
+				check_variable = {
+					HM_CSA_reich > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_reich_down12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_reich = -12
+				}
+				clamp_variable = {
+					var = HM_CSA_reich
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_CSA_reich < 50
+				}
+			}
+			modifier = {
+				factor = 5
+				check_variable = {
+					HM_CSA_reich > 75
+				}
+			}
+		}
+	}
+
+	HM_CSA_war_tick = {
+		icon = GFX_decision_generic_military
+		allowed = {
+			original_tag = CSA
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		days_mission_timeout = 30
+		available = {
+			always = no
+		}
+		complete_effect = { }
+		timeout_effect = {
+			custom_effect_tooltip = HM_CSA_tick_tt
+			hidden_effect = {
+				HM_CSA_tick = yes
+			}
+		}
+	}
+
+}
+
+HM_CSA_vote_category = {
+	HM_CSA_back_conservative = {
+		icon = GFX_decision_generic_political_rally
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 10
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.04
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_back_liberal = {
+		icon = GFX_decision_generic_political_rally
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 10
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.04
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_back_progressive = {
+		icon = GFX_decision_generic_political_rally
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 10
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_popularity = {
+				ideology = progressive
+				popularity = 0.04
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_back_socdem = {
+		icon = GFX_decision_generic_political_rally
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 10
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_popularity = {
+				ideology = democratic_socialist
+				popularity = 0.04
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_campaign = {
+		icon = GFX_decision_generic_political_rally
+		allowed = {
+			original_tag = CSA
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		days_mission_timeout = 60
+		available = {
+			always = no
+		}
+		complete_effect = { }
+		timeout_effect = {
+			HM_CSA_count_votes = yes
+		}
+	}
+
+}
+
+HM_CSA_circle_category = {
+	HM_CSA_contracts = {
+		icon = GFX_decision_generic_fundraising
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 60
+			custom_effect_tooltip = HM_CSA_planters_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_planters = 10
+				}
+				clamp_variable = {
+					var = HM_CSA_planters
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_loans = {
+		icon = GFX_decision_generic_consumer_goods
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 90
+		visible = { }
+		available = { }
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = HM_CSA_planters_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_planters = 15
+				}
+				clamp_variable = {
+					var = HM_CSA_planters
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_audit = {
+		icon = GFX_decision_generic_police_action
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_planters_above0_req
+				check_variable = {
+					HM_CSA_planters > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_planters_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_planters = -10
+				}
+				clamp_variable = {
+					var = HM_CSA_planters
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_CSA_planters < 50
+				}
+			}
+			modifier = {
+				factor = 5
+				check_variable = {
+					HM_CSA_planters > 75
+				}
+			}
+		}
+	}
+
+}
+
+HM_CSA_rites_category = {
+	HM_CSA_cyclops = {
+		icon = GFX_decision_generic_research
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			army_experience = 15
+			add_war_support = 0.03
+			custom_effect_tooltip = HM_CSA_occult_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_occult = 10
+				}
+				clamp_variable = {
+					var = HM_CSA_occult
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_books = {
+		icon = GFX_decision_generic_scorched_earth
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_occult_above0_req
+				check_variable = {
+					HM_CSA_occult > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_occult_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_occult = -10
+				}
+				clamp_variable = {
+					var = HM_CSA_occult
+					min = 0
+					max = 100
+				}
+			}
+			add_popularity = {
+				ideology = fundamentalist
+				popularity = 0.02
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	HM_CSA_preachers = {
+		icon = GFX_decision_generic_political_address
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_popularity = {
+				ideology = fundamentalist
+				popularity = 0.04
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+}
+
+HM_CSA_hunt_category = {
+	HM_CSA_sweep = {
+		icon = GFX_decision_generic_police_action
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 30
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_partisans_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_partisans = -8
+				}
+				clamp_variable = {
+					var = HM_CSA_partisans
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_CSA_burn = {
+		icon = GFX_decision_generic_scorched_earth
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_partisans_down12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_partisans = -12
+				}
+				clamp_variable = {
+					var = HM_CSA_partisans
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = -0.03
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	HM_CSA_amnesty = {
+		icon = GFX_decision_generic_protection
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_partisans_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_partisans = -10
+				}
+				clamp_variable = {
+					var = HM_CSA_partisans
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 5000
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+}
+
+HM_CSA_councils_category = {
+	HM_CSA_discipline = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 60
+			custom_effect_tooltip = HM_CSA_anarchy_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_anarchy = 10
+				}
+				clamp_variable = {
+					var = HM_CSA_anarchy
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_CSA_devolve = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_anarchy_above0_req
+				check_variable = {
+					HM_CSA_anarchy > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_anarchy_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_anarchy = -10
+				}
+				clamp_variable = {
+					var = HM_CSA_anarchy
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	HM_CSA_purge = {
+		icon = GFX_decision_generic_arrest
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 90
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_anarchy_above0_req
+				check_variable = {
+					HM_CSA_anarchy > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_anarchy_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_anarchy = -15
+				}
+				clamp_variable = {
+					var = HM_CSA_anarchy
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = -0.05
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+}
+
+HM_CSA_test_category = {
+	HM_CSA_test_army = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_phase1
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_army_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_army = 100
+				}
+				clamp_variable = {
+					var = HM_CSA_army
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_people = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_phase1
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_people_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_people = 100
+				}
+				clamp_variable = {
+					var = HM_CSA_people
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_reich = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_phase1
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_reich_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_reich = 100
+				}
+				clamp_variable = {
+					var = HM_CSA_reich
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_win = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_phase1
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = BLA
+					has_war_with = BLA
+				}
+				white_peace = {
+					tag = BLA
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_lose = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_phase1
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_CSA_turning
+			country_event = {
+				id = hm_csa.5
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_planters = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_path_emergency
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_planters_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_planters = 100
+				}
+				clamp_variable = {
+					var = HM_CSA_planters
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_occult = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_path_klan
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_occult_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_occult = 100
+				}
+				clamp_variable = {
+					var = HM_CSA_occult
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_partisans = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_path_nazi
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_partisans_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_partisans = 100
+				}
+				clamp_variable = {
+					var = HM_CSA_partisans
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_anarchy = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_path_red
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CSA_anarchy_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CSA_anarchy = 100
+				}
+				clamp_variable = {
+					var = HM_CSA_anarchy
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_phase2
+		}
+		available = { }
+		complete_effect = {
+			HM_CSA_enter_phase3 = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CSA_test_dv_borders = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_CSA_path_devil
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_CSA_bw_won_62
+			transfer_state = 62
+			62 = {
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			set_country_flag = HM_CSA_bw_won_90
+			transfer_state = 90
+			90 = {
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			set_country_flag = HM_CSA_bw_won_118
+			transfer_state = 118
+			118 = {
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			set_country_flag = HM_CSA_bw_won_120
+			transfer_state = 120
+			120 = {
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			set_country_flag = HM_CSA_bw_won_89
+			transfer_state = 89
+			89 = {
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			set_country_flag = HM_CSA_bw_won_119
+			transfer_state = 119
+			119 = {
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			set_country_flag = HM_CSA_bw_won_88
+			transfer_state = 88
+			88 = {
+				set_state_flag = HM_CSA_bw_spoils
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+
+HM_CSA_reverse_category = {
+	HM_CSA_reconstruct = {
+		icon = GFX_decision_generic_form_nation
+		cost = 50
+		fire_only_once = no
+		state_target = yes
+		on_map_mode = map_and_decisions_view
+		target_root_trigger = {
+			has_country_flag = HM_CSA_phase3
+			OR = {
+				has_completed_focus = HM_CSA_i_root
+				has_completed_focus = HM_CSA_dr_south
+			}
+		}
+		target_trigger = {
+			FROM = {
+				is_owned_by = ROOT
+				is_controlled_by = ROOT
+				NOT = {
+					is_core_of = ROOT
+				}
+			}
+		}
+		days_remove = 90
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			FROM = {
+				add_core_of = ROOT
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_CSA_ask_union = {
+		icon = GFX_decision_generic_form_nation
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 120
+		visible = {
+			has_completed_focus = HM_CSA_i_peace
+		}
+		available = {
+			country_exists = USA
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_both_free_tt
+				OR = {
+					has_government = conservative
+					has_government = democratic
+					has_government = progressive
+					has_government = democratic_socialist
+				}
+				USA = {
+					OR = {
+						has_government = conservative
+						has_government = democratic
+						has_government = progressive
+						has_government = democratic_socialist
+					}
+				}
+			}
+			NOT = {
+				has_war_with = USA
+			}
+		}
+		complete_effect = {
+			USA = {
+				country_event = {
+					id = hm_csa.76
+					days = 2
+				}
+			}
+			custom_effect_tooltip = HM_CSA_askunion_tt
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+}
+
+HM_CSA_border_category = {
+	HM_CSA_bw_62 = {
+		icon = GFX_decision_border_war
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_completed_focus = HM_CSA_dv_border
+			NOT = {
+				has_country_flag = HM_CSA_bw_won_62
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_hold_66_tt
+				66 = {
+					is_owned_by = ROOT
+					is_controlled_by = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_troops_66_tt
+				divisions_in_state = {
+					state = 66
+					size > 1
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_foe_62_tt
+				62 = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					CONTROLLER = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_one_tt
+				has_border_war = no
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_CSA_bw_on_62
+			62 = {
+				CONTROLLER = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Border Garrison"
+							}
+						}
+						division_template = {
+							name = "Border Garrison"
+							is_locked = yes
+							regiments = {
+								infantry = {
+									x = 0
+									y = 0
+								}
+								infantry = {
+									x = 0
+									y = 1
+								}
+								infantry = {
+									x = 0
+									y = 2
+								}
+								infantry = {
+									x = 1
+									y = 0
+								}
+								infantry = {
+									x = 1
+									y = 1
+								}
+								infantry = {
+									x = 1
+									y = 2
+								}
+							}
+						}
+					}
+					62 = {
+						create_unit = {
+							division = "name = \"Border Garrison\" division_template = \"Border Garrison\" start_experience_factor = 0.3"
+							owner = PREV
+						}
+					}
+				}
+			}
+			start_border_war = {
+				change_state_after_war = no
+				minimum_duration_in_days = 21
+				attacker = {
+					state = 66
+					num_provinces = 2
+					on_win = hm_csa.80
+					on_lose = hm_csa.81
+					on_cancel = hm_csa.82
+				}
+				defender = {
+					state = 62
+					num_provinces = 2
+					on_win = hm_csa.83
+					on_lose = hm_csa.83
+					on_cancel = hm_csa.83
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_CSA_bw_90 = {
+		icon = GFX_decision_border_war
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_completed_focus = HM_CSA_dv_border
+			NOT = {
+				has_country_flag = HM_CSA_bw_won_90
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_hold_66_tt
+				66 = {
+					is_owned_by = ROOT
+					is_controlled_by = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_troops_66_tt
+				divisions_in_state = {
+					state = 66
+					size > 1
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_foe_90_tt
+				90 = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					CONTROLLER = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_one_tt
+				has_border_war = no
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_CSA_bw_on_90
+			90 = {
+				CONTROLLER = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Border Garrison"
+							}
+						}
+						division_template = {
+							name = "Border Garrison"
+							is_locked = yes
+							regiments = {
+								infantry = {
+									x = 0
+									y = 0
+								}
+								infantry = {
+									x = 0
+									y = 1
+								}
+								infantry = {
+									x = 0
+									y = 2
+								}
+								infantry = {
+									x = 1
+									y = 0
+								}
+								infantry = {
+									x = 1
+									y = 1
+								}
+								infantry = {
+									x = 1
+									y = 2
+								}
+							}
+						}
+					}
+					90 = {
+						create_unit = {
+							division = "name = \"Border Garrison\" division_template = \"Border Garrison\" start_experience_factor = 0.3"
+							owner = PREV
+						}
+					}
+				}
+			}
+			start_border_war = {
+				change_state_after_war = no
+				minimum_duration_in_days = 21
+				attacker = {
+					state = 66
+					num_provinces = 2
+					on_win = hm_csa.80
+					on_lose = hm_csa.81
+					on_cancel = hm_csa.82
+				}
+				defender = {
+					state = 90
+					num_provinces = 2
+					on_win = hm_csa.83
+					on_lose = hm_csa.83
+					on_cancel = hm_csa.83
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_CSA_bw_118 = {
+		icon = GFX_decision_border_war
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_completed_focus = HM_CSA_dv_border
+			NOT = {
+				has_country_flag = HM_CSA_bw_won_118
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_hold_66_tt
+				66 = {
+					is_owned_by = ROOT
+					is_controlled_by = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_troops_66_tt
+				divisions_in_state = {
+					state = 66
+					size > 1
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_foe_118_tt
+				118 = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					CONTROLLER = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_one_tt
+				has_border_war = no
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_CSA_bw_on_118
+			118 = {
+				CONTROLLER = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Border Garrison"
+							}
+						}
+						division_template = {
+							name = "Border Garrison"
+							is_locked = yes
+							regiments = {
+								infantry = {
+									x = 0
+									y = 0
+								}
+								infantry = {
+									x = 0
+									y = 1
+								}
+								infantry = {
+									x = 0
+									y = 2
+								}
+								infantry = {
+									x = 1
+									y = 0
+								}
+								infantry = {
+									x = 1
+									y = 1
+								}
+								infantry = {
+									x = 1
+									y = 2
+								}
+							}
+						}
+					}
+					118 = {
+						create_unit = {
+							division = "name = \"Border Garrison\" division_template = \"Border Garrison\" start_experience_factor = 0.3"
+							owner = PREV
+						}
+					}
+				}
+			}
+			start_border_war = {
+				change_state_after_war = no
+				minimum_duration_in_days = 21
+				attacker = {
+					state = 66
+					num_provinces = 2
+					on_win = hm_csa.80
+					on_lose = hm_csa.81
+					on_cancel = hm_csa.82
+				}
+				defender = {
+					state = 118
+					num_provinces = 2
+					on_win = hm_csa.83
+					on_lose = hm_csa.83
+					on_cancel = hm_csa.83
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_CSA_bw_120 = {
+		icon = GFX_decision_border_war
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_completed_focus = HM_CSA_dv_border
+			NOT = {
+				has_country_flag = HM_CSA_bw_won_120
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_hold_66_tt
+				66 = {
+					is_owned_by = ROOT
+					is_controlled_by = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_troops_66_tt
+				divisions_in_state = {
+					state = 66
+					size > 1
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_foe_120_tt
+				120 = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					CONTROLLER = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_one_tt
+				has_border_war = no
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_CSA_bw_on_120
+			120 = {
+				CONTROLLER = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Border Garrison"
+							}
+						}
+						division_template = {
+							name = "Border Garrison"
+							is_locked = yes
+							regiments = {
+								infantry = {
+									x = 0
+									y = 0
+								}
+								infantry = {
+									x = 0
+									y = 1
+								}
+								infantry = {
+									x = 0
+									y = 2
+								}
+								infantry = {
+									x = 1
+									y = 0
+								}
+								infantry = {
+									x = 1
+									y = 1
+								}
+								infantry = {
+									x = 1
+									y = 2
+								}
+							}
+						}
+					}
+					120 = {
+						create_unit = {
+							division = "name = \"Border Garrison\" division_template = \"Border Garrison\" start_experience_factor = 0.3"
+							owner = PREV
+						}
+					}
+				}
+			}
+			start_border_war = {
+				change_state_after_war = no
+				minimum_duration_in_days = 21
+				attacker = {
+					state = 66
+					num_provinces = 2
+					on_win = hm_csa.80
+					on_lose = hm_csa.81
+					on_cancel = hm_csa.82
+				}
+				defender = {
+					state = 120
+					num_provinces = 2
+					on_win = hm_csa.83
+					on_lose = hm_csa.83
+					on_cancel = hm_csa.83
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_CSA_bw_89 = {
+		icon = GFX_decision_border_war
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_completed_focus = HM_CSA_dv_border
+			NOT = {
+				has_country_flag = HM_CSA_bw_won_89
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_hold_62_tt
+				62 = {
+					is_owned_by = ROOT
+					is_controlled_by = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_troops_62_tt
+				divisions_in_state = {
+					state = 62
+					size > 1
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_foe_89_tt
+				89 = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					CONTROLLER = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_one_tt
+				has_border_war = no
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_CSA_bw_on_89
+			89 = {
+				CONTROLLER = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Border Garrison"
+							}
+						}
+						division_template = {
+							name = "Border Garrison"
+							is_locked = yes
+							regiments = {
+								infantry = {
+									x = 0
+									y = 0
+								}
+								infantry = {
+									x = 0
+									y = 1
+								}
+								infantry = {
+									x = 0
+									y = 2
+								}
+								infantry = {
+									x = 1
+									y = 0
+								}
+								infantry = {
+									x = 1
+									y = 1
+								}
+								infantry = {
+									x = 1
+									y = 2
+								}
+							}
+						}
+					}
+					89 = {
+						create_unit = {
+							division = "name = \"Border Garrison\" division_template = \"Border Garrison\" start_experience_factor = 0.3"
+							owner = PREV
+						}
+					}
+				}
+			}
+			start_border_war = {
+				change_state_after_war = no
+				minimum_duration_in_days = 21
+				attacker = {
+					state = 62
+					num_provinces = 2
+					on_win = hm_csa.80
+					on_lose = hm_csa.81
+					on_cancel = hm_csa.82
+				}
+				defender = {
+					state = 89
+					num_provinces = 2
+					on_win = hm_csa.83
+					on_lose = hm_csa.83
+					on_cancel = hm_csa.83
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_CSA_bw_119 = {
+		icon = GFX_decision_border_war
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_completed_focus = HM_CSA_dv_border
+			NOT = {
+				has_country_flag = HM_CSA_bw_won_119
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_hold_62_tt
+				62 = {
+					is_owned_by = ROOT
+					is_controlled_by = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_troops_62_tt
+				divisions_in_state = {
+					state = 62
+					size > 1
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_foe_119_tt
+				119 = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					CONTROLLER = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_one_tt
+				has_border_war = no
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_CSA_bw_on_119
+			119 = {
+				CONTROLLER = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Border Garrison"
+							}
+						}
+						division_template = {
+							name = "Border Garrison"
+							is_locked = yes
+							regiments = {
+								infantry = {
+									x = 0
+									y = 0
+								}
+								infantry = {
+									x = 0
+									y = 1
+								}
+								infantry = {
+									x = 0
+									y = 2
+								}
+								infantry = {
+									x = 1
+									y = 0
+								}
+								infantry = {
+									x = 1
+									y = 1
+								}
+								infantry = {
+									x = 1
+									y = 2
+								}
+							}
+						}
+					}
+					119 = {
+						create_unit = {
+							division = "name = \"Border Garrison\" division_template = \"Border Garrison\" start_experience_factor = 0.3"
+							owner = PREV
+						}
+					}
+				}
+			}
+			start_border_war = {
+				change_state_after_war = no
+				minimum_duration_in_days = 21
+				attacker = {
+					state = 62
+					num_provinces = 2
+					on_win = hm_csa.80
+					on_lose = hm_csa.81
+					on_cancel = hm_csa.82
+				}
+				defender = {
+					state = 119
+					num_provinces = 2
+					on_win = hm_csa.83
+					on_lose = hm_csa.83
+					on_cancel = hm_csa.83
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_CSA_bw_88 = {
+		icon = GFX_decision_border_war
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_completed_focus = HM_CSA_dv_border
+			NOT = {
+				has_country_flag = HM_CSA_bw_won_88
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_hold_62_tt
+				62 = {
+					is_owned_by = ROOT
+					is_controlled_by = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_troops_62_tt
+				divisions_in_state = {
+					state = 62
+					size > 1
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_foe_88_tt
+				88 = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					CONTROLLER = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_bw_one_tt
+				has_border_war = no
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_CSA_bw_on_88
+			88 = {
+				CONTROLLER = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Border Garrison"
+							}
+						}
+						division_template = {
+							name = "Border Garrison"
+							is_locked = yes
+							regiments = {
+								infantry = {
+									x = 0
+									y = 0
+								}
+								infantry = {
+									x = 0
+									y = 1
+								}
+								infantry = {
+									x = 0
+									y = 2
+								}
+								infantry = {
+									x = 1
+									y = 0
+								}
+								infantry = {
+									x = 1
+									y = 1
+								}
+								infantry = {
+									x = 1
+									y = 2
+								}
+							}
+						}
+					}
+					88 = {
+						create_unit = {
+							division = "name = \"Border Garrison\" division_template = \"Border Garrison\" start_experience_factor = 0.3"
+							owner = PREV
+						}
+					}
+				}
+			}
+			start_border_war = {
+				change_state_after_war = no
+				minimum_duration_in_days = 21
+				attacker = {
+					state = 62
+					num_provinces = 2
+					on_win = hm_csa.80
+					on_lose = hm_csa.81
+					on_cancel = hm_csa.82
+				}
+				defender = {
+					state = 88
+					num_provinces = 2
+					on_win = hm_csa.83
+					on_lose = hm_csa.83
+					on_cancel = hm_csa.83
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_CSA_bw_raise = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = no
+		state_target = yes
+		on_map_mode = map_and_decisions_view
+		target_root_trigger = {
+			has_completed_focus = HM_CSA_dv_border
+		}
+		target_trigger = {
+			FROM = {
+				has_state_flag = HM_CSA_bw_spoils
+				is_owned_by = ROOT
+				is_controlled_by = ROOT
+				NOT = {
+					has_state_flag = HM_CSA_bw_raised
+				}
+			}
+		}
+		visible = { }
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_CSA_template_Devils
+					}
+				}
+				set_country_flag = HM_CSA_template_Devils
+				division_template = {
+					name = "Devils"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+				}
+			}
+			FROM = {
+				set_state_flag = HM_CSA_bw_raised
+				create_unit = {
+					division = "division_template = \"Devils\" start_experience_factor = 0.3"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "division_template = \"Devils\" start_experience_factor = 0.3"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_CSA_bw_works = {
+		icon = GFX_decision_generic_factory
+		cost = 35
+		fire_only_once = no
+		state_target = yes
+		on_map_mode = map_and_decisions_view
+		target_root_trigger = {
+			has_completed_focus = HM_CSA_dv_border
+		}
+		target_trigger = {
+			FROM = {
+				has_state_flag = HM_CSA_bw_spoils
+				is_owned_by = ROOT
+				is_controlled_by = ROOT
+				NOT = {
+					has_state_flag = HM_CSA_bw_worked
+				}
+			}
+		}
+		visible = { }
+		available = { }
+		complete_effect = {
+			FROM = {
+				set_state_flag = HM_CSA_bw_worked
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_CSA_bw_muster = {
+		icon = GFX_decision_generic_political_rally
+		cost = 15
+		fire_only_once = no
+		state_target = yes
+		on_map_mode = map_and_decisions_view
+		target_root_trigger = {
+			has_completed_focus = HM_CSA_dv_border
+		}
+		target_trigger = {
+			FROM = {
+				has_state_flag = HM_CSA_bw_spoils
+				is_owned_by = ROOT
+				is_controlled_by = ROOT
+				NOT = {
+					has_state_flag = HM_CSA_bw_mustered
+				}
+			}
+		}
+		visible = { }
+		available = { }
+		complete_effect = {
+			FROM = {
+				set_state_flag = HM_CSA_bw_mustered
+			}
+			add_manpower = 15000
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+}
+
+HM_CSA_compact_category = {
+	HM_CSA_invite_FMM = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 90
+		visible = {
+			country_exists = FMM
+			NOT = {
+				is_in_faction_with = FMM
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CSA_fl_dixie_tt
+				country_exists = FMM
+				FMM = {
+					is_subject = no
+					is_in_faction = no
+					NOT = {
+						has_war_with = ROOT
+					}
+					has_country_flag = HM_FMM_dixie
+				}
+				NOT = {
+					country_exists = SRF
+				}
+				OR = {
+					NOT = {
+						country_exists = CSD
+					}
+					CSD = {
+						is_subject_of = FMM
+					}
+				}
+			}
+		}
+		complete_effect = {
+			FMM = {
+				country_event = {
+					id = hm_csa.85
+					days = 1
+				}
+			}
+			custom_effect_tooltip = HM_CSA_invited_fmm_tt
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+}
+

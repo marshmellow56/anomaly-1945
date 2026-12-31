@@ -1,0 +1,2071 @@
+# The Imperial Protectorate of California overhaul. Built by kit/build_kit.py
+HM_IPC_coast_category = {
+	HM_IPC_r_dem = {
+		icon = GFX_decision_generic_police_action
+		cost = 30
+		fire_only_once = no
+		days_remove = 20
+		days_re_enable = 35
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_quiet
+			}
+			NOT = {
+				has_country_flag = HM_IPC_kmt
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_IPC_dem_down18_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_dem = -18
+				}
+				clamp_variable = {
+					var = HM_IPC_dem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			custom_effect_tooltip = HM_IPC_kem_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_kem = 4
+				}
+				clamp_variable = {
+					var = HM_IPC_kem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			add_manpower = -300
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_IPC_dem < 30
+				}
+			}
+			modifier = {
+				factor = 8
+				check_variable = {
+					HM_IPC_dem > 55
+				}
+			}
+		}
+	}
+
+	HM_IPC_r_red = {
+		icon = GFX_decision_generic_police_action
+		cost = 30
+		fire_only_once = no
+		days_remove = 20
+		days_re_enable = 35
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_quiet
+			}
+			NOT = {
+				has_country_flag = HM_IPC_kmt
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_IPC_red_down18_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_red = -18
+				}
+				clamp_variable = {
+					var = HM_IPC_red
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			custom_effect_tooltip = HM_IPC_kem_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_kem = 4
+				}
+				clamp_variable = {
+					var = HM_IPC_kem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			add_manpower = -300
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_IPC_red < 30
+				}
+			}
+			modifier = {
+				factor = 8
+				check_variable = {
+					HM_IPC_red > 55
+				}
+			}
+		}
+	}
+
+	HM_IPC_r_chi = {
+		icon = GFX_decision_generic_police_action
+		cost = 30
+		fire_only_once = no
+		days_remove = 20
+		days_re_enable = 35
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_quiet
+			}
+			NOT = {
+				has_country_flag = HM_IPC_kmt
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_IPC_chi_down18_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_chi = -18
+				}
+				clamp_variable = {
+					var = HM_IPC_chi
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			custom_effect_tooltip = HM_IPC_kem_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_kem = 4
+				}
+				clamp_variable = {
+					var = HM_IPC_kem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			add_manpower = -300
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_IPC_chi < 30
+				}
+			}
+			modifier = {
+				factor = 8
+				check_variable = {
+					HM_IPC_chi > 55
+				}
+			}
+		}
+	}
+
+	HM_IPC_bread = {
+		icon = GFX_decision_generic_civil_support
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 90
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_quiet
+			}
+			NOT = {
+				has_country_flag = HM_IPC_kmt
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_d_rice_idea
+				days = 90
+			}
+			custom_effect_tooltip = HM_IPC_dem_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_dem = -8
+				}
+				clamp_variable = {
+					var = HM_IPC_dem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			custom_effect_tooltip = HM_IPC_red_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_red = -8
+				}
+				clamp_variable = {
+					var = HM_IPC_red
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			custom_effect_tooltip = HM_IPC_chi_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_chi = -8
+				}
+				clamp_variable = {
+					var = HM_IPC_chi
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_IPC_keys = {
+		icon = GFX_decision_generic_arrest
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 120
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_quiet
+			}
+			NOT = {
+				has_country_flag = HM_IPC_kmt
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_IPC_dem_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_dem = -15
+				}
+				clamp_variable = {
+					var = HM_IPC_dem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			custom_effect_tooltip = HM_IPC_red_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_red = -15
+				}
+				clamp_variable = {
+					var = HM_IPC_red
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			custom_effect_tooltip = HM_IPC_chi_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_chi = -15
+				}
+				clamp_variable = {
+					var = HM_IPC_chi
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			custom_effect_tooltip = HM_IPC_kem_up20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_kem = 20
+				}
+				clamp_variable = {
+					var = HM_IPC_kem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			add_stability = -0.06
+		}
+		ai_will_do = {
+			factor = 0.5
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_IPC_kem > 60
+				}
+			}
+		}
+	}
+
+	HM_IPC_leash = {
+		icon = GFX_decision_generic_speech
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 90
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_quiet
+			}
+			NOT = {
+				has_country_flag = HM_IPC_kmt
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_IPC_kem_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_kem = -20
+				}
+				clamp_variable = {
+					var = HM_IPC_kem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_IPC_kem < 60
+				}
+			}
+			modifier = {
+				factor = 10
+				check_variable = {
+					HM_IPC_kem > 80
+				}
+			}
+		}
+	}
+
+	HM_IPC_blind = {
+		icon = GFX_decision_generic_protection
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_quiet
+			}
+			NOT = {
+				has_country_flag = HM_IPC_kmt
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_IPC_chi_up25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_chi = 25
+				}
+				clamp_variable = {
+					var = HM_IPC_chi
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+
+HM_IPC_council_category = {
+	HM_IPC_para_n = {
+		icon = GFX_decision_generic_naval
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_power_balance_value = {
+				id = HM_IPC_balance
+				value = 0.10
+			}
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_service = 10
+				}
+				clamp_variable = {
+					var = HM_IPC_service
+					min = -100
+					max = 100
+				}
+			}
+			navy_experience = 5
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_IPC_para_a = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_power_balance_value = {
+				id = HM_IPC_balance
+				value = -0.10
+			}
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_service = -10
+				}
+				clamp_variable = {
+					var = HM_IPC_service
+					min = -100
+					max = 100
+				}
+			}
+			army_experience = 5
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+}
+
+HM_IPC_ward_category = {
+	HM_IPC_w_burn = {
+		icon = GFX_decision_generic_military
+		cost = 30
+		fire_only_once = no
+		days_remove = 10
+		days_re_enable = 30
+		visible = {
+			has_completed_focus = HM_IPC_un_r1
+			has_country_flag = HM_IPC_path_unit
+			NOT = {
+				has_country_flag = HM_IPC_cured
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_IPC_leak_down25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_leak = -25
+				}
+				clamp_variable = {
+					var = HM_IPC_leak
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			add_manpower = -2000
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_IPC_leak < 30
+				}
+			}
+			modifier = {
+				factor = 8
+				check_variable = {
+					HM_IPC_leak > 55
+				}
+			}
+		}
+	}
+
+	HM_IPC_w_glass = {
+		icon = GFX_decision_generic_construction
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_completed_focus = HM_IPC_un_r1
+			has_country_flag = HM_IPC_path_unit
+			NOT = {
+				has_country_flag = HM_IPC_cured
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_IPC_leak_down12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_leak = -12
+				}
+				clamp_variable = {
+					var = HM_IPC_leak
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			add_political_power = -10
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 0
+				check_variable = {
+					HM_IPC_leak < 30
+				}
+			}
+			modifier = {
+				factor = 8
+				check_variable = {
+					HM_IPC_leak > 55
+				}
+			}
+		}
+	}
+
+	HM_IPC_w_grow = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		days_remove = 30
+		days_re_enable = 60
+		visible = {
+			has_completed_focus = HM_IPC_un_r1
+			has_country_flag = HM_IPC_path_unit
+			has_completed_focus = HM_IPC_un_r6
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			add_manpower = -8000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_IPC_template_WardSixColumn
+					}
+				}
+				set_country_flag = HM_IPC_template_WardSixColumn
+				division_template = {
+					name = "Ward Six Column"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+						infantry = {
+							x = 2
+							y = 0
+						}
+						infantry = {
+							x = 2
+							y = 1
+						}
+						infantry = {
+							x = 2
+							y = 2
+						}
+						infantry = {
+							x = 2
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Ward Six Column\" division_template = \"Ward Six Column\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Ward Six Column\" division_template = \"Ward Six Column\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			custom_effect_tooltip = HM_IPC_leak_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_leak = 10
+				}
+				clamp_variable = {
+					var = HM_IPC_leak
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	HM_IPC_w_hounds = {
+		icon = GFX_decision_generic_operation
+		cost = 40
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_war = yes
+		}
+		target_trigger = {
+			FROM = {
+				exists = yes
+				has_war_with = ROOT
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 60
+		visible = {
+			has_completed_focus = HM_IPC_un_r1
+			has_country_flag = HM_IPC_path_unit
+			has_country_flag = HM_IPC_trials
+		}
+		available = { }
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_IPC_w_loose_idea
+					days = 90
+				}
+				add_manpower = -6000
+			}
+			custom_effect_tooltip = HM_IPC_leak_up8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_leak = 8
+				}
+				clamp_variable = {
+					var = HM_IPC_leak
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_IPC_god_nergal
+				}
+				custom_effect_tooltip = HM_IPC_leak_down5_tt
+				hidden_effect = {
+					add_to_variable = {
+						HM_IPC_leak = -5
+					}
+					clamp_variable = {
+						var = HM_IPC_leak
+						min = 0
+						max = 100
+					}
+					HM_IPC_bars = yes
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_IPC_god_nergal
+				}
+				FROM = {
+					add_manpower = -10000
+					add_stability = -0.04
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_IPC_god_gozu
+				}
+				FROM = {
+					add_manpower = -5000
+					add_stability = -0.02
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_IPC_w_car = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 60
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_war = yes
+		}
+		target_trigger = {
+			FROM = {
+				exists = yes
+				has_war_with = ROOT
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 120
+		visible = {
+			has_completed_focus = HM_IPC_un_r1
+			has_country_flag = HM_IPC_path_unit
+			has_completed_focus = HM_IPC_un_r2
+		}
+		available = { }
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_IPC_w_train_idea
+					days = 120
+				}
+				add_manpower = -20000
+				add_war_support = -0.05
+			}
+			add_war_support = -0.02
+			custom_effect_tooltip = HM_IPC_leak_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_leak = 12
+				}
+				clamp_variable = {
+					var = HM_IPC_leak
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_IPC_god_nergal
+				}
+				custom_effect_tooltip = HM_IPC_leak_down5_tt
+				hidden_effect = {
+					add_to_variable = {
+						HM_IPC_leak = -5
+					}
+					clamp_variable = {
+						var = HM_IPC_leak
+						min = 0
+						max = 100
+					}
+					HM_IPC_bars = yes
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_IPC_god_nergal
+				}
+				FROM = {
+					add_manpower = -20000
+					add_stability = -0.04
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_IPC_god_gozu
+				}
+				FROM = {
+					add_manpower = -10000
+					add_stability = -0.02
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+}
+
+HM_IPC_dom_category = {
+	HM_IPC_ulti = {
+		icon = GFX_decision_generic_military
+		cost = 75
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_IPC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_IPC_stage2
+						}
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_IPC_stage3
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_kmt
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_IPC_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			FROM = {
+				country_event = {
+					id = hm_ipc.220
+					days = 2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_IPC_treaty = {
+		icon = GFX_decision_generic_form_nation
+		cost = 60
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_IPC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_IPC_stage2
+						}
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_IPC_stage3
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = {
+			has_country_flag = HM_IPC_kmt
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_IPC_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			FROM = {
+				country_event = {
+					id = hm_ipc.222
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_IPC_port = {
+		icon = GFX_decision_generic_naval
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 200
+		visible = {
+			OR = {
+				has_country_flag = HM_IPC_path_navy
+				has_country_flag = HM_IPC_path_navyd
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_port_idea
+				days = 150
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 20
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_IPC_drive = {
+		icon = GFX_decision_generic_military
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 180
+		visible = {
+			OR = {
+				has_country_flag = HM_IPC_path_army
+				has_country_flag = HM_IPC_path_armyd
+			}
+		}
+		available = {
+			has_war = yes
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_drive_idea
+				days = 70
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_IPC_plot = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 35
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_IPC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_IPC_stage2
+						}
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_IPC_stage3
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 120
+		visible = {
+			has_country_flag = HM_IPC_path_kempei
+		}
+		available = { }
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_IPC_t_plot_idea
+					days = 150
+				}
+				add_stability = -0.05
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_IPC_sick = {
+		icon = GFX_decision_generic_research
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_IPC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_IPC_stage2
+						}
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_IPC_stage3
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = {
+			has_country_flag = HM_IPC_path_unit
+		}
+		available = { }
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_IPC_t_sick_idea
+					days = 120
+				}
+				add_manpower = -10000
+				add_stability = -0.04
+			}
+			add_war_support = -0.02
+			if = {
+				limit = {
+					has_country_flag = HM_IPC_god_nergal
+				}
+				FROM = {
+					add_manpower = -10000
+					add_stability = -0.04
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_IPC_god_gozu
+				}
+				FROM = {
+					add_manpower = -5000
+					add_stability = -0.02
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_IPC_h_tok = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 200
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+			OR = {
+				has_country_flag = HM_IPC_2ic_tok
+				AND = {
+					has_country_flag = HM_IPC_eh_bench
+					has_country_flag = HM_IPC_hell_tok_open
+				}
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_htok_idea
+				days = 100
+			}
+			add_manpower = 20000
+			add_equipment_to_stockpile = {
+				type = infernal_equipment
+				amount = 1000
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_h_kok = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 200
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+			OR = {
+				has_country_flag = HM_IPC_2ic_kok
+				AND = {
+					has_country_flag = HM_IPC_eh_bench
+					has_country_flag = HM_IPC_hell_kok_open
+				}
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_hkok_idea
+				days = 100
+			}
+			add_equipment_to_stockpile = {
+				type = infernal_equipment
+				amount = 2500
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_h_shu = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 200
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+			OR = {
+				has_country_flag = HM_IPC_2ic_shu
+				AND = {
+					has_country_flag = HM_IPC_eh_bench
+					has_country_flag = HM_IPC_hell_shu_open
+				}
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_hshu_idea
+				days = 100
+			}
+			add_political_power = 60
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_h_kyo = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 200
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+			OR = {
+				has_country_flag = HM_IPC_2ic_kyo
+				AND = {
+					has_country_flag = HM_IPC_eh_bench
+					has_country_flag = HM_IPC_hell_kyo_open
+				}
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_hkyo_idea
+				days = 100
+			}
+			add_war_support = 0.05
+			add_equipment_to_stockpile = {
+				type = oni_equipment
+				amount = 150
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_h_dai = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 200
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+			OR = {
+				has_country_flag = HM_IPC_2ic_dai
+				AND = {
+					has_country_flag = HM_IPC_eh_bench
+					has_country_flag = HM_IPC_hell_dai_open
+				}
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_hdai_idea
+				days = 100
+			}
+			add_command_power = 30
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_h_sho = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 200
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+			OR = {
+				has_country_flag = HM_IPC_2ic_sho
+				AND = {
+					has_country_flag = HM_IPC_eh_bench
+					has_country_flag = HM_IPC_hell_sho_open
+				}
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_hsho_idea
+				days = 100
+			}
+			add_fuel = 10000
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_h_den = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 200
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+			OR = {
+				has_country_flag = HM_IPC_2ic_den
+				AND = {
+					has_country_flag = HM_IPC_eh_bench
+					has_country_flag = HM_IPC_hell_den_open
+				}
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_hden_idea
+				days = 100
+			}
+			air_experience = 25
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_h_mug = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 200
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+			OR = {
+				has_country_flag = HM_IPC_2ic_mug
+				AND = {
+					has_country_flag = HM_IPC_eh_bench
+					has_country_flag = HM_IPC_hell_mug_open
+				}
+			}
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_hmug_idea
+				days = 100
+			}
+			navy_experience = 25
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_gas = {
+		icon = GFX_decision_generic_operation
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_war = yes
+		}
+		target_trigger = {
+			FROM = {
+				exists = yes
+				has_war_with = ROOT
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 100
+		visible = {
+			has_country_flag = HM_IPC_path_unit
+			has_country_flag = HM_IPC_gas
+		}
+		available = { }
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_IPC_t_gas_idea
+					days = 100
+				}
+				add_manpower = -8000
+			}
+			add_war_support = -0.02
+			if = {
+				limit = {
+					has_country_flag = HM_IPC_god_kalai
+				}
+				FROM = {
+					add_manpower = -10000
+					add_stability = -0.04
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = HM_IPC_god_gozu
+				}
+				FROM = {
+					add_manpower = -5000
+					add_stability = -0.02
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_IPC_ghost = {
+		icon = GFX_decision_generic_army_support
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 180
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_ghost_idea
+				days = 120
+			}
+			add_manpower = 15000
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 5
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_armory = {
+		icon = GFX_decision_generic_army_support
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 120
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+		}
+		available = { }
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = infernal_equipment
+				amount = 1500
+			}
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_clubs = {
+		icon = GFX_decision_generic_army_support
+		cost = 45
+		fire_only_once = no
+		days_re_enable = 150
+		visible = {
+			has_country_flag = HM_IPC_path_enma
+		}
+		available = { }
+		complete_effect = {
+			add_manpower = -2000
+			add_equipment_to_stockpile = {
+				type = oni_equipment
+				amount = 150
+			}
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+		}
+	}
+
+	HM_IPC_bonds = {
+		icon = GFX_decision_generic_fundraising
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 200
+		visible = {
+			has_country_flag = HM_IPC_kmt
+		}
+		available = { }
+		complete_effect = {
+			add_timed_idea = {
+				idea = HM_IPC_t_bonds_idea
+				days = 150
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+}
+
+HM_IPC_test_category = {
+	HM_IPC_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_IPC_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_IPC_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_navy = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_navy
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_navy = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_army = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_army
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_army = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_navyd = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_navyd
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_navyd = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_armyd = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_armyd
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_armyd = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_kempei = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_kempei
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_kempei = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_unit = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_unit
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_unit = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_enma = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_enma
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_enma = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_kmt = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_kmt
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_kmt = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_roc = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_roc
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_roc = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_left = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_left
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_left = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_path_red = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_IPC_path_red
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_IPC_take_red = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_leak = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_IPC_leak_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_leak = 50
+				}
+				clamp_variable = {
+					var = HM_IPC_leak
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_quiet = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_IPC_dem_down100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_dem = -100
+				}
+				clamp_variable = {
+					var = HM_IPC_dem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			custom_effect_tooltip = HM_IPC_red_down100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_red = -100
+				}
+				clamp_variable = {
+					var = HM_IPC_red
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+			custom_effect_tooltip = HM_IPC_chi_down100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_chi = -100
+				}
+				clamp_variable = {
+					var = HM_IPC_chi
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_r1 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_IPC_dem_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_dem = 100
+				}
+				clamp_variable = {
+					var = HM_IPC_dem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_r2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_IPC_red_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_red = 100
+				}
+				clamp_variable = {
+					var = HM_IPC_red
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_r3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_IPC_chi_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_chi = 100
+				}
+				clamp_variable = {
+					var = HM_IPC_chi
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_k1 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_IPC_kem_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_IPC_kem = 50
+				}
+				clamp_variable = {
+					var = HM_IPC_kem
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_hells = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_IPC_open3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_IPC_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

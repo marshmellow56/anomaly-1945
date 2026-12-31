@@ -1,0 +1,100 @@
+# Socialist Republic of the Pacific overhaul. Built by kit/build_kit.py
+characters = {
+	HM_CDN_l1 = {
+		name = HM_CDN_l1
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_lazaro_cardenas
+				small = GFX_portrait_MEX_lazaro_cardenas_small
+			}
+			army = {
+				large = GFX_portrait_MEX_lazaro_cardenas
+				small = GFX_portrait_MEX_lazaro_cardenas_small
+			}
+			navy = {
+				large = GFX_portrait_MEX_lazaro_cardenas
+				small = GFX_portrait_MEX_lazaro_cardenas_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CDN_l2 = {
+		name = HM_CDN_l2
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_francisco_mugica
+				small = GFX_portrait_MEX_francisco_mugica_small
+			}
+			army = {
+				large = GFX_portrait_MEX_francisco_mugica
+				small = GFX_portrait_MEX_francisco_mugica_small
+			}
+			navy = {
+				large = GFX_portrait_MEX_francisco_mugica
+				small = GFX_portrait_MEX_francisco_mugica_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CDN_l3 = {
+		name = HM_CDN_l3
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_vicente_lombardo
+				small = GFX_portrait_MEX_vicente_lombardo_small
+			}
+			army = {
+				large = GFX_portrait_MEX_vicente_lombardo
+				small = GFX_portrait_MEX_vicente_lombardo_small
+			}
+			navy = {
+				large = GFX_portrait_MEX_vicente_lombardo
+				small = GFX_portrait_MEX_vicente_lombardo_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CDN_l4 = {
+		name = HM_CDN_l4
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_land_1
+				small = GFX_Portrait_South_America_Generic_land_1_small
+			}
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_1
+				small = GFX_Portrait_South_America_Generic_land_1_small
+			}
+			navy = {
+				large = GFX_Portrait_South_America_Generic_land_1
+				small = GFX_Portrait_South_America_Generic_land_1_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+}
+

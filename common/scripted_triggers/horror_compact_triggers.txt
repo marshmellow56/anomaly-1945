@@ -1,0 +1,125 @@
+# Joining Colorado Command, or the Allies. Built by dec23/compact.py
+# the states on Colorado's border: their land, piece by piece. A piece counts as won when no bandit, dictator or monster holds it
+HM_compact_state = {
+	OR = { original_tag = WYG original_tag = NBG original_tag = OKG original_tag = NMX original_tag = AZG }
+}
+HM_compact_friend = {
+	OR = {
+		is_democratic_ideology = yes
+		AND = {
+			OR = { original_tag = SHS original_tag = OMH original_tag = CHK original_tag = CHC original_tag = APA original_tag = PBL original_tag = DNE }
+			NOT = { has_government = anomalous }
+		}
+	}
+}
+HM_compact_government = {
+	custom_trigger_tooltip = {
+		tooltip = HM_compact_government_tt
+		HM_compact_state = yes
+		is_democratic_ideology = yes
+	}
+}
+HM_compact_won_WYG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_compact_won_WYG_tt
+		has_war = no
+		owns_state = 49
+		173 = { OWNER = { HM_compact_friend = yes } }
+		174 = { OWNER = { HM_compact_friend = yes } }
+	}
+}
+HM_compact_won_NBG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_compact_won_NBG_tt
+		has_war = no
+		owns_state = 57
+		132 = { OWNER = { HM_compact_friend = yes } }
+		137 = { OWNER = { HM_compact_friend = yes } }
+		138 = { OWNER = { HM_compact_friend = yes } }
+		139 = { OWNER = { HM_compact_friend = yes } }
+		177 = { OWNER = { HM_compact_friend = yes } }
+	}
+}
+HM_compact_won_OKG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_compact_won_OKG_tt
+		has_war = no
+		owns_state = 61
+		130 = { OWNER = { HM_compact_friend = yes } }
+		152 = { OWNER = { HM_compact_friend = yes } }
+		153 = { OWNER = { HM_compact_friend = yes } }
+		154 = { OWNER = { HM_compact_friend = yes } }
+		155 = { OWNER = { HM_compact_friend = yes } }
+	}
+}
+HM_compact_won_NMX = {
+	custom_trigger_tooltip = {
+		tooltip = HM_compact_won_NMX_tt
+		has_war = no
+		owns_state = 44
+		131 = { OWNER = { HM_compact_friend = yes } }
+		156 = { OWNER = { HM_compact_friend = yes } }
+		157 = { OWNER = { HM_compact_friend = yes } }
+		158 = { OWNER = { HM_compact_friend = yes } }
+		160 = { OWNER = { HM_compact_friend = yes } }
+		161 = { OWNER = { HM_compact_friend = yes } }
+	}
+}
+HM_compact_won_AZG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_compact_won_AZG_tt
+		has_war = no
+		owns_state = 47
+		111 = { OWNER = { HM_compact_friend = yes } }
+		112 = { OWNER = { HM_compact_friend = yes } }
+		159 = { OWNER = { HM_compact_friend = yes } }
+		162 = { OWNER = { HM_compact_friend = yes } }
+	}
+}
+HM_compact_won = {
+	OR = { AND = { original_tag = WYG HM_compact_won_WYG = yes } AND = { original_tag = NBG HM_compact_won_NBG = yes } AND = { original_tag = OKG HM_compact_won_OKG = yes } AND = { original_tag = NMX HM_compact_won_NMX = yes } AND = { original_tag = AZG HM_compact_won_AZG = yes } }
+}
+HM_colorado_open = {
+	HM_compact_government = yes
+	HM_compact_won = yes
+	is_subject = no
+	country_exists = RMG
+	NOT = { has_war_with = RMG }
+	NOT = { is_in_faction_with = RMG }
+	RMG = {
+		is_subject = no
+		NOT = { has_government = anomalous }
+		OR = {
+			is_in_faction = no
+			is_faction_leader = yes
+			is_in_faction_with = USA
+		}
+	}
+}
+HM_allies_open = {
+	is_subject = no
+	country_exists = USA
+	NOT = { has_war_with = USA }
+	NOT = { is_in_faction_with = USA }
+	USA = {
+		OR = {
+			is_in_faction = no
+			is_faction_leader = yes
+		}
+		OR = { has_government = conservative has_government = democratic has_government = progressive has_government = democratic_socialist has_government = authoritarian_democracy }
+	}
+}
+# near: they or their allies are on our border
+HM_colorado_near = {
+	HM_colorado_open = yes
+}
+HM_allies_near = {
+	HM_allies_open = yes
+	any_neighbor_country = {
+		OR = {
+			tag = USA
+			is_in_faction_with = USA
+			is_subject_of = USA
+		}
+	}
+}

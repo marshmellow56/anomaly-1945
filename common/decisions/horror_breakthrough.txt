@@ -1,0 +1,90 @@
+# horror: occult breakthroughs for manpower, stability or political power. The three share one waiting time. Built by dec27/breakthrough.py
+HM_breakthrough_category = {
+	HM_breakthrough_manpower = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 0
+		visible = { HM_can_seek_breakthrough = yes }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_breakthrough_wait_tt
+				NOT = { has_country_flag = HM_breakthrough_wait }
+			}
+			has_manpower > 4999
+		}
+		complete_effect = {
+			add_manpower = -5000
+			HM_gain_breakthrough = yes
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 0
+				OR = {
+					NOT = { has_manpower > 40000 }
+					AND = {
+						has_dlc = "Gotterdammerung"
+						NOT = { has_facility_specialization = specialization_occult }
+					}
+				}
+			}
+		}
+	}
+
+	HM_breakthrough_stability = {
+		icon = GFX_decision_generic_nationalism
+		cost = 0
+		visible = { HM_can_seek_breakthrough = yes }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_breakthrough_wait_tt
+				NOT = { has_country_flag = HM_breakthrough_wait }
+			}
+			has_stability > 0.25
+		}
+		complete_effect = {
+			add_stability = -0.10
+			HM_gain_breakthrough = yes
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				OR = {
+					NOT = { has_stability > 0.75 }
+					AND = {
+						has_dlc = "Gotterdammerung"
+						NOT = { has_facility_specialization = specialization_occult }
+					}
+				}
+			}
+		}
+	}
+
+	HM_breakthrough_power = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 100
+		visible = { HM_can_seek_breakthrough = yes }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_breakthrough_wait_tt
+				NOT = { has_country_flag = HM_breakthrough_wait }
+			}
+		}
+		complete_effect = {
+			HM_gain_breakthrough = yes
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 0
+				OR = {
+					NOT = { has_political_power > 200 }
+					AND = {
+						has_dlc = "Gotterdammerung"
+						NOT = { has_facility_specialization = specialization_occult }
+					}
+				}
+			}
+		}
+	}
+}

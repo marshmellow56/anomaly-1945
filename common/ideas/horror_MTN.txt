@@ -1,0 +1,224 @@
+# The Mountain That Was God overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_MTN_slow_idea = {
+			picture = generic_neglected_military
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				planning_speed = -0.4
+				political_power_factor = -0.25
+				army_speed_factor = -0.2
+			}
+		}
+		HM_MTN_slowb_idea = {
+			picture = generic_neglected_military
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				planning_speed = -0.2
+				political_power_factor = -0.125
+				army_speed_factor = -0.1
+			}
+		}
+		HM_MTN_alone_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.35
+				industrial_capacity_factory = -0.3
+				trade_opinion_factor = -0.3
+			}
+		}
+		HM_MTN_aloneb_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.175
+				industrial_capacity_factory = -0.15
+				trade_opinion_factor = -0.15
+			}
+		}
+		HM_MTN_rule_god_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				weekly_manpower = 150
+				compliance_growth = 0.2
+				army_morale_factor = 0.08
+			}
+		}
+		HM_MTN_rule_wrath_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				breakthrough_factor = 0.12
+				enemy_attrition = 0.1
+				trade_opinion_factor = -0.2
+			}
+		}
+		HM_MTN_p_off_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_MTN_p_mud_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.1
+				river_crossing_factor = 0.2
+			}
+		}
+		HM_MTN_p_cap_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.25
+				surrender_limit = 0.2
+			}
+		}
+		HM_MTN_e_cap_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.15
+				local_resources_factor = 0.2
+			}
+		}
+		HM_MTN_m_ston_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_armor_defence_factor = 0.15
+			}
+		}
+		HM_MTN_m_snow_idea = {
+			picture = generic_mountain_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				winter_attrition_factor = -0.6
+				enemy_army_speed_factor = -0.12
+				max_dig_in_factor = 0.2
+			}
+		}
+		HM_MTN_m_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				breakthrough_factor = 0.1
+				army_org_factor = 0.08
+			}
+		}
+		HM_MTN_c_slee_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.12
+			}
+		}
+		HM_MTN_c_arc_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.08
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,446 @@
+# The Free State of Jefferson overhaul. Built by kit/build_kit.py
+HM_JKS_pet_category = {
+	HM_JKS_send = {
+		icon = GFX_decision_generic_speech
+		cost = 30
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_JKS_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_JKS_stage2
+						}
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_JKS_stage3
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 45
+		days_re_enable = 120
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_JKS_petition_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_JKS_petition = 10
+				}
+				clamp_variable = {
+					var = HM_JKS_petition
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				add_stability = -0.05
+				add_popularity = {
+					ideology = libertarian
+					popularity = 0.05
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	HM_JKS_conv = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_JKS_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_JKS_stage2
+						}
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_JKS_stage3
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 180
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_JKS_petition_least30_req
+				NOT = {
+					check_variable = {
+						HM_JKS_petition < 30
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_JKS_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_JKS_petition_down30_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_JKS_petition = -30
+				}
+				clamp_variable = {
+					var = HM_JKS_petition
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				country_event = {
+					id = hm_jks.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_JKS_road = {
+		icon = GFX_decision_generic_construction
+		cost = 25
+		fire_only_once = no
+		days_remove = 30
+		days_re_enable = 30
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = HM_JKS_petition_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_JKS_petition = 5
+				}
+				clamp_variable = {
+					var = HM_JKS_petition
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	HM_JKS_toll = {
+		icon = GFX_decision_generic_arrest
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_JKS_petition_least5_req
+				NOT = {
+					check_variable = {
+						HM_JKS_petition < 5
+					}
+				}
+			}
+		}
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 800
+			}
+			add_fuel = 3000
+			custom_effect_tooltip = HM_JKS_petition_down5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_JKS_petition = -5
+				}
+				clamp_variable = {
+					var = HM_JKS_petition
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	HM_JKS_rally = {
+		icon = GFX_decision_generic_army_support
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 90
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_JKS_petition_least15_req
+				NOT = {
+					check_variable = {
+						HM_JKS_petition < 15
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_JKS_petition_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_JKS_petition = -15
+				}
+				clamp_variable = {
+					var = HM_JKS_petition
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 15000
+			add_war_support = 0.05
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 5
+				has_war = yes
+			}
+		}
+	}
+
+}
+
+HM_JKS_test_category = {
+	HM_JKS_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_JKS_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_JKS_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_JKS_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_JKS_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_JKS_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_JKS_test_path_free = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_JKS_path_free
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_JKS_take_free = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_JKS_test_path_cross = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_JKS_path_cross
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_JKS_take_cross = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_JKS_test_path_lights = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_JKS_path_lights
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_JKS_take_lights = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_JKS_test_sig = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_JKS_petition_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_JKS_petition = 100
+				}
+				clamp_variable = {
+					var = HM_JKS_petition
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_JKS_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

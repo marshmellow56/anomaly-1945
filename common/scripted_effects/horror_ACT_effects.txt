@@ -1,0 +1,136 @@
+# Alabama-Coushatta overhaul. Built by kit/build_kit.py
+HM_ACT_take_council = {
+	hidden_effect = {
+		clr_country_flag = HM_ACT_path_refuge
+		clr_country_flag = HM_ACT_path_light
+		set_country_flag = HM_ACT_path_council
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ACT_rule_refuge_idea
+		}
+		remove_ideas = HM_ACT_rule_refuge_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ACT_rule_light_idea
+		}
+		remove_ideas = HM_ACT_rule_light_idea
+	}
+
+	add_ideas = HM_ACT_rule_council_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_ACT_party_TheVillageCouncil
+		name = HM_ACT_party_TheVillageCouncil
+	}
+
+}
+
+HM_ACT_take_refuge = {
+	hidden_effect = {
+		clr_country_flag = HM_ACT_path_council
+		clr_country_flag = HM_ACT_path_light
+		set_country_flag = HM_ACT_path_refuge
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ACT_rule_council_idea
+		}
+		remove_ideas = HM_ACT_rule_council_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ACT_rule_light_idea
+		}
+		remove_ideas = HM_ACT_rule_light_idea
+	}
+
+	add_ideas = HM_ACT_rule_refuge_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_ACT_ref
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_ACT_party_TheRefuge
+		name = HM_ACT_party_TheRefuge
+	}
+
+	promote_character = {
+		character = HM_ACT_ada
+		ideology = progressivism
+	}
+
+}
+
+HM_ACT_take_light = {
+	hidden_effect = {
+		clr_country_flag = HM_ACT_path_council
+		clr_country_flag = HM_ACT_path_refuge
+		set_country_flag = HM_ACT_path_light
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ACT_rule_council_idea
+		}
+		remove_ideas = HM_ACT_rule_council_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ACT_rule_refuge_idea
+		}
+		remove_ideas = HM_ACT_rule_refuge_idea
+	}
+
+	add_ideas = HM_ACT_rule_light_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_ACT_light
+	set_party_name = {
+		ideology = occult
+		long_name = HM_ACT_party_TheWatchersonBraggRoad
+		name = HM_ACT_party_TheWatchersonBraggRoad
+	}
+
+	promote_character = {
+		character = HM_ACT_emmett
+		ideology = occultism
+	}
+
+}
+

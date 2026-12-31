@@ -1,0 +1,16 @@
+air_wings = {
+	65 = {
+		small_plane_airframe_1 = { owner = "CSA" amount = 20 version_name = "Fighter" }
+		small_plane_cas_airframe_1 = { owner = "CSA" amount = 30 version_name = "Attack Plane" }
+		medium_plane_airframe_1 = { owner = "CSA" amount = 20 version_name = "Medium Bomber" }
+	}
+	66 = {
+		small_plane_airframe_1 = { owner = "CSA" amount = 20 version_name = "Fighter" }
+	}
+	34 = {
+		small_plane_airframe_1 = { owner = "CSA" amount = 20 version_name = "Fighter" }
+	}
+	36 = {
+		small_plane_airframe_1 = { owner = "CSA" amount = 20 version_name = "Fighter" }
+	}
+}

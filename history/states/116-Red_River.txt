@@ -1,0 +1,25 @@
+state={
+	id=116
+	name="STATE_116"
+	resources={
+		oil=8
+	}
+
+	history={
+		owner = LHP
+		add_core_of = LHP
+		victory_points = { 8082 5 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		4175 8051 8082 8097 
+	}
+	manpower=130000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

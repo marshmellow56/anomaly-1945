@@ -1,0 +1,35 @@
+state={
+	id=49
+	name="STATE_49"
+	resources={
+		oil=14
+		coal=7
+		steel=4
+	}
+
+	history={
+		owner = WYG
+		add_core_of = WYG
+		victory_points = { 2494 10 }
+		victory_points = { 5885 3 }
+		victory_points = { 7361 2 }
+		victory_points = { 2974 2 }
+		victory_points = { 2411 2 }
+		victory_points = { 694 2 }
+		victory_points = { 7118 1 }
+		victory_points = { 7070 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		192 310 318 338 426 483 548 554 598 623 694 971 1098 1147 1249 1285 1298 1309 1371 1435 1647 1656 1946 1998 2019 2024 2080 2204 2411 2494 2582 2974 3125 3187 3212 3288 3310 3369 3457 3596 3629 3826 3934 3935 3985 4004 4136 4144 4165 4235 4285 4330 4443 4530 4671 4714 4767 5003 5025 5261 5463 5537 5568 5583 5761 5825 5885 5890 6995 7024 7054 7068 7070 7077 7099 7100 7103 7118 7119 7145 7175 7193 7197 7202 7247 7259 7271 7273 7299 7316 7333 7334 7357 7361 14899 
+	}
+	manpower=200000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

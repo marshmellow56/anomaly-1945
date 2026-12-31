@@ -1,0 +1,27 @@
+state={
+	id=132
+	name="STATE_132"
+	resources={
+		steel=2
+	}
+
+	history={
+		owner = OFF
+		add_core_of = OFF
+		victory_points = { 4541 10 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 6
+			anti_air_building = 1
+		}
+	}
+
+	provinces={
+		4541 
+	}
+	manpower=350000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

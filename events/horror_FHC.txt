@@ -1,0 +1,431 @@
+# The Fort Hood Clique overhaul. Built by kit/build_kit.py
+add_namespace = hm_fhc
+country_event = {
+	id = hm_fhc.10
+	title = hm_fhc.10.t
+	desc = hm_fhc.10.d
+	picture = GFX_report_event_generic_read_write
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_fhc.10.a
+		ai_chance = {
+			base = 45
+		}
+		custom_effect_tooltip = HM_FHC_council_down8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_FHC_council = -8
+			}
+			clamp_variable = {
+				var = HM_FHC_council
+				min = 0
+				max = 100
+			}
+		}
+		army_experience = 30
+		add_tech_bonus = {
+			name = HM_FHC_army
+			bonus = 1.0
+			uses = 1
+			category = armor
+		}
+		add_tech_bonus = {
+			name = HM_FHC_research
+			bonus = 1.0
+			uses = 1
+			category = nuclear
+		}
+	}
+
+	option = {
+		name = hm_fhc.10.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_FHC_council_up12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_FHC_council = 12
+			}
+			clamp_variable = {
+				var = HM_FHC_council
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = 0.05
+	}
+
+	option = {
+		name = hm_fhc.10.c
+		ai_chance = {
+			base = 15
+		}
+		custom_effect_tooltip = HM_FHC_parts_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_FHC_parts = 5
+			}
+			clamp_variable = {
+				var = HM_FHC_parts
+				min = 0
+				max = 100
+			}
+		}
+		add_political_power = 60
+	}
+
+}
+
+country_event = {
+	id = hm_fhc.11
+	title = hm_fhc.11.t
+	desc = hm_fhc.11.d
+	picture = GFX_report_event_generic_truck
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_fhc.11.a
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_FHC_council_up25_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_FHC_council = 25
+			}
+			clamp_variable = {
+				var = HM_FHC_council
+				min = 0
+				max = 100
+			}
+		}
+		add_manpower = -3000
+		add_fuel = -8000
+		add_equipment_to_stockpile = {
+			type = motorized_equipment_1
+			amount = -200
+		}
+	}
+
+	option = {
+		name = hm_fhc.11.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_FHC_council_up15_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_FHC_council = 15
+			}
+			clamp_variable = {
+				var = HM_FHC_council
+				min = 0
+				max = 100
+			}
+		}
+		add_manpower = -5000
+		army_experience = 15
+		add_stability = -0.05
+	}
+
+}
+
+country_event = {
+	id = hm_fhc.13
+	title = hm_fhc.13.t
+	desc = hm_fhc.13.d
+	picture = GFX_report_event_bunker_01
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_fhc.13.a
+		ai_chance = {
+			base = 60
+		}
+		add_tech_bonus = {
+			name = HM_FHC_research
+			bonus = 1.0
+			uses = 2
+			category = electronics
+			category = nuclear
+		}
+		add_manpower = -40
+	}
+
+	option = {
+		name = hm_fhc.13.b
+		ai_chance = {
+			base = 25
+		}
+		add_stability = 0.05
+		custom_effect_tooltip = HM_FHC_council_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_FHC_council = 5
+			}
+			clamp_variable = {
+				var = HM_FHC_council
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_fhc.13.c
+		ai_chance = {
+			base = 15
+		}
+		add_political_power = 40
+		add_command_power = 15
+	}
+
+}
+
+country_event = {
+	id = hm_fhc.14
+	title = hm_fhc.14.t
+	desc = hm_fhc.14.d
+	picture = GFX_report_event_generic_calm_farmers
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_fhc.14.a
+		ai_chance = {
+			base = 45
+		}
+		add_manpower = 5000
+		add_stability = 0.05
+		96 = {
+			add_extra_state_shared_building_slots = -1
+		}
+	}
+
+	option = {
+		name = hm_fhc.14.b
+		ai_chance = {
+			base = 40
+		}
+		add_manpower = 2500
+		add_political_power = 20
+		custom_effect_tooltip = HM_FHC_council_up4_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_FHC_council = 4
+			}
+			clamp_variable = {
+				var = HM_FHC_council
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_fhc.14.c
+		ai_chance = {
+			base = 15
+		}
+		custom_effect_tooltip = HM_FHC_council_up6_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_FHC_council = 6
+			}
+			clamp_variable = {
+				var = HM_FHC_council
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.05
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_fhc.15
+	title = hm_fhc.15.t
+	desc = hm_fhc.15.d
+	picture = GFX_report_event_generic_conference
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_fhc.15.a
+		ai_chance = {
+			base = 1
+		}
+		if = {
+			limit = {
+				country_exists = TEX
+			}
+			TEX = {
+				country_event = {
+					id = hm_fhc.16
+					days = 1
+				}
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_fhc.16
+	title = hm_fhc.16.t
+	desc = hm_fhc.16.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_fhc.16.a
+		ai_chance = {
+			base = 70
+			modifier = {
+				factor = 0
+				has_war_with = FROM
+			}
+		}
+		diplomatic_relation = {
+			country = FROM
+			relation = non_aggression_pact
+			active = yes
+		}
+		add_opinion_modifier = {
+			target = FROM
+			modifier = HM_friendly
+		}
+		reverse_add_opinion_modifier = {
+			target = FROM
+			modifier = HM_friendly
+		}
+		army_experience = 25
+		FROM = {
+			add_political_power = 60
+			add_manpower = 10000
+		}
+	}
+
+	option = {
+		name = hm_fhc.16.b
+		ai_chance = {
+			base = 30
+		}
+		add_war_support = 0.05
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_fhc.220
+	title = hm_fhc.220.t
+	desc = hm_fhc.220.d
+	picture = GFX_report_event_generic_peaceful_annexation
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_fhc.220.a
+		ai_chance = {
+			base = 60
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_fhc.220.b
+		ai_chance = {
+			base = 40
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_fhc.202
+	title = hm_fhc.202.t
+	desc = hm_fhc.202.d
+	picture = GFX_report_event_generic_truck
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_fhc.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_fhc.203
+	title = hm_fhc.203.t
+	desc = hm_fhc.203.d
+	picture = GFX_report_event_soldiers_marching
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_fhc.203.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

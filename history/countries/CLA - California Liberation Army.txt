@@ -1,0 +1,183 @@
+capital = 195
+
+oob = "horror_CLA"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 0
+
+set_politics = {
+	ruling_party = communism
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	communism = 50
+	democratic_socialist = 30
+	anarchist = 10
+	progressive = 10
+}
+
+# >>> horror CLA people and politics
+set_politics = {
+	ruling_party = communism
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	communism = 38
+	democratic_socialist = 24
+	anarchist = 10
+	progressive = 10
+	democratic = 8
+	authoritarian_democracy = 4
+	neutrality = 2
+	conservative = 2
+	fundamentalist = 1
+	occult = 1
+}
+
+recruit_character = HM_CLA_bridges
+recruit_character = HM_CLA_sinclair
+recruit_character = HM_CLA_schneiderman
+recruit_character = HM_CLA_morales
+recruit_character = HM_CLA_bass
+recruit_character = HM_CLA_douglas
+recruit_character = HM_CLA_chandler
+recruit_character = HM_CLA_haskins
+recruit_character = HM_CLA_garrison
+recruit_character = HM_CLA_strand
+recruit_character = HM_CLA_weiss
+recruit_character = HM_CLA_hale
+recruit_character = HM_CLA_norton
+recruit_character = HM_CLA_mcpherson
+recruit_character = HM_CLA_parsons
+recruit_character = HM_CLA_carlson
+recruit_character = HM_CLA_vonkarman
+recruit_character = HM_CLA_ruiz
+recruit_character = HM_CLA_m_rosen
+recruit_character = HM_CLA_m_delgado
+recruit_character = HM_CLA_m_whitaker
+recruit_character = HM_CLA_m_feld
+recruit_character = HM_CLA_m_okada
+recruit_character = HM_CLA_m_lenz
+recruit_character = HM_CLA_m_barca
+recruit_character = HM_CLA_m_boyd
+recruit_character = HM_CLA_m_sato
+recruit_character = HM_CLA_m_ochoa
+recruit_character = HM_CLA_m_tully
+add_ideas = { HM_CLA_siege_idea HM_CLA_votes_idea HM_CLA_shells_idea HM_CLA_dockers_idea HM_CLA_cells_idea }
+# <<< horror CLA people and politics
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	basic_train = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+		}
+	}
+}
+add_manpower = 64000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 1400
+	producer = CLA
+}
+# <<< horror start setup
+
+# >>> horror fleets and wings
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = { basic_battery = 1 basic_depth_charges = 1 basic_light_battery = 1 basic_ship_hull_cruiser = 1 basic_ship_hull_light = 1 basic_ship_hull_submarine = 1 basic_torpedo = 1 early_ship_hull_cruiser = 1 early_ship_hull_light = 1 early_ship_hull_submarine = 1 sonar = 1 } # the hulls and guns its ships already carry
+	create_equipment_variant = {
+		name = "Light Cruiser"
+		type = ship_hull_cruiser_2
+		allow_without_tech = yes
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_2
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			front_1_custom_slot = empty
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_anti_air_1
+			rear_1_custom_slot = ship_light_medium_battery_2
+		}
+	}
+	create_equipment_variant = {
+		name = "Fleet Destroyer"
+		type = ship_hull_light_2
+		allow_without_tech = yes
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = ship_sonar_1
+			fixed_ship_engine_slot = light_ship_engine_2
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = ship_torpedo_1
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+	}
+	create_equipment_variant = {
+		name = "Fleet Submarine"
+		type = ship_hull_submarine_2
+		allow_without_tech = yes
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_1
+			fixed_ship_engine_slot = sub_ship_engine_2
+			rear_1_custom_slot = empty
+		}
+	}
+	set_naval_oob = "horror_navy_CLA_mtg"
+	else = {
+		set_technology = { basic_destroyer = 1 basic_heavy_cruiser = 1 basic_light_cruiser = 1 basic_submarine = 1 early_destroyer = 1 early_heavy_cruiser = 1 early_light_cruiser = 1 early_submarine = 1 } # the hulls and guns its ships already carry
+		set_naval_oob = "horror_navy_CLA_legacy"
+	}
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	create_equipment_variant = {
+		name = "Fighter"
+		type = small_plane_airframe_1
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			fixed_auxiliary_weapon_slot_1 = light_mg_2x
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+	}
+	set_air_oob = "horror_air_CLA_bba"
+	else = {
+		set_air_oob = "horror_air_CLA_legacy"
+	}
+}
+add_manpower = 4000
+set_fuel_ratio = 0.8
+# <<< horror fleets and wings
+add_ideas = limited_conscription # start law

@@ -1,0 +1,92 @@
+# The Town with No Name overhaul. Built by kit/build_kit.py
+characters = {
+	HM_TNN_under = {
+		name = HM_TNN_under
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_15
+				small = GFX_portrait_generic_europe_male_15_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_TNN_under_political_advisor
+			allowed = {
+				original_tag = TNN
+			}
+			traits = { backroom_backstabber }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_TNN_stranger = {
+		name = HM_TNN_stranger
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_8
+				small = GFX_Portrait_USA_Generic_land_8_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_8
+				small = GFX_Portrait_USA_Generic_land_8_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_8
+				small = GFX_Portrait_USA_Generic_land_8_small
+			}
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 5
+			attack_skill = 6
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_TNN_piano = {
+		name = HM_TNN_piano
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_04
+				small = GFX_portrait_generic_europe_male_04_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_TNN_piano_theorist
+			ledger = army
+			allowed = {
+				original_tag = TNN
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

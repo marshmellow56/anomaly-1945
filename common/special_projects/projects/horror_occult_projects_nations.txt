@@ -1,0 +1,659 @@
+# horror: special projects of Unit 731 and of Hoover's branch. Each opens with a national focus. Built by dec26/projects.py
+
+sp_occult_u731_shells = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.small
+	prototype_time = sp_time.prototype.short
+
+	allowed = {
+		original_tag = IPC
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_IPC_path_unit }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_IPC_un_c1 }
+	}
+
+	resource_cost = {
+		resources = {
+			steel = 4
+		}
+	}
+
+	ai_will_do = {
+		base = 20
+	}
+
+	project_output = {
+		sub_unit_bonus = {
+			artillery_brigade = {
+				soft_attack = 0.15
+			}
+			artillery = {
+				soft_attack = 0.10
+			}
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_u731_notes
+		sp_u731_advance
+		sp_u731_volunteers
+		sp_u731_range
+	}
+}
+
+sp_occult_u731_suits = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.short
+
+	allowed = {
+		original_tag = IPC
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_IPC_path_unit }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_IPC_un_c6 }
+	}
+
+	special_project_parent = {
+		sp_occult_u731_shells
+	}
+
+	resource_cost = {
+		resources = {
+			rubber = 4
+		}
+	}
+
+	ai_will_do = {
+		base = 15
+	}
+
+	project_output = {
+		country_effects = {
+			add_ideas = HM_IPC_sp_suits
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_u731_notes
+		sp_u731_advance
+		sp_u731_volunteers
+		sp_u731_range
+	}
+}
+
+sp_occult_u731_spray = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = IPC
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_IPC_path_unit }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_IPC_un_c3 }
+	}
+
+	special_project_parent = {
+		sp_occult_u731_shells
+	}
+
+	resource_cost = {
+		resources = {
+			aluminium = 4
+		}
+	}
+
+	ai_will_do = {
+		base = 15
+	}
+
+	project_output = {
+		country_effects = {
+			set_country_flag = HM_sp_spray
+			air_experience = 25
+			custom_effect_tooltip = HM_sp_tt_opens_the_decision_yellow_rain
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_u731_notes
+		sp_u731_advance
+		sp_u731_volunteers
+		sp_u731_range
+	}
+}
+
+sp_occult_u731_strain = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = IPC
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_IPC_path_unit }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_IPC_un_r2 }
+	}
+
+	ai_will_do = {
+		base = 20
+	}
+
+	project_output = {
+		country_effects = {
+			set_country_flag = HM_sp_strain
+			custom_effect_tooltip = HM_sp_tt_opens_the_decision_the_cheerful_sickness
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_u731_notes
+		sp_u731_advance
+		sp_u731_volunteers
+		sp_u731_breach
+	}
+}
+
+sp_occult_u731_fleas = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.large
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = IPC
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_IPC_path_unit }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_IPC_un_r9 }
+	}
+
+	breakthrough_cost = {
+		specialization_occult = 1
+	}
+
+	special_project_parent = {
+		sp_occult_u731_strain
+	}
+
+	resource_cost = {
+		resources = {
+			aluminium = 4
+		}
+	}
+
+	ai_will_do = {
+		base = 15
+	}
+
+	project_output = {
+		country_effects = {
+			set_country_flag = HM_sp_fleas
+			custom_effect_tooltip = HM_sp_tt_opens_the_decision_the_autumn_wind
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_u731_notes
+		sp_u731_advance
+		sp_u731_volunteers
+		sp_u731_breach
+	}
+}
+
+sp_occult_u731_hounds = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.small
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = IPC
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_IPC_path_unit }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_IPC_un_r5 }
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+
+	project_output = {
+		country_effects = {
+			HM_sp_give_hounds = yes
+		}
+		enable_equipments = {
+			living_weapon_equipment_1
+		}
+		enable_subunits = {
+			bio_hound
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_u731_notes
+		sp_u731_advance
+		sp_u731_volunteers
+		sp_u731_breach
+	}
+}
+
+sp_occult_u731_walkers = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = IPC
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_IPC_path_unit }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_IPC_un_r6 }
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+
+	project_output = {
+		country_effects = {
+			HM_sp_give_walkers = yes
+		}
+		enable_equipments = {
+			living_weapon_equipment_1
+		}
+		enable_subunits = {
+			bio_walker
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_u731_notes
+		sp_u731_advance
+		sp_u731_volunteers
+		sp_u731_breach
+	}
+}
+
+sp_occult_u731_tall = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.large
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = IPC
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_IPC_path_unit }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_IPC_un_r10 }
+	}
+
+	breakthrough_cost = {
+		specialization_occult = 1
+	}
+
+	special_project_parent = {
+		sp_occult_u731_hounds
+		sp_occult_u731_walkers
+	}
+
+	resource_cost = {
+		resources = {
+			steel = 6
+		}
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+
+	project_output = {
+		country_effects = {
+			HM_sp_give_tall = yes
+		}
+		enable_equipments = {
+			living_weapon_equipment_2
+		}
+		enable_subunits = {
+			bio_giant
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_u731_notes
+		sp_u731_advance
+		sp_u731_volunteers
+		sp_u731_breach
+	}
+}
+
+sp_occult_u731_vessel = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.large
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = IPC
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_IPC_path_unit }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_IPC_un_g8 }
+	}
+
+	breakthrough_cost = {
+		specialization_occult = 1
+	}
+
+	ai_will_do = {
+		base = 20
+	}
+
+	project_output = {
+		country_effects = {
+			HM_sp_give_vessel = yes
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_u731_notes
+		sp_u731_advance
+		sp_u731_volunteers
+		sp_u731_breach
+	}
+}
+
+sp_occult_hoover_files = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = USA
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_USA_path_clique }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_USA_cli_files }
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+
+	project_output = {
+		country_effects = {
+			add_ideas = HM_USA_sp_engine
+			set_country_flag = HM_sp_files
+			custom_effect_tooltip = HM_sp_tt__the_decision_a_letter_from_the_director
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_hoover_memo
+		sp_hoover_advance
+		sp_hoover_senator
+		sp_hoover_vault
+	}
+}
+
+sp_occult_hoover_agents = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = USA
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_USA_path_clique }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_USA_cli_occ2 }
+	}
+
+	resource_cost = {
+		resources = {
+			steel = 4
+		}
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+
+	project_output = {
+		country_effects = {
+			HM_sp_give_agents = yes
+		}
+		enable_subunits = {
+			bureau_agent
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_hoover_memo
+		sp_hoover_advance
+		sp_hoover_senator
+		sp_hoover_vault
+	}
+}
+
+sp_occult_hoover_voice = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.medium
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = USA
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_USA_path_clique }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_USA_cli_press }
+	}
+
+	ai_will_do = {
+		base = 20
+	}
+
+	project_output = {
+		country_effects = {
+			add_ideas = HM_USA_sp_voice
+			set_country_flag = HM_sp_voice
+			custom_effect_tooltip = HM_sp_tt_opens_the_decision_a_tune_for_the_enemy
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_hoover_memo
+		sp_hoover_advance
+		sp_hoover_senator
+		sp_hoover_vault
+	}
+}
+
+sp_occult_hoover_double = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.large
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = USA
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_USA_path_clique }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_USA_cli_world }
+	}
+
+	breakthrough_cost = {
+		specialization_occult = 1
+	}
+
+	special_project_parent = {
+		sp_occult_hoover_agents
+	}
+
+	ai_will_do = {
+		base = 20
+	}
+
+	project_output = {
+		country_effects = {
+			set_country_flag = HM_sp_double
+			custom_effect_tooltip = HM_sp_tt_opens_the_decision_replace_a_minister
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_hoover_memo
+		sp_hoover_advance
+		sp_hoover_senator
+		sp_hoover_vault
+	}
+}
+
+sp_occult_hoover_hand = {
+	specialization = specialization_occult
+	project_tags = sp_tag_occult
+
+	complexity = sp_complexity.large
+	prototype_time = sp_time.prototype.medium
+
+	allowed = {
+		original_tag = USA
+		has_dlc = "Gotterdammerung"
+	}
+
+	visible = {
+		FROM = { has_country_flag = HM_USA_path_clique }
+	}
+
+	available = {
+		FROM = { has_completed_focus = HM_USA_cli_end }
+	}
+
+	breakthrough_cost = {
+		specialization_occult = 1
+	}
+
+	special_project_parent = {
+		sp_occult_hoover_files
+		sp_occult_hoover_voice
+	}
+
+	resource_cost = {
+		resources = {
+			steel = 4
+		}
+	}
+
+	ai_will_do = {
+		base = 20
+	}
+
+	project_output = {
+		country_effects = {
+			add_ideas = HM_USA_sp_hand
+			set_country_flag = HM_sp_hand
+			custom_effect_tooltip = HM_sp_tt_opens_the_decision_one_telephone_call
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_hoover_memo
+		sp_hoover_advance
+		sp_hoover_senator
+		sp_hoover_vault
+	}
+}
+

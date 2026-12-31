@@ -1,0 +1,5 @@
+air_wings = {
+	117 = {
+		fighter_equipment_1 = { owner = "APP" amount = 24 }
+	}
+}

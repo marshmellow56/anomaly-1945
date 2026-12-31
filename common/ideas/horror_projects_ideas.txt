@@ -1,0 +1,191 @@
+# horror: spirits of the special projects of Unit 731 and of the Bureau. Built by dec26/projects.py
+ideas = {
+	country = {
+		HM_IPC_sp_suits = {
+			picture = generic_infantry_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				attrition = -0.10
+				army_defence_factor = 0.05
+				no_supply_grace = 24
+			}
+		}
+
+		HM_IPC_sp_vessel_kalai = {
+			picture = generic_artillery_regiments
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			equipment_bonus = {
+				artillery_equipment = {
+					soft_attack = 0.15
+					breakthrough = 0.10
+					instant = yes
+				}
+			}
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.05
+				army_artillery_attack_factor = 0.10
+			}
+		}
+
+		HM_IPC_sp_vessel_gozu = {
+			picture = generic_morale_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			equipment_bonus = {
+				artillery_equipment = {
+					soft_attack = 0.07
+					instant = yes
+				}
+				living_weapon_equipment = {
+					soft_attack = 0.10
+					breakthrough = 0.10
+					armor_value = 0.10
+					instant = yes
+				}
+			}
+			modifier = {
+				army_morale_factor = 0.08
+				attrition = -0.08
+			}
+		}
+
+		HM_IPC_sp_vessel_nergal = {
+			picture = generic_infantry_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			equipment_bonus = {
+				living_weapon_equipment = {
+					soft_attack = 0.20
+					hard_attack = 0.15
+					breakthrough = 0.20
+					armor_value = 0.20
+					instant = yes
+				}
+			}
+			modifier = {
+				army_attack_factor = 0.04
+			}
+		}
+
+		HM_IPC_sp_sprayed = {
+			picture = generic_army_problems
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.10
+				army_morale_factor = -0.12
+				supply_consumption_factor = 0.10
+				production_speed_buildings_factor = -0.10
+			}
+		}
+
+		HM_IPC_sp_patient = {
+			picture = generic_morale_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.12
+				conscription_factor = -0.10
+				industrial_capacity_factory = -0.10
+				training_time_factor = 0.20
+			}
+		}
+
+		HM_IPC_sp_autumn = {
+			picture = generic_army_problems
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.10
+				army_org_factor = -0.10
+				industrial_capacity_factory = -0.15
+				supply_consumption_factor = 0.15
+			}
+		}
+
+		HM_USA_sp_engine = {
+			picture = generic_secret_police
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.10
+				decryption_factor = 0.20
+				encryption_factor = 0.10
+				enemy_operative_detection_chance_factor = 0.20
+			}
+		}
+
+		HM_USA_sp_voice = {
+			picture = generic_morale_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				war_support_factor = 0.05
+				drift_defence_factor = 0.30
+			}
+		}
+
+		HM_USA_sp_hand = {
+			picture = generic_secret_police
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.10
+				command_power_gain_mult = 0.15
+				foreign_subversive_activites = -0.30
+				operation_cost = -0.15
+			}
+		}
+
+		HM_USA_sp_jingle = {
+			picture = generic_army_problems
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = -0.12
+				army_morale_factor = -0.10
+				political_power_factor = -0.10
+			}
+		}
+
+		HM_USA_sp_replaced = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				political_power_factor = -0.25
+				research_speed_factor = -0.05
+			}
+		}
+
+		HM_USA_sp_call = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.12
+				planning_speed = -0.30
+				land_reinforce_rate = -0.03
+				stability_factor = -0.10
+			}
+		}
+	}
+}

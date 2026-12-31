@@ -1,0 +1,285 @@
+# The Bandage Man overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_BDG_prob1_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.3
+				production_speed_buildings_factor = -0.25
+				production_lack_of_resource_penalty_factor = 0.2
+				consumer_goods_factor = 0.05
+			}
+		}
+		HM_BDG_prob1b_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.15
+				production_speed_buildings_factor = -0.125
+				production_lack_of_resource_penalty_factor = 0.1
+				consumer_goods_factor = 0.025
+			}
+		}
+		HM_BDG_prob2_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.15
+				army_speed_factor = -0.15
+				land_night_attack = 0.15
+				army_org_factor = -0.1
+			}
+		}
+		HM_BDG_prob2b_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.075
+				army_speed_factor = -0.075
+				land_night_attack = 0.075
+				army_org_factor = -0.05
+			}
+		}
+		HM_BDG_rule_a_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.3
+				equipment_capture_factor = 0.15
+				enemy_attrition = 0.08
+			}
+		}
+		HM_BDG_rule_b_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.35
+				experience_loss_factor = -0.3
+				army_org_regain = 0.15
+			}
+		}
+		HM_BDG_m1_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_BDG_m3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.06
+			}
+		}
+		HM_BDG_m4_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.25
+				required_garrison_factor = -0.25
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_BDG_n2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.12
+			}
+		}
+		HM_BDG_n4_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		HM_BDG_a2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_capture_factor = 0.15
+				motorized_attack_factor = 0.1
+			}
+		}
+		HM_BDG_a3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_attack_speed_factor = 0.08
+				enemy_local_supplies = -0.1
+			}
+		}
+		HM_BDG_b2_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_regain = 0.2
+				casualty_trickleback = 0.2
+			}
+		}
+		HM_BDG_b3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.2
+				army_org_regain = 0.15
+				training_time_factor = -0.2
+			}
+		}
+		HM_BDG_union_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.15
+				supply_node_range = 0.15
+				required_garrison_factor = -0.25
+			}
+		}
+		HM_BDG_s1_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_strength_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_regain = 0.1
+			}
+		}
+		HM_BDG_s2_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.2
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_BDG_s3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				attrition = -0.15
+				supply_consumption_factor = -0.1
+			}
+		}
+	}
+
+}
+

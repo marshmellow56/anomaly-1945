@@ -1,0 +1,27 @@
+state={
+	id=134
+	name="STATE_134"
+	resources={
+		steel=4
+		aluminium=2
+	}
+
+	history={
+		owner = GFB
+		add_core_of = GFB
+		victory_points = { 6787 5 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 6
+		}
+	}
+
+	provinces={
+		6787 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

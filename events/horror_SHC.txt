@@ -1,0 +1,249 @@
+# The Slaughterhouse Clan overhaul. Built by kit/build_kit.py
+add_namespace = hm_shc
+country_event = {
+	id = hm_shc.220
+	title = hm_shc.220.t
+	desc = hm_shc.220.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_shc.220.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_shc.220.b
+		ai_chance = {
+			base = 50
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_shc.11
+	title = hm_shc.11.t
+	desc = hm_shc.11.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_shc.11.a
+		ai_chance = {
+			base = 45
+		}
+		custom_effect_tooltip = HM_SHC_meat_down20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_SHC_meat = -20
+			}
+			clamp_variable = {
+				var = HM_SHC_meat
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_SHC_mood_up40_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_SHC_mood = 40
+			}
+			clamp_variable = {
+				var = HM_SHC_mood
+				min = 0
+				max = 100
+			}
+		}
+		add_manpower = -1500
+	}
+
+	option = {
+		name = hm_shc.11.b
+		ai_chance = {
+			base = 35
+		}
+		custom_effect_tooltip = HM_SHC_mood_up50_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_SHC_mood = 50
+			}
+			clamp_variable = {
+				var = HM_SHC_mood
+				min = 0
+				max = 100
+			}
+		}
+		add_manpower = -4000
+		add_stability = -0.08
+	}
+
+	option = {
+		name = hm_shc.11.c
+		trigger = {
+			has_war = yes
+		}
+		ai_chance = {
+			base = 20
+		}
+		custom_effect_tooltip = HM_SHC_mood_up45_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_SHC_mood = 45
+			}
+			clamp_variable = {
+				var = HM_SHC_mood
+				min = 0
+				max = 100
+			}
+		}
+		army_experience = 40
+		add_war_support = 0.05
+		add_stability = -0.04
+	}
+
+}
+
+country_event = {
+	id = hm_shc.12
+	title = hm_shc.12.t
+	desc = hm_shc.12.d
+	picture = GFX_report_event_generic_calm_farmers
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_shc.12.a
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_SHC_meat_up6_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_SHC_meat = 6
+			}
+			clamp_variable = {
+				var = HM_SHC_meat
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.02
+	}
+
+	option = {
+		name = hm_shc.12.b
+		ai_chance = {
+			base = 40
+		}
+		add_political_power = 60
+		add_stability = 0.04
+	}
+
+	option = {
+		name = hm_shc.12.c
+		ai_chance = {
+			base = 20
+		}
+		add_tech_bonus = {
+			name = HM_SHC_research
+			bonus = 1.0
+			uses = 1
+			category = industry
+		}
+		custom_effect_tooltip = HM_SHC_mood_down8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_SHC_mood = -8
+			}
+			clamp_variable = {
+				var = HM_SHC_mood
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_shc.202
+	title = hm_shc.202.t
+	desc = hm_shc.202.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_shc.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_shc.203
+	title = hm_shc.203.t
+	desc = hm_shc.203.d
+	picture = GFX_report_event_generic_truck
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_shc.203.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

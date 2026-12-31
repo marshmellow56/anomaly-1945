@@ -1,0 +1,2555 @@
+# The Imperial Protectorate of California overhaul. Built by kit/build_kit.py
+HM_IPC_take_navy = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_army
+		clr_country_flag = HM_IPC_path_navyd
+		clr_country_flag = HM_IPC_path_armyd
+		clr_country_flag = HM_IPC_path_kempei
+		clr_country_flag = HM_IPC_path_unit
+		clr_country_flag = HM_IPC_path_enma
+		clr_country_flag = HM_IPC_path_kmt
+		clr_country_flag = HM_IPC_path_roc
+		clr_country_flag = HM_IPC_path_left
+		clr_country_flag = HM_IPC_path_red
+		set_country_flag = HM_IPC_path_navy
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_army_idea
+		}
+		remove_ideas = HM_IPC_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navyd_idea
+		}
+		remove_ideas = HM_IPC_rule_navyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_armyd_idea
+		}
+		remove_ideas = HM_IPC_rule_armyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kempei_idea
+		}
+		remove_ideas = HM_IPC_rule_kempei_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_unit_idea
+		}
+		remove_ideas = HM_IPC_rule_unit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_enma_idea
+		}
+		remove_ideas = HM_IPC_rule_enma_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kmt_idea
+		}
+		remove_ideas = HM_IPC_rule_kmt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_roc_idea
+		}
+		remove_ideas = HM_IPC_rule_roc_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_left_idea
+		}
+		remove_ideas = HM_IPC_rule_left_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_red_idea
+		}
+		remove_ideas = HM_IPC_rule_red_idea
+	}
+
+	add_ideas = HM_IPC_rule_navy_idea
+	add_popularity = {
+		ideology = fascism
+		popularity = 0.25
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_IPC_dominion
+	set_party_name = {
+		ideology = fascism
+		long_name = HM_IPC_party_Kantaiha
+		name = HM_IPC_party_Kantaiha
+	}
+
+	promote_character = {
+		character = HM_IPC_nomura
+		ideology = fascism_ideology
+	}
+
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_IPC_balance
+			}
+		}
+		remove_power_balance = {
+			id = HM_IPC_balance
+		}
+	}
+
+	set_country_flag = HM_IPC_quiet
+	load_focus_tree = {
+		tree = HM_IPC_navy_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_IPC_take_army = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_navy
+		clr_country_flag = HM_IPC_path_navyd
+		clr_country_flag = HM_IPC_path_armyd
+		clr_country_flag = HM_IPC_path_kempei
+		clr_country_flag = HM_IPC_path_unit
+		clr_country_flag = HM_IPC_path_enma
+		clr_country_flag = HM_IPC_path_kmt
+		clr_country_flag = HM_IPC_path_roc
+		clr_country_flag = HM_IPC_path_left
+		clr_country_flag = HM_IPC_path_red
+		set_country_flag = HM_IPC_path_army
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navy_idea
+		}
+		remove_ideas = HM_IPC_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navyd_idea
+		}
+		remove_ideas = HM_IPC_rule_navyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_armyd_idea
+		}
+		remove_ideas = HM_IPC_rule_armyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kempei_idea
+		}
+		remove_ideas = HM_IPC_rule_kempei_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_unit_idea
+		}
+		remove_ideas = HM_IPC_rule_unit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_enma_idea
+		}
+		remove_ideas = HM_IPC_rule_enma_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kmt_idea
+		}
+		remove_ideas = HM_IPC_rule_kmt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_roc_idea
+		}
+		remove_ideas = HM_IPC_rule_roc_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_left_idea
+		}
+		remove_ideas = HM_IPC_rule_left_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_red_idea
+		}
+		remove_ideas = HM_IPC_rule_red_idea
+	}
+
+	add_ideas = HM_IPC_rule_army_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.35
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_IPC_shogun
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_IPC_party_Toseiha
+		name = HM_IPC_party_Toseiha
+	}
+
+	promote_character = {
+		character = HM_IPC_yamashita
+		ideology = despotism
+	}
+
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_IPC_balance
+			}
+		}
+		remove_power_balance = {
+			id = HM_IPC_balance
+		}
+	}
+
+	set_country_flag = HM_IPC_quiet
+	load_focus_tree = {
+		tree = HM_IPC_army_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_IPC_take_navyd = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_navy
+		clr_country_flag = HM_IPC_path_army
+		clr_country_flag = HM_IPC_path_armyd
+		clr_country_flag = HM_IPC_path_kempei
+		clr_country_flag = HM_IPC_path_unit
+		clr_country_flag = HM_IPC_path_enma
+		clr_country_flag = HM_IPC_path_kmt
+		clr_country_flag = HM_IPC_path_roc
+		clr_country_flag = HM_IPC_path_left
+		clr_country_flag = HM_IPC_path_red
+		set_country_flag = HM_IPC_path_navyd
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navy_idea
+		}
+		remove_ideas = HM_IPC_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_army_idea
+		}
+		remove_ideas = HM_IPC_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_armyd_idea
+		}
+		remove_ideas = HM_IPC_rule_armyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kempei_idea
+		}
+		remove_ideas = HM_IPC_rule_kempei_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_unit_idea
+		}
+		remove_ideas = HM_IPC_rule_unit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_enma_idea
+		}
+		remove_ideas = HM_IPC_rule_enma_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kmt_idea
+		}
+		remove_ideas = HM_IPC_rule_kmt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_roc_idea
+		}
+		remove_ideas = HM_IPC_rule_roc_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_left_idea
+		}
+		remove_ideas = HM_IPC_rule_left_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_red_idea
+		}
+		remove_ideas = HM_IPC_rule_red_idea
+	}
+
+	add_ideas = HM_IPC_rule_navyd_idea
+	add_popularity = {
+		ideology = monarchy
+		popularity = 0.45
+	}
+
+	set_politics = {
+		ruling_party = monarchy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_IPC_sea
+	set_party_name = {
+		ideology = monarchy
+		long_name = HM_IPC_party_TheWesternCourt
+		name = HM_IPC_party_TheWesternCourt
+	}
+
+	promote_character = {
+		character = HM_IPC_takamatsu
+		ideology = monarchism
+	}
+
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_IPC_balance
+			}
+		}
+		remove_power_balance = {
+			id = HM_IPC_balance
+		}
+	}
+
+	set_country_flag = HM_IPC_quiet
+	load_focus_tree = {
+		tree = HM_IPC_navy_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_IPC_take_armyd = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_navy
+		clr_country_flag = HM_IPC_path_army
+		clr_country_flag = HM_IPC_path_navyd
+		clr_country_flag = HM_IPC_path_kempei
+		clr_country_flag = HM_IPC_path_unit
+		clr_country_flag = HM_IPC_path_enma
+		clr_country_flag = HM_IPC_path_kmt
+		clr_country_flag = HM_IPC_path_roc
+		clr_country_flag = HM_IPC_path_left
+		clr_country_flag = HM_IPC_path_red
+		set_country_flag = HM_IPC_path_armyd
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navy_idea
+		}
+		remove_ideas = HM_IPC_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_army_idea
+		}
+		remove_ideas = HM_IPC_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navyd_idea
+		}
+		remove_ideas = HM_IPC_rule_navyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kempei_idea
+		}
+		remove_ideas = HM_IPC_rule_kempei_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_unit_idea
+		}
+		remove_ideas = HM_IPC_rule_unit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_enma_idea
+		}
+		remove_ideas = HM_IPC_rule_enma_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kmt_idea
+		}
+		remove_ideas = HM_IPC_rule_kmt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_roc_idea
+		}
+		remove_ideas = HM_IPC_rule_roc_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_left_idea
+		}
+		remove_ideas = HM_IPC_rule_left_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_red_idea
+		}
+		remove_ideas = HM_IPC_rule_red_idea
+	}
+
+	add_ideas = HM_IPC_rule_armyd_idea
+	add_popularity = {
+		ideology = monarchy
+		popularity = 0.45
+	}
+
+	set_politics = {
+		ruling_party = monarchy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_IPC_land
+	set_party_name = {
+		ideology = monarchy
+		long_name = HM_IPC_party_TheWesternCourt
+		name = HM_IPC_party_TheWesternCourt
+	}
+
+	HM_IPC_chichibu = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = monarchism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_IPC_balance
+			}
+		}
+		remove_power_balance = {
+			id = HM_IPC_balance
+		}
+	}
+
+	set_country_flag = HM_IPC_quiet
+	load_focus_tree = {
+		tree = HM_IPC_army_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_IPC_take_kempei = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_navy
+		clr_country_flag = HM_IPC_path_army
+		clr_country_flag = HM_IPC_path_navyd
+		clr_country_flag = HM_IPC_path_armyd
+		clr_country_flag = HM_IPC_path_unit
+		clr_country_flag = HM_IPC_path_enma
+		clr_country_flag = HM_IPC_path_kmt
+		clr_country_flag = HM_IPC_path_roc
+		clr_country_flag = HM_IPC_path_left
+		clr_country_flag = HM_IPC_path_red
+		set_country_flag = HM_IPC_path_kempei
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navy_idea
+		}
+		remove_ideas = HM_IPC_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_army_idea
+		}
+		remove_ideas = HM_IPC_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navyd_idea
+		}
+		remove_ideas = HM_IPC_rule_navyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_armyd_idea
+		}
+		remove_ideas = HM_IPC_rule_armyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_unit_idea
+		}
+		remove_ideas = HM_IPC_rule_unit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_enma_idea
+		}
+		remove_ideas = HM_IPC_rule_enma_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kmt_idea
+		}
+		remove_ideas = HM_IPC_rule_kmt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_roc_idea
+		}
+		remove_ideas = HM_IPC_rule_roc_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_left_idea
+		}
+		remove_ideas = HM_IPC_rule_left_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_red_idea
+		}
+		remove_ideas = HM_IPC_rule_red_idea
+	}
+
+	add_ideas = HM_IPC_rule_kempei_idea
+	add_popularity = {
+		ideology = national_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = national_socialist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_IPC_police
+	set_party_name = {
+		ideology = national_socialist
+		long_name = HM_IPC_party_Kempeitai
+		name = HM_IPC_party_Kempeitai
+	}
+
+	promote_character = {
+		character = HM_IPC_tanaka
+		ideology = gen_nazism
+	}
+
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_IPC_balance
+			}
+		}
+		remove_power_balance = {
+			id = HM_IPC_balance
+		}
+	}
+
+	set_country_flag = HM_IPC_quiet
+	load_focus_tree = {
+		tree = HM_IPC_kempei_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_IPC_take_unit = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_navy
+		clr_country_flag = HM_IPC_path_army
+		clr_country_flag = HM_IPC_path_navyd
+		clr_country_flag = HM_IPC_path_armyd
+		clr_country_flag = HM_IPC_path_kempei
+		clr_country_flag = HM_IPC_path_enma
+		clr_country_flag = HM_IPC_path_kmt
+		clr_country_flag = HM_IPC_path_roc
+		clr_country_flag = HM_IPC_path_left
+		clr_country_flag = HM_IPC_path_red
+		set_country_flag = HM_IPC_path_unit
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navy_idea
+		}
+		remove_ideas = HM_IPC_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_army_idea
+		}
+		remove_ideas = HM_IPC_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navyd_idea
+		}
+		remove_ideas = HM_IPC_rule_navyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_armyd_idea
+		}
+		remove_ideas = HM_IPC_rule_armyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kempei_idea
+		}
+		remove_ideas = HM_IPC_rule_kempei_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_enma_idea
+		}
+		remove_ideas = HM_IPC_rule_enma_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kmt_idea
+		}
+		remove_ideas = HM_IPC_rule_kmt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_roc_idea
+		}
+		remove_ideas = HM_IPC_rule_roc_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_left_idea
+		}
+		remove_ideas = HM_IPC_rule_left_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_red_idea
+		}
+		remove_ideas = HM_IPC_rule_red_idea
+	}
+
+	add_ideas = HM_IPC_rule_unit_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_IPC_unit
+	set_party_name = {
+		ideology = occult
+		long_name = HM_IPC_party_EpidemicPreventionandWaterPurificationDepartment
+		name = HM_IPC_party_EpidemicPreventionandWaterPurificationDepartment
+	}
+
+	promote_character = {
+		character = HM_IPC_ishii
+		ideology = occultism
+	}
+
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_IPC_balance
+			}
+		}
+		remove_power_balance = {
+			id = HM_IPC_balance
+		}
+	}
+
+	set_country_flag = HM_IPC_quiet
+	load_focus_tree = {
+		tree = HM_IPC_unit_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_IPC_take_enma = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_navy
+		clr_country_flag = HM_IPC_path_army
+		clr_country_flag = HM_IPC_path_navyd
+		clr_country_flag = HM_IPC_path_armyd
+		clr_country_flag = HM_IPC_path_kempei
+		clr_country_flag = HM_IPC_path_unit
+		clr_country_flag = HM_IPC_path_kmt
+		clr_country_flag = HM_IPC_path_roc
+		clr_country_flag = HM_IPC_path_left
+		clr_country_flag = HM_IPC_path_red
+		set_country_flag = HM_IPC_path_enma
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navy_idea
+		}
+		remove_ideas = HM_IPC_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_army_idea
+		}
+		remove_ideas = HM_IPC_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navyd_idea
+		}
+		remove_ideas = HM_IPC_rule_navyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_armyd_idea
+		}
+		remove_ideas = HM_IPC_rule_armyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kempei_idea
+		}
+		remove_ideas = HM_IPC_rule_kempei_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_unit_idea
+		}
+		remove_ideas = HM_IPC_rule_unit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kmt_idea
+		}
+		remove_ideas = HM_IPC_rule_kmt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_roc_idea
+		}
+		remove_ideas = HM_IPC_rule_roc_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_left_idea
+		}
+		remove_ideas = HM_IPC_rule_left_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_red_idea
+		}
+		remove_ideas = HM_IPC_rule_red_idea
+	}
+
+	add_ideas = HM_IPC_rule_enma_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_IPC_hell
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_IPC_party_CourtofEnma
+		name = HM_IPC_party_CourtofEnma
+	}
+
+	promote_character = {
+		character = HM_IPC_enma
+		ideology = anomalous_rule
+	}
+
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_IPC_balance
+			}
+		}
+		remove_power_balance = {
+			id = HM_IPC_balance
+		}
+	}
+
+	set_country_flag = HM_IPC_quiet
+	load_focus_tree = {
+		tree = HM_IPC_enma_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+	HM_court_of_enma_arms = yes
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_IPC_template_InfernalDivision
+			}
+		}
+		set_country_flag = HM_IPC_template_InfernalDivision
+		division_template = {
+			name = "Infernal Division"
+			regiments = {
+				infernal_creature = {
+					x = 0
+					y = 0
+				}
+				infernal_creature = {
+					x = 0
+					y = 1
+				}
+				infernal_creature = {
+					x = 0
+					y = 2
+				}
+				infernal_creature = {
+					x = 1
+					y = 0
+				}
+				infernal_creature = {
+					x = 1
+					y = 1
+				}
+				infernal_creature = {
+					x = 1
+					y = 2
+				}
+				infernal_creature = {
+					x = 2
+					y = 0
+				}
+				infernal_creature = {
+					x = 2
+					y = 1
+				}
+				infernal_creature = {
+					x = 2
+					y = 2
+				}
+			}
+			support = {
+				engineer = {
+					x = 0
+					y = 0
+				}
+				artillery = {
+					x = 0
+					y = 1
+				}
+			}
+		}
+	}
+
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = ROOT
+			ROOT = {
+				has_full_control_of_state = PREV
+			}
+		}
+		create_unit = {
+			division = "name = \"1st Infernal Division\" division_template = \"Infernal Division\" start_experience_factor = 0.6"
+			owner = ROOT
+		}
+		create_unit = {
+			division = "name = \"2nd Infernal Division\" division_template = \"Infernal Division\" start_experience_factor = 0.6"
+			owner = ROOT
+		}
+	}
+
+}
+
+HM_IPC_take_kmt = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_navy
+		clr_country_flag = HM_IPC_path_army
+		clr_country_flag = HM_IPC_path_navyd
+		clr_country_flag = HM_IPC_path_armyd
+		clr_country_flag = HM_IPC_path_kempei
+		clr_country_flag = HM_IPC_path_unit
+		clr_country_flag = HM_IPC_path_enma
+		clr_country_flag = HM_IPC_path_roc
+		clr_country_flag = HM_IPC_path_left
+		clr_country_flag = HM_IPC_path_red
+		set_country_flag = HM_IPC_path_kmt
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navy_idea
+		}
+		remove_ideas = HM_IPC_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_army_idea
+		}
+		remove_ideas = HM_IPC_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navyd_idea
+		}
+		remove_ideas = HM_IPC_rule_navyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_armyd_idea
+		}
+		remove_ideas = HM_IPC_rule_armyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kempei_idea
+		}
+		remove_ideas = HM_IPC_rule_kempei_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_unit_idea
+		}
+		remove_ideas = HM_IPC_rule_unit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_enma_idea
+		}
+		remove_ideas = HM_IPC_rule_enma_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_roc_idea
+		}
+		remove_ideas = HM_IPC_rule_roc_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_left_idea
+		}
+		remove_ideas = HM_IPC_rule_left_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_red_idea
+		}
+		remove_ideas = HM_IPC_rule_red_idea
+	}
+
+	add_ideas = HM_IPC_rule_kmt_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_IPC_kmt
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_IPC_party_NewKuomintangRestorationOfficers
+		name = HM_IPC_party_NewKuomintangRestorationOfficers
+	}
+
+	HM_IPC_shang = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = despotism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	set_country_flag = HM_IPC_kmt
+	set_country_flag = HM_IPC_quiet
+	hidden_effect = {
+		clr_country_flag = HM_IPC_stage2
+		clr_country_flag = HM_IPC_stage3
+		clr_country_flag = HM_IPC_stage4
+		clr_country_flag = HM_IPC_stage5
+	}
+
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_IPC_balance
+			}
+		}
+		remove_power_balance = {
+			id = HM_IPC_balance
+		}
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_burning_idea
+		}
+		remove_ideas = HM_IPC_burning_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_burningb_idea
+		}
+		remove_ideas = HM_IPC_burningb_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_services_idea
+		}
+		remove_ideas = HM_IPC_services_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_servicesb_idea
+		}
+		remove_ideas = HM_IPC_servicesb_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_empty_idea
+		}
+		remove_ideas = HM_IPC_empty_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_emptyb_idea
+		}
+		remove_ideas = HM_IPC_emptyb_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_veterans_idea
+		}
+		remove_ideas = HM_IPC_veterans_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_nv_1_idea
+		}
+		remove_ideas = HM_IPC_nv_1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_ar_1_idea
+		}
+		remove_ideas = HM_IPC_ar_1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_nv_2_idea
+		}
+		remove_ideas = HM_IPC_nv_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_dc_2_idea
+		}
+		remove_ideas = HM_IPC_dc_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rc_1_idea
+		}
+		remove_ideas = HM_IPC_rc_1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rc_2_idea
+		}
+		remove_ideas = HM_IPC_rc_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_cc_2_idea
+		}
+		remove_ideas = HM_IPC_cc_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_ar_2_idea
+		}
+		remove_ideas = HM_IPC_ar_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_1_idea
+		}
+		remove_ideas = HM_IPC_un_1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_qu_1_idea
+		}
+		remove_ideas = HM_IPC_qu_1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_en_1_idea
+		}
+		remove_ideas = HM_IPC_en_1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_ar_3_idea
+		}
+		remove_ideas = HM_IPC_ar_3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_nv_4_idea
+		}
+		remove_ideas = HM_IPC_nv_4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_2_idea
+		}
+		remove_ideas = HM_IPC_un_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_en_2_idea
+		}
+		remove_ideas = HM_IPC_en_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_na_2_idea
+		}
+		remove_ideas = HM_IPC_na_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_na_3_idea
+		}
+		remove_ideas = HM_IPC_na_3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_na_4_idea
+		}
+		remove_ideas = HM_IPC_na_4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_na_l_idea
+		}
+		remove_ideas = HM_IPC_na_l_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_na_5_idea
+		}
+		remove_ideas = HM_IPC_na_5_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_na_7_idea
+		}
+		remove_ideas = HM_IPC_na_7_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_na_8_idea
+		}
+		remove_ideas = HM_IPC_na_8_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_na_9_idea
+		}
+		remove_ideas = HM_IPC_na_9_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_na_x_idea
+		}
+		remove_ideas = HM_IPC_na_x_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_2_idea
+		}
+		remove_ideas = HM_IPC_am_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_4_idea
+		}
+		remove_ideas = HM_IPC_am_4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_l_idea
+		}
+		remove_ideas = HM_IPC_am_l_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_5_idea
+		}
+		remove_ideas = HM_IPC_am_5_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_6_idea
+		}
+		remove_ideas = HM_IPC_am_6_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_7_idea
+		}
+		remove_ideas = HM_IPC_am_7_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_y_idea
+		}
+		remove_ideas = HM_IPC_am_y_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_z_idea
+		}
+		remove_ideas = HM_IPC_am_z_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_8_idea
+		}
+		remove_ideas = HM_IPC_am_8_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_9_idea
+		}
+		remove_ideas = HM_IPC_am_9_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_am_x_idea
+		}
+		remove_ideas = HM_IPC_am_x_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_kp_2_idea
+		}
+		remove_ideas = HM_IPC_kp_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_kp_3_idea
+		}
+		remove_ideas = HM_IPC_kp_3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_kp_4_idea
+		}
+		remove_ideas = HM_IPC_kp_4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_kp_6_idea
+		}
+		remove_ideas = HM_IPC_kp_6_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_kp_7_idea
+		}
+		remove_ideas = HM_IPC_kp_7_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_kp_8_idea
+		}
+		remove_ideas = HM_IPC_kp_8_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_kp_y_idea
+		}
+		remove_ideas = HM_IPC_kp_y_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_kp_9_idea
+		}
+		remove_ideas = HM_IPC_kp_9_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_kp_x_idea
+		}
+		remove_ideas = HM_IPC_kp_x_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_b_idea
+		}
+		remove_ideas = HM_IPC_un_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_d_idea
+		}
+		remove_ideas = HM_IPC_un_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_e_idea
+		}
+		remove_ideas = HM_IPC_un_e_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_h_idea
+		}
+		remove_ideas = HM_IPC_un_h_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_l_idea
+		}
+		remove_ideas = HM_IPC_un_l_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_m_idea
+		}
+		remove_ideas = HM_IPC_un_m_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_n_idea
+		}
+		remove_ideas = HM_IPC_un_n_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_c1_idea
+		}
+		remove_ideas = HM_IPC_un_c1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_c2_idea
+		}
+		remove_ideas = HM_IPC_un_c2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_c3_idea
+		}
+		remove_ideas = HM_IPC_un_c3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_c4_idea
+		}
+		remove_ideas = HM_IPC_un_c4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_c5_idea
+		}
+		remove_ideas = HM_IPC_un_c5_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_c6_idea
+		}
+		remove_ideas = HM_IPC_un_c6_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_c7_idea
+		}
+		remove_ideas = HM_IPC_un_c7_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_c8_idea
+		}
+		remove_ideas = HM_IPC_un_c8_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_g1_idea
+		}
+		remove_ideas = HM_IPC_un_g1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_g2_idea
+		}
+		remove_ideas = HM_IPC_un_g2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_gk_idea
+		}
+		remove_ideas = HM_IPC_un_gk_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_gg_idea
+		}
+		remove_ideas = HM_IPC_un_gg_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_gn_idea
+		}
+		remove_ideas = HM_IPC_un_gn_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_k2_idea
+		}
+		remove_ideas = HM_IPC_un_k2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_b2_idea
+		}
+		remove_ideas = HM_IPC_un_b2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_n2_idea
+		}
+		remove_ideas = HM_IPC_un_n2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_k3_idea
+		}
+		remove_ideas = HM_IPC_un_k3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_b3_idea
+		}
+		remove_ideas = HM_IPC_un_b3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_n3_idea
+		}
+		remove_ideas = HM_IPC_un_n3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_g9_idea
+		}
+		remove_ideas = HM_IPC_un_g9_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r1_idea
+		}
+		remove_ideas = HM_IPC_un_r1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r2_idea
+		}
+		remove_ideas = HM_IPC_un_r2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r3_idea
+		}
+		remove_ideas = HM_IPC_un_r3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r4_idea
+		}
+		remove_ideas = HM_IPC_un_r4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r5_idea
+		}
+		remove_ideas = HM_IPC_un_r5_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r6_idea
+		}
+		remove_ideas = HM_IPC_un_r6_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r7_idea
+		}
+		remove_ideas = HM_IPC_un_r7_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r8_idea
+		}
+		remove_ideas = HM_IPC_un_r8_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r9_idea
+		}
+		remove_ideas = HM_IPC_un_r9_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r10_idea
+		}
+		remove_ideas = HM_IPC_un_r10_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r11_idea
+		}
+		remove_ideas = HM_IPC_un_r11_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r12_idea
+		}
+		remove_ideas = HM_IPC_un_r12_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_r13_idea
+		}
+		remove_ideas = HM_IPC_un_r13_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_x_idea
+		}
+		remove_ideas = HM_IPC_un_x_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_un_xx_idea
+		}
+		remove_ideas = HM_IPC_un_xx_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_em_2_idea
+		}
+		remove_ideas = HM_IPC_em_2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_em_3_idea
+		}
+		remove_ideas = HM_IPC_em_3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_em_4_idea
+		}
+		remove_ideas = HM_IPC_em_4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_em_5_idea
+		}
+		remove_ideas = HM_IPC_em_5_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_em_6_idea
+		}
+		remove_ideas = HM_IPC_em_6_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_em_7_idea
+		}
+		remove_ideas = HM_IPC_em_7_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_em_8_idea
+		}
+		remove_ideas = HM_IPC_em_8_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_em_9_idea
+		}
+		remove_ideas = HM_IPC_em_9_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_em_10_idea
+		}
+		remove_ideas = HM_IPC_em_10_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_em_x_idea
+		}
+		remove_ideas = HM_IPC_em_x_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_m_bul_idea
+		}
+		remove_ideas = HM_IPC_m_bul_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_m_mal_idea
+		}
+		remove_ideas = HM_IPC_m_mal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_m_bul2_idea
+		}
+		remove_ideas = HM_IPC_m_bul2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_m_rik_idea
+		}
+		remove_ideas = HM_IPC_m_rik_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_m_gua_idea
+		}
+		remove_ideas = HM_IPC_m_gua_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_m_cap_idea
+		}
+		remove_ideas = HM_IPC_m_cap_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_n_lon_idea
+		}
+		remove_ideas = HM_IPC_n_lon_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_d_rice_idea
+		}
+		remove_ideas = HM_IPC_d_rice_idea
+	}
+
+	hidden_effect = {
+		retire_character = HM_IPC_yamashita
+		retire_character = HM_IPC_tanaka
+		retire_character = HM_IPC_takamatsu
+		retire_character = HM_IPC_chichibu
+		retire_character = HM_IPC_ishii
+		retire_character = HM_IPC_enma
+		retire_character = HM_IPC_ozawa
+		retire_character = HM_IPC_homma
+		retire_character = HM_IPC_kitano
+		retire_character = HM_IPC_horikoshi
+		retire_character = HM_IPC_nomura
+		retire_character = HM_IPC_kodama
+		retire_character = HM_IPC_deguchi
+		retire_character = HM_IPC_imamura
+		retire_character = HM_IPC_muto
+		retire_character = HM_IPC_adachi
+		retire_character = HM_IPC_hyakutake
+		retire_character = HM_IPC_higuchi
+		retire_character = HM_IPC_tsuji
+		retire_character = HM_IPC_kondo
+		retire_character = HM_IPC_inoue
+		retire_character = HM_IPC_ishiwara
+		retire_character = HM_IPC_itokawa
+		retire_character = HM_IPC_nishina
+		retire_character = HM_IPC_tokugawa
+		retire_character = HM_IPC_konoe
+		retire_character = HM_IPC_hirota
+		retire_character = HM_IPC_iwakuro
+		retire_character = HM_IPC_toyoda
+		retire_character = HM_IPC_nambu
+		retire_character = HM_IPC_fukuda
+		retire_character = HM_IPC_hashimoto
+		retire_character = HM_IPC_gozumezu
+		retire_character = HM_IPC_datsueba
+		retire_character = HM_IPC_jigoku
+		retire_character = HM_IPC_shuten
+		retire_character = HM_IPC_takamura
+		retire_character = HM_IPC_wanyudo
+		retire_character = HM_IPC_kasha
+		retire_character = HM_IPC_kiyomori
+	}
+
+	hidden_effect = {
+		HM_IPC_shang = {
+			add_field_marshal_role = {
+				traits = { career_officer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 4
+				planning_skill = 4
+				logistics_skill = 3
+			}
+		}
+		HM_IPC_feng = {
+			add_corps_commander_role = {
+				traits = { infantry_officer }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+		HM_IPC_lijishen = {
+			add_corps_commander_role = {
+				traits = { trait_cautious }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 4
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+	}
+
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_IPC_party_NewKuomintangThreePrinciplesSociety
+		name = HM_IPC_party_NewKuomintangThreePrinciplesSociety
+	}
+
+	set_party_name = {
+		ideology = democratic_socialist
+		long_name = HM_IPC_party_RevolutionaryCommitteeoftheKuomintang
+		name = HM_IPC_party_RevolutionaryCommitteeoftheKuomintang
+	}
+
+	set_party_name = {
+		ideology = communism
+		long_name = HM_IPC_party_ChineseCommunistPartyinAmerica
+		name = HM_IPC_party_ChineseCommunistPartyinAmerica
+	}
+
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_IPC_party_NewKuomintangWesternHillsGroup
+		name = HM_IPC_party_NewKuomintangWesternHillsGroup
+	}
+
+	set_popularities = {
+		neutrality = 34
+		democratic = 26
+		democratic_socialist = 16
+		communism = 10
+		authoritarian_democracy = 8
+		anarchist = 2
+		libertarian = 2
+		conservative = 1
+		fundamentalist = 1
+	}
+
+	hidden_effect = {
+		every_enemy_country = {
+			limit = {
+				OR = {
+					original_tag = CAG
+					original_tag = CLA
+					original_tag = USA
+					original_tag = JKS
+				}
+			}
+			white_peace = {
+				tag = ROOT
+			}
+		}
+	}
+
+	add_ideas = HM_IPC_k_ruins_idea
+	add_ideas = HM_IPC_k_wings_idea
+	add_manpower = 25000
+	army_experience = 30
+	add_equipment_to_stockpile = {
+		type = infantry_equipment
+		amount = 5000
+	}
+
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_IPC_template_ChinatownBattalion
+			}
+		}
+		set_country_flag = HM_IPC_template_ChinatownBattalion
+		division_template = {
+			name = "Chinatown Battalion"
+			regiments = {
+				infantry = {
+					x = 0
+					y = 0
+				}
+				infantry = {
+					x = 0
+					y = 1
+				}
+				infantry = {
+					x = 0
+					y = 2
+				}
+				infantry = {
+					x = 1
+					y = 0
+				}
+				infantry = {
+					x = 1
+					y = 1
+				}
+			}
+			support = {
+				recon = {
+					x = 0
+					y = 0
+				}
+			}
+		}
+	}
+
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = ROOT
+			ROOT = {
+				has_full_control_of_state = PREV
+			}
+		}
+		create_unit = {
+			division = "name = \"1st Chinatown Battalion\" division_template = \"Chinatown Battalion\" start_experience_factor = 0.5"
+			owner = ROOT
+		}
+		create_unit = {
+			division = "name = \"2nd Chinatown Battalion\" division_template = \"Chinatown Battalion\" start_experience_factor = 0.5"
+			owner = ROOT
+		}
+		create_unit = {
+			division = "name = \"3rd Chinatown Battalion\" division_template = \"Chinatown Battalion\" start_experience_factor = 0.5"
+			owner = ROOT
+		}
+	}
+
+	load_focus_tree = {
+		tree = HM_IPC_kmt_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_IPC_take_roc = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_navy
+		clr_country_flag = HM_IPC_path_army
+		clr_country_flag = HM_IPC_path_navyd
+		clr_country_flag = HM_IPC_path_armyd
+		clr_country_flag = HM_IPC_path_kempei
+		clr_country_flag = HM_IPC_path_unit
+		clr_country_flag = HM_IPC_path_enma
+		clr_country_flag = HM_IPC_path_kmt
+		clr_country_flag = HM_IPC_path_left
+		clr_country_flag = HM_IPC_path_red
+		set_country_flag = HM_IPC_path_roc
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navy_idea
+		}
+		remove_ideas = HM_IPC_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_army_idea
+		}
+		remove_ideas = HM_IPC_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navyd_idea
+		}
+		remove_ideas = HM_IPC_rule_navyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_armyd_idea
+		}
+		remove_ideas = HM_IPC_rule_armyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kempei_idea
+		}
+		remove_ideas = HM_IPC_rule_kempei_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_unit_idea
+		}
+		remove_ideas = HM_IPC_rule_unit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_enma_idea
+		}
+		remove_ideas = HM_IPC_rule_enma_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kmt_idea
+		}
+		remove_ideas = HM_IPC_rule_kmt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_left_idea
+		}
+		remove_ideas = HM_IPC_rule_left_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_red_idea
+		}
+		remove_ideas = HM_IPC_rule_red_idea
+	}
+
+	add_ideas = HM_IPC_rule_roc_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_IPC_roc
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_IPC_party_NewKuomintangThreePrinciplesSociety
+		name = HM_IPC_party_NewKuomintangThreePrinciplesSociety
+	}
+
+	HM_IPC_hushih = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = liberalism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+
+HM_IPC_take_left = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_navy
+		clr_country_flag = HM_IPC_path_army
+		clr_country_flag = HM_IPC_path_navyd
+		clr_country_flag = HM_IPC_path_armyd
+		clr_country_flag = HM_IPC_path_kempei
+		clr_country_flag = HM_IPC_path_unit
+		clr_country_flag = HM_IPC_path_enma
+		clr_country_flag = HM_IPC_path_kmt
+		clr_country_flag = HM_IPC_path_roc
+		clr_country_flag = HM_IPC_path_red
+		set_country_flag = HM_IPC_path_left
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navy_idea
+		}
+		remove_ideas = HM_IPC_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_army_idea
+		}
+		remove_ideas = HM_IPC_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navyd_idea
+		}
+		remove_ideas = HM_IPC_rule_navyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_armyd_idea
+		}
+		remove_ideas = HM_IPC_rule_armyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kempei_idea
+		}
+		remove_ideas = HM_IPC_rule_kempei_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_unit_idea
+		}
+		remove_ideas = HM_IPC_rule_unit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_enma_idea
+		}
+		remove_ideas = HM_IPC_rule_enma_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kmt_idea
+		}
+		remove_ideas = HM_IPC_rule_kmt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_roc_idea
+		}
+		remove_ideas = HM_IPC_rule_roc_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_red_idea
+		}
+		remove_ideas = HM_IPC_rule_red_idea
+	}
+
+	add_ideas = HM_IPC_rule_left_idea
+	add_popularity = {
+		ideology = democratic_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic_socialist
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_IPC_left
+	set_party_name = {
+		ideology = democratic_socialist
+		long_name = HM_IPC_party_RevolutionaryCommitteeoftheKuomintang
+		name = HM_IPC_party_RevolutionaryCommitteeoftheKuomintang
+	}
+
+	HM_IPC_soong = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = democratic_socialism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+
+HM_IPC_take_red = {
+	hidden_effect = {
+		clr_country_flag = HM_IPC_path_navy
+		clr_country_flag = HM_IPC_path_army
+		clr_country_flag = HM_IPC_path_navyd
+		clr_country_flag = HM_IPC_path_armyd
+		clr_country_flag = HM_IPC_path_kempei
+		clr_country_flag = HM_IPC_path_unit
+		clr_country_flag = HM_IPC_path_enma
+		clr_country_flag = HM_IPC_path_kmt
+		clr_country_flag = HM_IPC_path_roc
+		clr_country_flag = HM_IPC_path_left
+		set_country_flag = HM_IPC_path_red
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navy_idea
+		}
+		remove_ideas = HM_IPC_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_army_idea
+		}
+		remove_ideas = HM_IPC_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_navyd_idea
+		}
+		remove_ideas = HM_IPC_rule_navyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_armyd_idea
+		}
+		remove_ideas = HM_IPC_rule_armyd_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kempei_idea
+		}
+		remove_ideas = HM_IPC_rule_kempei_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_unit_idea
+		}
+		remove_ideas = HM_IPC_rule_unit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_enma_idea
+		}
+		remove_ideas = HM_IPC_rule_enma_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_kmt_idea
+		}
+		remove_ideas = HM_IPC_rule_kmt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_roc_idea
+		}
+		remove_ideas = HM_IPC_rule_roc_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_IPC_rule_left_idea
+		}
+		remove_ideas = HM_IPC_rule_left_idea
+	}
+
+	add_ideas = HM_IPC_rule_red_idea
+	add_popularity = {
+		ideology = communism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_IPC_red
+	set_party_name = {
+		ideology = communism
+		long_name = HM_IPC_party_ChineseCommunistPartyinAmerica
+		name = HM_IPC_party_ChineseCommunistPartyinAmerica
+	}
+
+	HM_IPC_tang = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = marxism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+
+HM_IPC_bars = {
+	set_variable = {
+		HM_IPC_bar_dem = HM_IPC_dem
+	}
+
+	multiply_variable = {
+		HM_IPC_bar_dem = 0.2000
+	}
+
+	round_variable = HM_IPC_bar_dem
+	add_to_variable = {
+		HM_IPC_bar_dem = 1
+	}
+
+	clamp_variable = {
+		var = HM_IPC_bar_dem
+		min = 1
+		max = 21
+	}
+
+	set_variable = {
+		HM_IPC_bar_red = HM_IPC_red
+	}
+
+	multiply_variable = {
+		HM_IPC_bar_red = 0.2000
+	}
+
+	round_variable = HM_IPC_bar_red
+	add_to_variable = {
+		HM_IPC_bar_red = 1
+	}
+
+	clamp_variable = {
+		var = HM_IPC_bar_red
+		min = 1
+		max = 21
+	}
+
+	set_variable = {
+		HM_IPC_bar_chi = HM_IPC_chi
+	}
+
+	multiply_variable = {
+		HM_IPC_bar_chi = 0.2000
+	}
+
+	round_variable = HM_IPC_bar_chi
+	add_to_variable = {
+		HM_IPC_bar_chi = 1
+	}
+
+	clamp_variable = {
+		var = HM_IPC_bar_chi
+		min = 1
+		max = 21
+	}
+
+	set_variable = {
+		HM_IPC_bar_kem = HM_IPC_kem
+	}
+
+	multiply_variable = {
+		HM_IPC_bar_kem = 0.2000
+	}
+
+	round_variable = HM_IPC_bar_kem
+	add_to_variable = {
+		HM_IPC_bar_kem = 1
+	}
+
+	clamp_variable = {
+		var = HM_IPC_bar_kem
+		min = 1
+		max = 21
+	}
+
+	set_variable = {
+		HM_IPC_bar_leak = HM_IPC_leak
+	}
+
+	multiply_variable = {
+		HM_IPC_bar_leak = 0.2000
+	}
+
+	round_variable = HM_IPC_bar_leak
+	add_to_variable = {
+		HM_IPC_bar_leak = 1
+	}
+
+	clamp_variable = {
+		var = HM_IPC_bar_leak
+		min = 1
+		max = 21
+	}
+
+}
+

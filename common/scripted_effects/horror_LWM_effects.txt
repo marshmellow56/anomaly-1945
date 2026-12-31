@@ -1,0 +1,126 @@
+# The Lake Worth Goatman overhaul. Built by kit/build_kit.py
+HM_LWM_take_goat = {
+	hidden_effect = {
+		clr_country_flag = HM_LWM_path_dare
+		clr_country_flag = HM_LWM_path_king
+		set_country_flag = HM_LWM_path_goat
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LWM_rule_dare_idea
+		}
+		remove_ideas = HM_LWM_rule_dare_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LWM_rule_king_idea
+		}
+		remove_ideas = HM_LWM_rule_king_idea
+	}
+
+	add_ideas = HM_LWM_rule_goat_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_LWM_party_TheGoatman
+		name = HM_LWM_party_TheGoatman
+	}
+
+}
+
+HM_LWM_take_dare = {
+	hidden_effect = {
+		clr_country_flag = HM_LWM_path_goat
+		clr_country_flag = HM_LWM_path_king
+		set_country_flag = HM_LWM_path_dare
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LWM_rule_goat_idea
+		}
+		remove_ideas = HM_LWM_rule_goat_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LWM_rule_king_idea
+		}
+		remove_ideas = HM_LWM_rule_king_idea
+	}
+
+	add_ideas = HM_LWM_rule_dare_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_LWM_dare
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_LWM_party_TheGoatman
+		name = HM_LWM_party_TheGoatman
+	}
+
+}
+
+HM_LWM_take_king = {
+	hidden_effect = {
+		clr_country_flag = HM_LWM_path_goat
+		clr_country_flag = HM_LWM_path_dare
+		set_country_flag = HM_LWM_path_king
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LWM_rule_goat_idea
+		}
+		remove_ideas = HM_LWM_rule_goat_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LWM_rule_dare_idea
+		}
+		remove_ideas = HM_LWM_rule_dare_idea
+	}
+
+	add_ideas = HM_LWM_rule_king_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_LWM_king
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_LWM_party_TheHornedKing
+		name = HM_LWM_party_TheHornedKing
+	}
+
+}
+

@@ -1,0 +1,304 @@
+# horror: decisions opened by special projects. Built by dec26/projects.py
+HM_IPC_dom_category = {
+	HM_IPC_sp_d_spray = {
+		icon = GFX_decision_generic_operation
+		cost = 50
+		days_re_enable = 100
+		target_array = global.countries
+		target_root_trigger = { has_war = yes }
+		target_trigger = {
+			FROM = {
+				exists = yes
+				has_war_with = ROOT
+				NOT = { has_government = anomalous }
+			}
+		}
+		targets_dynamic = yes
+		visible = {
+			has_country_flag = HM_IPC_path_unit
+			has_country_flag = HM_sp_spray
+		}
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_IPC_sp_sprayed
+					days = 90
+				}
+				add_manpower = -7000
+			}
+			add_war_support = -0.02
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+}
+
+HM_IPC_ward_category = {
+	HM_IPC_sp_d_strain = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 60
+		days_re_enable = 150
+		target_array = global.countries
+		target_root_trigger = { has_war = yes }
+		target_trigger = {
+			FROM = {
+				exists = yes
+				has_war_with = ROOT
+				NOT = { has_government = anomalous }
+			}
+		}
+		targets_dynamic = yes
+		visible = {
+			has_country_flag = HM_IPC_path_unit
+			has_country_flag = HM_sp_strain
+		}
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_IPC_sp_patient
+					days = 150
+				}
+				add_manpower = -15000
+			}
+			custom_effect_tooltip = HM_IPC_sp_leak_up5_tt
+			hidden_effect = {
+				add_to_variable = { HM_IPC_leak = 5 }
+				clamp_variable = {
+					var = HM_IPC_leak
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_IPC_sp_d_fleas = {
+		icon = GFX_decision_generic_operation
+		cost = 90
+		days_re_enable = 210
+		target_array = global.countries
+		target_root_trigger = { has_war = yes }
+		target_trigger = {
+			FROM = {
+				exists = yes
+				has_war_with = ROOT
+				NOT = { has_government = anomalous }
+			}
+		}
+		targets_dynamic = yes
+		visible = {
+			has_country_flag = HM_IPC_path_unit
+			has_country_flag = HM_sp_fleas
+		}
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_IPC_sp_autumn
+					days = 150
+				}
+				add_manpower = -35000
+			}
+			add_war_support = -0.04
+			custom_effect_tooltip = HM_IPC_sp_leak_up10_tt
+			hidden_effect = {
+				add_to_variable = { HM_IPC_leak = 10 }
+				clamp_variable = {
+					var = HM_IPC_leak
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_IPC_sp_d_thaw = {
+		icon = GFX_decision_generic_army_support
+		cost = 40
+		days_re_enable = 100
+
+		visible = {
+			has_country_flag = HM_IPC_path_unit
+			OR = {
+				has_country_flag = HM_sp_hounds_template
+				has_country_flag = HM_sp_walkers_template
+			}
+		}
+		complete_effect = {
+			add_manpower = -3000
+			add_equipment_to_stockpile = {
+				type = living_weapon_equipment
+				amount = 300
+				producer = ROOT
+			}
+			custom_effect_tooltip = HM_IPC_sp_leak_up5_tt
+			hidden_effect = {
+				add_to_variable = { HM_IPC_leak = 5 }
+				clamp_variable = {
+					var = HM_IPC_leak
+					min = 0
+					max = 100
+				}
+				HM_IPC_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+}
+
+HM_USA_clique_category = {
+	HM_USA_sp_d_files = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 40
+		days_re_enable = 120
+		target_array = global.countries
+		target_trigger = {
+			FROM = {
+				exists = yes
+				NOT = { tag = ROOT }
+				is_subject = no
+				NOT = { is_in_faction_with = ROOT }
+				NOT = { has_government = anomalous }
+				OR = {
+					is_neighbor_of = ROOT
+					has_war_with = ROOT
+					is_major = yes
+				}
+			}
+		}
+		targets_dynamic = yes
+		visible = {
+			has_country_flag = HM_USA_path_clique
+			has_country_flag = HM_sp_files
+		}
+		complete_effect = {
+			add_political_power = 60
+			FROM = {
+				add_political_power = -60
+				add_stability = -0.04
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_USA_sp_d_voice = {
+		icon = GFX_decision_generic_political_address
+		cost = 50
+		days_re_enable = 140
+		target_array = global.countries
+		target_root_trigger = { has_war = yes }
+		target_trigger = {
+			FROM = {
+				exists = yes
+				has_war_with = ROOT
+				NOT = { has_government = anomalous }
+			}
+		}
+		targets_dynamic = yes
+		visible = {
+			has_country_flag = HM_USA_path_clique
+			has_country_flag = HM_sp_voice
+		}
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_USA_sp_jingle
+					days = 120
+				}
+
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_USA_sp_d_double = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 75
+		days_re_enable = 180
+		target_array = global.countries
+		target_trigger = {
+			FROM = {
+				exists = yes
+				NOT = { tag = ROOT }
+				is_subject = no
+				NOT = { is_in_faction_with = ROOT }
+				NOT = { has_government = anomalous }
+				OR = {
+					is_neighbor_of = ROOT
+					has_war_with = ROOT
+					is_major = yes
+				}
+			}
+		}
+		targets_dynamic = yes
+		visible = {
+			has_country_flag = HM_USA_path_clique
+			has_country_flag = HM_sp_double
+		}
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_USA_sp_replaced
+					days = 180
+				}
+				add_political_power = -50
+				add_popularity = {
+					ideology = ROOT
+					popularity = 0.08
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_USA_sp_d_call = {
+		icon = GFX_decision_generic_operation
+		cost = 80
+		days_re_enable = 200
+		target_array = global.countries
+		target_root_trigger = { has_war = yes }
+		target_trigger = {
+			FROM = {
+				exists = yes
+				has_war_with = ROOT
+				NOT = { has_government = anomalous }
+			}
+		}
+		targets_dynamic = yes
+		visible = {
+			has_country_flag = HM_USA_path_clique
+			has_country_flag = HM_sp_hand
+		}
+		complete_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = HM_USA_sp_call
+					days = 100
+				}
+				add_command_power = -30
+			}
+		}
+		ai_will_do = {
+			factor = 14
+		}
+	}
+
+}

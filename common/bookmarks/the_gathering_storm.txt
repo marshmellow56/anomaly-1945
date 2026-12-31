@@ -1,0 +1,293 @@
+bookmarks = {
+	bookmark = {
+		name = "GATHERING_STORM_NAME"
+		desc = "GATHERING_STORM_DESC"
+		date = 1945.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "USA"
+		default = yes
+
+		"USA"={
+			history = "HM_USA_history"
+			ideology = democratic
+			ideas = {
+				HM_USA_great_depression
+				HM_USA_collapsing_legitimacy
+				HM_USA_red_scare
+				HM_USA_fascist_threat
+				HM_USA_disobedient_military
+				HM_USA_rising_occultism
+				HM_USA_organized_crime
+			}
+			focuses = {
+			}
+		}
+
+		"CSA"={
+			history = "HM_CSA_history"
+			ideology = authoritarian_democracy
+			ideas = {
+				HM_CSA_jim_crow
+				HM_CSA_resistance
+				HM_CSA_invisible
+				HM_CSA_axis_collab
+				HM_CSA_impatient
+				HM_CSA_red_scare
+				HM_CSA_agrarian
+			}
+			focuses = {
+			}
+		}
+
+		"RSA"={
+			history = "HM_RSA_history"
+			ideology = national_socialist
+			ideas = {
+				HM_RSA_silent_reich_idea
+				HM_RSA_no_replacements_idea
+				HM_RSA_partisan_war_idea
+				HM_RSA_ss_shadow_idea
+				HM_RSA_atlantic_garrison_idea
+			}
+			focuses = {
+			}
+		}
+
+		"TEX"={
+			history = "HM_TEX_history"
+			ideology = conservative
+			ideas = {
+				HM_TEX_crow_idea
+				HM_TEX_symp_idea
+				HM_TEX_ident_idea
+				HM_TEX_anti_idea
+				HM_TEX_come_idea
+				HM_TEX_alamo_idea
+				HM_TEX_rinf_idea
+				HM_TEX_rose_idea
+			}
+			focuses = {
+			}
+		}
+
+		"IPC"={
+			history = "HM_IPC_history"
+			ideology = fascism
+			ideas = {
+				HM_IPC_empty_idea
+				HM_IPC_services_idea
+				HM_IPC_burning_idea
+				HM_IPC_veterans_idea
+				HM_IPC_bay_idea
+			}
+			focuses = {
+			}
+		}
+
+		"ARC"={
+			history = "HM_ARC_history"
+			ideology = fundamentalist
+			ideas = {
+				HM_ARC_voice_idea
+				HM_ARC_no_heresy_idea
+			}
+			focuses = {
+			}
+		}
+
+		"BWK"={
+			history = "HM_BWK_history"
+			ideology = anomalous
+			ideas = {
+				HM_BWK_base_idea
+				HM_BWK_strong_idea
+				HM_BWK_problem1
+				HM_BWK_problem2
+			}
+			focuses = {
+			}
+		}
+
+		"---"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+
+		"ENG"={
+			minor = yes
+			history = "HM_ENG_history"
+			ideology = conservative
+			ideas = {
+				HM_ENG_quebec_idea
+				HM_ENG_exile_idea
+				HM_ENG_zombie_idea
+				HM_ENG_north_idea
+				HM_ENG_fish_idea
+			}
+			focuses = {
+			}
+		}
+
+		"RMG"={
+			minor = yes
+			history = "HM_RMG_history"
+			ideology = authoritarian_democracy
+			ideas = {
+				HM_RMG_full_idea
+				HM_RMG_doors_idea
+				HM_RMG_brass_idea
+				HM_RMG_mole_men_idea
+			}
+			focuses = {
+			}
+		}
+
+		"BLA"={
+			minor = yes
+			history = "HM_BLA_history"
+			ideology = authoritarian_democracy
+			ideas = {
+				HM_BLA_watched
+				HM_BLA_peoples_army
+				HM_BLA_volunteers_idea
+				HM_BLA_cutoff_idea
+				HM_BLA_no_government_idea
+			}
+			focuses = {
+			}
+		}
+
+		"CAG"={
+			minor = yes
+			history = "HM_CAG_history"
+			ideology = democratic
+			ideas = {
+				HM_CAG_capital_idea
+				HM_CAG_guard_idea
+				HM_CAG_water_idea
+				HM_CAG_valley_idea
+				HM_CAG_lawful_idea
+			}
+			focuses = {
+			}
+		}
+
+		"CLA"={
+			minor = yes
+			history = "HM_CLA_history"
+			ideology = communism
+			ideas = {
+				HM_CLA_siege_idea
+				HM_CLA_votes_idea
+				HM_CLA_shells_idea
+				HM_CLA_dockers_idea
+				HM_CLA_cells_idea
+			}
+			focuses = {
+			}
+		}
+
+		"JKS"={
+			minor = yes
+			history = "HM_JKS_history"
+			ideology = libertarian
+			ideas = {
+				HM_JKS_roads_idea
+				HM_JKS_money_idea
+				HM_JKS_landlock_idea
+				HM_JKS_roadblocks_idea
+				HM_JKS_hunters_idea
+			}
+			focuses = {
+			}
+		}
+
+		"SCG"={
+			minor = yes
+			history = "HM_SCG_history"
+			ideology = occult
+			ideas = {
+				HM_SCG_flesh_idea
+				HM_SCG_arms_idea
+				HM_SCG_dream_idea
+				HM_SCG_stairs_idea
+				HM_SCG_dreams_idea
+			}
+			focuses = {
+			}
+		}
+
+		"BFT"={
+			minor = yes
+			history = "HM_BFT_history"
+			ideology = anomalous
+			ideas = {
+				HM_BFT_few_idea
+				HM_BFT_hands_idea
+				HM_BFT_shy_idea
+				HM_BFT_tracks_idea
+			}
+			focuses = {
+			}
+		}
+
+		"BCY"={
+			minor = yes
+			history = "HM_BCY_history"
+			ideology = anomalous
+			ideas = {
+				HM_BCY_ash_idea
+				HM_BCY_fuel_idea
+				HM_BCY_rain_idea
+				HM_BCY_curse_idea
+			}
+			focuses = {
+			}
+		}
+
+		"LLO"={
+			minor = yes
+			history = "HM_LLO_history"
+			ideology = anomalous
+			ideas = {
+				HM_LLO_look_idea
+				HM_LLO_dry_idea
+				HM_LLO_lamp_idea
+				HM_LLO_wail_idea
+			}
+			focuses = {
+			}
+		}
+
+		"CBR"={
+			minor = yes
+			history = "HM_CBR_history"
+			ideology = anomalous
+			ideas = {
+				HM_CBR_thirst_idea
+				HM_CBR_packs_idea
+				HM_CBR_sun_idea
+				HM_CBR_spines_idea
+			}
+			focuses = {
+			}
+		}
+
+		"SHC"={
+			minor = yes
+			history = "HM_SHC_history"
+			ideology = neutrality
+			ideas = {
+				HM_SHC_small_idea
+				HM_SHC_smell_idea
+				HM_SHC_saw_idea
+				HM_SHC_house_idea
+			}
+			focuses = {
+			}
+		}
+
+		effect = {
+			randomize_weather = 12345 # <- Obligatory in every bookmark !
+		}
+	}
+}

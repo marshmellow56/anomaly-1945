@@ -1,0 +1,27 @@
+# The Lake Worth Goatman overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = LWM
+				}
+				LWM = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_LWM_started
+							}
+						}
+						set_country_flag = HM_LWM_started
+						set_variable = {
+							HM_LWM_tires = 10
+						}
+					}
+				}
+			}
+		}
+	}
+
+}
+

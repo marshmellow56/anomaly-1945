@@ -1,0 +1,27 @@
+# Portland Anti-Fascist Organization overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = PAF
+				}
+				PAF = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_PAF_started
+							}
+						}
+						set_country_flag = HM_PAF_started
+						set_variable = {
+							HM_PAF_unity = 10
+						}
+					}
+				}
+			}
+		}
+	}
+
+}
+

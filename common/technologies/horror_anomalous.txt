@@ -1,0 +1,806 @@
+# horror: the anomalous research tab. Columns are years: 0 is 1945, 3 is 1946 and so on
+technologies = {
+
+	anomalous_infantry_weapons = {
+		enable_equipments = { anomalous_infantry_equipment_1 }
+		enable_subunits = { anomalous_infantry }
+
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = HM_locked_sp_occult_anomalous_weapon_integration
+				NOT = { has_dlc = "Gotterdammerung" } # without the expansion there are no special projects
+			}
+		}
+		is_special_project_tech = yes
+
+		path = {
+			leads_to_tech = anomalous_infantry_weapons_2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1945
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			cat_anomalous
+			infantry_weapons
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	anomalous_infantry_weapons_2 = {
+		enable_equipments = { anomalous_infantry_equipment_2 }
+
+		path = {
+			leads_to_tech = anomalous_infantry_weapons_3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1947
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			cat_anomalous
+			infantry_weapons
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	anomalous_infantry_weapons_3 = {
+		enable_equipments = { anomalous_infantry_equipment_3 }
+
+		research_cost = 2
+		start_year = 1949
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 12 }
+		}
+		categories = {
+			cat_anomalous
+			infantry_weapons
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	anomalous_enhancements = {
+		enable_subunits = { anomalous_special_forces }
+
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = HM_locked_sp_occult_anomalous_enhancements
+				NOT = { has_dlc = "Gotterdammerung" } # without the expansion there are no special projects
+			}
+		}
+		is_special_project_tech = yes
+
+		path = {
+			leads_to_tech = anomalous_enhancements_2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1945
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			cat_anomalous
+			cat_special_forces_generic
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	anomalous_enhancements_2 = {
+		anomalous_special_forces = { soft_attack = 0.1 hard_attack = 0.1 defense = 0.1 breakthrough = 0.1 }
+
+		path = {
+			leads_to_tech = anomalous_enhancements_3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1947
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			cat_anomalous
+			cat_special_forces_generic
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	anomalous_enhancements_3 = {
+		anomalous_special_forces = { soft_attack = 0.1 hard_attack = 0.1 defense = 0.1 breakthrough = 0.1 max_organisation = 5 }
+
+		research_cost = 2
+		start_year = 1949
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 12 }
+		}
+		categories = {
+			cat_anomalous
+			cat_special_forces_generic
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	living_armor_light = {
+		enable_equipments = {
+			limit = { has_dlc = "No Step Back" }
+			living_light_tank_chassis
+		}
+		enable_equipments = {
+			limit = { NOT = { has_dlc = "No Step Back" } }
+			living_light_tank_equipment
+		}
+		enable_equipment_modules = {
+			tank_living_steel_armor
+			tank_artifact_engine
+			tank_ward_plates
+		}
+
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = HM_locked_sp_occult_living_armor
+				NOT = { has_dlc = "Gotterdammerung" } # without the expansion there are no special projects
+			}
+		}
+		is_special_project_tech = yes
+
+		on_research_complete = {
+			HM_anom_designs_living_armor_light = yes
+		}
+
+		path = {
+			leads_to_tech = living_armor_medium
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1946
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 3 }
+		}
+		categories = {
+			cat_anomalous
+			armor
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	living_armor_medium = {
+		enable_equipments = {
+			limit = { has_dlc = "No Step Back" }
+			living_medium_tank_chassis
+		}
+		enable_equipments = {
+			limit = { NOT = { has_dlc = "No Step Back" } }
+			living_medium_tank_equipment
+		}
+		enable_equipment_modules = {
+			tank_dread_siren
+		}
+
+		on_research_complete = {
+			HM_anom_designs_living_armor_medium = yes
+		}
+
+		path = {
+			leads_to_tech = living_armor_heavy
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2.5
+		start_year = 1947
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			cat_anomalous
+			armor
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	living_armor_heavy = {
+		enable_equipments = {
+			limit = { has_dlc = "No Step Back" }
+			living_heavy_tank_chassis
+		}
+		enable_equipments = {
+			limit = { NOT = { has_dlc = "No Step Back" } }
+			living_heavy_tank_equipment
+		}
+		enable_equipment_modules = {
+			tank_mending_hull
+		}
+
+		on_research_complete = {
+			HM_anom_designs_living_armor_heavy = yes
+		}
+
+		research_cost = 3
+		start_year = 1948
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 9 }
+		}
+		categories = {
+			cat_anomalous
+			armor
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	anomalous_creatures = {
+		enable_subunits = { anomalous_creature }
+
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = HM_locked_creatures
+				always = no
+			}
+		}
+
+		path = {
+			leads_to_tech = anomalous_creatures_2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1945
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	anomalous_creatures_2 = {
+		anomalous_creature = { soft_attack = 0.1 hard_attack = 0.1 defense = 0.1 breakthrough = 0.1 }
+
+		path = {
+			leads_to_tech = anomalous_creatures_3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1947
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	anomalous_creatures_3 = {
+		anomalous_creature = { soft_attack = 0.1 hard_attack = 0.1 defense = 0.1 breakthrough = 0.15 max_organisation = 5 }
+
+		research_cost = 2
+		start_year = 1949
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 12 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	fast_anomalous_creatures = {
+		enable_equipments = { fast_anomaly_equipment_1 }
+		enable_subunits = { fast_anomalous_creature }
+
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = HM_locked_some
+				always = no
+			}
+		}
+
+		path = {
+			leads_to_tech = fast_anomalous_creatures_2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1945
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	fast_anomalous_creatures_2 = {
+		enable_equipments = { fast_anomaly_equipment_2 }
+
+		path = {
+			leads_to_tech = fast_anomalous_creatures_3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1947
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	fast_anomalous_creatures_3 = {
+		enable_equipments = { fast_anomaly_equipment_3 }
+
+		research_cost = 2
+		start_year = 1949
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 12 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	large_anomalous_creatures = {
+		enable_equipments = { large_anomaly_equipment_1 }
+		enable_subunits = { large_anomalous_creature }
+
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = HM_locked_some
+				always = no
+			}
+		}
+
+		path = {
+			leads_to_tech = large_anomalous_creatures_2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1945
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	large_anomalous_creatures_2 = {
+		enable_equipments = { large_anomaly_equipment_2 }
+
+		path = {
+			leads_to_tech = large_anomalous_creatures_3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2.5
+		start_year = 1947
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	large_anomalous_creatures_3 = {
+		enable_equipments = { large_anomaly_equipment_3 }
+
+		research_cost = 2.5
+		start_year = 1949
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 12 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	aerial_anomalies = {
+		enable_equipments = { aerial_anomaly_equipment_1 }
+		enable_subunits = { aerial_anomaly }
+
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = HM_locked_sp_occult_flying_anomaly_training
+				NOT = { has_dlc = "Gotterdammerung" } # without the expansion there are no special projects
+			}
+		}
+		is_special_project_tech = yes
+
+		path = {
+			leads_to_tech = aerial_anomalies_2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1945
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	aerial_anomalies_2 = {
+		enable_equipments = { aerial_anomaly_equipment_2 }
+
+		path = {
+			leads_to_tech = aerial_anomalies_3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1947
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	aerial_anomalies_3 = {
+		enable_equipments = { aerial_anomaly_equipment_3 }
+
+		research_cost = 2
+		start_year = 1949
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 12 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	aquatic_anomalies = {
+		enable_equipments = {
+			anomalous_hull_light_1
+			anomalous_hull_submarine_1
+		}
+		enable_equipment_modules = {
+			anomaly_swim_light
+			anomaly_swim_sub
+			anomaly_jaws
+			anomaly_tendrils
+			anomaly_tendrils_sub
+		}
+
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = HM_locked_sp_occult_water_anomaly_training
+				NOT = { has_dlc = "Gotterdammerung" } # without the expansion there are no special projects
+			}
+		}
+		is_special_project_tech = yes
+
+		on_research_complete = {
+			HM_anom_designs_aquatic_anomalies = yes
+		}
+
+		path = {
+			leads_to_tech = aquatic_anomalies_2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1945
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	aquatic_anomalies_2 = {
+		enable_equipments = {
+			anomalous_hull_light_2
+			anomalous_hull_submarine_2
+			anomalous_hull_heavy_1
+		}
+		enable_equipment_modules = {
+			anomaly_swim_heavy
+			anomaly_great_jaws
+			anomaly_carapace
+			anomaly_spines
+			anomaly_lure
+		}
+
+		on_research_complete = {
+			HM_anom_designs_aquatic_anomalies_2 = yes
+		}
+
+		path = {
+			leads_to_tech = aquatic_anomalies_3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1947
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	aquatic_anomalies_3 = {
+		enable_equipments = {
+			anomalous_hull_light_3
+			anomalous_hull_submarine_3
+			anomalous_hull_heavy_2
+		}
+
+		on_research_complete = {
+			HM_anom_designs_aquatic_anomalies_3 = yes
+		}
+
+		research_cost = 2
+		start_year = 1949
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 12 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	infernal_creatures = {
+		enable_equipments = { infernal_equipment_1 }
+		enable_subunits = { infernal_creature }
+
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = HM_locked_court
+				always = no
+			}
+		}
+
+		path = {
+			leads_to_tech = infernal_creatures_2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1945
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	infernal_creatures_2 = {
+		enable_equipments = { infernal_equipment_2 }
+
+		path = {
+			leads_to_tech = infernal_creatures_3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1947
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	infernal_creatures_3 = {
+		enable_equipments = { infernal_equipment_3 }
+		infernal_creature = { soft_attack = 0.05 hard_attack = 0.05 defense = 0.05 breakthrough = 0.05 max_organisation = 5 }
+
+		research_cost = 2
+		start_year = 1949
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 12 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	oni_creatures = {
+		enable_equipments = { oni_equipment_1 }
+		enable_subunits = { oni_creature }
+
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = HM_locked_court
+				always = no
+			}
+		}
+
+		path = {
+			leads_to_tech = oni_creatures_2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1945
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	oni_creatures_2 = {
+		enable_equipments = { oni_equipment_2 }
+
+		path = {
+			leads_to_tech = oni_creatures_3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2.5
+		start_year = 1947
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	oni_creatures_3 = {
+		enable_equipments = { oni_equipment_3 }
+
+		research_cost = 2.5
+		start_year = 1949
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 12 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	# only for games without the Gotterdammerung expansion, where there is no Occult Research Center
+	anomalous_containment = {
+		allow_branch = { NOT = { has_dlc = "Gotterdammerung" } }
+		on_research_complete = {
+			custom_effect_tooltip = HM_containment_done_tt
+			hidden_effect = { set_country_flag = HM_containment }
+		}
+		research_cost = 2
+		start_year = 1945
+		folder = {
+			name = anomalous_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			cat_anomalous
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

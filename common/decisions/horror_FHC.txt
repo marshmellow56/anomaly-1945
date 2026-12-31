@@ -1,0 +1,690 @@
+# The Fort Hood Clique overhaul. Built by kit/build_kit.py
+HM_FHC_pool_category = {
+	HM_FHC_x_strip = {
+		icon = GFX_decision_generic_scorched_earth
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 35
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_FHC_parts_up9_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_FHC_parts = 9
+				}
+				clamp_variable = {
+					var = HM_FHC_parts
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = -150
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_FHC_x_tank = {
+		icon = GFX_decision_generic_tank
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 75
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_FHC_parts_least30_req
+				NOT = {
+					check_variable = {
+						HM_FHC_parts < 30
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_FHC_parts_down30_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_FHC_parts = -30
+				}
+				clamp_variable = {
+					var = HM_FHC_parts
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FHC_template_HellonWheels
+					}
+				}
+				set_country_flag = HM_FHC_template_HellonWheels
+				division_template = {
+					name = "Hell on Wheels"
+					regiments = {
+						medium_armor = {
+							x = 0
+							y = 0
+						}
+						medium_armor = {
+							x = 0
+							y = 1
+						}
+						medium_armor = {
+							x = 0
+							y = 2
+						}
+						motorized = {
+							x = 1
+							y = 0
+						}
+						motorized = {
+							x = 1
+							y = 1
+						}
+						motorized = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+						recon = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Hell on Wheels\" division_template = \"Hell on Wheels\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_FHC_x_td = {
+		icon = GFX_decision_generic_motorized
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 50
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_FHC_parts_least16_req
+				NOT = {
+					check_variable = {
+						HM_FHC_parts < 16
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_FHC_parts_down16_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_FHC_parts = -16
+				}
+				clamp_variable = {
+					var = HM_FHC_parts
+					min = 0
+					max = 100
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = anti_tank_equipment_1
+				amount = 80
+			}
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 150
+			}
+			army_experience = 8
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_FHC_x_man = {
+		icon = GFX_decision_generic_military
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_FHC_parts_least12_req
+				NOT = {
+					check_variable = {
+						HM_FHC_parts < 12
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_FHC_parts_down12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_FHC_parts = -12
+				}
+				clamp_variable = {
+					var = HM_FHC_parts
+					min = 0
+					max = 100
+				}
+			}
+			add_timed_idea = {
+				idea = HM_FHC_t_man_idea
+				days = 100
+			}
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 6
+				has_war = yes
+			}
+		}
+	}
+
+	HM_FHC_x_raid = {
+		icon = GFX_decision_generic_trucks
+		cost = 25
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_FHC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_FHC_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_FHC_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 30
+		days_re_enable = 100
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_FHC_parts_up14_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_FHC_parts = 14
+				}
+				clamp_variable = {
+					var = HM_FHC_parts
+					min = 0
+					max = 100
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 100
+			}
+			FROM = {
+				add_stability = -0.05
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -300
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+	HM_FHC_x_guard = {
+		icon = GFX_decision_generic_protection
+		cost = 40
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_FHC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_FHC_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_FHC_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+				NOT = {
+					tag = TEX
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_FHC_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			FROM = {
+				country_event = {
+					id = hm_fhc.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_FHC_x_war = {
+		icon = GFX_decision_generic_army_support
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_FHC_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_FHC_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_FHC_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 100
+		visible = { }
+		available = {
+			HM_ai_war_date = yes # conquest lock
+ }
+		complete_effect = {
+			custom_effect_tooltip = HM_FHC_council_down4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_FHC_council = -4
+				}
+				clamp_variable = {
+					var = HM_FHC_council
+					min = 0
+					max = 100
+				}
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_FHC_x_poker = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			NOT = {
+				has_country_flag = HM_FHC_path_council
+			}
+			NOT = {
+				has_country_flag = HM_FHC_path_iron
+			}
+			NOT = {
+				has_country_flag = HM_FHC_path_union
+			}
+			NOT = {
+				has_country_flag = HM_FHC_path_pan
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_FHC_council_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_FHC_council = 10
+				}
+				clamp_variable = {
+					var = HM_FHC_council
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_FHC_x_prom = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			NOT = {
+				has_country_flag = HM_FHC_path_council
+			}
+			NOT = {
+				has_country_flag = HM_FHC_path_iron
+			}
+			NOT = {
+				has_country_flag = HM_FHC_path_union
+			}
+			NOT = {
+				has_country_flag = HM_FHC_path_pan
+			}
+		}
+		available = {
+			command_power > 14.9
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_FHC_council_up7_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_FHC_council = 7
+				}
+				clamp_variable = {
+					var = HM_FHC_council
+					min = 0
+					max = 100
+				}
+			}
+			add_command_power = -15
+			army_experience = 5
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+}
+
+HM_FHC_test_category = {
+	HM_FHC_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_FHC_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_FHC_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_FHC_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_FHC_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_FHC_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_FHC_test_path_council = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_FHC_path_council
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_FHC_take_council = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_FHC_test_path_iron = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_FHC_path_iron
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_FHC_take_iron = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_FHC_test_path_union = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_FHC_path_union
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_FHC_take_union = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_FHC_test_path_pan = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_FHC_path_pan
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_FHC_take_pan = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_FHC_test_parts = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_FHC_parts_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_FHC_parts = 100
+				}
+				clamp_variable = {
+					var = HM_FHC_parts
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_FHC_test_chair = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			country_event = {
+				id = hm_fhc.11
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_FHC_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

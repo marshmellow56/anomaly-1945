@@ -1,0 +1,58 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_ideology_conservative_group"
+		texturefile = "gfx/interface/ideologies/conservative_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_progressive_group"
+		texturefile = "gfx/interface/ideologies/progressive_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_democratic_socialist_group"
+		texturefile = "gfx/interface/ideologies/democratic_socialist_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_authoritarian_democracy_group"
+		texturefile = "gfx/interface/ideologies/authoritarian_democracy_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_national_socialist_group"
+		texturefile = "gfx/interface/ideologies/national_socialist_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_anarchist_group"
+		texturefile = "gfx/interface/ideologies/anarchist_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_libertarian_group"
+		texturefile = "gfx/interface/ideologies/libertarian_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_monarchy_group"
+		texturefile = "gfx/interface/ideologies/monarchy_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_fundamentalist_group"
+		texturefile = "gfx/interface/ideologies/fundamentalist_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_occult_group"
+		texturefile = "gfx/interface/ideologies/occult_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_anomalous_group"
+		texturefile = "gfx/interface/ideologies/anomalous_group.dds"
+	}
+
+}

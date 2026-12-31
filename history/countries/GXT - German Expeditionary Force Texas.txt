@@ -1,0 +1,94 @@
+capital = 145
+
+oob = "horror_GXT"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 10
+
+set_politics = {
+	ruling_party = national_socialist
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	national_socialist = 90
+	fascism = 10
+}
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	basic_train = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+		}
+	}
+}
+add_manpower = 66000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 1000
+	producer = GXT
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	create_equipment_variant = { name = "Panzer II Texas" type = light_tank_chassis_2 parent_version = 0 modules = { main_armament_slot = tank_small_cannon turret_type_slot = tank_light_two_man_tank_turret suspension_type_slot = tank_christie_suspension armor_type_slot = tank_riveted_armor engine_type_slot = tank_gasoline_engine special_type_slot_1 = tank_radio_1 } }
+	create_equipment_variant = { name = "Panzer III Texas" type = medium_tank_chassis_1 parent_version = 0 modules = { main_armament_slot = tank_high_velocity_cannon turret_type_slot = tank_medium_three_man_tank_turret suspension_type_slot = tank_bogie_suspension armor_type_slot = tank_welded_armor engine_type_slot = tank_gasoline_engine special_type_slot_1 = tank_radio_1 } }
+}
+# <<< horror start setup
+
+# >>> horror GXT people and politics
+set_politics = {
+	ruling_party = national_socialist
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	national_socialist = 62
+	authoritarian_democracy = 18
+	conservative = 8
+	democratic = 5
+	neutrality = 4
+	occult = 3
+}
+
+recruit_character = HM_GXT_wolff
+recruit_character = HM_GXT_brandt
+recruit_character = HM_GXT_ottilie
+recruit_character = HM_GXT_kruse
+recruit_character = HM_GXT_voss
+recruit_character = HM_GXT_fritz
+recruit_character = HM_GXT_m_eberl
+recruit_character = HM_GXT_m_stahl
+recruit_character = HM_GXT_m_hauser
+recruit_character = HM_GXT_m_reuss
+recruit_character = HM_GXT_m_falk
+recruit_character = HM_GXT_m_lamm
+recruit_character = HM_GXT_m_brehm
+add_ideas = { HM_GXT_far_idea HM_GXT_heat_idea HM_GXT_hate_idea HM_GXT_corps_idea }
+# <<< horror GXT people and politics
+add_ideas = limited_conscription # start law
+declare_war_on = {
+	target = TEX
+	type = annex_everything
+}

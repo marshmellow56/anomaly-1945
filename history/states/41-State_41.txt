@@ -1,0 +1,27 @@
+state={
+	id=41
+	name="STATE_41"
+	resources={
+		aluminium=8
+	}
+
+	history={
+		owner = ORG
+		add_core_of = ORG
+		victory_points = { 2358 10 }
+		victory_points = { 2836 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		1046 2358 2836 3373 4565 6895 6959 6991 
+	}
+	manpower=260000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

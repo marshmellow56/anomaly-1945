@@ -1,0 +1,29 @@
+state={
+	id=77
+	name="STATE_77"
+	resources={
+		aluminium=12
+	}
+	history={
+		owner = SLI
+		add_core_of = SLI
+		victory_points = { 1275 10 }
+		victory_points = { 8765 2 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 2
+			1275 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces={
+		1220 1275 1814 2704 5189 8765 8766 8773 8782 8783 
+	}
+	manpower=1280000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

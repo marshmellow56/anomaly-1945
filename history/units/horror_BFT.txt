@@ -1,0 +1,144 @@
+division_template = {
+	name = "Creature Division"
+
+	regiments = {
+		anomalous_creature = { x = 0 y = 0 }
+		anomalous_creature = { x = 0 y = 1 }
+		anomalous_creature = { x = 0 y = 2 }
+		anomalous_creature = { x = 0 y = 3 }
+		anomalous_creature = { x = 0 y = 4 }
+		anomalous_creature = { x = 1 y = 0 }
+		anomalous_creature = { x = 1 y = 1 }
+		anomalous_creature = { x = 1 y = 2 }
+		anomalous_creature = { x = 1 y = 3 }
+		anomalous_creature = { x = 1 y = 4 }
+	}
+
+	priority = 1
+}
+
+division_template = {
+	name = "Assault Creature Division"
+
+	regiments = {
+		anomalous_creature = { x = 0 y = 0 }
+		anomalous_creature = { x = 0 y = 1 }
+		anomalous_creature = { x = 0 y = 2 }
+		anomalous_creature = { x = 0 y = 3 }
+		anomalous_creature = { x = 0 y = 4 }
+		anomalous_creature = { x = 1 y = 0 }
+		anomalous_creature = { x = 1 y = 1 }
+		anomalous_creature = { x = 1 y = 2 }
+		anomalous_creature = { x = 1 y = 3 }
+		anomalous_creature = { x = 1 y = 4 }
+		anomalous_creature = { x = 2 y = 0 }
+		anomalous_creature = { x = 2 y = 1 }
+		anomalous_creature = { x = 2 y = 2 }
+		anomalous_creature = { x = 2 y = 3 }
+		large_anomalous_creature = { x = 3 y = 0 }
+		large_anomalous_creature = { x = 3 y = 1 }
+		large_anomalous_creature = { x = 3 y = 2 }
+		large_anomalous_creature = { x = 3 y = 3 }
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+	priority = 1
+}
+
+division_template = {
+	name = "Motorised Division"
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 0 y = 3 }
+		motorized = { x = 0 y = 4 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		motorized = { x = 1 y = 3 }
+		motorized = { x = 1 y = 4 }
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+	priority = 1
+}
+
+division_template = {
+	name = "Large Creature Division"
+
+	regiments = {
+		anomalous_creature = { x = 0 y = 0 }
+	    anomalous_creature = { x = 0 y = 1 }
+		anomalous_creature = { x = 0 y = 2 }
+		anomalous_creature = { x = 0 y = 3 }
+		anomalous_creature = { x = 0 y = 4 }
+		large_anomalous_creature = { x = 1 y = 0 }
+		large_anomalous_creature = { x = 1 y = 1 }
+		large_anomalous_creature = { x = 1 y = 2 }
+		large_anomalous_creature = { x = 1 y = 3 }
+		large_anomalous_creature = { x = 1 y = 4 }
+	}
+	support = {
+        engineer = { x = 0 y = 0 }
+        recon = { x = 0 y = 1 }
+	}
+	priority = 2
+}
+
+division_template = {
+	name = "Sasquatch Clan"
+	regiments = {
+		anomalous_creature = { x = 0 y = 0 }
+		anomalous_creature = { x = 0 y = 1 }
+		anomalous_creature = { x = 0 y = 2 }
+		anomalous_creature = { x = 1 y = 0 }
+		anomalous_creature = { x = 1 y = 1 }
+		anomalous_creature = { x = 1 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Sasquatch Clan"
+		location = 102
+		division_template = "Sasquatch Clan"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2. Sasquatch Clan"
+		location = 102
+		division_template = "Sasquatch Clan"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3. Sasquatch Clan"
+		location = 6923
+		division_template = "Sasquatch Clan"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4. Sasquatch Clan"
+		location = 6928
+		division_template = "Sasquatch Clan"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "5. Sasquatch Clan"
+		location = 6940
+		division_template = "Sasquatch Clan"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.0
+	}
+}

@@ -1,0 +1,32 @@
+state={
+	id=59
+	name="STATE_59"
+	resources={
+		tungsten=22
+		steel=30
+		aluminium=6
+	}
+
+	history={
+		owner = NVG
+		add_core_of = NVG
+		victory_points = { 4036 10 }
+		victory_points = { 3970 5 }
+		victory_points = { 7532 2 }
+		victory_points = { 5484 2 }
+		victory_points = { 7321 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		49 240 257 273 436 440 456 556 592 679 705 726 1130 1192 1466 1589 1734 1830 1901 2149 2308 2310 2387 2435 2464 2527 2586 2745 2746 2946 2960 2998 3038 3155 3262 3348 3378 3594 3637 3648 3970 4036 4047 4078 4134 4160 4185 4205 4445 4458 4529 4562 4900 5067 5136 5179 5273 5437 5484 5503 5718 5769 5838 7255 7266 7272 7282 7283 7284 7289 7306 7321 7323 7324 7370 7396 7398 7430 7434 7449 7462 7483 7486 7503 7508 7514 7532 7549 7557 7564 7575 7606 7609 7634 7656 14908 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

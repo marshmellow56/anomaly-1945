@@ -1,0 +1,25 @@
+state={
+	id=220
+	name="STATE_220"
+	resources={
+		oil=4
+	}
+
+	history={
+		owner = OJV
+		add_core_of = OJV
+		victory_points = { 7966 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		7966 
+	}
+	manpower=50000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

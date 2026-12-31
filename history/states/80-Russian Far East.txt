@@ -1,0 +1,29 @@
+state={
+	id=80
+	name="STATE_80"
+	resources={
+		coal=4
+		tungsten=6
+	}
+
+	history={
+		owner = SOV
+		add_core_of = SOV
+		victory_points = { 681 3 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 2
+			681 = {
+				naval_base = 2
+			}
+		}
+	}
+
+	provinces={
+		255 681 759 902 1238 1556 1564 2286 2306 2469 2908 3222 4617 5237 5969 5970 5971 5981 5984 5992 9511 14595 
+	}
+	manpower=60000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

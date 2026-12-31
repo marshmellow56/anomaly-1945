@@ -1,0 +1,76 @@
+capital = 256
+
+oob = "horror_CDN"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 10
+
+set_politics = {
+	ruling_party = democratic_socialist
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic_socialist = 60
+	communism = 25
+	progressive = 15
+}
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	basic_train = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+		}
+	}
+}
+add_manpower = 40000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 3500
+	producer = CDN
+}
+# <<< horror start setup
+
+add_ideas = limited_conscription # start law
+
+# >>> horror CDN people and politics
+set_politics = {
+	ruling_party = democratic_socialist
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	democratic_socialist = 56
+	communism = 23
+	progressive = 14
+	anarchist = 7
+}
+
+recruit_character = HM_CDN_l1
+recruit_character = HM_CDN_l2
+recruit_character = HM_CDN_l3
+recruit_character = HM_CDN_l4
+add_ideas = { HM_CDN_prob1_idea HM_CDN_prob2_idea }
+# <<< horror CDN people and politics

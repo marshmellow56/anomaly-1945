@@ -1,0 +1,65 @@
+# The Confederate overhaul. Built by csa/build_csa.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = RSA
+				}
+				RSA = {
+					if = {
+						limit = {
+							is_in_faction = no
+						}
+						create_faction_from_template = {
+							template = HM_faction_template_axis
+							name = HM_axis_faction
+							icon = GFX_faction_logo_axis
+						}
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = CSA
+				}
+				CSA = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_CSA_started
+							}
+						}
+						set_country_flag = HM_CSA_started
+						set_country_flag = HM_CSA_phase1
+						activate_mission = HM_CSA_war_tick
+						country_event = {
+							id = hm_csa.10
+							days = 2
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_daily_CSA = {
+		effect = {
+			HM_CSA_daily = yes
+		}
+	}
+
+	on_weekly_CSA = {
+		effect = {
+			HM_CSA_weekly = yes
+			HM_CSA_devil_weekly = yes
+		}
+	}
+
+}
+

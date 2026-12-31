@@ -1,0 +1,14 @@
+# The Western Compact: Colorado Command and its friends. Built by kit/n_WLV.py
+HM_faction_template_west = {
+	name = HM_WLV_west_faction
+	manifest = faction_manifest_strength_in_unity
+	icon = GFX_faction_logo_generic
+	visible = {
+		always = no
+	}
+	available = {
+		always = yes
+	}
+	goals = { faction_goal_a_military_base faction_goal_the_atomic_race }
+	default_rules = { joining_rule_has_no_offensive_war dismissal_rule_offensive_war change_leader_rule_manpower }
+}

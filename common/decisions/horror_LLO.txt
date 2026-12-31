@@ -1,0 +1,781 @@
+# La Llorona overhaul. Built by kit/build_kit.py
+HM_LLO_river_category = {
+	HM_LLO_z_sing = {
+		icon = GFX_decision_generic_speech
+		cost = 20
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_LLO_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_LLO_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_LLO_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 20
+		days_re_enable = 70
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_LLO_kids_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = 4
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_LLO_tears_up6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 6
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				add_stability = -0.05
+				add_war_support = -0.02
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_LLO_z_cry = {
+		icon = GFX_decision_generic_speech
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 35
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_LLO_tears_up14_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 14
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = -15
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_LLO_z_flood = {
+		icon = GFX_decision_generic_scorched_earth
+		cost = 15
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_LLO_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_LLO_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_LLO_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 90
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_LLO_tears_least20_req
+				NOT = {
+					check_variable = {
+						HM_LLO_tears < 20
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_LLO_tears_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = -20
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				add_manpower = -4000
+				add_stability = -0.04
+				random_owned_controlled_state = {
+					limit = {
+						infrastructure > 1
+					}
+					remove_building = {
+						type = infrastructure
+						level = 1
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						arms_factory > 0
+					}
+					damage_building = {
+						type = arms_factory
+						damage = 1
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+	HM_LLO_z_call = {
+		icon = GFX_decision_generic_army_support
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 120
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_LLO_tears_least25_req
+				NOT = {
+					check_variable = {
+						HM_LLO_tears < 25
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_LLO_tears_down25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = -25
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 2500
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_MenWhoWenttoLook
+					}
+				}
+				set_country_flag = HM_LLO_template_MenWhoWenttoLook
+				division_template = {
+					name = "Men Who Went to Look"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 2
+							y = 0
+						}
+						anomalous_creature = {
+							x = 2
+							y = 1
+						}
+						anomalous_creature = {
+							x = 2
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Men Who Went to Look\" division_template = \"Men Who Went to Look\" start_experience_factor = 0.3"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_LLO_z_fog = {
+		icon = GFX_decision_generic_protection
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 140
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_LLO_tears_least15_req
+				NOT = {
+					check_variable = {
+						HM_LLO_tears < 15
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_LLO_tears_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = -15
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			add_timed_idea = {
+				idea = HM_LLO_t_fog_idea
+				days = 90
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 8
+				has_war = yes
+			}
+		}
+	}
+
+	HM_LLO_z_free = {
+		icon = GFX_decision_generic_civil_support
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_LLO_kids_least5_req
+				NOT = {
+					check_variable = {
+						HM_LLO_kids < 5
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_LLO_kids_down5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = -5
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.05
+			add_manpower = 1500
+			add_political_power = 25
+		}
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	HM_LLO_z_keep = {
+		icon = GFX_decision_generic_research
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 120
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_LLO_kids_least12_req
+				NOT = {
+					check_variable = {
+						HM_LLO_kids < 12
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_LLO_kids_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = -8
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+			add_tech_bonus = {
+				name = HM_LLO_research
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+			custom_effect_tooltip = HM_LLO_tears_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 10
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			army_experience = 15
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_LLO_z_take = {
+		icon = GFX_decision_generic_form_nation
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_LLO_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_LLO_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_LLO_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 160
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_LLO_tears_least20_req
+				NOT = {
+					check_variable = {
+						HM_LLO_tears < 20
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_LLO_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_LLO_tears_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = -20
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				country_event = {
+					id = hm_llo.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_LLO_z_war = {
+		icon = GFX_decision_generic_naval
+		cost = 40
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_LLO_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_LLO_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_LLO_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 90
+		visible = { }
+		available = {
+			HM_ai_war_date = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_LLO_tears_least10_req
+				NOT = {
+					check_variable = {
+						HM_LLO_tears < 10
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_LLO_tears_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = -10
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+}
+
+HM_LLO_test_category = {
+	HM_LLO_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_LLO_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_LLO_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_LLO_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_LLO_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_LLO_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_LLO_test_path_weep = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_LLO_path_weep
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_LLO_take_weep = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_LLO_test_path_candle = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_LLO_path_candle
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_LLO_take_candle = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_LLO_test_path_house = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_LLO_path_house
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_LLO_take_house = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_LLO_test_tears = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_LLO_tears_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 100
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_LLO_test_kids = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_LLO_kids_up50_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = 50
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_LLO_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

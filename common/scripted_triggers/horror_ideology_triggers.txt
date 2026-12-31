@@ -1,0 +1,71 @@
+# One trigger per ideology family. Use these instead of has_government when a whole family is meant.
+
+is_democratic_ideology = {
+	custom_trigger_tooltip = {
+		tooltip = is_democratic_ideology_tt
+		OR = {
+			has_government = conservative
+			has_government = democratic
+			has_government = progressive
+			has_government = democratic_socialist
+			has_government = authoritarian_democracy
+		}
+	}
+}
+
+is_right_wing_ideology = {
+	custom_trigger_tooltip = {
+		tooltip = is_right_wing_ideology_tt
+		OR = {
+			has_government = fascism
+			has_government = national_socialist
+		}
+	}
+}
+
+is_left_wing_ideology = {
+	custom_trigger_tooltip = {
+		tooltip = is_left_wing_ideology_tt
+		OR = {
+			has_government = communism
+			has_government = anarchist
+		}
+	}
+}
+
+is_neutral_ideology = {
+	custom_trigger_tooltip = {
+		tooltip = is_neutral_ideology_tt
+		OR = {
+			has_government = libertarian
+			has_government = neutrality
+			has_government = monarchy
+		}
+	}
+}
+
+is_other_ideology = {
+	custom_trigger_tooltip = {
+		tooltip = is_other_ideology_tt
+		OR = {
+			has_government = fundamentalist
+			has_government = occult
+			has_government = anomalous
+		}
+	}
+}
+
+# Neutral and Other together: everything base-game scripts used to call non-aligned
+is_nonaligned_ideology = {
+	custom_trigger_tooltip = {
+		tooltip = is_nonaligned_ideology_tt
+		OR = {
+			has_government = libertarian
+			has_government = neutrality
+			has_government = monarchy
+			has_government = fundamentalist
+			has_government = occult
+			has_government = anomalous
+		}
+	}
+}

@@ -1,0 +1,98 @@
+# The Imperial Protectorate of California overhaul. Built by kit/build_kit.py
+HM_IPC_coast_category = {
+	scripted_gui = HM_IPC_coast_ui
+	icon = GFX_decision_category_power_struggle
+	priority = 100
+	allowed = {
+		original_tag = IPC
+	}
+
+	visible = {
+		has_country_flag = HM_IPC_started
+		NOT = {
+			has_country_flag = HM_IPC_kmt
+		}
+		NOT = {
+			OR = {
+				has_country_flag = HM_IPC_path_navy
+				has_country_flag = HM_IPC_path_army
+				has_country_flag = HM_IPC_path_navyd
+				has_country_flag = HM_IPC_path_armyd
+				has_country_flag = HM_IPC_path_kempei
+				has_country_flag = HM_IPC_path_unit
+				has_country_flag = HM_IPC_path_enma
+			}
+		}
+	}
+
+}
+
+HM_IPC_council_category = {
+	icon = GFX_decision_category_power_struggle
+	priority = 95
+	allowed = {
+		original_tag = IPC
+	}
+
+	visible = {
+		has_country_flag = HM_IPC_started
+		NOT = {
+			has_country_flag = HM_IPC_kmt
+		}
+		NOT = {
+			OR = {
+				has_country_flag = HM_IPC_path_navy
+				has_country_flag = HM_IPC_path_army
+				has_country_flag = HM_IPC_path_navyd
+				has_country_flag = HM_IPC_path_armyd
+				has_country_flag = HM_IPC_path_kempei
+				has_country_flag = HM_IPC_path_unit
+				has_country_flag = HM_IPC_path_enma
+			}
+		}
+	}
+
+}
+
+HM_IPC_ward_category = {
+	scripted_gui = HM_IPC_ward_ui
+	icon = GFX_decision_category_generic_crisis
+	priority = 98
+	allowed = {
+		original_tag = IPC
+	}
+
+	visible = {
+		has_completed_focus = HM_IPC_un_r1
+		has_country_flag = HM_IPC_path_unit
+	}
+
+}
+
+HM_IPC_dom_category = {
+	icon = GFX_decision_category_jap_southern_expansion
+	priority = 95
+	allowed = {
+		original_tag = IPC
+	}
+
+	visible = {
+		has_country_flag = HM_IPC_stage2
+	}
+
+}
+
+HM_IPC_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = IPC
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

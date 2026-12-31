@@ -1,0 +1,34 @@
+state={
+	id=25
+	name="STATE_25"
+	resources={
+		coal=3
+		tungsten=2
+		steel=2
+	}
+
+	history={
+		owner = ENG
+		add_core_of = ENG
+		victory_points = { 2579 5 }
+		victory_points = { 3800 3 }
+		victory_points = { 6482 2 }
+		victory_points = { 1815 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 2
+			2579 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces={
+		508 925 1815 1829 1856 2108 2218 2326 2424 2579 2728 2981 3186 3245 3304 3497 3800 3855 4347 4418 4429 5220 5515 5658 5716 6442 6464 6466 6476 6482 6488 6490 6502 6503 6505 6521 6522 6523 6551 6555 6569 
+	}
+	manpower=460000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,48 @@
+# Anomaly 1945: AI winners annex the nations they beat.
+# Desires are added together. The base game's penalties for democracies and minors add up to more than -200, and its
+# bonuses for forcing a government to about +180, so the numbers here have to be far larger than both.
+
+peace_ai_desires = {
+
+	horror_winner_takes_the_land = {
+		peace_action_type = { take_states }
+		enable = {
+			ROOT = { tag = ROOT.FROM } # negotiating for ourselves
+		}
+		ai_desire = 200
+	}
+
+	# not for puppets, for the home states of an ally in the same war, or for a country somebody is freeing
+	horror_winner_takes_everything = {
+		peace_action_type = { take_states }
+		enable = {
+			ROOT = {
+				tag = ROOT.FROM
+				is_subject = no
+			}
+			ROOT.FROM.FROM.FROM = {
+				NOT = {
+					any_country_with_core = {
+						NOT = { tag = ROOT }
+						exists = yes
+						pc_is_on_same_side_as = ROOT
+					}
+				}
+				NOT = {
+					any_country_with_core = {
+						pc_is_liberated = yes
+					}
+				}
+			}
+		}
+		ai_desire = 800
+	}
+
+	horror_no_rump_states = {
+		peace_action_type = { puppet force_government liberate }
+		enable = {
+			always = yes
+		}
+		ai_desire = -1000
+	}
+}

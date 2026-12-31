@@ -1,0 +1,6 @@
+opinion_modifiers = {
+	HM_friendly = {
+		value = 40
+		decay = 0.25
+	}
+}

@@ -1,0 +1,28 @@
+# The German Expeditionary Force in Texas overhaul. Built by kit/build_kit.py
+HM_GXT_boat_category = {
+	icon = GFX_decision_category_generic_industry
+	priority = 95
+	allowed = {
+		original_tag = GXT
+	}
+
+	visible = {
+		has_country_flag = HM_GXT_started
+	}
+
+}
+
+HM_GXT_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = GXT
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

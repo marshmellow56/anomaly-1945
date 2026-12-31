@@ -1,0 +1,27 @@
+state={
+	id=162
+	name="STATE_162"
+	resources={
+		coal=3
+		oil=1
+	}
+
+	history={
+		owner = DNE
+		add_core_of = DNE
+		victory_points = { 7898 5 }
+		victory_points = { 5876 1 }
+		victory_points = { 2740 1 }
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+	}
+
+	provinces={
+		432 1129 1348 2740 3070 3128 4462 5876 7815 7825 7838 7844 7864 7898 
+	}
+	manpower=60000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

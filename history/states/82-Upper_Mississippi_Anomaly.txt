@@ -1,0 +1,29 @@
+state={
+	id=82
+	name="STATE_82"
+	resources={
+		steel=60
+	}
+
+	history={
+		owner = BTW
+		add_core_of = BTW
+		victory_points = { 6954 20 }
+		victory_points = { 7151 3 }
+		victory_points = { 3758 3 }
+		victory_points = { 4513 2 }
+		victory_points = { 2729 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		463 731 856 1151 1606 2246 2729 3163 3209 3287 3317 3347 3371 3758 3782 4067 4364 4513 4830 4872 5047 5049 5210 5388 5511 5597 5609 5725 5824 5929 6743 6788 6797 6817 6889 6947 6954 6968 6984 7000 7025 7055 7075 7143 7151 7211 7235 7253 
+	}
+	manpower=1900000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

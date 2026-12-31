@@ -1,0 +1,689 @@
+# The Cult of the Scarlet God overhaul. Built by kit/build_kit.py
+HM_SCG_take_needle = {
+	hidden_effect = {
+		clr_country_flag = HM_SCG_path_bride
+		clr_country_flag = HM_SCG_path_butch
+		clr_country_flag = HM_SCG_path_hands
+		clr_country_flag = HM_SCG_path_choir
+		clr_country_flag = HM_SCG_path_tallow
+		clr_country_flag = HM_SCG_path_god_
+		set_country_flag = HM_SCG_path_needle
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_bride_idea
+		}
+		remove_ideas = HM_SCG_rule_bride_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_butch_idea
+		}
+		remove_ideas = HM_SCG_rule_butch_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_hands_idea
+		}
+		remove_ideas = HM_SCG_rule_hands_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_choir_idea
+		}
+		remove_ideas = HM_SCG_rule_choir_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_tallow_idea
+		}
+		remove_ideas = HM_SCG_rule_tallow_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_god__idea
+		}
+		remove_ideas = HM_SCG_rule_god__idea
+	}
+
+	add_ideas = HM_SCG_rule_needle_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_SCG_needle
+	set_party_name = {
+		ideology = occult
+		long_name = HM_SCG_party_CongregationoftheNeedle
+		name = HM_SCG_party_CongregationoftheNeedle
+	}
+
+	HM_SCG_needleface = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = occultism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	set_country_flag = HM_SCG_served
+	add_field_marshal_role = {
+		character = HM_SCG_needleface
+		traits = { offensive_doctrine }
+		skill = 5
+		attack_skill = 6
+		defense_skill = 3
+		planning_skill = 4
+		logistics_skill = 3
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_SCG_take_bride = {
+	hidden_effect = {
+		clr_country_flag = HM_SCG_path_needle
+		clr_country_flag = HM_SCG_path_butch
+		clr_country_flag = HM_SCG_path_hands
+		clr_country_flag = HM_SCG_path_choir
+		clr_country_flag = HM_SCG_path_tallow
+		clr_country_flag = HM_SCG_path_god_
+		set_country_flag = HM_SCG_path_bride
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_needle_idea
+		}
+		remove_ideas = HM_SCG_rule_needle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_butch_idea
+		}
+		remove_ideas = HM_SCG_rule_butch_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_hands_idea
+		}
+		remove_ideas = HM_SCG_rule_hands_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_choir_idea
+		}
+		remove_ideas = HM_SCG_rule_choir_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_tallow_idea
+		}
+		remove_ideas = HM_SCG_rule_tallow_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_god__idea
+		}
+		remove_ideas = HM_SCG_rule_god__idea
+	}
+
+	add_ideas = HM_SCG_rule_bride_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_SCG_bride
+	set_party_name = {
+		ideology = occult
+		long_name = HM_SCG_party_TheWeddingParty
+		name = HM_SCG_party_TheWeddingParty
+	}
+
+	HM_SCG_weeper = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = occultism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	set_country_flag = HM_SCG_served
+	set_country_flag = HM_SCG_short
+	add_field_marshal_role = {
+		character = HM_SCG_weeper
+		traits = { defensive_doctrine }
+		skill = 5
+		attack_skill = 3
+		defense_skill = 6
+		planning_skill = 4
+		logistics_skill = 3
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_SCG_take_butch = {
+	hidden_effect = {
+		clr_country_flag = HM_SCG_path_needle
+		clr_country_flag = HM_SCG_path_bride
+		clr_country_flag = HM_SCG_path_hands
+		clr_country_flag = HM_SCG_path_choir
+		clr_country_flag = HM_SCG_path_tallow
+		clr_country_flag = HM_SCG_path_god_
+		set_country_flag = HM_SCG_path_butch
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_needle_idea
+		}
+		remove_ideas = HM_SCG_rule_needle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_bride_idea
+		}
+		remove_ideas = HM_SCG_rule_bride_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_hands_idea
+		}
+		remove_ideas = HM_SCG_rule_hands_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_choir_idea
+		}
+		remove_ideas = HM_SCG_rule_choir_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_tallow_idea
+		}
+		remove_ideas = HM_SCG_rule_tallow_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_god__idea
+		}
+		remove_ideas = HM_SCG_rule_god__idea
+	}
+
+	add_ideas = HM_SCG_rule_butch_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_SCG_butch
+	set_party_name = {
+		ideology = occult
+		long_name = HM_SCG_party_TheRedAbattoir
+		name = HM_SCG_party_TheRedAbattoir
+	}
+
+	HM_SCG_butcher = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = occultism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	set_country_flag = HM_SCG_served
+	set_country_flag = HM_SCG_short
+	add_field_marshal_role = {
+		character = HM_SCG_butcher
+		traits = { offensive_doctrine }
+		skill = 5
+		attack_skill = 6
+		defense_skill = 4
+		planning_skill = 2
+		logistics_skill = 4
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_SCG_take_hands = {
+	hidden_effect = {
+		clr_country_flag = HM_SCG_path_needle
+		clr_country_flag = HM_SCG_path_bride
+		clr_country_flag = HM_SCG_path_butch
+		clr_country_flag = HM_SCG_path_choir
+		clr_country_flag = HM_SCG_path_tallow
+		clr_country_flag = HM_SCG_path_god_
+		set_country_flag = HM_SCG_path_hands
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_needle_idea
+		}
+		remove_ideas = HM_SCG_rule_needle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_bride_idea
+		}
+		remove_ideas = HM_SCG_rule_bride_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_butch_idea
+		}
+		remove_ideas = HM_SCG_rule_butch_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_choir_idea
+		}
+		remove_ideas = HM_SCG_rule_choir_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_tallow_idea
+		}
+		remove_ideas = HM_SCG_rule_tallow_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_god__idea
+		}
+		remove_ideas = HM_SCG_rule_god__idea
+	}
+
+	add_ideas = HM_SCG_rule_hands_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_SCG_hands
+	set_party_name = {
+		ideology = occult
+		long_name = HM_SCG_party_TheHouseofHands
+		name = HM_SCG_party_TheHouseofHands
+	}
+
+	HM_SCG_mother = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = occultism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	set_country_flag = HM_SCG_served
+	set_country_flag = HM_SCG_short
+	add_field_marshal_role = {
+		character = HM_SCG_mother
+		traits = { logistics_wizard }
+		skill = 5
+		attack_skill = 4
+		defense_skill = 3
+		planning_skill = 3
+		logistics_skill = 6
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_SCG_take_choir = {
+	hidden_effect = {
+		clr_country_flag = HM_SCG_path_needle
+		clr_country_flag = HM_SCG_path_bride
+		clr_country_flag = HM_SCG_path_butch
+		clr_country_flag = HM_SCG_path_hands
+		clr_country_flag = HM_SCG_path_tallow
+		clr_country_flag = HM_SCG_path_god_
+		set_country_flag = HM_SCG_path_choir
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_needle_idea
+		}
+		remove_ideas = HM_SCG_rule_needle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_bride_idea
+		}
+		remove_ideas = HM_SCG_rule_bride_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_butch_idea
+		}
+		remove_ideas = HM_SCG_rule_butch_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_hands_idea
+		}
+		remove_ideas = HM_SCG_rule_hands_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_tallow_idea
+		}
+		remove_ideas = HM_SCG_rule_tallow_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_god__idea
+		}
+		remove_ideas = HM_SCG_rule_god__idea
+	}
+
+	add_ideas = HM_SCG_rule_choir_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_SCG_choir
+	set_party_name = {
+		ideology = occult
+		long_name = HM_SCG_party_TheHollowChoir
+		name = HM_SCG_party_TheHollowChoir
+	}
+
+	HM_SCG_hollow = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = occultism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	set_country_flag = HM_SCG_served
+	set_country_flag = HM_SCG_short
+	add_field_marshal_role = {
+		character = HM_SCG_hollow
+		traits = { defensive_doctrine }
+		skill = 5
+		attack_skill = 3
+		defense_skill = 4
+		planning_skill = 6
+		logistics_skill = 4
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_SCG_take_tallow = {
+	hidden_effect = {
+		clr_country_flag = HM_SCG_path_needle
+		clr_country_flag = HM_SCG_path_bride
+		clr_country_flag = HM_SCG_path_butch
+		clr_country_flag = HM_SCG_path_hands
+		clr_country_flag = HM_SCG_path_choir
+		clr_country_flag = HM_SCG_path_god_
+		set_country_flag = HM_SCG_path_tallow
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_needle_idea
+		}
+		remove_ideas = HM_SCG_rule_needle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_bride_idea
+		}
+		remove_ideas = HM_SCG_rule_bride_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_butch_idea
+		}
+		remove_ideas = HM_SCG_rule_butch_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_hands_idea
+		}
+		remove_ideas = HM_SCG_rule_hands_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_choir_idea
+		}
+		remove_ideas = HM_SCG_rule_choir_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_god__idea
+		}
+		remove_ideas = HM_SCG_rule_god__idea
+	}
+
+	add_ideas = HM_SCG_rule_tallow_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_SCG_wax
+	set_party_name = {
+		ideology = occult
+		long_name = HM_SCG_party_TheCandleVigil
+		name = HM_SCG_party_TheCandleVigil
+	}
+
+	HM_SCG_tallow = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = occultism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	set_country_flag = HM_SCG_served
+	set_country_flag = HM_SCG_short
+	add_field_marshal_role = {
+		character = HM_SCG_tallow
+		traits = { defensive_doctrine }
+		skill = 5
+		attack_skill = 4
+		defense_skill = 5
+		planning_skill = 3
+		logistics_skill = 4
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_SCG_take_god_ = {
+	hidden_effect = {
+		clr_country_flag = HM_SCG_path_needle
+		clr_country_flag = HM_SCG_path_bride
+		clr_country_flag = HM_SCG_path_butch
+		clr_country_flag = HM_SCG_path_hands
+		clr_country_flag = HM_SCG_path_choir
+		clr_country_flag = HM_SCG_path_tallow
+		set_country_flag = HM_SCG_path_god_
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_needle_idea
+		}
+		remove_ideas = HM_SCG_rule_needle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_bride_idea
+		}
+		remove_ideas = HM_SCG_rule_bride_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_butch_idea
+		}
+		remove_ideas = HM_SCG_rule_butch_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_hands_idea
+		}
+		remove_ideas = HM_SCG_rule_hands_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_choir_idea
+		}
+		remove_ideas = HM_SCG_rule_choir_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_SCG_rule_tallow_idea
+		}
+		remove_ideas = HM_SCG_rule_tallow_idea
+	}
+
+	add_ideas = HM_SCG_rule_god__idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_SCG_dominion
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_SCG_party_TheScarletGod
+		name = HM_SCG_party_TheScarletGod
+	}
+
+	promote_character = {
+		character = HM_SCG_god
+		ideology = anomalous_rule
+	}
+
+}
+
+HM_SCG_bars = {
+	set_variable = {
+		HM_SCG_bar_sac = HM_SCG_sac
+	}
+
+	multiply_variable = {
+		HM_SCG_bar_sac = 0.0200
+	}
+
+	round_variable = HM_SCG_bar_sac
+	add_to_variable = {
+		HM_SCG_bar_sac = 1
+	}
+
+	clamp_variable = {
+		var = HM_SCG_bar_sac
+		min = 1
+		max = 21
+	}
+
+}
+

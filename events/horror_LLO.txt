@@ -1,0 +1,234 @@
+# La Llorona overhaul. Built by kit/build_kit.py
+add_namespace = hm_llo
+country_event = {
+	id = hm_llo.220
+	title = hm_llo.220.t
+	desc = hm_llo.220.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_llo.220.a
+		ai_chance = {
+			base = 45
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_llo.220.b
+		ai_chance = {
+			base = 55
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_llo.11
+	title = hm_llo.11.t
+	desc = hm_llo.11.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_llo.11.a
+		ai_chance = {
+			base = 45
+		}
+		custom_effect_tooltip = HM_LLO_tears_down20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_LLO_tears = -20
+			}
+			clamp_variable = {
+				var = HM_LLO_tears
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = 0.10
+		add_popularity = {
+			ideology = fundamentalist
+			popularity = 0.10
+		}
+	}
+
+	option = {
+		name = hm_llo.11.b
+		ai_chance = {
+			base = 30
+		}
+		custom_effect_tooltip = HM_LLO_kids_down3_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_LLO_kids = -3
+			}
+			clamp_variable = {
+				var = HM_LLO_kids
+				min = 0
+				max = 100
+			}
+		}
+		add_political_power = 60
+		add_manpower = 2000
+	}
+
+	option = {
+		name = hm_llo.11.c
+		ai_chance = {
+			base = 25
+		}
+		custom_effect_tooltip = HM_LLO_kids_up3_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_LLO_kids = 3
+			}
+			clamp_variable = {
+				var = HM_LLO_kids
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_LLO_tears_up20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_LLO_tears = 20
+			}
+			clamp_variable = {
+				var = HM_LLO_tears
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.04
+	}
+
+}
+
+country_event = {
+	id = hm_llo.12
+	title = hm_llo.12.t
+	desc = hm_llo.12.d
+	picture = GFX_report_event_generic_naval_treaty
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_llo.12.a
+		ai_chance = {
+			base = 60
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 400
+		}
+		add_manpower = 60
+		add_tech_bonus = {
+			name = HM_LLO_navy
+			bonus = 1.0
+			uses = 1
+			category = ss_tech
+		}
+		custom_effect_tooltip = HM_LLO_tears_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_LLO_tears = 8
+			}
+			clamp_variable = {
+				var = HM_LLO_tears
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_llo.12.b
+		ai_chance = {
+			base = 40
+		}
+		add_political_power = 40
+		navy_experience = 15
+	}
+
+}
+
+country_event = {
+	id = hm_llo.202
+	title = hm_llo.202.t
+	desc = hm_llo.202.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_llo.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_llo.203
+	title = hm_llo.203.t
+	desc = hm_llo.203.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_llo.203.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

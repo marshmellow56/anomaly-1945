@@ -1,0 +1,25 @@
+units = {
+	fleet = {
+		name = "Liberation Fleet"
+		naval_base = 4546
+		task_force = {
+			name = "Battle Force"
+			location = 4546
+			ship = { name = "Liberty" definition = light_cruiser start_experience_factor = 0.10 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = CLA version_name = "Light Cruiser" } } }
+			ship = { name = "San Diego" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = CLA version_name = "Fleet Destroyer" } } }
+			ship = { name = "Los Angeles" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = CLA version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 2783
+			ship = { name = "Long Beach" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = CLA version_name = "Fleet Destroyer" } } }
+			ship = { name = "Oakland" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = CLA version_name = "Fleet Destroyer" } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 7602
+			ship = { name = "Golden Bear" definition = submarine start_experience_factor = 0.10 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CLA version_name = "Fleet Submarine" } } }
+			ship = { name = "Grizzly" definition = submarine start_experience_factor = 0.10 equipment = { ship_hull_submarine_2 = { amount = 1 owner = CLA version_name = "Fleet Submarine" } } }
+		}
+	}
+}

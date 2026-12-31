@@ -1,0 +1,18 @@
+units = {
+	fleet = {
+		name = "Alaska Patrol"
+		naval_base = 6251
+		task_force = {
+			name = "Patrol Force"
+			location = 6251
+			ship = { name = "USCGC Haida" definition = destroyer start_experience_factor = 0.20 equipment = { destroyer_2 = { amount = 1 owner = WLV } } }
+			ship = { name = "USCGC Cyane" definition = destroyer start_experience_factor = 0.20 equipment = { destroyer_2 = { amount = 1 owner = WLV } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 6251
+			ship = { name = "Wolverine" definition = submarine start_experience_factor = 0.20 equipment = { submarine_2 = { amount = 1 owner = WLV } } }
+			ship = { name = "Kodiak" definition = submarine start_experience_factor = 0.20 equipment = { submarine_2 = { amount = 1 owner = WLV } } }
+		}
+	}
+}

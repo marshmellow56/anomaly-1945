@@ -1,0 +1,25 @@
+# horror: how a capture ended. Built by dec24/anom
+add_namespace = horror_containment
+
+country_event = {
+	id = horror_containment.1
+	title = horror_containment.1.t
+	desc = horror_containment.1.d
+	picture = GFX_report_event_soldiers_marching
+	is_triggered_only = yes
+	option = {
+		name = horror_containment.1.a
+	}
+}
+
+country_event = {
+	id = horror_containment.2
+	title = horror_containment.2.t
+	desc = horror_containment.2.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	option = {
+		name = horror_containment.2.a
+	}
+}
+

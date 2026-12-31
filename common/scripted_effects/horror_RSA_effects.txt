@@ -1,0 +1,3617 @@
+# The Reichskommissariat overhaul. Built by kit/build_kit.py
+HM_RSA_takeover_loyal = {
+	if = {
+		limit = {
+			has_country_flag = HM_RSA_path_navy
+		}
+		HM_RSA_donitz = {
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = gen_nazism
+					expire = "1975.1.1.1"
+					traits = { }
+				}
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_silent_reich_idea
+		}
+		remove_ideas = HM_RSA_silent_reich_idea
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_loyal
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_loyal_idea
+	add_popularity = {
+		ideology = national_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = national_socialist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_gau
+	add_war_support = 0.10
+}
+
+HM_RSA_takeover_reich = {
+	if = {
+		limit = {
+			has_idea = HM_RSA_silent_reich_idea
+		}
+		remove_ideas = HM_RSA_silent_reich_idea
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_reich
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_reich_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.25
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_reich
+	add_stability = 0.10
+}
+
+HM_RSA_takeover_republic = {
+	HM_RSA_blaskowitz = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = guided_democracy
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_silent_reich_idea
+		}
+		remove_ideas = HM_RSA_silent_reich_idea
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_republic
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_republic_idea
+	set_popularities = {
+		authoritarian_democracy = 46
+		democratic = 14
+		conservative = 12
+		progressive = 8
+		democratic_socialist = 6
+		neutrality = 8
+		national_socialist = 4
+		monarchy = 2
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_republic
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_RSA_party_AtlanticRepublicans
+		name = HM_RSA_party_AtlanticRepublicans
+	}
+
+	custom_effect_tooltip = HM_RSA_partisans_down30_tt
+	hidden_effect = {
+		add_to_variable = {
+			HM_RSA_partisans = -30
+		}
+		clamp_variable = {
+			var = HM_RSA_partisans
+			min = 0
+			max = 100
+		}
+		HM_RSA_bars = yes
+	}
+
+}
+
+HM_RSA_takeover_monarchy = {
+	if = {
+		limit = {
+			has_idea = HM_RSA_silent_reich_idea
+		}
+		remove_ideas = HM_RSA_silent_reich_idea
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_monarchy
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_monarchy_idea
+	add_popularity = {
+		ideology = monarchy
+		popularity = 0.45
+	}
+
+	set_politics = {
+		ruling_party = monarchy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_monarchy
+	add_war_support = 0.05
+	add_stability = 0.05
+}
+
+HM_RSA_takeover_army = {
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_army
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_army_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_heer
+	add_stability = 0.05
+	load_focus_tree = {
+		tree = HM_RSA_army_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_RSA_takeover_navy = {
+	HM_RSA_donitz = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = despotism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_navy
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_navy_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_fleet
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_RSA_party_Kriegsmarine
+		name = HM_RSA_party_Kriegsmarine
+	}
+
+	add_stability = 0.05
+	load_focus_tree = {
+		tree = HM_RSA_navy_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_RSA_takeover_thule = {
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_thule
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_thule_idea
+	set_popularities = {
+		occult = 56
+		national_socialist = 20
+		anomalous = 10
+		neutrality = 8
+		monarchy = 2
+		fascism = 4
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_thule
+	add_research_slot = 1
+}
+
+HM_RSA_takeover_allfather = {
+	if = {
+		limit = {
+			has_idea = HM_RSA_silent_reich_idea
+		}
+		remove_ideas = HM_RSA_silent_reich_idea
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_allfather
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_allfather_idea
+	set_popularities = {
+		anomalous = 66
+		occult = 24
+		national_socialist = 6
+		neutrality = 4
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_hall
+	add_manpower = 60000
+	add_war_support = 0.20
+}
+
+HM_RSA_takeover_atlantis = {
+	if = {
+		limit = {
+			has_idea = HM_RSA_silent_reich_idea
+		}
+		remove_ideas = HM_RSA_silent_reich_idea
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_atlantis
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_atlantis_idea
+	set_popularities = {
+		occult = 66
+		national_socialist = 16
+		anomalous = 8
+		neutrality = 6
+		monarchy = 2
+		fascism = 2
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_atlantis
+	set_party_name = {
+		ideology = occult
+		long_name = HM_RSA_party_AtlanteanCircle
+		name = HM_RSA_party_AtlanteanCircle
+	}
+
+	navy_experience = 50
+	add_war_support = 0.10
+}
+
+HM_RSA_takeover_district = {
+	if = {
+		limit = {
+			has_idea = HM_RSA_silent_reich_idea
+		}
+		remove_ideas = HM_RSA_silent_reich_idea
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_district
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_district_idea
+	add_popularity = {
+		ideology = national_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = national_socialist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_district
+	add_political_power = 100
+}
+
+HM_RSA_takeover_collab = {
+	if = {
+		limit = {
+			has_idea = HM_RSA_silent_reich_idea
+		}
+		remove_ideas = HM_RSA_silent_reich_idea
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_collab
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_collab_idea
+	set_popularities = {
+		fascism = 48
+		national_socialist = 18
+		conservative = 8
+		neutrality = 8
+		authoritarian_democracy = 6
+		democratic = 6
+		progressive = 2
+		communism = 2
+		occult = 2
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_collab
+	set_party_name = {
+		ideology = fascism
+		long_name = HM_RSA_party_AmericanOrderParty
+		name = HM_RSA_party_AmericanOrderParty
+	}
+
+	add_manpower = 30000
+}
+
+HM_RSA_takeover_order = {
+	HM_RSA_kammler = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = gen_nazism
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ss_shadow_idea
+		}
+		remove_ideas = HM_RSA_ss_shadow_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_localpeace_idea
+		}
+		remove_ideas = HM_RSA_localpeace_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_reserve_idea
+		}
+		remove_ideas = HM_RSA_reserve_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_stranded_idea
+		}
+		remove_ideas = HM_RSA_stranded_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_jointstaff_idea
+		}
+		remove_ideas = HM_RSA_jointstaff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_abwehr_idea
+		}
+		remove_ideas = HM_RSA_abwehr_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_l_watch_idea
+		}
+		remove_ideas = HM_RSA_l_watch_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_l_oath_idea
+		}
+		remove_ideas = HM_RSA_l_oath_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_l_home_idea
+		}
+		remove_ideas = HM_RSA_l_home_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_l_pioneer_idea
+		}
+		remove_ideas = HM_RSA_l_pioneer_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_r_colony_idea
+		}
+		remove_ideas = HM_RSA_r_colony_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_r_shield_idea
+		}
+		remove_ideas = HM_RSA_r_shield_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_r_lock_idea
+		}
+		remove_ideas = HM_RSA_r_lock_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_r_mark_idea
+		}
+		remove_ideas = HM_RSA_r_mark_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_r_service_idea
+		}
+		remove_ideas = HM_RSA_r_service_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_p_docks_idea
+		}
+		remove_ideas = HM_RSA_p_docks_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_p_army_idea
+		}
+		remove_ideas = HM_RSA_p_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_p_trade_idea
+		}
+		remove_ideas = HM_RSA_p_trade_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_k_guard_idea
+		}
+		remove_ideas = HM_RSA_k_guard_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_k_line_idea
+		}
+		remove_ideas = HM_RSA_k_line_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_k_fleet_idea
+		}
+		remove_ideas = HM_RSA_k_fleet_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_k_estates_idea
+		}
+		remove_ideas = HM_RSA_k_estates_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_k_crown_idea
+		}
+		remove_ideas = HM_RSA_k_crown_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_jointaxis_idea
+		}
+		remove_ideas = HM_RSA_jointaxis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_monsterhunt_idea
+		}
+		remove_ideas = HM_RSA_monsterhunt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_agents_idea
+		}
+		remove_ideas = HM_RSA_agents_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_mv_idea
+		}
+		remove_ideas = HM_RSA_mv_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_mv2_idea
+		}
+		remove_ideas = HM_RSA_mv2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_mv3_idea
+		}
+		remove_ideas = HM_RSA_mv3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_mv4_idea
+		}
+		remove_ideas = HM_RSA_mv4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_nv_idea
+		}
+		remove_ideas = HM_RSA_nv_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_nv2_idea
+		}
+		remove_ideas = HM_RSA_nv2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_nv3_idea
+		}
+		remove_ideas = HM_RSA_nv3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_nv4_idea
+		}
+		remove_ideas = HM_RSA_nv4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_nv5_idea
+		}
+		remove_ideas = HM_RSA_nv5_idea
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_order
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_order_idea
+	set_popularities = {
+		national_socialist = 62
+		occult = 14
+		neutrality = 12
+		fascism = 8
+		monarchy = 2
+		authoritarian_democracy = 2
+	}
+
+	set_politics = {
+		ruling_party = national_socialist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_order
+	set_party_name = {
+		ideology = national_socialist
+		long_name = HM_RSA_party_SSCommandAmerica
+		name = HM_RSA_party_SSCommandAmerica
+	}
+
+	set_country_flag = HM_RSA_ss_rule
+	set_variable = {
+		HM_RSA_partisans = 40
+	}
+
+	add_stability = -0.10
+	army_experience = 25
+	load_focus_tree = {
+		tree = HM_RSA_order_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_RSA_takeover_tidewater = {
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_free
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_tidewater
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_tidewater_idea
+	set_popularities = {
+		democratic = 42
+		conservative = 18
+		progressive = 14
+		democratic_socialist = 8
+		authoritarian_democracy = 8
+		communism = 5
+		libertarian = 5
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_tidewater
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_RSA_party_TidewaterCompact
+		name = HM_RSA_party_TidewaterCompact
+	}
+
+	add_stability = 0.10
+}
+
+HM_RSA_takeover_free = {
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_rebel
+		set_country_flag = HM_RSA_path_free
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_rebel_idea
+		}
+		remove_ideas = HM_RSA_rule_rebel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	add_ideas = HM_RSA_rule_free_idea
+	set_popularities = {
+		anarchist = 48
+		communism = 16
+		democratic_socialist = 14
+		progressive = 10
+		democratic = 6
+		libertarian = 6
+	}
+
+	set_politics = {
+		ruling_party = anarchist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_free
+	set_party_name = {
+		ideology = anarchist
+		long_name = HM_RSA_party_HarborCommittees
+		name = HM_RSA_party_HarborCommittees
+	}
+
+	add_war_support = 0.10
+}
+
+HM_RSA_takeover_rebel = {
+	hidden_effect = {
+		every_enemy_country = {
+			limit = {
+				OR = {
+					tag = USA
+					tag = BLA
+					tag = ENG
+					tag = FMM
+					tag = CSD
+					tag = FRA
+				}
+			}
+			white_peace = {
+				tag = ROOT
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			is_in_faction = yes
+		}
+		leave_faction = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_a_eco1_idea
+		}
+		remove_ideas = HM_RSA_a_eco1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_a_eco2_idea
+		}
+		remove_ideas = HM_RSA_a_eco2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_b_eco1_idea
+		}
+		remove_ideas = HM_RSA_b_eco1_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_b_eco2_idea
+		}
+		remove_ideas = HM_RSA_b_eco2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_silent_reich_idea
+		}
+		remove_ideas = HM_RSA_silent_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_no_replacements_idea
+		}
+		remove_ideas = HM_RSA_no_replacements_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_no_replacements2_idea
+		}
+		remove_ideas = HM_RSA_no_replacements2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_partisan_war_idea
+		}
+		remove_ideas = HM_RSA_partisan_war_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ss_shadow_idea
+		}
+		remove_ideas = HM_RSA_ss_shadow_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_atlantic_garrison_idea
+		}
+		remove_ideas = HM_RSA_atlantic_garrison_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_division_idea
+		}
+		remove_ideas = HM_RSA_division_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_division2_idea
+		}
+		remove_ideas = HM_RSA_division2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_wardstones_idea
+		}
+		remove_ideas = HM_RSA_wardstones_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_fieldmed_idea
+		}
+		remove_ideas = HM_RSA_fieldmed_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_phase_idea
+		}
+		remove_ideas = HM_RSA_phase_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_blitz_idea
+		}
+		remove_ideas = HM_RSA_blitz_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_panzer_idea
+		}
+		remove_ideas = HM_RSA_panzer_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_arms_idea
+		}
+		remove_ideas = HM_RSA_arms_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_stuka_idea
+		}
+		remove_ideas = HM_RSA_stuka_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_uboat_idea
+		}
+		remove_ideas = HM_RSA_uboat_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_jets_idea
+		}
+		remove_ideas = HM_RSA_jets_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_landing_idea
+		}
+		remove_ideas = HM_RSA_landing_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_morgenrot_idea
+		}
+		remove_ideas = HM_RSA_morgenrot_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_occupation_idea
+		}
+		remove_ideas = HM_RSA_occupation_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_morgenrot_go_idea
+		}
+		remove_ideas = HM_RSA_morgenrot_go_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ironhand_idea
+		}
+		remove_ideas = HM_RSA_ironhand_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_localpeace_idea
+		}
+		remove_ideas = HM_RSA_localpeace_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_railguard_idea
+		}
+		remove_ideas = HM_RSA_railguard_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_reserve_idea
+		}
+		remove_ideas = HM_RSA_reserve_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_stranded_idea
+		}
+		remove_ideas = HM_RSA_stranded_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_jointstaff_idea
+		}
+		remove_ideas = HM_RSA_jointstaff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ssdeal_idea
+		}
+		remove_ideas = HM_RSA_ssdeal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_abwehr_idea
+		}
+		remove_ideas = HM_RSA_abwehr_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_axispool_idea
+		}
+		remove_ideas = HM_RSA_axispool_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_l_watch_idea
+		}
+		remove_ideas = HM_RSA_l_watch_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_l_oath_idea
+		}
+		remove_ideas = HM_RSA_l_oath_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_l_home_idea
+		}
+		remove_ideas = HM_RSA_l_home_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_l_pioneer_idea
+		}
+		remove_ideas = HM_RSA_l_pioneer_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_r_colony_idea
+		}
+		remove_ideas = HM_RSA_r_colony_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_r_shield_idea
+		}
+		remove_ideas = HM_RSA_r_shield_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_r_lock_idea
+		}
+		remove_ideas = HM_RSA_r_lock_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_r_mark_idea
+		}
+		remove_ideas = HM_RSA_r_mark_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_r_service_idea
+		}
+		remove_ideas = HM_RSA_r_service_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_p_docks_idea
+		}
+		remove_ideas = HM_RSA_p_docks_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_p_army_idea
+		}
+		remove_ideas = HM_RSA_p_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_p_trade_idea
+		}
+		remove_ideas = HM_RSA_p_trade_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_k_guard_idea
+		}
+		remove_ideas = HM_RSA_k_guard_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_k_line_idea
+		}
+		remove_ideas = HM_RSA_k_line_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_k_fleet_idea
+		}
+		remove_ideas = HM_RSA_k_fleet_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_k_estates_idea
+		}
+		remove_ideas = HM_RSA_k_estates_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_k_crown_idea
+		}
+		remove_ideas = HM_RSA_k_crown_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_jointaxis_idea
+		}
+		remove_ideas = HM_RSA_jointaxis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_monsterhunt_idea
+		}
+		remove_ideas = HM_RSA_monsterhunt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_agents_idea
+		}
+		remove_ideas = HM_RSA_agents_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_mv_idea
+		}
+		remove_ideas = HM_RSA_mv_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_mv2_idea
+		}
+		remove_ideas = HM_RSA_mv2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_mv3_idea
+		}
+		remove_ideas = HM_RSA_mv3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_mv4_idea
+		}
+		remove_ideas = HM_RSA_mv4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_nv_idea
+		}
+		remove_ideas = HM_RSA_nv_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_nv2_idea
+		}
+		remove_ideas = HM_RSA_nv2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_nv3_idea
+		}
+		remove_ideas = HM_RSA_nv3_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_nv4_idea
+		}
+		remove_ideas = HM_RSA_nv4_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_nv5_idea
+		}
+		remove_ideas = HM_RSA_nv5_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_o_camps_idea
+		}
+		remove_ideas = HM_RSA_o_camps_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_o_terror_idea
+		}
+		remove_ideas = HM_RSA_o_terror_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_t_atlantis_idea
+		}
+		remove_ideas = HM_RSA_t_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_t_castle_idea
+		}
+		remove_ideas = HM_RSA_t_castle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_t_letters_idea
+		}
+		remove_ideas = HM_RSA_t_letters_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_v_ravens_idea
+		}
+		remove_ideas = HM_RSA_v_ravens_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_v_hunt_idea
+		}
+		remove_ideas = HM_RSA_v_hunt_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_v_slain_idea
+		}
+		remove_ideas = HM_RSA_v_slain_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_v_end_idea
+		}
+		remove_ideas = HM_RSA_v_end_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_t_cult_idea
+		}
+		remove_ideas = HM_RSA_t_cult_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_v_forge_idea
+		}
+		remove_ideas = HM_RSA_v_forge_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_at_divers_idea
+		}
+		remove_ideas = HM_RSA_at_divers_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_at_metal_idea
+		}
+		remove_ideas = HM_RSA_at_metal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_at_harbor_idea
+		}
+		remove_ideas = HM_RSA_at_harbor_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_at_deep_idea
+		}
+		remove_ideas = HM_RSA_at_deep_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_at_engine_idea
+		}
+		remove_ideas = HM_RSA_at_engine_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_at_tide_idea
+		}
+		remove_ideas = HM_RSA_at_tide_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_at_harvest_idea
+		}
+		remove_ideas = HM_RSA_at_harvest_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_at_reach_idea
+		}
+		remove_ideas = HM_RSA_at_reach_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_at_island_idea
+		}
+		remove_ideas = HM_RSA_at_island_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_chair_idea
+		}
+		remove_ideas = HM_RSA_ts_chair_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_office_idea
+		}
+		remove_ideas = HM_RSA_ts_office_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_lodges_idea
+		}
+		remove_ideas = HM_RSA_ts_lodges_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_sun_idea
+		}
+		remove_ideas = HM_RSA_ts_sun_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_degree_idea
+		}
+		remove_ideas = HM_RSA_ts_degree_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_calendar_idea
+		}
+		remove_ideas = HM_RSA_ts_calendar_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_hole_idea
+		}
+		remove_ideas = HM_RSA_ts_hole_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_medium_idea
+		}
+		remove_ideas = HM_RSA_ts_medium_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_road_idea
+		}
+		remove_ideas = HM_RSA_ts_road_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_wash_idea
+		}
+		remove_ideas = HM_RSA_ts_wash_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_ts_hyper_idea
+		}
+		remove_ideas = HM_RSA_ts_hyper_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_plan_idea
+		}
+		remove_ideas = HM_RSA_g_plan_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_v2_idea
+		}
+		remove_ideas = HM_RSA_g_v2_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_block_idea
+		}
+		remove_ideas = HM_RSA_g_block_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_elite_idea
+		}
+		remove_ideas = HM_RSA_g_elite_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_cap_idea
+		}
+		remove_ideas = HM_RSA_g_cap_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_tunnel_idea
+		}
+		remove_ideas = HM_RSA_g_tunnel_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_registry_idea
+		}
+		remove_ideas = HM_RSA_g_registry_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_school_idea
+		}
+		remove_ideas = HM_RSA_g_school_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_long_idea
+		}
+		remove_ideas = HM_RSA_g_long_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_courts_idea
+		}
+		remove_ideas = HM_RSA_g_courts_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_foreign_idea
+		}
+		remove_ideas = HM_RSA_g_foreign_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_own_idea
+		}
+		remove_ideas = HM_RSA_g_own_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_report_idea
+		}
+		remove_ideas = HM_RSA_g_report_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_g_sea_idea
+		}
+		remove_ideas = HM_RSA_g_sea_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_legion_idea
+		}
+		remove_ideas = HM_RSA_c_legion_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_radio_idea
+		}
+		remove_ideas = HM_RSA_c_radio_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_trade_idea
+		}
+		remove_ideas = HM_RSA_c_trade_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_cap_idea
+		}
+		remove_ideas = HM_RSA_c_cap_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_party_idea
+		}
+		remove_ideas = HM_RSA_c_party_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_bund_idea
+		}
+		remove_ideas = HM_RSA_c_bund_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_school_idea
+		}
+		remove_ideas = HM_RSA_c_school_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_yard_idea
+		}
+		remove_ideas = HM_RSA_c_yard_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_armor_idea
+		}
+		remove_ideas = HM_RSA_c_armor_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_home_idea
+		}
+		remove_ideas = HM_RSA_c_home_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_adv_idea
+		}
+		remove_ideas = HM_RSA_c_adv_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_turnout_idea
+		}
+		remove_ideas = HM_RSA_c_turnout_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_north_idea
+		}
+		remove_ideas = HM_RSA_c_north_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_const_idea
+		}
+		remove_ideas = HM_RSA_c_const_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_c_inaug_idea
+		}
+		remove_ideas = HM_RSA_c_inaug_idea
+	}
+
+	hidden_effect = {
+		clr_country_flag = HM_RSA_turning
+		clr_country_flag = HM_RSA_path_loyal
+		clr_country_flag = HM_RSA_path_reich
+		clr_country_flag = HM_RSA_path_republic
+		clr_country_flag = HM_RSA_path_monarchy
+		clr_country_flag = HM_RSA_path_army
+		clr_country_flag = HM_RSA_path_navy
+		clr_country_flag = HM_RSA_path_thule
+		clr_country_flag = HM_RSA_path_allfather
+		clr_country_flag = HM_RSA_path_atlantis
+		clr_country_flag = HM_RSA_path_district
+		clr_country_flag = HM_RSA_path_collab
+		clr_country_flag = HM_RSA_path_order
+		clr_country_flag = HM_RSA_path_tidewater
+		clr_country_flag = HM_RSA_path_free
+		set_country_flag = HM_RSA_path_rebel
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_army_idea
+		}
+		remove_ideas = HM_RSA_rule_army_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_navy_idea
+		}
+		remove_ideas = HM_RSA_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_loyal_idea
+		}
+		remove_ideas = HM_RSA_rule_loyal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_reich_idea
+		}
+		remove_ideas = HM_RSA_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_republic_idea
+		}
+		remove_ideas = HM_RSA_rule_republic_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_monarchy_idea
+		}
+		remove_ideas = HM_RSA_rule_monarchy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_order_idea
+		}
+		remove_ideas = HM_RSA_rule_order_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_district_idea
+		}
+		remove_ideas = HM_RSA_rule_district_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_collab_idea
+		}
+		remove_ideas = HM_RSA_rule_collab_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_thule_idea
+		}
+		remove_ideas = HM_RSA_rule_thule_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_atlantis_idea
+		}
+		remove_ideas = HM_RSA_rule_atlantis_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_allfather_idea
+		}
+		remove_ideas = HM_RSA_rule_allfather_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_tidewater_idea
+		}
+		remove_ideas = HM_RSA_rule_tidewater_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_RSA_rule_free_idea
+		}
+		remove_ideas = HM_RSA_rule_free_idea
+	}
+
+	add_ideas = HM_RSA_rule_rebel_idea
+	set_popularities = {
+		authoritarian_democracy = 34
+		democratic = 16
+		conservative = 12
+		progressive = 10
+		democratic_socialist = 8
+		communism = 10
+		anarchist = 6
+		libertarian = 4
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_RSA_rebel
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_RSA_party_UnitedRebelCommand
+		name = HM_RSA_party_UnitedRebelCommand
+	}
+
+	add_ideas = HM_RSA_strangers_idea
+	promote_character = {
+		character = HM_RSA_puller
+		ideology = guided_democracy
+	}
+
+	set_country_flag = HM_RSA_coast_quiet
+	set_country_flag = HM_RSA_ss_broken
+	load_focus_tree = {
+		tree = HM_RSA_rebel_focus
+		keep_completed = yes
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+HM_RSA_enter_phase2 = {
+	clr_country_flag = HM_RSA_phase1
+	set_country_flag = HM_RSA_phase2
+	if = {
+		limit = {
+			has_power_balance = {
+				id = HM_RSA_balance
+			}
+		}
+		remove_power_balance = {
+			id = HM_RSA_balance
+		}
+	}
+
+}
+
+HM_RSA_enter_phase3 = {
+	clr_country_flag = HM_RSA_phase1
+	clr_country_flag = HM_RSA_phase2
+	set_country_flag = HM_RSA_phase3
+	mark_focus_tree_layout_dirty = yes
+	country_event = {
+		id = hm_rsa.16
+		days = 1
+	}
+
+}
+
+HM_RSA_weekly = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_RSA_path_rebel
+			}
+			NOT = {
+				has_country_flag = HM_RSA_turning
+			}
+			NOT = {
+				has_country_flag = HM_RSA_coast_quiet
+			}
+		}
+		if = {
+			limit = {
+				is_ai = yes
+			}
+			add_to_variable = {
+				HM_RSA_partisans = 0.4
+			}
+		}
+		else = {
+			add_to_variable = {
+				HM_RSA_partisans = 1
+			}
+		}
+		clamp_variable = {
+			var = HM_RSA_partisans
+			min = 0
+			max = 100
+		}
+		HM_RSA_bars = yes
+	}
+
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_RSA_path_rebel
+			}
+			NOT = {
+				has_country_flag = HM_RSA_turning
+			}
+			NOT = {
+				has_country_flag = HM_RSA_ss_broken
+			}
+			NOT = {
+				has_country_flag = HM_RSA_ss_rule
+			}
+		}
+		if = {
+			limit = {
+				is_ai = yes
+			}
+			add_to_variable = {
+				HM_RSA_ss = 0.4
+			}
+		}
+		else = {
+			add_to_variable = {
+				HM_RSA_ss = 1
+			}
+		}
+		clamp_variable = {
+			var = HM_RSA_ss
+			min = 0
+			max = 100
+		}
+		HM_RSA_bars = yes
+	}
+
+	if = {
+		limit = {
+			has_country_flag = HM_RSA_phase2
+			date > 1949.1.1
+			NOT = {
+				has_country_flag = HM_RSA_path_rebel
+			}
+		}
+		HM_RSA_enter_phase3 = yes
+	}
+
+}
+
+HM_RSA_daily = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = HM_RSA_path_rebel
+			}
+			NOT = {
+				has_country_flag = HM_RSA_turning
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					HM_RSA_ss > 99
+				}
+				NOT = {
+					has_country_flag = HM_RSA_ss_broken
+				}
+				NOT = {
+					has_country_flag = HM_RSA_ss_rule
+				}
+			}
+			set_country_flag = HM_RSA_turning
+			country_event = {
+				id = hm_rsa.4
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = {
+					HM_RSA_partisans > 99
+				}
+				NOT = {
+					has_country_flag = HM_RSA_coast_quiet
+				}
+			}
+			set_country_flag = HM_RSA_turning
+			country_event = {
+				id = hm_rsa.5
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					HM_RSA_ss > 74
+				}
+				NOT = {
+					has_country_flag = HM_RSA_ss_broken
+				}
+				NOT = {
+					has_country_flag = HM_RSA_ss_rule
+				}
+				NOT = {
+					has_country_flag = HM_RSA_warn_ss
+				}
+			}
+			set_country_flag = HM_RSA_warn_ss
+			country_event = {
+				id = hm_rsa.2
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					HM_RSA_partisans > 74
+				}
+				NOT = {
+					has_country_flag = HM_RSA_coast_quiet
+				}
+				NOT = {
+					has_country_flag = HM_RSA_warn_partisans
+				}
+			}
+			set_country_flag = HM_RSA_warn_partisans
+			country_event = {
+				id = hm_rsa.3
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					HM_RSA_partisans < 6
+				}
+				NOT = {
+					has_country_flag = HM_RSA_coast_quiet
+				}
+			}
+			if = {
+				limit = {
+					has_idea = HM_RSA_partisan_war_idea
+				}
+				remove_ideas = HM_RSA_partisan_war_idea
+			}
+			set_country_flag = HM_RSA_coast_quiet
+		}
+		if = {
+			limit = {
+				check_variable = {
+					HM_RSA_ss < 6
+				}
+				NOT = {
+					has_country_flag = HM_RSA_ss_broken
+				}
+				NOT = {
+					has_country_flag = HM_RSA_ss_rule
+				}
+			}
+			if = {
+				limit = {
+					has_idea = HM_RSA_ss_shadow_idea
+				}
+				remove_ideas = HM_RSA_ss_shadow_idea
+			}
+			set_country_flag = HM_RSA_ss_broken
+		}
+	}
+
+}
+
+HM_RSA_bars = {
+	set_variable = {
+		HM_RSA_bar_partisans = HM_RSA_partisans
+	}
+
+	multiply_variable = {
+		HM_RSA_bar_partisans = 0.2000
+	}
+
+	round_variable = HM_RSA_bar_partisans
+	add_to_variable = {
+		HM_RSA_bar_partisans = 1
+	}
+
+	clamp_variable = {
+		var = HM_RSA_bar_partisans
+		min = 1
+		max = 21
+	}
+
+	set_variable = {
+		HM_RSA_bar_ss = HM_RSA_ss
+	}
+
+	multiply_variable = {
+		HM_RSA_bar_ss = 0.2000
+	}
+
+	round_variable = HM_RSA_bar_ss
+	add_to_variable = {
+		HM_RSA_bar_ss = 1
+	}
+
+	clamp_variable = {
+		var = HM_RSA_bar_ss
+		min = 1
+		max = 21
+	}
+
+}
+

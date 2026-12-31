@@ -1,0 +1,1137 @@
+# The People's Army overhaul. Built by bla/build_bla.py
+characters = {
+	HM_BLA_dawson = {
+		name = HM_BLA_dawson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_dawson
+				small = GFX_portrait_HM_BLA_dawson_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_dawson
+				small = GFX_portrait_HM_BLA_dawson_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_dawson
+				small = GFX_portrait_HM_BLA_dawson_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_depriest = {
+		name = HM_BLA_depriest
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_depriest
+				small = GFX_portrait_HM_BLA_depriest_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_depriest
+				small = GFX_portrait_HM_BLA_depriest_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_depriest
+				small = GFX_portrait_HM_BLA_depriest_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_powell = {
+		name = HM_BLA_powell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_powell
+				small = GFX_portrait_HM_BLA_powell_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_powell
+				small = GFX_portrait_HM_BLA_powell_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_powell
+				small = GFX_portrait_HM_BLA_powell_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_dubois = {
+		name = HM_BLA_dubois
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_dubois
+				small = GFX_portrait_HM_BLA_dubois_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_dubois
+				small = GFX_portrait_HM_BLA_dubois_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_dubois
+				small = GFX_portrait_HM_BLA_dubois_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_davis = {
+		name = HM_BLA_davis
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_davis
+				small = GFX_portrait_HM_BLA_davis_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_davis
+				small = GFX_portrait_HM_BLA_davis_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_davis
+				small = GFX_portrait_HM_BLA_davis_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { organisational_leader career_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_BLA_mayfield = {
+		name = HM_BLA_mayfield
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_03
+				small = GFX_portrait_generic_africa_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_03
+				small = GFX_portrait_generic_africa_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_03
+				small = GFX_portrait_generic_africa_male_03_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_crane = {
+		name = HM_BLA_crane
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_male_06
+				small = GFX_portrait_generic_africa_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_male_06
+				small = GFX_portrait_generic_africa_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_male_06
+				small = GFX_portrait_generic_africa_male_06_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_haywood = {
+		name = HM_BLA_haywood
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_haywood
+				small = GFX_portrait_HM_BLA_haywood_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_haywood
+				small = GFX_portrait_HM_BLA_haywood_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_haywood
+				small = GFX_portrait_HM_BLA_haywood_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_fletcher = {
+		name = HM_BLA_fletcher
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_fletcher
+				small = GFX_portrait_HM_BLA_fletcher_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_fletcher
+				small = GFX_portrait_HM_BLA_fletcher_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_fletcher
+				small = GFX_portrait_HM_BLA_fletcher_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_hurston = {
+		name = HM_BLA_hurston
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_hurston
+				small = GFX_portrait_HM_BLA_hurston_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_hurston
+				small = GFX_portrait_HM_BLA_hurston_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_hurston
+				small = GFX_portrait_HM_BLA_hurston_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_tate = {
+		name = HM_BLA_tate
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Africa_Generic_land_2
+				small = GFX_Portrait_Africa_Generic_land_2_small
+			}
+			army = {
+				large = GFX_Portrait_Africa_Generic_land_2
+				small = GFX_Portrait_Africa_Generic_land_2_small
+			}
+			navy = {
+				large = GFX_Portrait_Africa_Generic_land_2
+				small = GFX_Portrait_Africa_Generic_land_2_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_garvey = {
+		name = HM_BLA_garvey
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_garvey
+				small = GFX_portrait_HM_BLA_garvey_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_garvey
+				small = GFX_portrait_HM_BLA_garvey_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_garvey
+				small = GFX_portrait_HM_BLA_garvey_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_muhammad = {
+		name = HM_BLA_muhammad
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_muhammad
+				small = GFX_portrait_HM_BLA_muhammad_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_muhammad
+				small = GFX_portrait_HM_BLA_muhammad_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_muhammad
+				small = GFX_portrait_HM_BLA_muhammad_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_deep = {
+		name = HM_BLA_deep
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_africa_female_05
+				small = GFX_portrait_generic_africa_female_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_africa_female_05
+				small = GFX_portrait_generic_africa_female_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_africa_female_05
+				small = GFX_portrait_generic_africa_female_05_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_sherman = {
+		name = HM_BLA_sherman
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_sherman
+				small = GFX_portrait_HM_BLA_sherman_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_sherman
+				small = GFX_portrait_HM_BLA_sherman_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_sherman
+				small = GFX_portrait_HM_BLA_sherman_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_BLA_yaqub = {
+		name = HM_BLA_yaqub
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_yaqub
+				small = GFX_portrait_HM_BLA_yaqub_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_yaqub
+				small = GFX_portrait_HM_BLA_yaqub_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_yaqub
+				small = GFX_portrait_HM_BLA_yaqub_small
+			}
+		}
+	}
+
+	HM_BLA_bethune = {
+		name = HM_BLA_bethune
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_bethune
+				small = GFX_portrait_HM_BLA_bethune_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_bethune
+				small = GFX_portrait_HM_BLA_bethune_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_bethune
+				small = GFX_portrait_HM_BLA_bethune_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BLA_bethune_political_advisor
+			allowed = {
+				original_tag = BLA
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 6
+			}
+		}
+	}
+
+	HM_BLA_baker = {
+		name = HM_BLA_baker
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_baker
+				small = GFX_portrait_HM_BLA_baker_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_baker
+				small = GFX_portrait_HM_BLA_baker_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_baker
+				small = GFX_portrait_HM_BLA_baker_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BLA_baker_political_advisor
+			allowed = {
+				original_tag = BLA
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 6
+			}
+		}
+	}
+
+	HM_BLA_bunche = {
+		name = HM_BLA_bunche
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_bunche
+				small = GFX_portrait_HM_BLA_bunche_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_bunche
+				small = GFX_portrait_HM_BLA_bunche_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_bunche
+				small = GFX_portrait_HM_BLA_bunche_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BLA_bunche_political_advisor
+			allowed = {
+				original_tag = BLA
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_BLA_houston = {
+		name = HM_BLA_houston
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_houston
+				small = GFX_portrait_HM_BLA_houston_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_houston
+				small = GFX_portrait_HM_BLA_houston_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_houston
+				small = GFX_portrait_HM_BLA_houston_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_BLA_houston_political_advisor
+			allowed = {
+				original_tag = BLA
+			}
+			available = {
+				is_democratic_ideology = yes
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_BLA_marshall = {
+		name = HM_BLA_marshall
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_marshall
+				small = GFX_portrait_HM_BLA_marshall_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_marshall
+				small = GFX_portrait_HM_BLA_marshall_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_marshall
+				small = GFX_portrait_HM_BLA_marshall_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_BLA_marshall_political_advisor
+			allowed = {
+				original_tag = BLA
+			}
+			traits = { compassionate_gentleman }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BLA_davisjr = {
+		name = HM_BLA_davisjr
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_davisjr
+				small = GFX_portrait_HM_BLA_davisjr_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_davisjr
+				small = GFX_portrait_HM_BLA_davisjr_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_davisjr
+				small = GFX_portrait_HM_BLA_davisjr_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_BLA_davisjr_air_chief
+			ledger = air
+			allowed = {
+				original_tag = BLA
+			}
+			traits = { air_chief_reform_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_BLA_vbaker = {
+		name = HM_BLA_vbaker
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_vbaker
+				small = GFX_portrait_HM_BLA_vbaker_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_vbaker
+				small = GFX_portrait_HM_BLA_vbaker_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_vbaker
+				small = GFX_portrait_HM_BLA_vbaker_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_BLA_vbaker_high_command
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer trait_reckless }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_BLA_earley = {
+		name = HM_BLA_earley
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_earley
+				small = GFX_portrait_HM_BLA_earley_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_earley
+				small = GFX_portrait_HM_BLA_earley_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_earley
+				small = GFX_portrait_HM_BLA_earley_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_BLA_earley_army_chief
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			traits = { army_chief_organizational_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+		corps_commander = {
+			traits = { career_officer trait_cautious }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_BLA_gravely = {
+		name = HM_BLA_gravely
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_gravely
+				small = GFX_portrait_HM_BLA_gravely_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_gravely
+				small = GFX_portrait_HM_BLA_gravely_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_gravely
+				small = GFX_portrait_HM_BLA_gravely_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_BLA_gravely_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = BLA
+			}
+			traits = { navy_chief_decisive_battle_2 }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+		navy_leader = {
+			traits = { cruiser_officer superior_tactician }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_BLA_thomas = {
+		name = HM_BLA_thomas
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_thomas
+				small = GFX_portrait_HM_BLA_thomas_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_thomas
+				small = GFX_portrait_HM_BLA_thomas_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_thomas
+				small = GFX_portrait_HM_BLA_thomas_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_BLA_thomas_army_chief
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_2ic_thomas
+			}
+			traits = { army_chief_defensive_2 }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_BLA_mcpherson = {
+		name = HM_BLA_mcpherson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_mcpherson
+				small = GFX_portrait_HM_BLA_mcpherson_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_mcpherson
+				small = GFX_portrait_HM_BLA_mcpherson_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_mcpherson
+				small = GFX_portrait_HM_BLA_mcpherson_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_BLA_mcpherson_army_chief
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_2ic_mcpherson
+			}
+			traits = { army_chief_offensive_2 }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_BLA_howard = {
+		name = HM_BLA_howard
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_howard
+				small = GFX_portrait_HM_BLA_howard_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_howard
+				small = GFX_portrait_HM_BLA_howard_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_howard
+				small = GFX_portrait_HM_BLA_howard_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_BLA_howard_army_chief
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_2ic_howard
+			}
+			traits = { army_chief_morale_2 }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_BLA_logan = {
+		name = HM_BLA_logan
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_logan
+				small = GFX_portrait_HM_BLA_logan_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_logan
+				small = GFX_portrait_HM_BLA_logan_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_logan
+				small = GFX_portrait_HM_BLA_logan_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_BLA_logan_high_command
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_path_sherman
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BLA_kilpatrick = {
+		name = HM_BLA_kilpatrick
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_kilpatrick
+				small = GFX_portrait_HM_BLA_kilpatrick_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_kilpatrick
+				small = GFX_portrait_HM_BLA_kilpatrick_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_kilpatrick
+				small = GFX_portrait_HM_BLA_kilpatrick_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_BLA_kilpatrick_high_command
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_path_sherman
+			}
+			traits = { army_cavalry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BLA_slocum = {
+		name = HM_BLA_slocum
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_slocum
+				small = GFX_portrait_HM_BLA_slocum_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_slocum
+				small = GFX_portrait_HM_BLA_slocum_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_slocum
+				small = GFX_portrait_HM_BLA_slocum_small
+			}
+		}
+	}
+
+	HM_BLA_sheridan = {
+		name = HM_BLA_sheridan
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_sheridan
+				small = GFX_portrait_HM_BLA_sheridan_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_sheridan
+				small = GFX_portrait_HM_BLA_sheridan_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_sheridan
+				small = GFX_portrait_HM_BLA_sheridan_small
+			}
+		}
+	}
+
+	HM_BLA_dodge = {
+		name = HM_BLA_dodge
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_dodge
+				small = GFX_portrait_HM_BLA_dodge_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_dodge
+				small = GFX_portrait_HM_BLA_dodge_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_dodge
+				small = GFX_portrait_HM_BLA_dodge_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_BLA_dodge_high_command
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_path_sherman
+			}
+			traits = { army_logistics_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_BLA_meigs = {
+		name = HM_BLA_meigs
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_meigs
+				small = GFX_portrait_HM_BLA_meigs_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_meigs
+				small = GFX_portrait_HM_BLA_meigs_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_meigs
+				small = GFX_portrait_HM_BLA_meigs_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BLA_meigs_political_advisor
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_path_sherman
+			}
+			traits = { quartermaster_general }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_BLA_haupt = {
+		name = HM_BLA_haupt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_haupt
+				small = GFX_portrait_HM_BLA_haupt_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_haupt
+				small = GFX_portrait_HM_BLA_haupt_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_haupt
+				small = GFX_portrait_HM_BLA_haupt_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BLA_haupt_political_advisor
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_path_sherman
+			}
+			traits = { linchpin_of_infrastructure }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_BLA_grant = {
+		name = HM_BLA_grant
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_grant
+				small = GFX_portrait_HM_BLA_grant_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_grant
+				small = GFX_portrait_HM_BLA_grant_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_grant
+				small = GFX_portrait_HM_BLA_grant_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_BLA_grant_theorist
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_path_sherman
+			}
+			traits = { mass_assault_expert }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_BLA_hunt = {
+		name = HM_BLA_hunt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_hunt
+				small = GFX_portrait_HM_BLA_hunt_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_hunt
+				small = GFX_portrait_HM_BLA_hunt_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_hunt
+				small = GFX_portrait_HM_BLA_hunt_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_BLA_hunt_theorist
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_path_sherman
+			}
+			traits = { superior_firepower_expert }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_BLA_wilson = {
+		name = HM_BLA_wilson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_wilson
+				small = GFX_portrait_HM_BLA_wilson_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_wilson
+				small = GFX_portrait_HM_BLA_wilson_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_wilson
+				small = GFX_portrait_HM_BLA_wilson_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_BLA_wilson_theorist
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_path_sherman
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_BLA_halleck = {
+		name = HM_BLA_halleck
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BLA_halleck
+				small = GFX_portrait_HM_BLA_halleck_small
+			}
+			army = {
+				large = GFX_portrait_HM_BLA_halleck
+				small = GFX_portrait_HM_BLA_halleck_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BLA_halleck
+				small = GFX_portrait_HM_BLA_halleck_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_BLA_halleck_theorist
+			ledger = army
+			allowed = {
+				original_tag = BLA
+			}
+			visible = {
+				has_country_flag = HM_BLA_path_sherman
+			}
+			traits = { grand_battle_plan_expert }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,3521 @@
+# La Llorona overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_LLO_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = LLO
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_LLO_pol_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 1960
+	}
+
+	focus = {
+		id = HM_LLO_pol_root
+		icon = GFX_focus_generic_secret_agent_operative
+		x = 11
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 80
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_LLO_tears_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 10
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_LLO_kids_up2_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = 2
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheDrownedChildren
+					}
+				}
+				set_country_flag = HM_LLO_template_TheDrownedChildren
+				division_template = {
+					name = "The Drowned Children"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Drowned Children\" division_template = \"The Drowned Children\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_p_gonz
+		icon = GFX_focus_generic_happy_cheer
+		prerequisite = {
+			focus = HM_LLO_pol_root
+		}
+		x = 6
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_LLO_kids_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = 5
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheDrownedChildren
+					}
+				}
+				set_country_flag = HM_LLO_template_TheDrownedChildren
+				division_template = {
+					name = "The Drowned Children"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+		}
+	}
+
+	focus = {
+		id = HM_LLO_p_wail
+		icon = GFX_focus_generic_nighttime_bombing
+		prerequisite = {
+			focus = HM_LLO_pol_root
+		}
+		x = 11
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_LLO_tears_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 12
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					country_exists = TEX
+				}
+				TEX = {
+					add_stability = -0.04
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SHC
+				}
+				SHC = {
+					add_stability = -0.04
+				}
+			}
+			if = {
+				limit = {
+					country_exists = CBR
+				}
+				CBR = {
+					add_stability = -0.04
+				}
+			}
+			add_ideas = HM_LLO_p_wail_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_p_men
+		icon = GFX_focus_generic_manpower
+		prerequisite = {
+			focus = HM_LLO_pol_root
+		}
+		x = 16
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_MenWhoWenttoLook
+					}
+				}
+				set_country_flag = HM_LLO_template_MenWhoWenttoLook
+				division_template = {
+					name = "Men Who Went to Look"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 2
+							y = 0
+						}
+						anomalous_creature = {
+							x = 2
+							y = 1
+						}
+						anomalous_creature = {
+							x = 2
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Men Who Went to Look\" division_template = \"Men Who Went to Look\" start_experience_factor = 0.3"
+					owner = ROOT
+				}
+			}
+			add_manpower = 3000
+			if = {
+				limit = {
+					has_idea = HM_LLO_lamp_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_LLO_lamp_idea
+					add_idea = HM_LLO_lampb_idea
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_p_ditc
+		icon = GFX_focus_generic_land_reclamation
+		prerequisite = {
+			focus = HM_LLO_p_gonz
+			focus = HM_LLO_p_wail
+		}
+		x = 8
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_dry_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_LLO_dry_idea
+					add_idea = HM_LLO_dryb_idea
+				}
+			}
+			add_ideas = HM_LLO_p_ditc_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_p_wash
+		icon = GFX_focus_generic_workers
+		prerequisite = {
+			focus = HM_LLO_p_wail
+			focus = HM_LLO_p_men
+		}
+		x = 14
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_LLO_look_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_LLO_look_idea
+					add_idea = HM_LLO_lookb_idea
+				}
+			}
+			add_ideas = HM_LLO_p_wash_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_p_who
+		icon = GFX_focus_generic_conference
+		prerequisite = {
+			focus = HM_LLO_p_ditc
+		}
+		prerequisite = {
+			focus = HM_LLO_p_wash
+		}
+		x = 11
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 80
+		}
+		completion_reward = {
+			army_experience = 25
+			custom_effect_tooltip = HM_LLO_tears_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 10
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_we_1
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = {
+			focus = HM_LLO_p_who
+		}
+		mutually_exclusive = {
+			focus = HM_LLO_ca_1
+			focus = HM_LLO_ho_1
+		}
+		x = 2
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			HM_LLO_take_weep = yes
+			custom_effect_tooltip = HM_LLO_kids_up8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = 8
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_LLO_flood_tt
+			hidden_effect = {
+				every_neighbor_country = {
+					add_stability = -0.05
+					random_owned_controlled_state = {
+						limit = {
+							infrastructure > 1
+						}
+						remove_building = {
+							type = infrastructure
+							level = 1
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_we_2
+		icon = GFX_focus_generic_naval_invasion
+		prerequisite = {
+			focus = HM_LLO_we_1
+		}
+		x = 0
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_LLO_dry_idea
+				}
+				remove_ideas = HM_LLO_dry_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_dryb_idea
+				}
+				remove_ideas = HM_LLO_dryb_idea
+			}
+			add_ideas = HM_LLO_we_2_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_BoatswithoutOars
+					}
+				}
+				set_country_flag = HM_LLO_template_BoatswithoutOars
+				division_template = {
+					name = "Boats without Oars"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+		}
+	}
+
+	focus = {
+		id = HM_LLO_we_3
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_LLO_we_1
+		}
+		x = 4
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_LLO_lamp_idea
+				}
+				remove_ideas = HM_LLO_lamp_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_lampb_idea
+				}
+				remove_ideas = HM_LLO_lampb_idea
+			}
+			add_ideas = HM_LLO_we_3_idea
+			if = {
+				limit = {
+					country_exists = FHC
+				}
+				FHC = {
+					add_stability = -0.05
+				}
+			}
+			if = {
+				limit = {
+					country_exists = HBM
+				}
+				HBM = {
+					add_stability = -0.05
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_we_5
+		icon = GFX_focus_generic_piracy
+		prerequisite = {
+			focus = HM_LLO_we_2
+		}
+		prerequisite = {
+			focus = HM_LLO_we_3
+		}
+		x = 2
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_BoatswithoutOars
+					}
+				}
+				set_country_flag = HM_LLO_template_BoatswithoutOars
+				division_template = {
+					name = "Boats without Oars"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Boats without Oars\" division_template = \"Boats without Oars\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_LLO_we_5_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_we_4
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_LLO_we_5
+		}
+		x = 2
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_LLO_look_idea
+				}
+				remove_ideas = HM_LLO_look_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_lookb_idea
+				}
+				remove_ideas = HM_LLO_lookb_idea
+			}
+			custom_effect_tooltip = HM_LLO_tears_up25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 25
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			add_ideas = HM_LLO_we_4_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_ca_1
+		icon = GFX_focus_generic_population_growth
+		prerequisite = {
+			focus = HM_LLO_p_who
+		}
+		mutually_exclusive = {
+			focus = HM_LLO_we_1
+			focus = HM_LLO_ho_1
+		}
+		x = 11
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 25
+		}
+		completion_reward = {
+			HM_LLO_take_candle = yes
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheDrownedChildren
+					}
+				}
+				set_country_flag = HM_LLO_template_TheDrownedChildren
+				division_template = {
+					name = "The Drowned Children"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Drowned Children\" division_template = \"The Drowned Children\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			custom_effect_tooltip = HM_LLO_kids_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = 5
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_ca_2
+		icon = GFX_focus_generic_military_academy
+		prerequisite = {
+			focus = HM_LLO_ca_1
+		}
+		x = 9
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_LLO_look_idea
+				}
+				remove_ideas = HM_LLO_look_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_lookb_idea
+				}
+				remove_ideas = HM_LLO_lookb_idea
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheDrownedChildren
+					}
+				}
+				set_country_flag = HM_LLO_template_TheDrownedChildren
+				division_template = {
+					name = "The Drowned Children"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Drowned Children\" division_template = \"The Drowned Children\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_LLO_ca_2_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_ca_3
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_LLO_ca_1
+		}
+		x = 13
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_LLO_dry_idea
+				}
+				remove_ideas = HM_LLO_dry_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_dryb_idea
+				}
+				remove_ideas = HM_LLO_dryb_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_lamp_idea
+				}
+				remove_ideas = HM_LLO_lamp_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_lampb_idea
+				}
+				remove_ideas = HM_LLO_lampb_idea
+			}
+			if = {
+				limit = {
+					country_exists = TEX
+				}
+				TEX = {
+					add_stability = -0.04
+				}
+			}
+			add_ideas = HM_LLO_ca_3_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_ca_5
+		icon = GFX_focus_generic_happy_cheer
+		prerequisite = {
+			focus = HM_LLO_ca_2
+		}
+		prerequisite = {
+			focus = HM_LLO_ca_3
+		}
+		x = 11
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheDrownedChildren
+					}
+				}
+				set_country_flag = HM_LLO_template_TheDrownedChildren
+				division_template = {
+					name = "The Drowned Children"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+			add_manpower = 9000
+			add_ideas = HM_LLO_ca_5_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_ca_4
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_LLO_ca_5
+		}
+		x = 11
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheDrownedChildren
+					}
+				}
+				set_country_flag = HM_LLO_template_TheDrownedChildren
+				division_template = {
+					name = "The Drowned Children"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Drowned Children\" division_template = \"The Drowned Children\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_LLO_ca_4_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_ho_1
+		icon = GFX_focus_generic_royal_wedding
+		prerequisite = {
+			focus = HM_LLO_p_who
+		}
+		mutually_exclusive = {
+			focus = HM_LLO_we_1
+			focus = HM_LLO_ca_1
+		}
+		x = 20
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 25
+		}
+		completion_reward = {
+			HM_learn_fast = yes
+			HM_LLO_take_house = yes
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheHidalgosHorsemen
+					}
+				}
+				set_country_flag = HM_LLO_template_TheHidalgosHorsemen
+				division_template = {
+					name = "The Hidalgo's Horsemen"
+					regiments = {
+						fast_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Hidalgo's Horsemen\" division_template = \"The Hidalgo's Horsemen\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_ho_2
+		icon = GFX_focus_generic_expand_gold_mining
+		prerequisite = {
+			focus = HM_LLO_ho_1
+		}
+		x = 18
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_LLO_lamp_idea
+				}
+				remove_ideas = HM_LLO_lamp_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_lampb_idea
+				}
+				remove_ideas = HM_LLO_lampb_idea
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_resource = {
+					type = tungsten
+					amount = 10
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_ho_3
+		icon = GFX_goal_generic_cavalry
+		prerequisite = {
+			focus = HM_LLO_ho_1
+		}
+		x = 22
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_learn_fast = yes
+			if = {
+				limit = {
+					has_idea = HM_LLO_dry_idea
+				}
+				remove_ideas = HM_LLO_dry_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_dryb_idea
+				}
+				remove_ideas = HM_LLO_dryb_idea
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheHidalgosHorsemen
+					}
+				}
+				set_country_flag = HM_LLO_template_TheHidalgosHorsemen
+				division_template = {
+					name = "The Hidalgo's Horsemen"
+					regiments = {
+						fast_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Hidalgo's Horsemen\" division_template = \"The Hidalgo's Horsemen\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_LLO_ho_3_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_ho_5
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = {
+			focus = HM_LLO_ho_2
+		}
+		prerequisite = {
+			focus = HM_LLO_ho_3
+		}
+		x = 20
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_learn_fast = yes
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheHidalgosHorsemen
+					}
+				}
+				set_country_flag = HM_LLO_template_TheHidalgosHorsemen
+				division_template = {
+					name = "The Hidalgo's Horsemen"
+					regiments = {
+						fast_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 100
+			}
+			add_ideas = HM_LLO_ho_5_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_ho_4
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_LLO_ho_5
+		}
+		x = 20
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_LLO_look_idea
+				}
+				remove_ideas = HM_LLO_look_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_lookb_idea
+				}
+				remove_ideas = HM_LLO_lookb_idea
+			}
+			add_ideas = HM_LLO_ho_4_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_e_root
+		icon = GFX_goal_generic_production
+		x = 28
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = HM_LLO_tears_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 5
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 200
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_e_mill
+		icon = GFX_focus_generic_hydroelectric_energy
+		prerequisite = {
+			focus = HM_LLO_e_root
+		}
+		x = 25
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_LLO_e_mill_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 103
+				}
+				103 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_e_peca
+		icon = GFX_focus_generic_farmland
+		prerequisite = {
+			focus = HM_LLO_e_root
+		}
+		x = 31
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_LLO_e_peca_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_e_ware
+		icon = GFX_focus_generic_steel_mill
+		prerequisite = {
+			focus = HM_LLO_e_mill
+		}
+		x = 25
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 400
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_e_libr
+		icon = GFX_focus_generic_printing_press
+		prerequisite = {
+			focus = HM_LLO_e_mill
+			focus = HM_LLO_e_peca
+		}
+		x = 28
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = HM_LLO_e_libr_idea
+			add_tech_bonus = {
+				name = HM_LLO_research
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_e_salt
+		icon = GFX_focus_generic_uranium_extraction
+		prerequisite = {
+			focus = HM_LLO_e_peca
+		}
+		x = 31
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_resource = {
+					type = chromium
+					amount = 4
+				}
+			}
+			add_ideas = HM_LLO_e_salt_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_e_bone
+		icon = GFX_focus_generic_industry_2
+		prerequisite = {
+			focus = HM_LLO_e_ware
+			focus = HM_LLO_e_libr
+		}
+		x = 26
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_LLO_e_bone_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_e_ferr
+		icon = GFX_focus_generic_merchant_fleet
+		prerequisite = {
+			focus = HM_LLO_e_libr
+			focus = HM_LLO_e_salt
+		}
+		x = 30
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 60
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 15
+			}
+			add_ideas = HM_LLO_e_ferr_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_e_cap
+		icon = GFX_goal_generic_production2
+		prerequisite = {
+			focus = HM_LLO_e_bone
+		}
+		prerequisite = {
+			focus = HM_LLO_e_ferr
+		}
+		x = 28
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_LLO_e_cap_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_m_root
+		icon = GFX_goal_generic_construct_military
+		x = 42
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			army_experience = 20
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheDrownedChildren
+					}
+				}
+				set_country_flag = HM_LLO_template_TheDrownedChildren
+				division_template = {
+					name = "The Drowned Children"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Drowned Children\" division_template = \"The Drowned Children\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_m_hold
+		icon = GFX_focus_generic_defensive_reorganization
+		prerequisite = {
+			focus = HM_LLO_m_root
+		}
+		mutually_exclusive = {
+			focus = HM_LLO_m_rise
+		}
+		x = 39
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 25
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_creature_lairs cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_lairs bonus = 0.25 days = 365 sub_doctrine = creature_lairs }
+			add_ideas = HM_LLO_m_hold_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_m_rise
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_LLO_m_root
+		}
+		mutually_exclusive = {
+			focus = HM_LLO_m_hold
+		}
+		x = 45
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 35
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_creature_swarm cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_swarm bonus = 0.25 days = 365 sub_doctrine = creature_swarm }
+			add_ideas = HM_LLO_m_rise_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_m_hand
+		icon = GFX_focus_generic_sabotage
+		prerequisite = {
+			focus = HM_LLO_m_hold
+			focus = HM_LLO_m_rise
+		}
+		x = 38
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = { add_doctrine_cost_reduction = { name = HM_doc_creature_ambush cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_ambush bonus = 0.25 days = 365 sub_doctrine = creature_ambush }
+			add_ideas = HM_LLO_m_hand_idea
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = HM_LLO_m_boat
+		icon = GFX_goal_generic_amphibious_assault
+		prerequisite = {
+			focus = HM_LLO_m_hold
+			focus = HM_LLO_m_rise
+		}
+		x = 42
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_BoatswithoutOars
+					}
+				}
+				set_country_flag = HM_LLO_template_BoatswithoutOars
+				division_template = {
+					name = "Boats without Oars"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Boats without Oars\" division_template = \"Boats without Oars\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_LLO_m_boat_idea
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1.0
+				uses = 1
+				category = cat_special_forces_generic
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_m_fog
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_LLO_m_rise
+		}
+		x = 46
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = HM_doc_creature_terror cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_terror bonus = 0.25 days = 365 sub_doctrine = creature_terror }
+			add_ideas = HM_LLO_m_fog_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_m_mud
+		icon = GFX_focus_generic_tank_assault
+		prerequisite = {
+			focus = HM_LLO_m_hand
+			focus = HM_LLO_m_boat
+		}
+		x = 40
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = anti_tank_equipment_1
+				amount = 200
+			}
+			add_ideas = HM_LLO_m_mud_idea
+			add_timed_idea = {
+				idea = HM_LLO_m_mud_t_idea
+				days = 200
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_m_her
+		icon = GFX_focus_generic_air_defense
+		prerequisite = {
+			focus = HM_LLO_m_boat
+			focus = HM_LLO_m_fog
+		}
+		x = 44
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			air_experience = 25
+			add_tech_bonus = {
+				name = air_bonus
+				bonus = 1.0
+				uses = 1
+				category = light_fighter
+				category = cas_bomber
+			}
+			add_ideas = HM_LLO_m_her_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_m_cap
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_LLO_m_mud
+		}
+		prerequisite = {
+			focus = HM_LLO_m_her
+		}
+		x = 42
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_MenWhoWenttoLook
+					}
+				}
+				set_country_flag = HM_LLO_template_MenWhoWenttoLook
+				division_template = {
+					name = "Men Who Went to Look"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 2
+							y = 0
+						}
+						anomalous_creature = {
+							x = 2
+							y = 1
+						}
+						anomalous_creature = {
+							x = 2
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = { # fewer
+					division = "name = \"1st Men Who Went to Look\" division_template = \"Men Who Went to Look\" start_experience_factor = 0.3"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Men Who Went to Look\" division_template = \"Men Who Went to Look\" start_experience_factor = 0.3"
+					owner = ROOT
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheDrownedChildren
+					}
+				}
+				set_country_flag = HM_LLO_template_TheDrownedChildren
+				division_template = {
+					name = "The Drowned Children"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+			}
+			add_ideas = HM_LLO_m_cap_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_c_root
+		icon = GFX_focus_generic_nighttime_bombing
+		x = 11
+		y = 8
+		cost = 6
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_LLO_p_who
+		}
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_LLO_expand_tt
+			hidden_effect = {
+				set_country_flag = HM_LLO_stage2
+				mark_focus_tree_layout_dirty = yes
+			}
+			hidden_effect = {
+				country_event = {
+					id = hm_llo.202
+					days = 1
+				}
+			}
+			custom_effect_tooltip = HM_LLO_claim_TEXAS_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 38
+						}
+					}
+					add_state_claim = 38
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 247
+						}
+					}
+					add_state_claim = 247
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 248
+						}
+					}
+					add_state_claim = 248
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 249
+						}
+					}
+					add_state_claim = 249
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 250
+						}
+					}
+					add_state_claim = 250
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 251
+						}
+					}
+					add_state_claim = 251
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 252
+						}
+					}
+					add_state_claim = 252
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 253
+						}
+					}
+					add_state_claim = 253
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 254
+						}
+					}
+					add_state_claim = 254
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 255
+						}
+					}
+					add_state_claim = 255
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 96
+						}
+					}
+					add_state_claim = 96
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 103
+						}
+					}
+					add_state_claim = 103
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 104
+						}
+					}
+					add_state_claim = 104
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 116
+						}
+					}
+					add_state_claim = 116
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 129
+						}
+					}
+					add_state_claim = 129
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 143
+						}
+					}
+					add_state_claim = 143
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 144
+						}
+					}
+					add_state_claim = 144
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 145
+						}
+					}
+					add_state_claim = 145
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 146
+						}
+					}
+					add_state_claim = 146
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 147
+						}
+					}
+					add_state_claim = 147
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 148
+						}
+					}
+					add_state_claim = 148
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 149
+						}
+					}
+					add_state_claim = 149
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 150
+						}
+					}
+					add_state_claim = 150
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 151
+						}
+					}
+					add_state_claim = 151
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 200
+						}
+					}
+					add_state_claim = 200
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 239
+						}
+					}
+					add_state_claim = 239
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 240
+						}
+					}
+					add_state_claim = 240
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 241
+						}
+					}
+					add_state_claim = 241
+				}
+			}
+			custom_effect_tooltip = HM_LLO_tears_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 15
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_c_goat
+		icon = GFX_focus_generic_sheep
+		prerequisite = {
+			focus = HM_LLO_c_root
+		}
+		x = 5
+		y = 9
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = CBR
+					NOT = {
+						has_war_with = CBR
+					}
+					NOT = {
+						CBR = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = CBR
+				}
+				has_war_with = CBR
+				CBR = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = CBR
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { CBR = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = CBR ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = CBR
+					NOT = {
+						has_war_with = CBR
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CBR
+				}
+			}
+			if = {
+				limit = {
+					has_idea = HM_LLO_dry_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_LLO_dry_idea
+					add_idea = HM_LLO_dryb_idea
+				}
+			}
+			add_ideas = HM_LLO_c_goat_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_c_hous
+		icon = GFX_focus_generic_low_cost_housing
+		prerequisite = {
+			focus = HM_LLO_c_root
+		}
+		x = 9
+		y = 9
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = SHC
+					NOT = {
+						has_war_with = SHC
+					}
+					NOT = {
+						SHC = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = SHC
+				}
+				has_war_with = SHC
+				SHC = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = SHC
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { SHC = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = SHC ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = SHC
+					NOT = {
+						has_war_with = SHC
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = SHC
+				}
+			}
+			custom_effect_tooltip = HM_LLO_kids_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = 4
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+			add_ideas = HM_LLO_c_hous_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_c_germ
+		icon = GFX_focus_generic_naval_invasion_tank
+		prerequisite = {
+			focus = HM_LLO_c_root
+		}
+		x = 13
+		y = 9
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = GXT
+					NOT = {
+						has_war_with = GXT
+					}
+					NOT = {
+						GXT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = GXT
+				}
+				has_war_with = GXT
+				GXT = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = GXT
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { GXT = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = GXT ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = GXT
+					NOT = {
+						has_war_with = GXT
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = GXT
+				}
+			}
+			add_ideas = HM_LLO_c_germ_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					naval_base > 0
+					naval_base < 10
+					NOT = {
+						has_state_flag = HM_LLO_c_germ
+					}
+				}
+				add_building_construction = {
+					type = naval_base
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_naval_base = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_LLO_c_germ
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_c_tex
+		icon = GFX_focus_generic_court
+		prerequisite = {
+			focus = HM_LLO_c_root
+		}
+		x = 17
+		y = 9
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = TEX
+					NOT = {
+						has_war_with = TEX
+					}
+					NOT = {
+						TEX = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = FHC
+					NOT = {
+						has_war_with = FHC
+					}
+					NOT = {
+						FHC = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = TEX
+				}
+				has_war_with = TEX
+				TEX = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = FHC
+				}
+				has_war_with = FHC
+				FHC = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = TEX
+		will_lead_to_war_with = FHC
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { TEX = { is_in_faction = yes } FHC = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = TEX ratio < 0.5 } strength_ratio = { tag = FHC ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = TEX
+					NOT = {
+						has_war_with = TEX
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = TEX
+				}
+			}
+			if = {
+				limit = {
+					country_exists = FHC
+					NOT = {
+						has_war_with = FHC
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = FHC
+				}
+			}
+			add_timed_idea = {
+				idea = HM_LLO_c_tex_t_idea
+				days = 200
+			}
+			custom_effect_tooltip = HM_LLO_tears_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_tears = 10
+				}
+				clamp_variable = {
+					var = HM_LLO_tears
+					min = 0
+					max = 100
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_c_brav
+		icon = GFX_focus_generic_befriend_mapuche
+		prerequisite = {
+			focus = HM_LLO_c_goat
+			focus = HM_LLO_c_hous
+		}
+		x = 7
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			if = { limit = { has_completed_focus = HM_LLO_c_goat } HM_dealt_CBR = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_LLO_c_hous } HM_dealt_SHC = yes } # conquest lock
+			OR = {
+				AND = {
+					country_exists = RRG
+					NOT = {
+						has_war_with = RRG
+					}
+					NOT = {
+						RRG = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = RRG
+				}
+				has_war_with = RRG
+				RRG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = RRG
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { RRG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = RRG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = RRG
+					NOT = {
+						has_war_with = RRG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = RRG
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_BoatswithoutOars
+					}
+				}
+				set_country_flag = HM_LLO_template_BoatswithoutOars
+				division_template = {
+					name = "Boats without Oars"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+			custom_effect_tooltip = HM_LLO_kids_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = 5
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_c_bayo
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_LLO_c_germ
+			focus = HM_LLO_c_tex
+		}
+		x = 15
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			if = { limit = { has_completed_focus = HM_LLO_c_germ } HM_dealt_GXT = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_LLO_c_tex } HM_dealt_FHC = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_LLO_c_tex } HM_dealt_TEX = yes } # conquest lock
+			OR = {
+				AND = {
+					country_exists = HBM
+					NOT = {
+						has_war_with = HBM
+					}
+					NOT = {
+						HBM = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = SKA
+					NOT = {
+						has_war_with = SKA
+					}
+					NOT = {
+						SKA = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = TMD
+					NOT = {
+						has_war_with = TMD
+					}
+					NOT = {
+						TMD = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				AND = {
+					country_exists = ACT
+					NOT = {
+						has_war_with = ACT
+					}
+					NOT = {
+						ACT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = HBM
+				}
+				has_war_with = HBM
+				HBM = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = SKA
+				}
+				has_war_with = SKA
+				SKA = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = TMD
+				}
+				has_war_with = TMD
+				TMD = {
+					is_subject_of = ROOT
+				}
+			}
+			OR = {
+				NOT = {
+					country_exists = ACT
+				}
+				has_war_with = ACT
+				ACT = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = HBM
+		will_lead_to_war_with = SKA
+		will_lead_to_war_with = TMD
+		will_lead_to_war_with = ACT
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { HBM = { is_in_faction = yes } SKA = { is_in_faction = yes } TMD = { is_in_faction = yes } ACT = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = HBM ratio < 0.5 } strength_ratio = { tag = SKA ratio < 0.5 } strength_ratio = { tag = TMD ratio < 0.5 } strength_ratio = { tag = ACT ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = HBM
+					NOT = {
+						has_war_with = HBM
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = HBM
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SKA
+					NOT = {
+						has_war_with = SKA
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = SKA
+				}
+			}
+			if = {
+				limit = {
+					country_exists = TMD
+					NOT = {
+						has_war_with = TMD
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = TMD
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ACT
+					NOT = {
+						has_war_with = ACT
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ACT
+				}
+			}
+			add_ideas = HM_LLO_c_bayo_idea
+		}
+	}
+
+	focus = {
+		id = HM_LLO_c_core
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_LLO_c_brav
+		}
+		prerequisite = {
+			focus = HM_LLO_c_bayo
+		}
+		x = 11
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_RRG = yes # conquest lock
+			HM_dealt_ACT = yes # conquest lock
+			HM_dealt_HBM = yes # conquest lock
+			HM_dealt_SKA = yes # conquest lock
+			HM_dealt_TMD = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_LLO_need_TEXAS_tt
+				38 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				239 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				250 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				254 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_LLO_core_TEXAS_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						HM_region_texas = yes
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+					add_core_of = ROOT
+				}
+			}
+			custom_effect_tooltip = HM_LLO_expand_tt
+			hidden_effect = {
+				set_country_flag = HM_LLO_stage3
+				mark_focus_tree_layout_dirty = yes
+			}
+			hidden_effect = {
+				country_event = {
+					id = hm_llo.203
+					days = 1
+				}
+			}
+			custom_effect_tooltip = HM_LLO_kids_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_LLO_kids = 15
+				}
+				clamp_variable = {
+					var = HM_LLO_kids
+					min = 0
+					max = 100
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_w_mex
+		icon = GFX_focus_generic_south_america
+		prerequisite = {
+			focus = HM_LLO_c_core
+		}
+		x = 11
+		y = 12
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			HM_learn_fast = yes
+			custom_effect_tooltip = HM_LLO_claim_BORDER_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 261
+						}
+					}
+					add_state_claim = 261
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 257
+						}
+					}
+					add_state_claim = 257
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 256
+						}
+					}
+					add_state_claim = 256
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 258
+						}
+					}
+					add_state_claim = 258
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 259
+						}
+					}
+					add_state_claim = 259
+				}
+			}
+			custom_effect_tooltip = HM_LLO_goals_BORDER_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LLO_template_TheHidalgosHorsemen
+					}
+				}
+				set_country_flag = HM_LLO_template_TheHidalgosHorsemen
+				division_template = {
+					name = "The Hidalgo's Horsemen"
+					regiments = {
+						fast_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Hidalgo's Horsemen\" division_template = \"The Hidalgo's Horsemen\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+			add_popularity = {
+				ideology = anomalous
+				popularity = 0.05
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LLO_own
+		icon = GFX_focus_generic_league_of_nations
+		prerequisite = {
+			focus = HM_LLO_w_mex
+		}
+		x = 11
+		y = 13
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_border = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_LLO_av_human_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_free_hand_tt
+			hidden_effect = {
+				HM_take_free_hand = yes
+			}
+			add_political_power = 100
+			add_war_support = 0.05
+		}
+	}
+
+}
+

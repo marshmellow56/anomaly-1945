@@ -1,0 +1,19 @@
+air_wings = {
+	98 = {
+		fighter_equipment_1 = { owner = "IPC" amount = 54 }
+		CAS_equipment_1 = { owner = "IPC" amount = 20 }
+		tac_bomber_equipment_1 = { owner = "IPC" amount = 20 }
+		nav_bomber_equipment_1 = { owner = "IPC" amount = 60 }
+		cv_fighter_equipment_1 = { owner = "IPC" amount = 90 }
+		cv_nav_bomber_equipment_1 = { owner = "IPC" amount = 90 }
+	}
+	213 = {
+		fighter_equipment_1 = { owner = "IPC" amount = 53 }
+		CAS_equipment_1 = { owner = "IPC" amount = 20 }
+		tac_bomber_equipment_1 = { owner = "IPC" amount = 20 }
+	}
+	54 = {
+		fighter_equipment_1 = { owner = "IPC" amount = 53 }
+		CAS_equipment_1 = { owner = "IPC" amount = 20 }
+	}
+}

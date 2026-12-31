@@ -1,0 +1,308 @@
+# The Billiwhack Monster overhaul. Built by kit/build_kit.py
+characters = {
+	HM_BWK_goat = {
+		name = HM_BWK_goat
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BWK_goat
+				small = GFX_portrait_HM_BWK_goat_small
+			}
+			army = {
+				large = GFX_portrait_HM_BWK_goat
+				small = GFX_portrait_HM_BWK_goat_small
+			}
+			navy = {
+				large = GFX_portrait_HM_BWK_goat
+				small = GFX_portrait_HM_BWK_goat_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { offensive_doctrine }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_BWK_doctor = {
+		name = HM_BWK_doctor
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_12
+				small = GFX_portrait_generic_europe_male_12_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_12
+				small = GFX_portrait_generic_europe_male_12_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_12
+				small = GFX_portrait_generic_europe_male_12_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_BWK_doctor_theorist
+			ledger = army
+			allowed = {
+				original_tag = BWK
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BWK_foreman = {
+		name = HM_BWK_foreman
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BWK_foreman_political_advisor
+			allowed = {
+				original_tag = BWK
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BWK_nineteen = {
+		name = HM_BWK_nineteen
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_BWK_m_vetl = {
+		name = HM_BWK_m_vetl
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_13
+				small = GFX_portrait_generic_europe_female_13_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_13
+				small = GFX_portrait_generic_europe_female_13_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_13
+				small = GFX_portrait_generic_europe_female_13_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BWK_m_vetl_political_advisor
+			allowed = {
+				original_tag = BWK
+			}
+			traits = { quartermaster_general }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BWK_m_milk = {
+		name = HM_BWK_m_milk
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_08
+				small = GFX_portrait_generic_europe_male_08_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BWK_m_milk_political_advisor
+			allowed = {
+				original_tag = BWK
+			}
+			traits = { armaments_organizer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BWK_m_hermit = {
+		name = HM_BWK_m_hermit
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_BWK_m_hermit_political_advisor
+			allowed = {
+				original_tag = BWK
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BWK_m_horn = {
+		name = HM_BWK_m_horn
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_BWK_m_horn_army_chief
+			ledger = army
+			allowed = {
+				original_tag = BWK
+			}
+			traits = { army_chief_offensive_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BWK_m_ram = {
+		name = HM_BWK_m_ram
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_BWK_m_ram_high_command
+			ledger = army
+			allowed = {
+				original_tag = BWK
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_BWK_m_notes = {
+		name = HM_BWK_m_notes
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_03
+				small = GFX_portrait_generic_europe_female_03_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_BWK_m_notes_theorist
+			ledger = army
+			allowed = {
+				original_tag = BWK
+			}
+			traits = { mass_assault_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

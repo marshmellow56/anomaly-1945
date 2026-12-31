@@ -1,0 +1,2672 @@
+# The Second Republic of Texas overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_TEX_crow_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.15
+				stability_factor = -0.06
+				compliance_growth = -0.25
+				foreign_subversive_activites = 0.2
+			}
+		}
+		HM_TEX_crowb_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.075
+				stability_factor = -0.03
+				compliance_growth = -0.125
+				foreign_subversive_activites = 0.1
+			}
+		}
+		HM_TEX_symp_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.04
+				national_socialist_drift = 0.03
+				foreign_subversive_activites = 0.25
+				stability_factor = -0.06
+			}
+		}
+		HM_TEX_sympb_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.02
+				national_socialist_drift = 0.015
+				foreign_subversive_activites = 0.125
+				stability_factor = -0.03
+			}
+		}
+		HM_TEX_ident_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.08
+				consumer_goods_factor = 0.04
+			}
+		}
+		HM_TEX_identb_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.075
+				stability_factor = -0.04
+				consumer_goods_factor = 0.02
+			}
+		}
+		HM_TEX_anti_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				communism_drift = -0.05
+				democratic_socialist_drift = -0.04
+				anarchist_drift = -0.04
+				foreign_subversive_activites = -0.15
+				trade_opinion_factor = -0.1
+				army_intel_factor = 0.05
+			}
+		}
+		HM_TEX_come_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.2
+				army_core_defence_factor = 0.1
+				equipment_capture_factor = 0.1
+			}
+		}
+		HM_TEX_alamo_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.1
+				surrender_limit = 0.15
+				army_defence_factor = 0.05
+			}
+		}
+		HM_TEX_rinf_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.2
+				recon_factor = 0.1
+				command_power_gain_mult = -0.1
+				political_power_factor = -0.05
+			}
+		}
+		HM_TEX_rose_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				monthly_population = 0.15
+				experience_gain_army_factor = 0.05
+			}
+		}
+		HM_TEX_crowlaw_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				required_garrison_factor = -0.15
+				foreign_subversive_activites = -0.2
+				war_support_factor = 0.05
+				conscription_factor = -0.1
+				compliance_growth = -0.05
+			}
+		}
+		HM_TEX_rule_lbj_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.2
+				production_speed_buildings_factor = 0.1
+				compliance_growth = 0.1
+			}
+		}
+		HM_TEX_rule_coke_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				drift_defence_factor = 0.25
+				required_garrison_factor = -0.15
+				research_speed_factor = -0.05
+			}
+		}
+		HM_TEX_rule_hobby_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				stability_factor = 0.08
+				army_org_regain = 0.1
+				conscription_factor = 0.1
+			}
+		}
+		HM_TEX_rule_rai_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.1
+				compliance_growth = 0.2
+				monthly_population = 0.15
+				war_support_factor = -0.05
+			}
+		}
+		HM_TEX_rule_dies_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.4
+				required_garrison_factor = -0.15
+				army_intel_factor = 0.15
+				stability_factor = -0.04
+			}
+		}
+		HM_TEX_rule_hal_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				trade_opinion_factor = 0.25
+				production_speed_buildings_factor = 0.1
+				conscription_factor = -0.1
+			}
+		}
+		HM_TEX_rule_klan_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.4
+				conscription_factor = -0.2
+				stability_factor = 0.15
+				war_support_factor = 0.2
+				required_garrison_factor = 0.15
+			}
+		}
+		HM_TEX_rule_fund_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.12
+				army_morale_factor = 0.12
+				drift_defence_factor = 0.4
+				research_speed_factor = -0.15
+			}
+		}
+		HM_TEX_rule_red_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.08
+				production_factory_efficiency_gain_factor = 0.15
+				conscription_factor = 0.2
+				trade_opinion_factor = -0.25
+			}
+		}
+		HM_TEX_rule_baron_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.25
+				production_speed_buildings_factor = 0.2
+				consumer_goods_factor = -0.06
+				stability_factor = -0.08
+			}
+		}
+		HM_TEX_rule_anar_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.2
+				army_morale_factor = 0.1
+				required_garrison_factor = -0.4
+				political_power_factor = -0.2
+				consumer_goods_factor = -0.08
+			}
+		}
+		HM_TEX_rule_rang_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.35
+				recon_factor = 0.15
+				equipment_capture_factor = 0.15
+				army_speed_factor = 0.05
+				political_power_factor = -0.1
+			}
+		}
+		HM_TEX_rule_guided_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				required_garrison_factor = -0.2
+				max_planning_factor = 0.1
+				compliance_growth = 0.1
+			}
+		}
+		HM_TEX_kbuff_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.04
+				breakthrough_factor = 0.04
+				army_org_factor = 0.03
+			}
+		}
+		HM_TEX_hate1_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			targeted_modifier = {
+				tag = FHC
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = RRG
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = CMN
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ACT
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = OKG
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = CHC
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = CHK
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = PHR
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = FSL
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = NMX
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = LAL
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = APA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = PBL
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = DNE
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = LOU
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = AKG
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = MEX
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = SNQ
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = CDN
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = BLA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = RMG
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			modifier = {
+				army_morale_factor = 0.02
+			}
+		}
+		HM_TEX_hate2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			targeted_modifier = {
+				tag = FHC
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = RRG
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = CMN
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = ACT
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = OKG
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = CHC
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = CHK
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = PHR
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = FSL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = NMX
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = LAL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = APA
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = PBL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = DNE
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = LOU
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = AKG
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = MEX
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = SNQ
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = CDN
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = BLA
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = RMG
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.08
+			}
+			modifier = {
+				army_morale_factor = 0.04
+			}
+		}
+		HM_TEX_hate3_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			targeted_modifier = {
+				tag = FHC
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = RRG
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = CMN
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = ACT
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = OKG
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = CHC
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = CHK
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = PHR
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = FSL
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = NMX
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = LAL
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = APA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = PBL
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = DNE
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = LOU
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = AKG
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = MEX
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = SNQ
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = CDN
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = BLA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = RMG
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			modifier = {
+				army_morale_factor = 0.06
+			}
+		}
+		HM_TEX_p_pres_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				propaganda_mission_factor = 0.3
+				army_intel_factor = 0.05
+			}
+		}
+		HM_TEX_h_post_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				encryption_factor = 0.1
+				propaganda_mission_factor = 0.3
+			}
+		}
+		HM_TEX_w_come_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				defensive_war_stability_factor = 0.25
+				army_core_defence_factor = 0.15
+				equipment_capture_factor = 0.15
+				army_artillery_attack_factor = 0.05
+			}
+		}
+		HM_TEX_w_alam_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.15
+				surrender_limit = 0.2
+				army_defence_factor = 0.1
+			}
+		}
+		HM_TEX_w_pine_t_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_speed_factor = 0.1
+				recon_factor = 0.2
+			}
+		}
+		HM_TEX_w_gulf_t_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.15
+				army_artillery_attack_factor = 0.1
+				supply_consumption_factor = -0.15
+			}
+		}
+		HM_TEX_w_ands_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.1
+				recon_factor = 0.08
+			}
+		}
+		HM_TEX_i_rose_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				monthly_population = 0.2
+				experience_gain_army_factor = 0.1
+			}
+		}
+		HM_TEX_i_rang_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.3
+				recon_factor = 0.15
+				command_power_gain_mult = -0.05
+				political_power_factor = -0.05
+			}
+		}
+		HM_TEX_gl_2_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				factory_energy_consumption = -0.24
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_TEX_gl_3_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.18
+			}
+		}
+		HM_TEX_gl_7_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				factory_energy_consumption = -0.12
+				production_speed_buildings_factor = 0.06
+			}
+		}
+		HM_TEX_gl_8_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				navy_org_factor = 0.06
+				production_speed_dockyard_factor = 0.12
+			}
+		}
+		HM_TEX_gl_6_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.1
+				compliance_growth = 0.18
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_TEX_gs_1_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_TEX_gs_3_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.42
+				research_speed_factor = -0.05
+			}
+		}
+		HM_TEX_gs_7_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				army_defence_factor = 0.1
+			}
+		}
+		HM_TEX_gs_8_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		HM_TEX_gs_6_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.12
+				drift_defence_factor = 0.24
+				surrender_limit = 0.12
+			}
+		}
+		HM_TEX_gh_1_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.12
+			}
+		}
+		HM_TEX_gh_2_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				sickness_chance = -0.36
+				army_org_regain = 0.18
+				monthly_population = 0.24
+			}
+		}
+		HM_TEX_gh_3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.18
+				training_time_factor = -0.18
+			}
+		}
+		HM_TEX_gh_4_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.24
+			}
+		}
+		HM_TEX_gh_7_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+				stability_factor = 0.05
+			}
+		}
+		HM_TEX_gh_8_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.15
+				recon_factor = 0.1
+			}
+		}
+		HM_TEX_gh_6_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+				trade_opinion_factor = 0.24
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_TEX_gr_2_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.18
+				stability_factor = 0.05
+			}
+		}
+		HM_TEX_gr_3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				monthly_population = 0.18
+			}
+		}
+		HM_TEX_gr_4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.12
+			}
+		}
+		HM_TEX_gr_8_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		HM_TEX_gr_6_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.12
+				production_factory_max_efficiency_factor = 0.08
+			}
+		}
+		HM_TEX_gd_1_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.24
+				decryption_factor = 0.18
+			}
+		}
+		HM_TEX_gd_4_idea = {
+			picture = generic_navy_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_dockyard_factor = 0.18
+			}
+		}
+		HM_TEX_gd_7_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				equipment_conversion_speed = 0.12
+			}
+		}
+		HM_TEX_gd_8_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.18
+			}
+		}
+		HM_TEX_gd_9_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.18
+			}
+		}
+		HM_TEX_gd_6_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				foreign_subversive_activites = -0.24
+				autonomy_gain_global_factor = 0.24
+			}
+		}
+		HM_TEX_gf_1_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				political_power_factor = -0.06
+			}
+		}
+		HM_TEX_gf_2_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.18
+				surrender_limit = 0.18
+			}
+		}
+		HM_TEX_gf_3_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.3
+			}
+		}
+		HM_TEX_gf_4_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.12
+				trade_opinion_factor = 0.18
+			}
+		}
+		HM_TEX_gf_7_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_TEX_gf_8_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.12
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		HM_TEX_gf_6_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.3
+				conscription_factor = 0.12
+			}
+		}
+		HM_TEX_rk_2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.36
+				foreign_subversive_activites = -0.36
+				compliance_growth = -0.12
+			}
+		}
+		HM_TEX_rk_5_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.12
+				compliance_growth = 0.06
+			}
+		}
+		HM_TEX_rk_3_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.24
+				land_night_attack = 0.18
+				casualty_trickleback = 0.12
+			}
+		}
+		HM_TEX_rk_6_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.18
+				recon_factor = 0.12
+				foreign_subversive_activites = -0.18
+			}
+		}
+		HM_TEX_rk_7_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				motorized_attack_factor = 0.12
+			}
+		}
+		HM_TEX_rk_8_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.1
+			}
+		}
+		HM_TEX_rk_9_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				training_time_factor = -0.18
+				experience_gain_army_factor = 0.12
+			}
+		}
+		HM_TEX_rk_10_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+			}
+		}
+		HM_TEX_rk_4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_speed_factor = 0.1
+				army_org_factor = 0.08
+				max_command_power_mult = 0.3
+			}
+		}
+		HM_TEX_rg_2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.18
+				required_garrison_factor = -0.18
+			}
+		}
+		HM_TEX_rg_3_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.12
+				army_intel_factor = 0.18
+			}
+		}
+		HM_TEX_rg_5_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.12
+			}
+		}
+		HM_TEX_rg_6_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.1
+			}
+		}
+		HM_TEX_rg_8_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_TEX_rg_9_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.18
+				foreign_subversive_activites = -0.18
+			}
+		}
+		HM_TEX_rg_4_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.12
+				max_planning_factor = 0.12
+				research_speed_factor = 0.05
+				drift_defence_factor = 0.3
+			}
+		}
+		HM_TEX_rd_3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				production_factory_efficiency_gain_factor = 0.18
+				trade_opinion_factor = -0.12
+			}
+		}
+		HM_TEX_rd_4_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+			}
+		}
+		HM_TEX_rd_6_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				amphibious_invasion_defence = 0.18
+				army_defence_factor = 0.06
+			}
+		}
+		HM_TEX_rd_7_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				monthly_population = 0.18
+			}
+		}
+		HM_TEX_rd_9_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.12
+				army_org_factor = 0.06
+			}
+		}
+		HM_TEX_rd_10_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.06
+			}
+		}
+		HM_TEX_rd_5_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.12
+				conscription_factor = 0.18
+				stability_factor = 0.1
+				defensive_war_stability_factor = 0.24
+			}
+		}
+		HM_TEX_kk_2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = 0.12
+				stability_factor = 0.08
+				research_speed_factor = -0.08
+			}
+		}
+		HM_TEX_kk_3_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.15
+				propaganda_mission_factor = 0.48
+				foreign_subversive_activites = -0.36
+			}
+		}
+		HM_TEX_kk_4_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				army_attack_factor = 0.08
+				breakthrough_factor = 0.08
+			}
+		}
+		HM_TEX_kk_6_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.18
+				consumer_goods_factor = -0.05
+			}
+		}
+		HM_TEX_kk_7_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.08
+				drift_defence_factor = 0.24
+			}
+		}
+		HM_TEX_kk_9_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_TEX_kk_10_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+				breakthrough_factor = 0.06
+			}
+		}
+		HM_TEX_kk_5_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.15
+				army_core_attack_factor = 0.12
+				army_morale_factor = 0.12
+				trade_opinion_factor = -0.36
+			}
+		}
+		HM_TEX_fu_2_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.08
+				monthly_population = 0.24
+				no_supply_grace = 58
+			}
+		}
+		HM_TEX_fu_5_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				compliance_growth = 0.06
+			}
+		}
+		HM_TEX_fu_3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				propaganda_mission_factor = 0.72
+				compliance_growth = 0.24
+				decryption_factor = 0.12
+			}
+		}
+		HM_TEX_fu_6_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_TEX_fu_7_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.1
+			}
+		}
+		HM_TEX_fu_10_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.12
+				casualty_trickleback = 0.1
+			}
+		}
+		HM_TEX_fu_4_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.18
+				army_defence_factor = 0.1
+				defensive_war_stability_factor = 0.24
+				land_night_attack = 0.12
+			}
+		}
+		HM_TEX_ba_2_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.24
+				fuel_gain_factor = 0.36
+			}
+		}
+		HM_TEX_ba_3_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.24
+				foreign_subversive_activites = -0.3
+			}
+		}
+		HM_TEX_ba_4_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.36
+			}
+		}
+		HM_TEX_ba_5_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				global_building_slots_factor = 0.18
+			}
+		}
+		HM_TEX_ba_8_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.18
+				max_fuel_factor = 0.24
+			}
+		}
+		HM_TEX_ba_11_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				recon_factor = 0.1
+			}
+		}
+		HM_TEX_ba_7_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.18
+				local_resources_factor = 0.3
+				production_speed_buildings_factor = 0.24
+				production_factory_max_efficiency_factor = 0.1
+			}
+		}
+		HM_TEX_fr_2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.24
+				consumer_goods_factor = -0.08
+				army_speed_factor = 0.1
+			}
+		}
+		HM_TEX_fr_3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.18
+				defensive_war_stability_factor = 0.3
+				surrender_limit = 0.24
+				army_strength_factor = 0.08
+			}
+		}
+		HM_TEX_fr_6_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				monthly_population = 0.12
+			}
+		}
+		HM_TEX_fr_7_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.12
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_TEX_fr_8_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.08
+			}
+		}
+		HM_TEX_fr_10_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				enemy_attrition = 0.08
+				recon_factor = 0.12
+			}
+		}
+		HM_TEX_fr_4_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.18
+				autonomy_gain_global_factor = 0.36
+				required_garrison_factor = -0.36
+				conscription_factor = 0.18
+			}
+		}
+		HM_TEX_e_spin_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.2
+				base_fuel_gain_factor = 0.2
+			}
+		}
+		HM_TEX_e_rail_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_node_range = 0.15
+			}
+		}
+		HM_TEX_e_king_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+				cavalry_attack_factor = 0.1
+			}
+		}
+		HM_TEX_e_refi_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_fuel_consumption_factor = -0.15
+				max_fuel_factor = 0.3
+			}
+		}
+		HM_TEX_e_dain_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_TEX_e_heli_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.2
+				enemy_army_bonus_air_superiority_factor = -0.1
+				industry_air_damage_factor = -0.1
+			}
+		}
+		HM_TEX_e_carb_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.1
+			}
+		}
+		HM_TEX_e_dalla_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_conversion_speed = 0.2
+				conversion_cost_civ_to_mil_factor = -0.1
+			}
+		}
+		HM_TEX_e_rice_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.04
+			}
+		}
+		HM_TEX_e_cap_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.06
+				global_building_slots_factor = 0.1
+			}
+		}
+		HM_TEX_m_root_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.04
+				command_power_gain_mult = 0.1
+			}
+		}
+		HM_TEX_m_pla_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.15
+			}
+		}
+		HM_TEX_m_mob2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_TEX_m_fir2_idea = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.15
+				land_bunker_effectiveness_factor = 0.15
+			}
+		}
+		HM_TEX_m_agg_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				experience_gain_army_factor = 0.2
+				army_leader_start_level = 1
+				planning_speed = 0.1
+			}
+		}
+		HM_TEX_m_rgr_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.15
+				out_of_supply_factor = -0.2
+			}
+		}
+		HM_TEX_m_tun_idea = {
+			picture = generic_armor
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_armor_attack_factor = 0.1
+				industry_repair_factor = 0.15
+			}
+		}
+		HM_TEX_m_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				army_defence_factor = 0.08
+				army_org_factor = 0.06
+				command_power_gain_mult = 0.2
+			}
+		}
+		HM_TEX_a_wasp_idea = {
+			picture = generic_air_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				experience_gain_air_factor = 0.25
+				air_accidents_factor = -0.3
+			}
+		}
+		HM_TEX_a_big_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.15
+				recon_factor = 0.1
+			}
+		}
+		HM_TEX_n_oran_idea = {
+			picture = generic_navy_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_dockyard_factor = 0.15
+			}
+		}
+		HM_TEX_n_mari_idea = {
+			picture = generic_naval_invasion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				amphibious_invasion = 0.2
+				amphibious_invasion_defence = 0.15
+			}
+		}
+		HM_TEX_n_cap_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				navy_org_factor = 0.1
+				industrial_capacity_dockyard = 0.15
+			}
+		}
+		HM_TEX_d_file_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.15
+				research_speed_factor = 0.03
+				encryption_factor = 0.1
+			}
+		}
+		HM_TEX_d_cold_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.03
+				recon_factor = 0.1
+			}
+		}
+		HM_TEX_d_xray_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_bunker_effectiveness_factor = 0.1
+				breakthrough_factor = 0.06
+			}
+		}
+		HM_TEX_d_marf_idea = {
+			picture = generic_rocket_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				nuclear_production_factor = 0.15
+			}
+		}
+		HM_TEX_d_zoo_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		HM_TEX_d_tape_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.1
+				encryption_factor = 0.05
+			}
+		}
+		HM_TEX_d_base_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+			}
+		}
+		HM_TEX_d_cap_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.1
+				army_morale_factor = 0.08
+			}
+		}
+		HM_TEX_t_fre_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				opinion_gain_monthly_factor = 0.15
+				trade_opinion_factor = 0.1
+			}
+		}
+		HM_TEX_te_1_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				offensive_war_stability_factor = 0.15
+				breakthrough_factor = 0.05
+			}
+		}
+		HM_TEX_te_3_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.2
+				compliance_growth = -0.05
+			}
+		}
+		HM_TEX_tm_3_t_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+		HM_TEX_tm_3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				autonomy_gain_global_factor = -0.2
+				compliance_growth = 0.15
+				required_garrison_factor = -0.1
+			}
+		}
+		HM_TEX_t_trade_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.08
+				consumer_goods_factor = -0.02
+				trade_opinion_factor = 0.1
+			}
+		}
+		HM_TEX_t_doubt_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.08
+				political_power_factor = -0.1
+			}
+		}
+	}
+
+}
+

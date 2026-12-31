@@ -1,0 +1,764 @@
+# Anderson's New Raiders overhaul. Built by kit/build_kit.py
+HM_TMD_camp_category = {
+	HM_TMD_r_bank = {
+		icon = GFX_decision_generic_fundraising
+		cost = 15
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_TMD_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TMD_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TMD_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 20
+		days_re_enable = 70
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_TMD_loot_up16_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_loot = 16
+				}
+				clamp_variable = {
+					var = HM_TMD_loot
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_TMD_fame_up6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_fame = 6
+				}
+				clamp_variable = {
+					var = HM_TMD_fame
+					min = 0
+					max = 100
+				}
+			}
+			army_experience = 5
+			FROM = {
+				add_stability = -0.03
+				add_political_power = -25
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_TMD_r_early = {
+		icon = GFX_decision_generic_cavalry
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			NOT = {
+				has_country_flag = HM_TMD_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TMD_loot_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_loot = 12
+				}
+				clamp_variable = {
+					var = HM_TMD_loot
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_TMD_fame_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_fame = 5
+				}
+				clamp_variable = {
+					var = HM_TMD_fame
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					country_exists = TEX
+					has_war_with = TEX
+				}
+				TEX = {
+					add_stability = -0.02
+					add_manpower = -600
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_TMD_r_ride = {
+		icon = GFX_decision_generic_military
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_TMD_loot_least18_req
+				NOT = {
+					check_variable = {
+						HM_TMD_loot < 18
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_TMD_loot_down18_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_loot = -18
+				}
+				clamp_variable = {
+					var = HM_TMD_loot
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 3000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_TMD_template_RaiderCompany
+					}
+				}
+				set_country_flag = HM_TMD_template_RaiderCompany
+				division_template = {
+					name = "Raider Company"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Raider Company\" division_template = \"Raider Company\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+	HM_TMD_r_buy = {
+		icon = GFX_decision_generic_trucks
+		cost = 5
+		fire_only_once = no
+		days_re_enable = 40
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_TMD_loot_least14_req
+				NOT = {
+					check_variable = {
+						HM_TMD_loot < 14
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_TMD_loot_down14_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_loot = -14
+				}
+				clamp_variable = {
+					var = HM_TMD_loot
+					min = 0
+					max = 100
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1800
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 50
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_TMD_r_big = {
+		icon = GFX_decision_generic_operation
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_TMD_loot_least10_req
+				NOT = {
+					check_variable = {
+						HM_TMD_loot < 10
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_TMD_loot_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_loot = -10
+				}
+				clamp_variable = {
+					var = HM_TMD_loot
+					min = 0
+					max = 100
+				}
+			}
+			custom_effect_tooltip = HM_TMD_fame_up8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_fame = 8
+				}
+				clamp_variable = {
+					var = HM_TMD_fame
+					min = 0
+					max = 100
+				}
+			}
+			add_timed_idea = {
+				idea = HM_TMD_t_raid_idea
+				days = 90
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 8
+				has_war = yes
+			}
+		}
+	}
+
+	HM_TMD_r_low = {
+		icon = GFX_decision_generic_reorganize_irregulars
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TMD_fame_down18_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_fame = -18
+				}
+				clamp_variable = {
+					var = HM_TMD_fame
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.03
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 10
+				check_variable = {
+					HM_TMD_fame > 64
+				}
+			}
+		}
+	}
+
+	HM_TMD_r_song = {
+		icon = GFX_decision_generic_speech
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TMD_fame_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_fame = 10
+				}
+				clamp_variable = {
+					var = HM_TMD_fame
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 2000
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_TMD_r_join = {
+		icon = GFX_decision_generic_reorganize_irregulars
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_TMD_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TMD_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TMD_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_TMD_loot_least20_req
+				NOT = {
+					check_variable = {
+						HM_TMD_loot < 20
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_TMD_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_TMD_loot_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_loot = -20
+				}
+				clamp_variable = {
+					var = HM_TMD_loot
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				country_event = {
+					id = hm_tmd.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_TMD_r_war = {
+		icon = GFX_decision_generic_army_support
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_TMD_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TMD_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_TMD_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 90
+		visible = { }
+		available = {
+			HM_ai_war_date = yes # conquest lock
+ }
+		complete_effect = {
+			custom_effect_tooltip = HM_TMD_fame_up4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_fame = 4
+				}
+				clamp_variable = {
+					var = HM_TMD_fame
+					min = 0
+					max = 100
+				}
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+}
+
+HM_TMD_test_category = {
+	HM_TMD_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TMD_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_TMD_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TMD_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TMD_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_TMD_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TMD_test_path_bill = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TMD_path_bill
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TMD_take_bill = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TMD_test_path_dept = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TMD_path_dept
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TMD_take_dept = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TMD_test_path_circle = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TMD_path_circle
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TMD_take_circle = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TMD_test_path_outlaw = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TMD_path_outlaw
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TMD_take_outlaw = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TMD_test_path_cordp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_TMD_path_cordp
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_TMD_take_cordp = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TMD_test_loot = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TMD_loot_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_loot = 100
+				}
+				clamp_variable = {
+					var = HM_TMD_loot
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TMD_test_fame = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_TMD_fame_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TMD_fame = 100
+				}
+				clamp_variable = {
+					var = HM_TMD_fame
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TMD_test_fall = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = TEX
+				}
+				annex_country = {
+					target = TEX
+					transfer_troops = no
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_TMD_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

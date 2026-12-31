@@ -1,0 +1,603 @@
+# Comanche Nation overhaul. Built by kit/build_kit.py
+HM_CMN_llano_category = {
+	HM_CMN_x_raid = {
+		icon = GFX_decision_generic_cavalry
+		cost = 15
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_CMN_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_CMN_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_CMN_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 20
+		days_re_enable = 75
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_CMN_horses_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CMN_horses = 15
+				}
+				clamp_variable = {
+					var = HM_CMN_horses
+					min = 0
+					max = 100
+				}
+			}
+			army_experience = 5
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 400
+				producer = FROM
+			}
+			FROM = {
+				add_stability = -0.04
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -400
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_CMN_x_race = {
+		icon = GFX_decision_generic_civil_support
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 75
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CMN_horses_least10_req
+				NOT = {
+					check_variable = {
+						HM_CMN_horses < 10
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CMN_horses_down4_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CMN_horses = -4
+				}
+				clamp_variable = {
+					var = HM_CMN_horses
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.04
+			add_war_support = 0.03
+		}
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+	HM_CMN_x_sell = {
+		icon = GFX_decision_generic_consumer_goods
+		cost = 5
+		fire_only_once = no
+		days_re_enable = 110
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CMN_horses_least30_req
+				NOT = {
+					check_variable = {
+						HM_CMN_horses < 30
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CMN_horses_down18_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CMN_horses = -18
+				}
+				clamp_variable = {
+					var = HM_CMN_horses
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = 35
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_CMN_x_must = {
+		icon = GFX_decision_generic_military
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 70
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CMN_horses_least25_req
+				NOT = {
+					check_variable = {
+						HM_CMN_horses < 25
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CMN_horses_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CMN_horses = -20
+				}
+				clamp_variable = {
+					var = HM_CMN_horses
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 3000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_CMN_template_PlainsRiders
+					}
+				}
+				set_country_flag = HM_CMN_template_PlainsRiders
+				division_template = {
+					name = "Plains Riders"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+						cavalry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Plains Riders\" division_template = \"Plains Riders\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_CMN_x_moon = {
+		icon = GFX_decision_generic_operation
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 120
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CMN_horses_least8_req
+				NOT = {
+					check_variable = {
+						HM_CMN_horses < 8
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CMN_horses_down8_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CMN_horses = -8
+				}
+				clamp_variable = {
+					var = HM_CMN_horses
+					min = 0
+					max = 100
+				}
+			}
+			add_timed_idea = {
+				idea = HM_CMN_t_moon_idea
+				days = 60
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 8
+				has_war = yes
+			}
+		}
+	}
+
+	HM_CMN_x_join = {
+		icon = GFX_decision_generic_form_nation
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_CMN_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_CMN_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_CMN_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CMN_horses_least30_req
+				NOT = {
+					check_variable = {
+						HM_CMN_horses < 30
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CMN_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CMN_horses_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CMN_horses = -15
+				}
+				clamp_variable = {
+					var = HM_CMN_horses
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				country_event = {
+					id = hm_cmn.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_CMN_x_war = {
+		icon = GFX_decision_generic_army_support
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_CMN_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_CMN_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_CMN_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 90
+		visible = { }
+		available = {
+			HM_ai_war_date = yes # conquest lock
+ }
+		complete_effect = {
+			custom_effect_tooltip = HM_CMN_horses_down5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CMN_horses = -5
+				}
+				clamp_variable = {
+					var = HM_CMN_horses
+					min = 0
+					max = 100
+				}
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+}
+
+HM_CMN_test_category = {
+	HM_CMN_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_CMN_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_CMN_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CMN_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_CMN_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_CMN_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CMN_test_path_bands = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_CMN_path_bands
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_CMN_take_bands = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CMN_test_path_treaty = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_CMN_path_treaty
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_CMN_take_treaty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CMN_test_path_moon = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_CMN_path_moon
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_CMN_take_moon = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CMN_test_horses = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CMN_horses_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CMN_horses = 100
+				}
+				clamp_variable = {
+					var = HM_CMN_horses
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CMN_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

@@ -1,0 +1,28 @@
+state={
+	id=243
+	name="STATE_243"
+	resources={
+		chromium=1
+		tungsten=1
+	}
+
+	history={
+		owner = OCV
+		add_core_of = OCV
+		add_claim_by = ORG
+		victory_points = { 7087 3 }
+		victory_points = { 1268 2 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		1268 4543 7087 7124 14902 
+	}
+	manpower=62000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

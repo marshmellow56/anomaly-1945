@@ -1,0 +1,31 @@
+state={
+	id=61
+	name="STATE_61"
+	resources={
+		oil=24
+		aluminium=4
+	}
+
+	history={
+		owner = OKG
+		add_core_of = OKG
+		victory_points = { 2651 15 }
+		victory_points = { 7865 10 }
+		victory_points = { 2110 3 }
+		victory_points = { 3019 2 }
+		victory_points = { 4346 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 2
+		}
+	}
+
+	provinces={
+		32 658 922 1549 1632 1809 2110 2651 2765 2767 2828 2854 3019 3107 3185 4295 4346 4601 5286 5377 5585 5730 5776 5874 7811 7816 7845 7848 7865 7882 7896 7912 7915 7919 7933 7944 7948 7949 7990 7996 8003 14923 14926 14928 14931 
+	}
+	manpower=950000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

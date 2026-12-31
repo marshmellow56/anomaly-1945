@@ -1,0 +1,407 @@
+# The Billiwhack Monster overhaul. Built by kit/build_kit.py
+HM_BWK_lab_category = {
+	HM_BWK_w_OJV = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 20
+		fire_only_once = yes
+		days_remove = 45
+		visible = {
+			country_exists = OJV
+			NOT = {
+				has_war_with = OJV
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_BWK_files_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BWK_files = 12
+				}
+				clamp_variable = {
+					var = HM_BWK_files
+					min = 0
+					max = 100
+				}
+				HM_BWK_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_BWK_w_SPT = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 20
+		fire_only_once = yes
+		days_remove = 45
+		visible = {
+			country_exists = SPT
+			NOT = {
+				has_war_with = SPT
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_BWK_files_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BWK_files = 12
+				}
+				clamp_variable = {
+					var = HM_BWK_files
+					min = 0
+					max = 100
+				}
+				HM_BWK_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_BWK_w_LMU = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 20
+		fire_only_once = yes
+		days_remove = 45
+		visible = {
+			country_exists = LMU
+			NOT = {
+				has_war_with = LMU
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_BWK_files_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BWK_files = 12
+				}
+				clamp_variable = {
+					var = HM_BWK_files
+					min = 0
+					max = 100
+				}
+				HM_BWK_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_BWK_w_SCG = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 20
+		fire_only_once = yes
+		days_remove = 45
+		visible = {
+			country_exists = SCG
+			NOT = {
+				has_war_with = SCG
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_BWK_files_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BWK_files = 12
+				}
+				clamp_variable = {
+					var = HM_BWK_files
+					min = 0
+					max = 100
+				}
+				HM_BWK_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_BWK_w_PLV = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 20
+		fire_only_once = yes
+		days_remove = 45
+		visible = {
+			country_exists = PLV
+			NOT = {
+				has_war_with = PLV
+			}
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_BWK_files_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BWK_files = 12
+				}
+				clamp_variable = {
+					var = HM_BWK_files
+					min = 0
+					max = 100
+				}
+				HM_BWK_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_BWK_drawer = {
+		icon = GFX_decision_generic_research
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_BWK_files_up6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BWK_files = 6
+				}
+				clamp_variable = {
+					var = HM_BWK_files
+					min = 0
+					max = 100
+				}
+				HM_BWK_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_BWK_field = {
+		icon = GFX_decision_generic_military
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_BWK_files_least20_req
+				NOT = {
+					check_variable = {
+						HM_BWK_files < 20
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_BWK_files_down20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BWK_files = -20
+				}
+				clamp_variable = {
+					var = HM_BWK_files
+					min = 0
+					max = 100
+				}
+				HM_BWK_bars = yes
+			}
+			add_timed_idea = {
+				idea = HM_BWK_t_field_idea
+				days = 120
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 8
+				has_war = yes
+			}
+		}
+	}
+
+	HM_BWK_sell = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 120
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_BWK_files_least15_req
+				NOT = {
+					check_variable = {
+						HM_BWK_files < 15
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_BWK_files_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BWK_files = -15
+				}
+				clamp_variable = {
+					var = HM_BWK_files
+					min = 0
+					max = 100
+				}
+				HM_BWK_bars = yes
+			}
+			add_political_power = 100
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+			}
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+}
+
+HM_BWK_test_category = {
+	HM_BWK_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BWK_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_BWK_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BWK_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BWK_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_BWK_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BWK_test_path_bell = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BWK_path_bell
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_BWK_take_bell = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BWK_test_path_club = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BWK_path_club
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_BWK_take_club = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BWK_test_path_court = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_BWK_path_court
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_BWK_take_court = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BWK_test_files = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_BWK_files_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_BWK_files = 100
+				}
+				clamp_variable = {
+					var = HM_BWK_files
+					min = 0
+					max = 100
+				}
+				HM_BWK_bars = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_BWK_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

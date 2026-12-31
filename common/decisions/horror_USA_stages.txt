@@ -1,0 +1,17 @@
+# Test tools for the stages. Written by usa_stages.py
+HM_USA_test_category = {
+	HM_USA_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		visible = { NOT = { has_country_flag = HM_USA_stage2 } NOT = { has_country_flag = HM_USA_stage3 } }
+		complete_effect = { HM_USA_enter_stage2 = yes }
+		ai_will_do = { factor = 0 }
+	}
+	HM_USA_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		visible = { NOT = { has_country_flag = HM_USA_stage3 } }
+		complete_effect = { HM_USA_enter_stage3 = yes }
+		ai_will_do = { factor = 0 }
+	}
+}

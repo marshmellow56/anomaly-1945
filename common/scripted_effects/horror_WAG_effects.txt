@@ -1,0 +1,219 @@
+# Washington State Government overhaul. Built by kit/build_kit.py
+HM_WAG_take_deal = {
+	hidden_effect = {
+		clr_country_flag = HM_WAG_path_common
+		clr_country_flag = HM_WAG_path_navy
+		clr_country_flag = HM_WAG_path_company
+		set_country_flag = HM_WAG_path_deal
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_common_idea
+		}
+		remove_ideas = HM_WAG_rule_common_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_navy_idea
+		}
+		remove_ideas = HM_WAG_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_company_idea
+		}
+		remove_ideas = HM_WAG_rule_company_idea
+	}
+
+	add_ideas = HM_WAG_rule_deal_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_WAG_party_NewDealDemocrats
+		name = HM_WAG_party_NewDealDemocrats
+	}
+
+	promote_character = {
+		character = HM_WAG_wallgren
+		ideology = progressivism
+	}
+
+}
+
+HM_WAG_take_common = {
+	hidden_effect = {
+		clr_country_flag = HM_WAG_path_deal
+		clr_country_flag = HM_WAG_path_navy
+		clr_country_flag = HM_WAG_path_company
+		set_country_flag = HM_WAG_path_common
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_deal_idea
+		}
+		remove_ideas = HM_WAG_rule_deal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_navy_idea
+		}
+		remove_ideas = HM_WAG_rule_navy_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_company_idea
+		}
+		remove_ideas = HM_WAG_rule_company_idea
+	}
+
+	add_ideas = HM_WAG_rule_common_idea
+	add_popularity = {
+		ideology = democratic_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic_socialist
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_WAG_common
+	set_party_name = {
+		ideology = democratic_socialist
+		long_name = HM_WAG_party_WashingtonCommonwealthFederation
+		name = HM_WAG_party_WashingtonCommonwealthFederation
+	}
+
+	promote_character = {
+		character = HM_WAG_lindqvist
+		ideology = democratic_socialism
+	}
+
+}
+
+HM_WAG_take_navy = {
+	hidden_effect = {
+		clr_country_flag = HM_WAG_path_deal
+		clr_country_flag = HM_WAG_path_common
+		clr_country_flag = HM_WAG_path_company
+		set_country_flag = HM_WAG_path_navy
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_deal_idea
+		}
+		remove_ideas = HM_WAG_rule_deal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_common_idea
+		}
+		remove_ideas = HM_WAG_rule_common_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_company_idea
+		}
+		remove_ideas = HM_WAG_rule_company_idea
+	}
+
+	add_ideas = HM_WAG_rule_navy_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_WAG_district
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_WAG_party_ThirteenthNavalDistrict
+		name = HM_WAG_party_ThirteenthNavalDistrict
+	}
+
+	promote_character = {
+		character = HM_WAG_rowan
+		ideology = guided_democracy
+	}
+
+}
+
+HM_WAG_take_company = {
+	hidden_effect = {
+		clr_country_flag = HM_WAG_path_deal
+		clr_country_flag = HM_WAG_path_common
+		clr_country_flag = HM_WAG_path_navy
+		set_country_flag = HM_WAG_path_company
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_deal_idea
+		}
+		remove_ideas = HM_WAG_rule_deal_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_common_idea
+		}
+		remove_ideas = HM_WAG_rule_common_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_WAG_rule_navy_idea
+		}
+		remove_ideas = HM_WAG_rule_navy_idea
+	}
+
+	add_ideas = HM_WAG_rule_company_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_WAG_party_SeattleChamberofCommerce
+		name = HM_WAG_party_SeattleChamberofCommerce
+	}
+
+	promote_character = {
+		character = HM_WAG_kerr
+		ideology = conservatism
+	}
+
+}
+

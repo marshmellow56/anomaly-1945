@@ -1,0 +1,612 @@
+# The United States overhaul. Built by usa/build_usa.py
+add_namespace = hm_usa
+country_event = {
+	id = hm_usa.10
+	title = hm_usa.10.t
+	desc = hm_usa.10.d
+	picture = GFX_report_event_generic_riot
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.10.a
+	}
+
+}
+
+country_event = {
+	id = hm_usa.1
+	title = hm_usa.1.t
+	desc = hm_usa.1.d
+	picture = GFX_report_event_usa_macarthur_speech
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.1.a
+		HM_USA_takeover_junta = yes
+	}
+
+}
+
+country_event = {
+	id = hm_usa.2
+	title = hm_usa.2.t
+	desc = hm_usa.2.d
+	picture = GFX_report_event_fascist_speech
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.2.a
+		HM_USA_takeover_fascist = yes
+	}
+
+}
+
+country_event = {
+	id = hm_usa.3
+	title = hm_usa.3.t
+	desc = hm_usa.3.d
+	picture = GFX_report_event_generic_communist_militia
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.3.a
+		HM_USA_takeover_red = yes
+	}
+
+}
+
+country_event = {
+	id = hm_usa.4
+	title = hm_usa.4.t
+	desc = hm_usa.4.d
+	picture = GFX_report_event_journalists_speech
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.4.a
+		HM_USA_takeover_clique = yes
+	}
+
+}
+
+country_event = {
+	id = hm_usa.5
+	title = hm_usa.5.t
+	desc = hm_usa.5.d
+	picture = GFX_report_event_usa_election_generic
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.5.a
+		HM_USA_takeover_democracy = yes
+	}
+
+}
+
+country_event = {
+	id = hm_usa.6
+	title = hm_usa.6.t
+	desc = hm_usa.6.d
+	picture = GFX_report_event_journalists_speech
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.6.a
+		HM_USA_takeover_clique = yes
+	}
+
+}
+
+country_event = {
+	id = hm_usa.7
+	title = hm_usa.7.t
+	desc = hm_usa.7.d
+	picture = GFX_report_event_journalists_speech
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.7.a
+		set_country_flag = HM_USA_clique_secure
+		add_political_power = 150
+		add_stability = 0.05
+	}
+
+}
+
+country_event = {
+	id = hm_usa.8
+	title = hm_usa.8.t
+	desc = hm_usa.8.d
+	picture = GFX_report_event_generic_stock_traders
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.8.a
+		HM_USA_takeover_syndicate = yes
+	}
+
+}
+
+country_event = {
+	id = hm_usa.9
+	title = hm_usa.9.t
+	desc = hm_usa.9.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.9.a
+		HM_USA_takeover_cult = yes
+	}
+
+}
+
+country_event = {
+	id = hm_usa.11
+	title = hm_usa.11.t
+	desc = hm_usa.11.d
+	picture = GFX_report_event_journalists_speech
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.11.a
+	}
+
+}
+
+country_event = {
+	id = hm_usa.20
+	title = hm_usa.20.t
+	desc = hm_usa.20.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.20.a
+		ai_chance = {
+			base = 30
+			modifier = {
+				add = 40
+				tag = BLA
+				FROM = {
+					has_country_flag = HM_USA_helped_BLA
+				}
+			}
+			modifier = {
+				add = 20
+				tag = BLA
+				FROM = {
+					has_completed_focus = HM_USA_rec_black2
+				}
+			}
+			modifier = {
+				add = 20
+				tag = BLA
+				is_democratic_ideology = yes
+			}
+			modifier = {
+				add = 40
+				tag = FMM
+				FROM = {
+					has_country_flag = HM_USA_helped_FMM
+				}
+			}
+			modifier = {
+				add = 20
+				tag = FMM
+				FROM = {
+					has_completed_focus = HM_USA_rec_flo2
+				}
+			}
+			modifier = {
+				add = 40
+				tag = CSD
+				FROM = {
+					has_country_flag = HM_USA_helped_CSD
+				}
+			}
+			modifier = {
+				add = 20
+				tag = CSD
+				FROM = {
+					has_completed_focus = HM_USA_rec_flo2
+				}
+			}
+			modifier = {
+				add = 25
+				tag = CSA
+				FROM = {
+					has_completed_focus = HM_USA_csa_amnesty
+				}
+			}
+			modifier = {
+				add = 15
+				tag = CSA
+			}
+		}
+		custom_effect_tooltip = HM_USA_join_tt
+		hidden_effect = {
+			FROM = {
+				set_country_flag = HM_USA_reunited
+				country_event = {
+					id = hm_usa.21
+				}
+			}
+			every_owned_state = {
+				add_core_of = USA
+			}
+			FROM = {
+				annex_country = {
+					target = ROOT
+					transfer_troops = yes
+				}
+			}
+		}
+	}
+
+	option = {
+		name = hm_usa.20.b
+		ai_chance = {
+			base = 40
+		}
+		FROM = {
+			country_event = {
+				id = hm_usa.22
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_usa.21
+	title = hm_usa.21.t
+	desc = hm_usa.21.d
+	picture = GFX_report_event_generic_peaceful_annexation
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.21.a
+		add_stability = 0.05
+		add_war_support = 0.05
+		add_political_power = 50
+	}
+
+}
+
+country_event = {
+	id = hm_usa.22
+	title = hm_usa.22.t
+	desc = hm_usa.22.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.22.a
+	}
+
+}
+
+country_event = {
+	id = hm_usa.23
+	title = hm_usa.23.t
+	desc = hm_usa.23.d
+	picture = GFX_report_event_usa_election_generic
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.23.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				add = 30
+				conservative > 0.5
+			}
+		}
+		add_popularity = {
+			ideology = conservative
+			popularity = 0.1
+		}
+		HM_CSA_open_polls = yes
+	}
+
+	option = {
+		name = hm_usa.23.b
+		ai_chance = {
+			base = 50
+		}
+		FROM = {
+			country_event = {
+				id = hm_usa.24
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_usa.24
+	title = hm_usa.24.t
+	desc = hm_usa.24.d
+	picture = GFX_report_event_generic_rally
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.24.a
+	}
+
+}
+
+country_event = {
+	id = hm_usa.12
+	title = hm_usa.12.t
+	desc = hm_usa.12.d
+	picture = GFX_report_event_generic_african_unity
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.12.a
+		if = {
+			limit = {
+				country_exists = BLA
+			}
+			BLA = {
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.15
+				}
+				add_popularity = {
+					ideology = progressive
+					popularity = 0.15
+				}
+				add_popularity = {
+					ideology = fascism
+					popularity = -0.1
+				}
+			}
+		}
+		if = {
+			limit = {
+				country_exists = BLA
+			}
+			reverse_add_opinion_modifier = {
+				target = BLA
+				modifier = HM_USA_friend
+			}
+			add_opinion_modifier = {
+				target = BLA
+				modifier = HM_USA_friend
+			}
+		}
+		add_political_power = 50
+	}
+
+}
+
+country_event = {
+	id = hm_usa.13
+	title = hm_usa.13.t
+	desc = hm_usa.13.d
+	picture = GFX_report_event_generic_rifles
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.13.a
+		if = {
+			limit = {
+				country_exists = FMM
+			}
+			FMM = {
+				add_popularity = {
+					ideology = conservative
+					popularity = 0.1
+				}
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.05
+				}
+			}
+		}
+		if = {
+			limit = {
+				country_exists = FMM
+			}
+			reverse_add_opinion_modifier = {
+				target = FMM
+				modifier = HM_USA_friend
+			}
+			add_opinion_modifier = {
+				target = FMM
+				modifier = HM_USA_friend
+			}
+		}
+		add_political_power = 50
+	}
+
+}
+
+country_event = {
+	id = hm_usa.14
+	title = hm_usa.14.t
+	desc = hm_usa.14.d
+	picture = GFX_report_event_generic_communist_militia
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.14.a
+		if = {
+			limit = {
+				country_exists = CSD
+			}
+			CSD = {
+				add_popularity = {
+					ideology = democratic_socialist
+					popularity = 0.15
+				}
+				add_popularity = {
+					ideology = progressive
+					popularity = 0.05
+				}
+			}
+		}
+		if = {
+			limit = {
+				country_exists = CSD
+			}
+			reverse_add_opinion_modifier = {
+				target = CSD
+				modifier = HM_USA_friend
+			}
+			add_opinion_modifier = {
+				target = CSD
+				modifier = HM_USA_friend
+			}
+		}
+		add_political_power = 50
+	}
+
+}
+
+country_event = {
+	id = hm_usa.15
+	title = hm_usa.15.t
+	desc = hm_usa.15.d
+	picture = GFX_report_event_generic_funeral
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.15.a
+		add_stability = -0.03
+		add_war_support = -0.03
+	}
+
+}
+
+country_event = {
+	id = hm_usa.30
+	title = hm_usa.30.t
+	desc = hm_usa.30.d
+	picture = GFX_report_event_german_speech
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.30.a
+		ai_chance = {
+			base = 100
+		}
+		if = {
+			limit = {
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = HM_faction_template_axis
+				name = HM_axis_faction
+				icon = GFX_faction_logo_axis
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+			}
+			if = {
+				limit = {
+					country_exists = SRF
+					SRF = {
+						is_in_faction = no
+						has_government = national_socialist
+						is_subject = no
+						has_country_flag = HM_SRF_won
+					}
+					NOT = {
+						has_war_with = SRF
+					}
+				}
+				add_to_faction = SRF
+			}
+			if = {
+				limit = {
+					country_exists = GXT
+					GXT = {
+						is_in_faction = no
+						has_government = national_socialist
+						is_subject = no
+					}
+					NOT = {
+						has_war_with = GXT
+					}
+				}
+				add_to_faction = GXT
+			}
+			if = {
+				limit = {
+					country_exists = GER
+					GER = {
+						is_in_faction = no
+						has_government = national_socialist
+						is_subject = no
+					}
+					NOT = {
+						has_war_with = GER
+					}
+				}
+				add_to_faction = GER
+			}
+			if = {
+				limit = {
+					USA = {
+						is_in_faction = no
+					}
+				}
+				add_to_faction = USA
+			}
+			USA = {
+				country_event = {
+					id = hm_usa.31
+				}
+			}
+		}
+	}
+
+	option = {
+		name = hm_usa.30.b
+		ai_chance = {
+			base = 0
+		}
+		USA = {
+			country_event = {
+				id = hm_usa.32
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_usa.31
+	title = hm_usa.31.t
+	desc = hm_usa.31.d
+	picture = GFX_report_event_generic_sign_treaty3
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.31.a
+		add_war_support = 0.10
+		add_political_power = 50
+	}
+
+}
+
+country_event = {
+	id = hm_usa.32
+	title = hm_usa.32.t
+	desc = hm_usa.32.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_usa.32.a
+		add_political_power = 50
+	}
+
+}
+

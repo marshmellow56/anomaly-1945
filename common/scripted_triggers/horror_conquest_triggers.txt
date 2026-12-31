@@ -1,0 +1,1050 @@
+# The conquest rules of Dec 24. Built by dec24/conquest.py
+# an AI nation starts no wars of its own before 1947
+HM_ai_war_date = {
+	hidden_trigger = {
+		OR = {
+			is_ai = no
+			AND = {
+				date > 1946.12.31
+				has_country_flag = HM_ai_turn # handed out by HM_ai_war_turn, a few nations at a time
+			}
+		}
+	}
+}
+# a focus that gives a war goal needs peace
+HM_conquest_ready = {
+	has_war = no
+	HM_ai_war_date = yes
+}
+HM_dealt_ACT = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_ACT_tt
+		OR = { NOT = { country_exists = ACT } ACT = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_ALM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_ALM_tt
+		OR = { NOT = { country_exists = ALM } ALM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_APA = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_APA_tt
+		OR = { NOT = { country_exists = APA } APA = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_APP = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_APP_tt
+		OR = { NOT = { country_exists = APP } APP = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_ARC = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_ARC_tt
+		OR = { NOT = { country_exists = ARC } ARC = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_AZG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_AZG_tt
+		OR = { NOT = { country_exists = AZG } AZG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BCY = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BCY_tt
+		OR = { NOT = { country_exists = BCY } BCY = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BDG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BDG_tt
+		OR = { NOT = { country_exists = BDG } BDG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BFT = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BFT_tt
+		OR = { NOT = { country_exists = BFT } BFT = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BHM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BHM_tt
+		OR = { NOT = { country_exists = BHM } BHM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BLA = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BLA_tt
+		OR = { NOT = { country_exists = BLA } BLA = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BMM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BMM_tt
+		OR = { NOT = { country_exists = BMM } BMM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BNZ = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BNZ_tt
+		OR = { NOT = { country_exists = BNZ } BNZ = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BRG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BRG_tt
+		OR = { NOT = { country_exists = BRG } BRG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BRW = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BRW_tt
+		OR = { NOT = { country_exists = BRW } BRW = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BTW = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BTW_tt
+		OR = { NOT = { country_exists = BTW } BTW = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BUT = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BUT_tt
+		OR = { NOT = { country_exists = BUT } BUT = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_BWK = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BWK_tt
+		OR = { NOT = { country_exists = BWK } BWK = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_CAG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_CAG_tt
+		OR = { NOT = { country_exists = CAG } CAG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_CBR = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_CBR_tt
+		OR = { NOT = { country_exists = CBR } CBR = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_CDN = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_CDN_tt
+		OR = { NOT = { country_exists = CDN } CDN = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_CGW = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_CGW_tt
+		OR = { NOT = { country_exists = CGW } CGW = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_CLA = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_CLA_tt
+		OR = { NOT = { country_exists = CLA } CLA = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_CMN = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_CMN_tt
+		OR = { NOT = { country_exists = CMN } CMN = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_CRB = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_CRB_tt
+		OR = { NOT = { country_exists = CRB } CRB = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_CSA = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_CSA_tt
+		OR = { NOT = { country_exists = CSA } CSA = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_CSD = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_CSD_tt
+		OR = { NOT = { country_exists = CSD } CSD = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_CSN = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_CSN_tt
+		OR = { NOT = { country_exists = CSN } CSN = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_DLC = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_DLC_tt
+		OR = { NOT = { country_exists = DLC } DLC = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_DSR = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_DSR_tt
+		OR = { NOT = { country_exists = DSR } DSR = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_ENG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_ENG_tt
+		OR = { NOT = { country_exists = ENG } ENG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_EYE = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_EYE_tt
+		OR = { NOT = { country_exists = EYE } EYE = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_FAC = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_FAC_tt
+		OR = { NOT = { country_exists = FAC } FAC = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_FGC = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_FGC_tt
+		OR = { NOT = { country_exists = FGC } FGC = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_FHC = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_FHC_tt
+		OR = { NOT = { country_exists = FHC } FHC = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_FHM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_FHM_tt
+		OR = { NOT = { country_exists = FHM } FHM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_FLS = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_FLS_tt
+		OR = { NOT = { country_exists = FLS } FLS = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_FLW = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_FLW_tt
+		OR = { NOT = { country_exists = FLW } FLW = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_FMM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_FMM_tt
+		OR = { NOT = { country_exists = FMM } FMM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_FTN = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_FTN_tt
+		OR = { NOT = { country_exists = FTN } FTN = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_FZN = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_FZN_tt
+		OR = { NOT = { country_exists = FZN } FZN = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_GNT = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_GNT_tt
+		OR = { NOT = { country_exists = GNT } GNT = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_GXT = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_GXT_tt
+		OR = { NOT = { country_exists = GXT } GXT = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_HBM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_HBM_tt
+		OR = { NOT = { country_exists = HBM } HBM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_HCR = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_HCR_tt
+		OR = { NOT = { country_exists = HCR } HCR = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_HDB = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_HDB_tt
+		OR = { NOT = { country_exists = HDB } HDB = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_HDC = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_HDC_tt
+		OR = { NOT = { country_exists = HDC } HDC = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_HLF = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_HLF_tt
+		OR = { NOT = { country_exists = HLF } HLF = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_HWG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_HWG_tt
+		OR = { NOT = { country_exists = HWG } HWG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_IAG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_IAG_tt
+		OR = { NOT = { country_exists = IAG } IAG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_IDG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_IDG_tt
+		OR = { NOT = { country_exists = IDG } IDG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_IPC = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_IPC_tt
+		OR = { NOT = { country_exists = IPC } IPC = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_JDM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_JDM_tt
+		OR = { NOT = { country_exists = JDM } JDM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_JKS = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_JKS_tt
+		OR = { NOT = { country_exists = JKS } JKS = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_JVB = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_JVB_tt
+		OR = { NOT = { country_exists = JVB } JVB = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_KLM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_KLM_tt
+		OR = { NOT = { country_exists = KLM } KLM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_KWS = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_KWS_tt
+		OR = { NOT = { country_exists = KWS } KWS = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_LAK = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_LAK_tt
+		OR = { NOT = { country_exists = LAK } LAK = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_LAL = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_LAL_tt
+		OR = { NOT = { country_exists = LAL } LAL = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_LHP = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_LHP_tt
+		OR = { NOT = { country_exists = LHP } LHP = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_LLO = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_LLO_tt
+		OR = { NOT = { country_exists = LLO } LLO = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_LMU = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_LMU_tt
+		OR = { NOT = { country_exists = LMU } LMU = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_LOU = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_LOU_tt
+		OR = { NOT = { country_exists = LOU } LOU = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_LWM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_LWM_tt
+		OR = { NOT = { country_exists = LWM } LWM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_MBR = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_MBR_tt
+		OR = { NOT = { country_exists = MBR } MBR = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_MEX = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_MEX_tt
+		OR = { NOT = { country_exists = MEX } MEX = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_MNG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_MNG_tt
+		OR = { NOT = { country_exists = MNG } MNG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_MOG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_MOG_tt
+		OR = { NOT = { country_exists = MOG } MOG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_MTG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_MTG_tt
+		OR = { NOT = { country_exists = MTG } MTG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_MTL = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_MTL_tt
+		OR = { NOT = { country_exists = MTL } MTL = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_MTM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_MTM_tt
+		OR = { NOT = { country_exists = MTM } MTM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_MTN = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_MTN_tt
+		OR = { NOT = { country_exists = MTN } MTN = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_NBG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_NBG_tt
+		OR = { NOT = { country_exists = NBG } NBG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_NDG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_NDG_tt
+		OR = { NOT = { country_exists = NDG } NDG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_NDW = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_NDW_tt
+		OR = { NOT = { country_exists = NDW } NDW = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_NGD = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_NGD_tt
+		OR = { NOT = { country_exists = NGD } NGD = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_NMX = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_NMX_tt
+		OR = { NOT = { country_exists = NMX } NMX = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_NVG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_NVG_tt
+		OR = { NOT = { country_exists = NVG } NVG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_OCV = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_OCV_tt
+		OR = { NOT = { country_exists = OCV } OCV = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_OHB = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_OHB_tt
+		OR = { NOT = { country_exists = OHB } OHB = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_OJV = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_OJV_tt
+		OR = { NOT = { country_exists = OJV } OJV = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_OKB = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_OKB_tt
+		OR = { NOT = { country_exists = OKB } OKB = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_OKG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_OKG_tt
+		OR = { NOT = { country_exists = OKG } OKG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_ORG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_ORG_tt
+		OR = { NOT = { country_exists = ORG } ORG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_OZV = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_OZV_tt
+		OR = { NOT = { country_exists = OZV } OZV = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_PAF = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_PAF_tt
+		OR = { NOT = { country_exists = PAF } PAF = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_PHR = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_PHR_tt
+		OR = { NOT = { country_exists = PHR } PHR = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_PLV = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_PLV_tt
+		OR = { NOT = { country_exists = PLV } PLV = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_PVR = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_PVR_tt
+		OR = { NOT = { country_exists = PVR } PVR = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_RGR = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_RGR_tt
+		OR = { NOT = { country_exists = RGR } RGR = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_RMG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_RMG_tt
+		OR = { NOT = { country_exists = RMG } RMG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_ROW = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_ROW_tt
+		OR = { NOT = { country_exists = ROW } ROW = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_RPE = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_RPE_tt
+		OR = { NOT = { country_exists = RPE } RPE = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_RRB = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_RRB_tt
+		OR = { NOT = { country_exists = RRB } RRB = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_RRG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_RRG_tt
+		OR = { NOT = { country_exists = RRG } RRG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_RRV = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_RRV_tt
+		OR = { NOT = { country_exists = RRV } RRV = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_RSA = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_RSA_tt
+		OR = { NOT = { country_exists = RSA } RSA = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_RSW = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_RSW_tt
+		OR = { NOT = { country_exists = RSW } RSW = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SCG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SCG_tt
+		OR = { NOT = { country_exists = SCG } SCG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SDG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SDG_tt
+		OR = { NOT = { country_exists = SDG } SDG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SHC = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SHC_tt
+		OR = { NOT = { country_exists = SHC } SHC = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SHR = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SHR_tt
+		OR = { NOT = { country_exists = SHR } SHR = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SKA = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SKA_tt
+		OR = { NOT = { country_exists = SKA } SKA = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SLF = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SLF_tt
+		OR = { NOT = { country_exists = SLF } SLF = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SLP = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SLP_tt
+		OR = { NOT = { country_exists = SLP } SLP = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SNQ = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SNQ_tt
+		OR = { NOT = { country_exists = SNQ } SNQ = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SOV = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SOV_tt
+		OR = { NOT = { country_exists = SOV } SOV = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SPT = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SPT_tt
+		OR = { NOT = { country_exists = SPT } SPT = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_SRF = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_SRF_tt
+		OR = { NOT = { country_exists = SRF } SRF = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_TBR = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_TBR_tt
+		OR = { NOT = { country_exists = TBR } TBR = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_TCX = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_TCX_tt
+		OR = { NOT = { country_exists = TCX } TCX = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_TEX = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_TEX_tt
+		OR = { NOT = { country_exists = TEX } TEX = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_THB = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_THB_tt
+		OR = { NOT = { country_exists = THB } THB = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_TMD = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_TMD_tt
+		OR = { NOT = { country_exists = TMD } TMD = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_TNN = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_TNN_tt
+		OR = { NOT = { country_exists = TNN } TNN = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_UMC = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_UMC_tt
+		OR = { NOT = { country_exists = UMC } UMC = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_USA = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_USA_tt
+		OR = { NOT = { country_exists = USA } USA = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_VDU = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_VDU_tt
+		OR = { NOT = { country_exists = VDU } VDU = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_VLL = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_VLL_tt
+		OR = { NOT = { country_exists = VLL } VLL = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_VMV = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_VMV_tt
+		OR = { NOT = { country_exists = VMV } VMV = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_WAG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_WAG_tt
+		OR = { NOT = { country_exists = WAG } WAG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_WLD = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_WLD_tt
+		OR = { NOT = { country_exists = WLD } WLD = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_WLV = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_WLV_tt
+		OR = { NOT = { country_exists = WLV } WLV = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_WSG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_WSG_tt
+		OR = { NOT = { country_exists = WSG } WSG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_WVC = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_WVC_tt
+		OR = { NOT = { country_exists = WVC } WVC = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_WYG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_WYG_tt
+		OR = { NOT = { country_exists = WYG } WYG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_YKM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_YKM_tt
+		OR = { NOT = { country_exists = YKM } YKM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_YVM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_YVM_tt
+		OR = { NOT = { country_exists = YVM } YVM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_border = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_border_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_border = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_ARC_ar_home = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_ARC_ar_home_tt
+		NOT = { any_other_country = { any_owned_state = { OR = { state = 28 state = 105 state = 135 state = 185 state = 186 state = 187 state = 188 state = 189 state = 190 state = 232 state = 228 state = 229 state = 230 state = 231 state = 238 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_ARC_ca_offer = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_ARC_ca_offer_tt
+		NOT = { any_other_country = { is_subject = no any_owned_state = { OR = { state = 54 state = 98 state = 99 state = 195 state = 196 state = 197 state = 198 state = 109 state = 100 state = 108 state = 212 state = 213 state = 214 state = 215 state = 216 state = 217 state = 218 state = 219 state = 220 state = 221 state = 222 state = 223 state = 224 state = 225 state = 226 state = 227 state = 199 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_ARC_cr_all = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_ARC_cr_all_tt
+		NOT = { any_other_country = { any_owned_state = { OR = { state = 24 state = 29 state = 31 state = 32 state = 33 state = 38 state = 44 state = 46 state = 47 state = 49 state = 52 state = 56 state = 57 state = 59 state = 61 state = 63 state = 67 state = 68 state = 70 state = 96 state = 102 state = 103 state = 104 state = 110 state = 111 state = 112 state = 113 state = 114 state = 115 state = 116 state = 129 state = 130 state = 131 state = 132 state = 133 state = 134 state = 137 state = 138 state = 139 state = 143 state = 144 state = 145 state = 146 state = 147 state = 148 state = 149 state = 150 state = 151 state = 152 state = 153 state = 154 state = 155 state = 156 state = 157 state = 158 state = 159 state = 160 state = 161 state = 162 state = 163 state = 164 state = 165 state = 166 state = 167 state = 168 state = 169 state = 170 state = 171 state = 172 state = 173 state = 174 state = 175 state = 176 state = 177 state = 178 state = 179 state = 180 state = 181 state = 182 state = 183 state = 200 state = 201 state = 202 state = 203 state = 204 state = 205 state = 206 state = 207 state = 208 state = 239 state = 240 state = 241 state = 247 state = 248 state = 249 state = 250 state = 251 state = 252 state = 253 state = 254 state = 255 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_ARC_cr_far_war = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_ARC_cr_far_war_tt
+		NOT = { any_other_country = { any_owned_state = { OR = { state = 2 state = 97 state = 6 state = 17 state = 8 state = 18 state = 20 state = 19 state = 106 state = 21 state = 256 state = 257 state = 258 state = 259 state = 260 state = 261 state = 262 state = 263 state = 72 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_ARC_nw_offer = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_ARC_nw_offer_tt
+		NOT = { any_other_country = { is_subject = no any_owned_state = { OR = { state = 41 state = 28 state = 135 state = 190 state = 187 state = 186 state = 188 state = 189 state = 191 state = 193 state = 194 state = 210 state = 211 state = 136 state = 192 state = 185 state = 228 state = 229 state = 230 state = 233 state = 234 state = 235 state = 236 state = 237 state = 238 state = 242 state = 243 state = 244 state = 245 state = 246 state = 209 state = 209 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_BWK_vc_offer = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_BWK_vc_offer_tt
+		NOT = { any_other_country = { is_subject = no any_owned_state = { OR = { state = 220 state = 221 state = 223 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_BWK_wc_all = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_BWK_wc_all_tt
+		NOT = { any_other_country = { any_owned_state = { OR = { state = 54 state = 98 state = 99 state = 195 state = 196 state = 197 state = 198 state = 109 state = 100 state = 108 state = 212 state = 213 state = 214 state = 215 state = 216 state = 217 state = 218 state = 219 state = 220 state = 221 state = 222 state = 223 state = 224 state = 225 state = 226 state = 227 state = 41 state = 28 state = 135 state = 105 state = 190 state = 187 state = 186 state = 188 state = 189 state = 191 state = 193 state = 194 state = 210 state = 211 state = 136 state = 192 state = 185 state = 228 state = 229 state = 230 state = 231 state = 232 state = 233 state = 234 state = 235 state = 236 state = 237 state = 238 state = 242 state = 243 state = 244 state = 245 state = 246 state = 209 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_ENG_q_war = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_ENG_q_war_tt
+		NOT = { any_other_country = { any_owned_state = { state = 13 } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_HOR_ks_offer = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_HOR_ks_offer_tt
+		NOT = { any_other_country = { is_subject = no any_owned_state = { OR = { state = 70 state = 152 state = 137 state = 155 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_HOR_nb_offer = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_HOR_nb_offer_tt
+		NOT = { any_other_country = { is_subject = no any_owned_state = { OR = { state = 57 state = 139 state = 177 state = 138 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_LHP_mx_war = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_LHP_mx_war_tt
+		NOT = { any_other_country = { any_owned_state = { OR = { state = 261 state = 257 state = 256 state = 258 state = 259 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_LHP_tx_offer = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_LHP_tx_offer_tt
+		NOT = { any_other_country = { is_subject = no any_owned_state = { OR = { state = 38 state = 247 state = 248 state = 249 state = 250 state = 251 state = 252 state = 253 state = 254 state = 255 state = 96 state = 103 state = 104 state = 116 state = 129 state = 143 state = 144 state = 145 state = 146 state = 147 state = 148 state = 149 state = 150 state = 151 state = 200 state = 239 state = 240 state = 241 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_SOV_p2_coast = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_SOV_p2_coast_tt
+		NOT = { any_other_country = { any_owned_state = { OR = { state = 54 state = 98 state = 99 state = 195 state = 196 state = 197 state = 198 state = 109 state = 100 state = 108 state = 212 state = 213 state = 214 state = 215 state = 216 state = 217 state = 218 state = 219 state = 220 state = 221 state = 222 state = 223 state = 224 state = 225 state = 226 state = 227 state = 41 state = 28 state = 135 state = 105 state = 190 state = 187 state = 186 state = 188 state = 189 state = 191 state = 193 state = 194 state = 210 state = 211 state = 136 state = 192 state = 185 state = 228 state = 229 state = 230 state = 231 state = 232 state = 233 state = 234 state = 235 state = 236 state = 237 state = 238 state = 242 state = 243 state = 244 state = 245 state = 246 state = 209 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_by_WLV_p2_whole = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_by_WLV_p2_whole_tt
+		NOT = { any_other_country = { any_owned_state = { OR = { state = 54 state = 98 state = 99 state = 195 state = 196 state = 197 state = 198 state = 109 state = 100 state = 108 state = 212 state = 213 state = 214 state = 215 state = 216 state = 217 state = 218 state = 219 state = 220 state = 221 state = 222 state = 223 state = 224 state = 225 state = 226 state = 227 state = 41 state = 28 state = 135 state = 105 state = 190 state = 187 state = 186 state = 188 state = 189 state = 191 state = 193 state = 194 state = 210 state = 211 state = 136 state = 192 state = 185 state = 228 state = 229 state = 230 state = 231 state = 232 state = 233 state = 234 state = 235 state = 236 state = 237 state = 238 state = 242 state = 243 state = 244 state = 245 state = 246 state = 209 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_calif = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_calif_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_calif = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_coast = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_coast_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_coast = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_desert = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_desert_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_desert = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_florida = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_florida_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_florida = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_mexico = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_mexico_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_mexico = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_midwest = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_midwest_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_midwest = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_mountain = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_mountain_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_mountain = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_northeast = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_northeast_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_northeast = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_plains = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_plains_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_plains = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_az = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_az_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_az = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_ia = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_ia_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_ia = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_id = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_id_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_id = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_ks = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_ks_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_ks = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_mn = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_mn_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_mn = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_mo = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_mo_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_mo = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_mt = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_mt_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_mt = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_nd = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_nd_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_nd = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_ne = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_ne_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_ne = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_nm = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_nm_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_nm = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_nv = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_nv_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_nv = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_ok = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_ok_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_ok = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_or = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_or_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_or = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_sd = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_sd_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_sd = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_ut = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_ut_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_ut = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_wa = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_wa_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_wa = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_s_wy = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_s_wy_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_s_wy = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_south = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_south_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_south = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_texas = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_texas_tt
+		NOT = { any_other_country = { any_owned_state = { HM_region_texas = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_texas_anomalies = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_texas_anomalies_tt
+		NOT = { any_other_country = { has_government = anomalous any_owned_state = { HM_region_texas = yes } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+	}
+}

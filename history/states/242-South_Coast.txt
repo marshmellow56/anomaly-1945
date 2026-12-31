@@ -1,0 +1,31 @@
+state={
+	id=242
+	name="STATE_242"
+	resources={
+		coal=6
+	}
+
+	history={
+		owner = CBL
+		add_core_of = CBL
+		add_claim_by = ORG
+		victory_points = { 5831 5 }
+		victory_points = { 7136 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			5831 = {
+				naval_base = 2
+			}
+		}
+	}
+
+	provinces={
+		1978 5831 7027 7084 7114 7136 
+	}
+	manpower=48000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

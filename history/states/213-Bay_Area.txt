@@ -1,0 +1,27 @@
+state={
+	id=213
+	name="STATE_213"
+	resources={
+		steel=4
+		oil=6
+	}
+
+	history={
+		owner = IPC
+		add_core_of = IPC
+		victory_points = { 7578 3 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 4
+			arms_factory = 3
+			air_base = 2
+		}
+	}
+
+	provinces={
+		668 865 881 1749 1880 3411 7547 7578 7612 7667 7690 
+	}
+	manpower=380000
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

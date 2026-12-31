@@ -1,0 +1,16 @@
+# Meters over the decisions of RSA. Built by kit/kbars.py
+scripted_gui = {
+	HM_RSA_coast_ui = {
+		context_type = decision_category
+		window_name = "HM_RSA_coast_ui_window"
+
+		properties = {
+			bar_partisans = {
+				frame = HM_RSA_bar_partisans
+			}
+			bar_ss = {
+				frame = HM_RSA_bar_ss
+			}
+		}
+	}
+}

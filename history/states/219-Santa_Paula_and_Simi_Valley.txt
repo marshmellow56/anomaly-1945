@@ -1,0 +1,32 @@
+state={
+	id=219
+	name="STATE_219"
+	resources={
+		oil=10
+		tungsten=2
+	}
+
+	history={
+		owner = BWK
+		add_core_of = BWK
+		victory_points = { 7970 8 }
+		victory_points = { 2416 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 3
+			air_base = 2
+			anti_air_building = 1
+			7970 = {
+				occult_facility = 1 # horror
+			}
+		}
+	}
+
+	provinces={
+		2416 7970 
+	}
+	manpower=90000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,1100 @@
+# The Confederate overhaul. Built by csa/build_csa.py
+add_namespace = hm_csa
+country_event = {
+	id = hm_csa.21
+	title = hm_csa.21.t
+	desc = hm_csa.21.d
+	picture = GFX_report_event_generic_army
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_phase1
+				NOT = {
+					has_active_mission = HM_CSA_war_tick
+				}
+			}
+			activate_mission = HM_CSA_war_tick
+		}
+	}
+
+	option = {
+		name = hm_csa.21.a
+		ai_chance = {
+			base = 40
+		}
+		add_political_power = -25
+		custom_effect_tooltip = HM_CSA_army_down5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_army = -5
+			}
+			clamp_variable = {
+				var = HM_CSA_army
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_csa.21.b
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_CSA_army_up4_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_army = 4
+			}
+			clamp_variable = {
+				var = HM_CSA_army
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_csa.22
+	title = hm_csa.22.t
+	desc = hm_csa.22.d
+	picture = GFX_report_event_american_hunger_march
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_phase1
+				NOT = {
+					has_active_mission = HM_CSA_war_tick
+				}
+			}
+			activate_mission = HM_CSA_war_tick
+		}
+	}
+
+	option = {
+		name = hm_csa.22.a
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = HM_CSA_people_down5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_people = -5
+			}
+			clamp_variable = {
+				var = HM_CSA_people
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_CSA_army_up3_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_army = 3
+			}
+			clamp_variable = {
+				var = HM_CSA_army
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_csa.22.b
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = HM_CSA_people_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_people = 5
+			}
+			clamp_variable = {
+				var = HM_CSA_people
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_CSA_army_down3_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_army = -3
+			}
+			clamp_variable = {
+				var = HM_CSA_army
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_csa.23
+	title = hm_csa.23.t
+	desc = hm_csa.23.d
+	picture = GFX_report_event_generic_rally
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_phase1
+				NOT = {
+					has_active_mission = HM_CSA_war_tick
+				}
+			}
+			activate_mission = HM_CSA_war_tick
+		}
+	}
+
+	option = {
+		name = hm_csa.23.a
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_CSA_people_down5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_people = -5
+			}
+			clamp_variable = {
+				var = HM_CSA_people
+				min = 0
+				max = 100
+			}
+		}
+		add_stability = -0.02
+	}
+
+	option = {
+		name = hm_csa.23.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_CSA_people_up6_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_people = 6
+			}
+			clamp_variable = {
+				var = HM_CSA_people
+				min = 0
+				max = 100
+			}
+		}
+		custom_effect_tooltip = HM_CSA_army_down2_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_army = -2
+			}
+			clamp_variable = {
+				var = HM_CSA_army
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_csa.24
+	title = hm_csa.24.t
+	desc = hm_csa.24.d
+	picture = GFX_report_event_german_volunteers
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_phase1
+				NOT = {
+					has_active_mission = HM_CSA_war_tick
+				}
+			}
+			activate_mission = HM_CSA_war_tick
+		}
+	}
+
+	option = {
+		name = hm_csa.24.a
+		ai_chance = {
+			base = 50
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 800
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment_1
+			amount = 100
+		}
+		custom_effect_tooltip = HM_CSA_reich_up7_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_reich = 7
+			}
+			clamp_variable = {
+				var = HM_CSA_reich
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+	option = {
+		name = hm_csa.24.b
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = HM_CSA_army_up2_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_CSA_army = 2
+			}
+			clamp_variable = {
+				var = HM_CSA_army
+				min = 0
+				max = 100
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_csa.10
+	title = hm_csa.10.t
+	desc = hm_csa.10.d
+	picture = GFX_report_event_generic_battle
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.10.a
+	}
+
+}
+
+country_event = {
+	id = hm_csa.1
+	title = hm_csa.1.t
+	desc = hm_csa.1.d
+	picture = GFX_report_event_usa_macarthur_speech
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.1.a
+		HM_CSA_takeover_army = yes
+	}
+
+}
+
+country_event = {
+	id = hm_csa.2
+	title = hm_csa.2.t
+	desc = hm_csa.2.d
+	picture = GFX_report_event_generic_rally2
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.2.a
+		HM_CSA_takeover_klan = yes
+	}
+
+}
+
+country_event = {
+	id = hm_csa.3
+	title = hm_csa.3.t
+	desc = hm_csa.3.d
+	picture = GFX_report_event_german_parade_paris
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.3.a
+		HM_CSA_takeover_nazi = yes
+	}
+
+}
+
+country_event = {
+	id = hm_csa.4
+	title = hm_csa.4.t
+	desc = hm_csa.4.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.4.a
+		trigger = {
+			NOT = {
+				has_country_flag = HM_CSA_promised_vote
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+		HM_CSA_takeover_emergency = yes
+	}
+
+	option = {
+		name = hm_csa.4.b
+		ai_chance = {
+			base = 50
+		}
+		HM_CSA_start_campaign = yes
+	}
+
+}
+
+country_event = {
+	id = hm_csa.5
+	title = hm_csa.5.t
+	desc = hm_csa.5.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.5.a
+		custom_effect_tooltip = HM_CSA_devil_tt
+		hidden_effect = {
+			HM_CSA_devil_peace = yes
+		}
+		HM_CSA_takeover_devil = yes
+	}
+
+}
+
+country_event = {
+	id = hm_csa.7
+	title = hm_csa.7.t
+	desc = hm_csa.7.d
+	picture = GFX_report_event_generic_army
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.7.a
+	}
+
+}
+
+country_event = {
+	id = hm_csa.8
+	title = hm_csa.8.t
+	desc = hm_csa.8.d
+	picture = GFX_report_event_generic_rally
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.8.a
+	}
+
+}
+
+country_event = {
+	id = hm_csa.9
+	title = hm_csa.9.t
+	desc = hm_csa.9.d
+	picture = GFX_report_event_german_volunteers
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.9.a
+	}
+
+}
+
+country_event = {
+	id = hm_csa.6
+	title = hm_csa.6.t
+	desc = hm_csa.6.d
+	picture = GFX_report_event_usa_election_generic
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.6.a
+		add_stability = 0.05
+	}
+
+}
+
+country_event = {
+	id = hm_csa.40
+	title = hm_csa.40.t
+	desc = hm_csa.40.d
+	picture = GFX_report_event_generic_stock_traders
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.40.a
+		HM_CSA_takeover_gold = yes
+	}
+
+}
+
+country_event = {
+	id = hm_csa.41
+	title = hm_csa.41.t
+	desc = hm_csa.41.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.41.a
+		ai_chance = {
+			base = 40
+		}
+		HM_CSA_takeover_baal = yes
+	}
+
+	option = {
+		name = hm_csa.41.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				add = 30
+				OR = {
+					fundamentalist > 0.09
+					has_completed_focus = HM_CSA_kl_revival
+				}
+			}
+		}
+		HM_CSA_takeover_pillar = yes
+	}
+
+}
+
+country_event = {
+	id = hm_csa.42
+	title = hm_csa.42.t
+	desc = hm_csa.42.d
+	picture = GFX_report_event_generic_communist_militia
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.42.a
+		HM_CSA_takeover_red = yes
+	}
+
+}
+
+country_event = {
+	id = hm_csa.43
+	title = hm_csa.43.t
+	desc = hm_csa.43.d
+	picture = GFX_report_event_generic_strike
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.43.a
+		HM_CSA_takeover_anarchy = yes
+	}
+
+}
+
+country_event = {
+	id = hm_csa.44
+	title = hm_csa.44.t
+	desc = hm_csa.44.d
+	picture = GFX_report_event_generic_parliament
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.44.a
+		HM_CSA_takeover_lib = yes
+	}
+
+}
+
+country_event = {
+	id = hm_csa.50
+	title = hm_csa.50.t
+	desc = hm_csa.50.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.50.a
+		add_war_support = 0.10
+	}
+
+}
+
+country_event = {
+	id = hm_csa.76
+	title = hm_csa.76.t
+	desc = hm_csa.76.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.76.a
+		ai_chance = {
+			base = 75
+			modifier = {
+				factor = 0
+				has_war_with = FROM
+			}
+		}
+		custom_effect_tooltip = HM_CSA_union_tt
+		hidden_effect = {
+			FROM = {
+				every_owned_state = {
+					add_core_of = USA
+				}
+			}
+			annex_country = {
+				target = FROM
+				transfer_troops = yes
+			}
+			country_event = {
+				id = hm_usa.21
+			}
+		}
+	}
+
+	option = {
+		name = hm_csa.76.b
+		ai_chance = {
+			base = 25
+		}
+		FROM = {
+			country_event = {
+				id = hm_csa.77
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_csa.77
+	title = hm_csa.77.t
+	desc = hm_csa.77.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.77.a
+	}
+
+}
+
+country_event = {
+	id = hm_csa.70
+	title = hm_csa.70.t
+	desc = hm_csa.70.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.70.a
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_completed_focus = HM_FMM_un_path
+					AND = {
+						NOT = {
+							has_completed_focus = HM_FMM_dx_path
+						}
+						USA = {
+							has_country_flag = HM_USA_helped_FMM
+						}
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_ai = yes
+			}
+			FROM = {
+				annex_country = {
+					target = ROOT
+					transfer_troops = yes
+				}
+			}
+		}
+		else = {
+			FROM = {
+				puppet = ROOT
+			}
+		}
+	}
+
+	option = {
+		name = hm_csa.70.b
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 100
+				OR = {
+					has_completed_focus = HM_FMM_un_path
+					AND = {
+						NOT = {
+							has_completed_focus = HM_FMM_dx_path
+						}
+						USA = {
+							has_country_flag = HM_USA_helped_FMM
+						}
+					}
+				}
+			}
+		}
+		FROM = {
+			country_event = {
+				id = hm_csa.72
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_csa.72
+	title = hm_csa.72.t
+	desc = hm_csa.72.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.72.a
+	}
+
+}
+
+country_event = {
+	id = hm_csa.71
+	title = hm_csa.71.t
+	desc = hm_csa.71.d
+	picture = GFX_report_event_german_speech
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.71.a
+		ai_chance = {
+			base = 80
+		}
+		if = {
+			limit = {
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = HM_faction_template_axis
+				name = HM_axis_faction
+				icon = GFX_faction_logo_axis
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+			}
+			add_to_faction = FROM
+		}
+		FROM = {
+			country_event = {
+				id = hm_csa.73
+			}
+		}
+	}
+
+	option = {
+		name = hm_csa.71.b
+		ai_chance = {
+			base = 20
+		}
+		FROM = {
+			country_event = {
+				id = hm_csa.74
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_csa.73
+	title = hm_csa.73.t
+	desc = hm_csa.73.d
+	picture = GFX_report_event_generic_sign_treaty3
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.73.a
+		if = {
+			limit = {
+				has_idea = HM_CSA_axis_collab
+			}
+			swap_ideas = {
+				remove_idea = HM_CSA_axis_collab
+				add_idea = HM_CSA_axis_partner_idea
+			}
+		}
+		else = {
+			add_ideas = HM_CSA_axis_partner_idea
+		}
+		add_war_support = 0.05
+	}
+
+}
+
+country_event = {
+	id = hm_csa.74
+	title = hm_csa.74.t
+	desc = hm_csa.74.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.74.a
+		add_war_support = 0.05
+	}
+
+}
+
+country_event = {
+	id = hm_csa.75
+	title = hm_csa.75.t
+	desc = hm_csa.75.d
+	picture = GFX_report_event_german_speech
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.75.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				add = 40
+				has_government = fascism
+			}
+		}
+		FROM = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = HM_faction_template_axis
+					name = HM_axis_faction
+					icon = GFX_faction_logo_axis
+				}
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+				}
+				add_to_faction = ROOT
+			}
+		}
+		if = {
+			limit = {
+				has_idea = HM_CSA_axis_collab
+			}
+			swap_ideas = {
+				remove_idea = HM_CSA_axis_collab
+				add_idea = HM_CSA_axis_partner_idea
+			}
+		}
+		else = {
+			add_ideas = HM_CSA_axis_partner_idea
+		}
+	}
+
+	option = {
+		name = hm_csa.75.b
+		ai_chance = {
+			base = 50
+		}
+		add_war_support = 0.05
+	}
+
+}
+
+country_event = {
+	id = hm_csa.80
+	title = hm_csa.80.t
+	desc = hm_csa.80.d
+	picture = GFX_report_event_generic_battle
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_bw_on_62
+			}
+			clr_country_flag = HM_CSA_bw_on_62
+			set_country_flag = HM_CSA_bw_won_62
+			62 = {
+				save_event_target_as = HM_CSA_bw_state
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			transfer_state = 62
+			62 = {
+				add_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_bw_on_90
+			}
+			clr_country_flag = HM_CSA_bw_on_90
+			set_country_flag = HM_CSA_bw_won_90
+			90 = {
+				save_event_target_as = HM_CSA_bw_state
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			transfer_state = 90
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_bw_on_118
+			}
+			clr_country_flag = HM_CSA_bw_on_118
+			set_country_flag = HM_CSA_bw_won_118
+			118 = {
+				save_event_target_as = HM_CSA_bw_state
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			transfer_state = 118
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_bw_on_120
+			}
+			clr_country_flag = HM_CSA_bw_on_120
+			set_country_flag = HM_CSA_bw_won_120
+			120 = {
+				save_event_target_as = HM_CSA_bw_state
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			transfer_state = 120
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_bw_on_89
+			}
+			clr_country_flag = HM_CSA_bw_on_89
+			set_country_flag = HM_CSA_bw_won_89
+			89 = {
+				save_event_target_as = HM_CSA_bw_state
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			transfer_state = 89
+			89 = {
+				add_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_bw_on_119
+			}
+			clr_country_flag = HM_CSA_bw_on_119
+			set_country_flag = HM_CSA_bw_won_119
+			119 = {
+				save_event_target_as = HM_CSA_bw_state
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			transfer_state = 119
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_CSA_bw_on_88
+			}
+			clr_country_flag = HM_CSA_bw_on_88
+			set_country_flag = HM_CSA_bw_won_88
+			88 = {
+				save_event_target_as = HM_CSA_bw_state
+				set_state_flag = HM_CSA_bw_spoils
+			}
+			transfer_state = 88
+			88 = {
+				add_core_of = ROOT
+			}
+		}
+	}
+
+	option = {
+		name = hm_csa.80.a
+		add_war_support = 0.03
+	}
+
+}
+
+country_event = {
+	id = hm_csa.81
+	title = hm_csa.81.t
+	desc = hm_csa.81.d
+	picture = GFX_report_event_dead_soldiers
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		clr_country_flag = HM_CSA_bw_on_62
+		clr_country_flag = HM_CSA_bw_on_90
+		clr_country_flag = HM_CSA_bw_on_118
+		clr_country_flag = HM_CSA_bw_on_120
+		clr_country_flag = HM_CSA_bw_on_89
+		clr_country_flag = HM_CSA_bw_on_119
+		clr_country_flag = HM_CSA_bw_on_88
+	}
+
+	option = {
+		name = hm_csa.81.a
+		add_war_support = -0.03
+	}
+
+}
+
+country_event = {
+	id = hm_csa.82
+	title = hm_csa.82.t
+	desc = hm_csa.82.d
+	picture = GFX_report_event_generic_defensive_preparations
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		clr_country_flag = HM_CSA_bw_on_62
+		clr_country_flag = HM_CSA_bw_on_90
+		clr_country_flag = HM_CSA_bw_on_118
+		clr_country_flag = HM_CSA_bw_on_120
+		clr_country_flag = HM_CSA_bw_on_89
+		clr_country_flag = HM_CSA_bw_on_119
+		clr_country_flag = HM_CSA_bw_on_88
+	}
+
+	option = {
+		name = hm_csa.82.a
+	}
+
+}
+
+country_event = {
+	id = hm_csa.83
+	title = hm_csa.83.t
+	desc = hm_csa.83.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = no
+	is_triggered_only = yes
+	hidden = yes
+	option = {
+		name = hm_csa.83.a
+		if = {
+			limit = {
+				has_template = "Border Garrison"
+			}
+			delete_unit_template_and_units = {
+				division_template = "Border Garrison"
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_csa.85
+	title = hm_csa.85.t
+	desc = hm_csa.85.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.85.a
+		ai_chance = {
+			base = 100
+		}
+		FROM = {
+			add_to_faction = ROOT
+		}
+		FROM = {
+			country_event = {
+				id = hm_csa.86
+			}
+		}
+	}
+
+	option = {
+		name = hm_csa.85.b
+		ai_chance = {
+			base = 0
+		}
+		FROM = {
+			country_event = {
+				id = hm_csa.87
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_csa.86
+	title = hm_csa.86.t
+	desc = hm_csa.86.d
+	picture = GFX_report_event_generic_sign_treaty3
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.86.a
+		add_political_power = 25
+	}
+
+}
+
+country_event = {
+	id = hm_csa.87
+	title = hm_csa.87.t
+	desc = hm_csa.87.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.87.a
+	}
+
+}
+
+country_event = {
+	id = hm_csa.84
+	title = hm_csa.84.t
+	desc = hm_csa.84.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csa.84.a
+		add_war_support = 0.05
+		add_stability = 0.05
+	}
+
+}
+

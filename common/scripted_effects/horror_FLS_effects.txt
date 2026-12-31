@@ -1,0 +1,124 @@
+# Fort Lewis overhaul. Built by kit/build_kit.py
+HM_FLS_take_a = {
+	hidden_effect = {
+		clr_country_flag = HM_FLS_path_b
+		clr_country_flag = HM_FLS_path_c
+		set_country_flag = HM_FLS_path_a
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FLS_rule_b_idea
+		}
+		remove_ideas = HM_FLS_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FLS_rule_c_idea
+		}
+		remove_ideas = HM_FLS_rule_c_idea
+	}
+
+	add_ideas = HM_FLS_rule_a_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_FLS_party_ThePostCommander
+		name = HM_FLS_party_ThePostCommander
+	}
+
+}
+
+HM_FLS_take_b = {
+	hidden_effect = {
+		clr_country_flag = HM_FLS_path_a
+		clr_country_flag = HM_FLS_path_c
+		set_country_flag = HM_FLS_path_b
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FLS_rule_a_idea
+		}
+		remove_ideas = HM_FLS_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FLS_rule_c_idea
+		}
+		remove_ideas = HM_FLS_rule_c_idea
+	}
+
+	add_ideas = HM_FLS_rule_b_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_FLS_party_TheTacomaBusinessmen
+		name = HM_FLS_party_TheTacomaBusinessmen
+	}
+
+}
+
+HM_FLS_take_c = {
+	hidden_effect = {
+		clr_country_flag = HM_FLS_path_a
+		clr_country_flag = HM_FLS_path_b
+		set_country_flag = HM_FLS_path_c
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FLS_rule_a_idea
+		}
+		remove_ideas = HM_FLS_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_FLS_rule_b_idea
+		}
+		remove_ideas = HM_FLS_rule_b_idea
+	}
+
+	add_ideas = HM_FLS_rule_c_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_FLS_party_TheGarrisonCouncil
+		name = HM_FLS_party_TheGarrisonCouncil
+	}
+
+}
+

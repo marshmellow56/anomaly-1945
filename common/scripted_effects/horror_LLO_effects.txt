@@ -1,0 +1,138 @@
+# La Llorona overhaul. Built by kit/build_kit.py
+HM_LLO_take_weep = {
+	hidden_effect = {
+		clr_country_flag = HM_LLO_path_candle
+		clr_country_flag = HM_LLO_path_house
+		set_country_flag = HM_LLO_path_weep
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LLO_rule_candle_idea
+		}
+		remove_ideas = HM_LLO_rule_candle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LLO_rule_house_idea
+		}
+		remove_ideas = HM_LLO_rule_house_idea
+	}
+
+	add_ideas = HM_LLO_rule_weep_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_LLO_flood
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_LLO_party_LaLlorona
+		name = HM_LLO_party_LaLlorona
+	}
+
+}
+
+HM_LLO_take_candle = {
+	hidden_effect = {
+		clr_country_flag = HM_LLO_path_weep
+		clr_country_flag = HM_LLO_path_house
+		set_country_flag = HM_LLO_path_candle
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LLO_rule_weep_idea
+		}
+		remove_ideas = HM_LLO_rule_weep_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LLO_rule_house_idea
+		}
+		remove_ideas = HM_LLO_rule_house_idea
+	}
+
+	add_ideas = HM_LLO_rule_candle_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_LLO_mother
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_LLO_party_TheDrownedChildren
+		name = HM_LLO_party_TheDrownedChildren
+	}
+
+}
+
+HM_LLO_take_house = {
+	hidden_effect = {
+		clr_country_flag = HM_LLO_path_weep
+		clr_country_flag = HM_LLO_path_candle
+		set_country_flag = HM_LLO_path_house
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LLO_rule_weep_idea
+		}
+		remove_ideas = HM_LLO_rule_weep_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_LLO_rule_candle_idea
+		}
+		remove_ideas = HM_LLO_rule_candle_idea
+	}
+
+	add_ideas = HM_LLO_rule_house_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_LLO_house
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_LLO_party_TheHidalgosHouse
+		name = HM_LLO_party_TheHidalgosHouse
+	}
+
+	HM_LLO_hidalgo = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = anomalous_rule
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+

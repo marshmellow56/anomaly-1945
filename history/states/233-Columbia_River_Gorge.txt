@@ -1,0 +1,20 @@
+state={
+	id=233
+	name="STATE_233"
+
+	history={
+		owner = ORG
+		add_core_of = ORG
+		victory_points = { 1382 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		632 1382 1473 2260 4434 
+	}
+	manpower=25000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

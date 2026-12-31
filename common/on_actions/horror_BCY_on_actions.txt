@@ -1,0 +1,27 @@
+# The Burning City overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = BCY
+				}
+				BCY = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_BCY_started
+							}
+						}
+						set_country_flag = HM_BCY_started
+						set_variable = {
+							HM_BCY_heat = 10
+						}
+					}
+				}
+			}
+		}
+	}
+
+}
+

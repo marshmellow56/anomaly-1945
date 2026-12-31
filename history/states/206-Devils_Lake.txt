@@ -1,0 +1,26 @@
+state={
+	id=206
+	name="STATE_206"
+	resources={
+		coal=1
+	}
+
+	history={
+		owner = RRV
+		add_core_of = RRV
+		victory_points = { 744 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		473 744 1501 3774 6739 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

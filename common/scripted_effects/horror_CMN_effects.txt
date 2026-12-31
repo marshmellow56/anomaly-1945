@@ -1,0 +1,136 @@
+# Comanche Nation overhaul. Built by kit/build_kit.py
+HM_CMN_take_bands = {
+	hidden_effect = {
+		clr_country_flag = HM_CMN_path_treaty
+		clr_country_flag = HM_CMN_path_moon
+		set_country_flag = HM_CMN_path_bands
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CMN_rule_treaty_idea
+		}
+		remove_ideas = HM_CMN_rule_treaty_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CMN_rule_moon_idea
+		}
+		remove_ideas = HM_CMN_rule_moon_idea
+	}
+
+	add_ideas = HM_CMN_rule_bands_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_CMN_party_TheBandsinCouncil
+		name = HM_CMN_party_TheBandsinCouncil
+	}
+
+}
+
+HM_CMN_take_treaty = {
+	hidden_effect = {
+		clr_country_flag = HM_CMN_path_bands
+		clr_country_flag = HM_CMN_path_moon
+		set_country_flag = HM_CMN_path_treaty
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CMN_rule_bands_idea
+		}
+		remove_ideas = HM_CMN_rule_bands_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CMN_rule_moon_idea
+		}
+		remove_ideas = HM_CMN_rule_moon_idea
+	}
+
+	add_ideas = HM_CMN_rule_treaty_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_CMN_peace
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_CMN_party_TheTreatyParty
+		name = HM_CMN_party_TheTreatyParty
+	}
+
+	promote_character = {
+		character = HM_CMN_amos
+		ideology = conservatism
+	}
+
+}
+
+HM_CMN_take_moon = {
+	hidden_effect = {
+		clr_country_flag = HM_CMN_path_bands
+		clr_country_flag = HM_CMN_path_treaty
+		set_country_flag = HM_CMN_path_moon
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CMN_rule_bands_idea
+		}
+		remove_ideas = HM_CMN_rule_bands_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CMN_rule_treaty_idea
+		}
+		remove_ideas = HM_CMN_rule_treaty_idea
+	}
+
+	add_ideas = HM_CMN_rule_moon_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_CMN_land
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_CMN_party_TheMoonRiders
+		name = HM_CMN_party_TheMoonRiders
+	}
+
+	promote_character = {
+		character = HM_CMN_hollis
+		ideology = despotism
+	}
+
+}
+

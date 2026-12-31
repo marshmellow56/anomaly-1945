@@ -1,0 +1,92 @@
+# The Lake Worth Goatman overhaul. Built by kit/build_kit.py
+characters = {
+	HM_LWM_dottie = {
+		name = HM_LWM_dottie
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_04
+				small = GFX_portrait_generic_europe_female_04_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_LWM_dottie_political_advisor
+			allowed = {
+				original_tag = LWM
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LWM_lodge = {
+		name = HM_LWM_lodge
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_male_16
+				small = GFX_portrait_generic_europe_male_16_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_LWM_lodge_theorist
+			ledger = army
+			allowed = {
+				original_tag = LWM
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LWM_nanny = {
+		name = HM_LWM_nanny
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_4
+				small = GFX_Portrait_USA_Generic_land_4_small
+			}
+		}
+		field_marshal = {
+			traits = { offensive_doctrine }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+}
+

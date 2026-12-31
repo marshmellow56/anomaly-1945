@@ -1,0 +1,25 @@
+state={
+	id=187
+	name="STATE_187"
+	resources={
+		steel=1
+	}
+
+	history={
+		owner = SLP
+		add_core_of = SLP
+		victory_points = { 6812 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		3936 6812 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

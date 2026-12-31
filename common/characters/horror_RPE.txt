@@ -1,0 +1,124 @@
+# Spanish Republic in Exile overhaul. Built by kit/build_kit.py
+characters = {
+	HM_RPE_l1 = {
+		name = HM_RPE_l1
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Europe_Generic_2
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_2
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+			navy = {
+				large = GFX_Portrait_Europe_Generic_2
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RPE_l2 = {
+		name = HM_RPE_l2
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Europe_Generic_3
+				small = GFX_Portrait_Europe_Generic_3_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_3
+				small = GFX_Portrait_Europe_Generic_3_small
+			}
+			navy = {
+				large = GFX_Portrait_Europe_Generic_3
+				small = GFX_Portrait_Europe_Generic_3_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RPE_l3 = {
+		name = HM_RPE_l3
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Europe_Generic_land_3
+				small = GFX_Portrait_Europe_Generic_land_3_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_land_3
+				small = GFX_Portrait_Europe_Generic_land_3_small
+			}
+			navy = {
+				large = GFX_Portrait_Europe_Generic_land_3
+				small = GFX_Portrait_Europe_Generic_land_3_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RPE_l4 = {
+		name = HM_RPE_l4
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Europe_Generic_1
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_1
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+			navy = {
+				large = GFX_Portrait_Europe_Generic_1
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_RPE_l5 = {
+		name = HM_RPE_l5
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Europe_Generic_land_4
+				small = GFX_Portrait_Europe_Generic_land_4_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_land_4
+				small = GFX_Portrait_Europe_Generic_land_4_small
+			}
+			navy = {
+				large = GFX_Portrait_Europe_Generic_land_4
+				small = GFX_Portrait_Europe_Generic_land_4_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+}
+

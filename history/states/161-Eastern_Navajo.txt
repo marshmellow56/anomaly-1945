@@ -1,0 +1,26 @@
+state={
+	id=161
+	name="STATE_161"
+	resources={
+		coal=4
+		oil=2
+	}
+
+	history={
+		owner = DNE
+		add_core_of = DNE
+		victory_points = { 7863 2 }
+		victory_points = { 2144 1 }
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		402 879 1338 2144 2480 4629 4949 7851 7863 7885 7886 
+	}
+	manpower=45000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

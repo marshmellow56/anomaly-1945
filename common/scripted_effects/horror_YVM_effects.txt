@@ -1,0 +1,124 @@
+# Yakima Valley Militia overhaul. Built by kit/build_kit.py
+HM_YVM_take_a = {
+	hidden_effect = {
+		clr_country_flag = HM_YVM_path_b
+		clr_country_flag = HM_YVM_path_c
+		set_country_flag = HM_YVM_path_a
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_YVM_rule_b_idea
+		}
+		remove_ideas = HM_YVM_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_YVM_rule_c_idea
+		}
+		remove_ideas = HM_YVM_rule_c_idea
+	}
+
+	add_ideas = HM_YVM_rule_a_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_YVM_party_TheFruitGrowersCompanies
+		name = HM_YVM_party_TheFruitGrowersCompanies
+	}
+
+}
+
+HM_YVM_take_b = {
+	hidden_effect = {
+		clr_country_flag = HM_YVM_path_a
+		clr_country_flag = HM_YVM_path_c
+		set_country_flag = HM_YVM_path_b
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_YVM_rule_a_idea
+		}
+		remove_ideas = HM_YVM_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_YVM_rule_c_idea
+		}
+		remove_ideas = HM_YVM_rule_c_idea
+	}
+
+	add_ideas = HM_YVM_rule_b_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_YVM_party_TheCountySheriffs
+		name = HM_YVM_party_TheCountySheriffs
+	}
+
+}
+
+HM_YVM_take_c = {
+	hidden_effect = {
+		clr_country_flag = HM_YVM_path_a
+		clr_country_flag = HM_YVM_path_b
+		set_country_flag = HM_YVM_path_c
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_YVM_rule_a_idea
+		}
+		remove_ideas = HM_YVM_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_YVM_rule_b_idea
+		}
+		remove_ideas = HM_YVM_rule_b_idea
+	}
+
+	add_ideas = HM_YVM_rule_c_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_YVM_party_TheHopPickersLeague
+		name = HM_YVM_party_TheHopPickersLeague
+	}
+
+}
+

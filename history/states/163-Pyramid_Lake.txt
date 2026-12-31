@@ -1,0 +1,25 @@
+state={
+	id=163
+	name="STATE_163"
+	resources={
+		tungsten=4
+	}
+
+	history={
+		owner = PAI
+		add_core_of = PAI
+		victory_points = { 5230 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		5230 7437 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

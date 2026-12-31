@@ -1,0 +1,27 @@
+# Oregon State Government overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = ORG
+				}
+				ORG = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_ORG_started
+							}
+						}
+						set_country_flag = HM_ORG_started
+						set_variable = {
+							HM_ORG_timber = 10
+						}
+					}
+				}
+			}
+		}
+	}
+
+}
+

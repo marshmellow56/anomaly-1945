@@ -1,0 +1,1293 @@
+# The Confederate overhaul. Built by csa/build_csa.py
+characters = {
+	HM_CSA_byrd = {
+		name = HM_CSA_byrd
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_byrd
+				small = GFX_portrait_HM_CSA_byrd_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_byrd
+				small = GFX_portrait_HM_CSA_byrd_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_byrd
+				small = GFX_portrait_HM_CSA_byrd_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_thurmond = {
+		name = HM_CSA_thurmond
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_thurmond
+				small = GFX_portrait_HM_CSA_thurmond_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_thurmond
+				small = GFX_portrait_HM_CSA_thurmond_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_thurmond
+				small = GFX_portrait_HM_CSA_thurmond_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_kefauver = {
+		name = HM_CSA_kefauver
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_kefauver
+				small = GFX_portrait_HM_CSA_kefauver_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_kefauver
+				small = GFX_portrait_HM_CSA_kefauver_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_kefauver
+				small = GFX_portrait_HM_CSA_kefauver_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_williams = {
+		name = HM_CSA_williams
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_williams
+				small = GFX_portrait_HM_CSA_williams_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_williams
+				small = GFX_portrait_HM_CSA_williams_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_williams
+				small = GFX_portrait_HM_CSA_williams_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_mitchell = {
+		name = HM_CSA_mitchell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_mitchell
+				small = GFX_portrait_HM_CSA_mitchell_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_mitchell
+				small = GFX_portrait_HM_CSA_mitchell_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_mitchell
+				small = GFX_portrait_HM_CSA_mitchell_small
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_buckner = {
+		name = HM_CSA_buckner
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_buckner
+				small = GFX_portrait_HM_CSA_buckner_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_buckner
+				small = GFX_portrait_HM_CSA_buckner_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_buckner
+				small = GFX_portrait_HM_CSA_buckner_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { politically_connected organisational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CSA_evans = {
+		name = HM_CSA_evans
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_evans
+				small = GFX_portrait_HM_CSA_evans_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_evans
+				small = GFX_portrait_HM_CSA_evans_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_evans
+				small = GFX_portrait_HM_CSA_evans_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_rockwell = {
+		name = HM_CSA_rockwell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_rockwell
+				small = GFX_portrait_HM_CSA_rockwell_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_rockwell
+				small = GFX_portrait_HM_CSA_rockwell_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_rockwell
+				small = GFX_portrait_HM_CSA_rockwell_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_crump = {
+		name = HM_CSA_crump
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_crump
+				small = GFX_portrait_HM_CSA_crump_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_crump
+				small = GFX_portrait_HM_CSA_crump_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_crump
+				small = GFX_portrait_HM_CSA_crump_small
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_jones = {
+		name = HM_CSA_jones
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_jones
+				small = GFX_portrait_HM_CSA_jones_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_jones
+				small = GFX_portrait_HM_CSA_jones_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_jones
+				small = GFX_portrait_HM_CSA_jones_small
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_herndon = {
+		name = HM_CSA_herndon
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_herndon
+				small = GFX_portrait_HM_CSA_herndon_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_herndon
+				small = GFX_portrait_HM_CSA_herndon_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_herndon
+				small = GFX_portrait_HM_CSA_herndon_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_hennacy = {
+		name = HM_CSA_hennacy
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_hennacy
+				small = GFX_portrait_HM_CSA_hennacy_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_hennacy
+				small = GFX_portrait_HM_CSA_hennacy_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_hennacy
+				small = GFX_portrait_HM_CSA_hennacy_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_lane = {
+		name = HM_CSA_lane
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_lane
+				small = GFX_portrait_HM_CSA_lane_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_lane
+				small = GFX_portrait_HM_CSA_lane_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_lane
+				small = GFX_portrait_HM_CSA_lane_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_baal = {
+		name = HM_CSA_baal
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_baal
+				small = GFX_portrait_HM_CSA_baal_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_baal
+				small = GFX_portrait_HM_CSA_baal_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_baal
+				small = GFX_portrait_HM_CSA_baal_small
+			}
+		}
+		country_leader = {
+			ideology = occultism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_devil = {
+		name = HM_CSA_devil
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_devil
+				small = GFX_portrait_HM_CSA_devil_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_devil
+				small = GFX_portrait_HM_CSA_devil_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_devil
+				small = GFX_portrait_HM_CSA_devil_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_CSA_wright = {
+		name = HM_CSA_wright
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_wright
+				small = GFX_portrait_HM_CSA_wright_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_wright
+				small = GFX_portrait_HM_CSA_wright_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_wright
+				small = GFX_portrait_HM_CSA_wright_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CSA_wright_political_advisor
+			allowed = {
+				original_tag = CSA
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 8
+			}
+		}
+	}
+
+	HM_CSA_talmadge = {
+		name = HM_CSA_talmadge
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_talmadge
+				small = GFX_portrait_HM_CSA_talmadge_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_talmadge
+				small = GFX_portrait_HM_CSA_talmadge_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_talmadge
+				small = GFX_portrait_HM_CSA_talmadge_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CSA_talmadge_political_advisor
+			allowed = {
+				original_tag = CSA
+			}
+			available = {
+				NOT = {
+					is_left_wing_ideology = yes
+				}
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_CSA_bilbo = {
+		name = HM_CSA_bilbo
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_bilbo
+				small = GFX_portrait_HM_CSA_bilbo_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_bilbo
+				small = GFX_portrait_HM_CSA_bilbo_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_bilbo
+				small = GFX_portrait_HM_CSA_bilbo_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_CSA_bilbo_political_advisor
+			allowed = {
+				original_tag = CSA
+			}
+			available = {
+				NOT = {
+					is_left_wing_ideology = yes
+				}
+			}
+			traits = { fascist_demagogue }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+
+	HM_CSA_rankin = {
+		name = HM_CSA_rankin
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_rankin
+				small = GFX_portrait_HM_CSA_rankin_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_rankin
+				small = GFX_portrait_HM_CSA_rankin_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_rankin
+				small = GFX_portrait_HM_CSA_rankin_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_CSA_rankin_political_advisor
+			allowed = {
+				original_tag = CSA
+			}
+			traits = { backroom_backstabber }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+
+	HM_CSA_clay = {
+		name = HM_CSA_clay
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_clay
+				small = GFX_portrait_HM_CSA_clay_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_clay
+				small = GFX_portrait_HM_CSA_clay_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_clay
+				small = GFX_portrait_HM_CSA_clay_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CSA_clay_political_advisor
+			allowed = {
+				original_tag = CSA
+			}
+			traits = { armaments_organizer }
+			ai_will_do = {
+				factor = 7
+			}
+		}
+	}
+
+	HM_CSA_graham = {
+		name = HM_CSA_graham
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_graham
+				small = GFX_portrait_HM_CSA_graham_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_graham
+				small = GFX_portrait_HM_CSA_graham_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_graham
+				small = GFX_portrait_HM_CSA_graham_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_CSA_graham_political_advisor
+			allowed = {
+				original_tag = CSA
+			}
+			available = {
+				is_democratic_ideology = yes
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_CSA_horton = {
+		name = HM_CSA_horton
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_horton
+				small = GFX_portrait_HM_CSA_horton_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_horton
+				small = GFX_portrait_HM_CSA_horton_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_horton
+				small = GFX_portrait_HM_CSA_horton_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_CSA_horton_political_advisor
+			allowed = {
+				original_tag = CSA
+			}
+			available = {
+				OR = {
+					is_democratic_ideology = yes
+					is_left_wing_ideology = yes
+				}
+			}
+			traits = { compassionate_gentleman }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CSA_almond = {
+		name = HM_CSA_almond
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_almond
+				small = GFX_portrait_HM_CSA_almond_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_almond
+				small = GFX_portrait_HM_CSA_almond_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_almond
+				small = GFX_portrait_HM_CSA_almond_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_CSA_almond_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			traits = { army_chief_offensive_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer harsh_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	HM_CSA_lear = {
+		name = HM_CSA_lear
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_lear
+				small = GFX_portrait_HM_CSA_lear_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_lear
+				small = GFX_portrait_HM_CSA_lear_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_lear
+				small = GFX_portrait_HM_CSA_lear_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_CSA_lear_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			traits = { army_chief_organizational_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+		corps_commander = {
+			traits = { career_officer trait_cautious }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CSA_walker = {
+		name = HM_CSA_walker
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_walker
+				small = GFX_portrait_HM_CSA_walker_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_walker
+				small = GFX_portrait_HM_CSA_walker_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_walker
+				small = GFX_portrait_HM_CSA_walker_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CSA_walker_high_command
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer trait_reckless }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CSA_hansell = {
+		name = HM_CSA_hansell
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_hansell
+				small = GFX_portrait_HM_CSA_hansell_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_hansell
+				small = GFX_portrait_HM_CSA_hansell_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_hansell
+				small = GFX_portrait_HM_CSA_hansell_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_CSA_hansell_air_chief
+			ledger = air
+			allowed = {
+				original_tag = CSA
+			}
+			traits = { air_chief_reform_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_CSA_mccain = {
+		name = HM_CSA_mccain
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_mccain
+				small = GFX_portrait_HM_CSA_mccain_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_mccain
+				small = GFX_portrait_HM_CSA_mccain_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_mccain
+				small = GFX_portrait_HM_CSA_mccain_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CSA_mccain_high_command
+			ledger = navy
+			allowed = {
+				original_tag = CSA
+			}
+			traits = { navy_carrier_2 }
+			ai_will_do = {
+				factor = 2
+			}
+		}
+		navy_leader = {
+			traits = { carrier_officer air_controller }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CSA_lee = {
+		name = HM_CSA_lee
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_lee
+				small = GFX_portrait_HM_CSA_lee_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_lee
+				small = GFX_portrait_HM_CSA_lee_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_lee
+				small = GFX_portrait_HM_CSA_lee_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = navy_chief
+			idea_token = HM_CSA_lee_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = CSA
+			}
+			traits = { navy_chief_decisive_battle_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		navy_leader = {
+			traits = { cruiser_officer superior_tactician }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CSA_flauros = {
+		name = HM_CSA_flauros
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_flauros
+				small = GFX_portrait_HM_CSA_flauros_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_flauros
+				small = GFX_portrait_HM_CSA_flauros_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_flauros
+				small = GFX_portrait_HM_CSA_flauros_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_CSA_flauros_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_CSA_2ic_need_flauros_tt
+					has_country_flag = HM_CSA_2ic_flauros
+				}
+			}
+			traits = { army_chief_offensive_2 }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_CSA_berith = {
+		name = HM_CSA_berith
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_berith
+				small = GFX_portrait_HM_CSA_berith_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_berith
+				small = GFX_portrait_HM_CSA_berith_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_berith
+				small = GFX_portrait_HM_CSA_berith_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_CSA_berith_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_CSA_2ic_need_berith_tt
+					has_country_flag = HM_CSA_2ic_berith
+				}
+			}
+			traits = { army_chief_morale_2 }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_CSA_amon = {
+		name = HM_CSA_amon
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_amon
+				small = GFX_portrait_HM_CSA_amon_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_amon
+				small = GFX_portrait_HM_CSA_amon_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_amon
+				small = GFX_portrait_HM_CSA_amon_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_CSA_amon_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = HM_CSA_2ic_need_amon_tt
+					has_country_flag = HM_CSA_2ic_amon
+				}
+			}
+			traits = { army_chief_defensive_2 }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_CSA_abigor = {
+		name = HM_CSA_abigor
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_abigor
+				small = GFX_portrait_HM_CSA_abigor_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_abigor
+				small = GFX_portrait_HM_CSA_abigor_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_abigor
+				small = GFX_portrait_HM_CSA_abigor_small
+			}
+		}
+	}
+
+	HM_CSA_alocer = {
+		name = HM_CSA_alocer
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_alocer
+				small = GFX_portrait_HM_CSA_alocer_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_alocer
+				small = GFX_portrait_HM_CSA_alocer_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_alocer
+				small = GFX_portrait_HM_CSA_alocer_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CSA_alocer_high_command
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_CSA_furfur = {
+		name = HM_CSA_furfur
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_furfur
+				small = GFX_portrait_HM_CSA_furfur_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_furfur
+				small = GFX_portrait_HM_CSA_furfur_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_furfur
+				small = GFX_portrait_HM_CSA_furfur_small
+			}
+		}
+	}
+
+	HM_CSA_malphas = {
+		name = HM_CSA_malphas
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_malphas
+				small = GFX_portrait_HM_CSA_malphas_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_malphas
+				small = GFX_portrait_HM_CSA_malphas_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_malphas
+				small = GFX_portrait_HM_CSA_malphas_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CSA_malphas_high_command
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			traits = { army_entrenchment_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CSA_behemoth = {
+		name = HM_CSA_behemoth
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_behemoth
+				small = GFX_portrait_HM_CSA_behemoth_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_behemoth
+				small = GFX_portrait_HM_CSA_behemoth_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_behemoth
+				small = GFX_portrait_HM_CSA_behemoth_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CSA_behemoth_high_command
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			traits = { army_armored_2 }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_CSA_mammon = {
+		name = HM_CSA_mammon
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_mammon
+				small = GFX_portrait_HM_CSA_mammon_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_mammon
+				small = GFX_portrait_HM_CSA_mammon_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_mammon
+				small = GFX_portrait_HM_CSA_mammon_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CSA_mammon_political_advisor
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 6
+			}
+		}
+	}
+
+	HM_CSA_ukobach = {
+		name = HM_CSA_ukobach
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_ukobach
+				small = GFX_portrait_HM_CSA_ukobach_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_ukobach
+				small = GFX_portrait_HM_CSA_ukobach_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_ukobach
+				small = GFX_portrait_HM_CSA_ukobach_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CSA_ukobach_political_advisor
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			traits = { quartermaster_general }
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HM_CSA_beelzebub = {
+		name = HM_CSA_beelzebub
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_beelzebub
+				small = GFX_portrait_HM_CSA_beelzebub_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_beelzebub
+				small = GFX_portrait_HM_CSA_beelzebub_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_beelzebub
+				small = GFX_portrait_HM_CSA_beelzebub_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_CSA_beelzebub_theorist
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			traits = { mass_assault_expert }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_CSA_xaphan = {
+		name = HM_CSA_xaphan
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_xaphan
+				small = GFX_portrait_HM_CSA_xaphan_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_xaphan
+				small = GFX_portrait_HM_CSA_xaphan_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_xaphan
+				small = GFX_portrait_HM_CSA_xaphan_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_CSA_xaphan_theorist
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			traits = { superior_firepower_expert }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_CSA_orobas = {
+		name = HM_CSA_orobas
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_orobas
+				small = GFX_portrait_HM_CSA_orobas_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_orobas
+				small = GFX_portrait_HM_CSA_orobas_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_orobas
+				small = GFX_portrait_HM_CSA_orobas_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_CSA_orobas_theorist
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+	HM_CSA_astaroth = {
+		name = HM_CSA_astaroth
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_CSA_astaroth
+				small = GFX_portrait_HM_CSA_astaroth_small
+			}
+			army = {
+				large = GFX_portrait_HM_CSA_astaroth
+				small = GFX_portrait_HM_CSA_astaroth_small
+			}
+			navy = {
+				large = GFX_portrait_HM_CSA_astaroth
+				small = GFX_portrait_HM_CSA_astaroth_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_CSA_astaroth_theorist
+			ledger = army
+			allowed = {
+				original_tag = CSA
+			}
+			visible = {
+				has_country_flag = HM_CSA_path_devil
+			}
+			traits = { grand_battle_plan_expert }
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+
+}
+

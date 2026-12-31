@@ -1,0 +1,38 @@
+# horror: occult breakthroughs bought with decisions. Built by dec27/breakthrough.py
+
+# a paranormal research branch opens the decisions
+HM_open_breakthrough = {
+	custom_effect_tooltip = HM_open_breakthrough_tt
+	hidden_effect = { set_country_flag = HM_breakthrough_branch }
+}
+
+# a minor nation has united its state
+HM_open_breakthrough_state = {
+	custom_effect_tooltip = HM_open_breakthrough_state_tt
+	hidden_effect = { set_country_flag = HM_breakthrough_state }
+}
+
+HM_gain_breakthrough = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		add_breakthrough_points = {
+			specialization = specialization_occult
+			value = 1
+		}
+	}
+	else = {
+		add_tech_bonus = {
+			name = HM_anomalous_research_bonus
+			bonus = 0.5
+			uses = 1
+			category = cat_anomalous
+		}
+	}
+	hidden_effect = {
+		set_country_flag = {
+			flag = HM_breakthrough_wait
+			value = 1
+			days = 120
+		}
+	}
+}

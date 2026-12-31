@@ -1,0 +1,137 @@
+# The German Expeditionary Force in Texas overhaul. Built by kit/build_kit.py
+HM_GXT_take_reich = {
+	hidden_effect = {
+		clr_country_flag = HM_GXT_path_corps
+		clr_country_flag = HM_GXT_path_free
+		set_country_flag = HM_GXT_path_reich
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_GXT_rule_corps_idea
+		}
+		remove_ideas = HM_GXT_rule_corps_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_GXT_rule_free_idea
+		}
+		remove_ideas = HM_GXT_rule_free_idea
+	}
+
+	add_ideas = HM_GXT_rule_reich_idea
+	add_popularity = {
+		ideology = national_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = national_socialist
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_GXT_reich
+	set_party_name = {
+		ideology = national_socialist
+		long_name = HM_GXT_party_ThePartyOfficeinCorpusChristi
+		name = HM_GXT_party_ThePartyOfficeinCorpusChristi
+	}
+
+}
+
+HM_GXT_take_corps = {
+	hidden_effect = {
+		clr_country_flag = HM_GXT_path_reich
+		clr_country_flag = HM_GXT_path_free
+		set_country_flag = HM_GXT_path_corps
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_GXT_rule_reich_idea
+		}
+		remove_ideas = HM_GXT_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_GXT_rule_free_idea
+		}
+		remove_ideas = HM_GXT_rule_free_idea
+	}
+
+	add_ideas = HM_GXT_rule_corps_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_GXT_corps
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_GXT_party_TheOfficersMess
+		name = HM_GXT_party_TheOfficersMess
+	}
+
+	promote_character = {
+		character = HM_GXT_brandt
+		ideology = guided_democracy
+	}
+
+}
+
+HM_GXT_take_free = {
+	hidden_effect = {
+		clr_country_flag = HM_GXT_path_reich
+		clr_country_flag = HM_GXT_path_corps
+		set_country_flag = HM_GXT_path_free
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_GXT_rule_reich_idea
+		}
+		remove_ideas = HM_GXT_rule_reich_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_GXT_rule_corps_idea
+		}
+		remove_ideas = HM_GXT_rule_corps_idea
+	}
+
+	add_ideas = HM_GXT_rule_free_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_GXT_free
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_GXT_party_FreistaatTexas
+		name = HM_GXT_party_FreistaatTexas
+	}
+
+	promote_character = {
+		character = HM_GXT_ottilie
+		ideology = conservatism
+	}
+
+}
+

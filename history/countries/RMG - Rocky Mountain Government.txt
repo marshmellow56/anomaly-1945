@@ -1,0 +1,115 @@
+capital = 68
+
+oob = "horror_RMG"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 0
+
+set_politics = {
+	ruling_party = authoritarian_democracy
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	authoritarian_democracy = 50
+	conservative = 25
+	democratic = 20
+	libertarian = 5
+}
+
+# >>> horror RMG people and politics
+set_politics = {
+	ruling_party = authoritarian_democracy
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	authoritarian_democracy = 50
+	conservative = 25
+	democratic = 20
+	libertarian = 5
+}
+
+recruit_character = HM_RMG_hale
+recruit_character = HM_RMG_ashby
+recruit_character = HM_RMG_whitcomb
+recruit_character = HM_RMG_kearney
+recruit_character = HM_RMG_thumb
+recruit_character = HM_RMG_brandt
+recruit_character = HM_RMG_ortega
+recruit_character = HM_RMG_lindqvist
+recruit_character = HM_RMG_marsh
+recruit_character = HM_RMG_pell
+recruit_character = HM_RMG_renner
+add_ideas = { HM_RMG_full_idea HM_RMG_doors_idea HM_RMG_brass_idea HM_RMG_mole_men_idea }
+create_faction_from_template = {
+	template = HM_faction_template_west
+	name = HM_WLV_west_faction
+	icon = GFX_faction_logo_generic
+}
+# <<< horror RMG people and politics
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	basic_train = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+		}
+	}
+}
+add_manpower = 68000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 1200
+	producer = RMG
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	create_equipment_variant = { name = "Pikes Peak Light Tank" type = light_tank_chassis_2 parent_version = 0 modules = { main_armament_slot = tank_small_cannon turret_type_slot = tank_light_two_man_tank_turret suspension_type_slot = tank_christie_suspension armor_type_slot = tank_riveted_armor engine_type_slot = tank_gasoline_engine special_type_slot_1 = tank_radio_1 } }
+	create_equipment_variant = { name = "Rocky Mountain Medium Tank" type = medium_tank_chassis_1 parent_version = 0 modules = { main_armament_slot = tank_high_velocity_cannon turret_type_slot = tank_medium_three_man_tank_turret suspension_type_slot = tank_bogie_suspension armor_type_slot = tank_welded_armor engine_type_slot = tank_gasoline_engine special_type_slot_1 = tank_radio_1 } }
+}
+# <<< horror start setup
+
+# >>> horror fleets and wings
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	create_equipment_variant = {
+		name = "Fighter"
+		type = small_plane_airframe_1
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			fixed_auxiliary_weapon_slot_1 = light_mg_2x
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+	}
+	set_air_oob = "horror_air_RMG_bba"
+	else = {
+		set_air_oob = "horror_air_RMG_legacy"
+	}
+}
+add_manpower = 3360
+set_fuel_ratio = 0.8
+# <<< horror fleets and wings
+add_ideas = limited_conscription # start law

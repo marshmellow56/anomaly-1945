@@ -1,0 +1,16 @@
+air_wings = {
+	65 = {
+		fighter_equipment_1 = { owner = "CSA" amount = 20 }
+		CAS_equipment_1 = { owner = "CSA" amount = 30 }
+		tac_bomber_equipment_1 = { owner = "CSA" amount = 20 }
+	}
+	66 = {
+		fighter_equipment_1 = { owner = "CSA" amount = 20 }
+	}
+	34 = {
+		fighter_equipment_1 = { owner = "CSA" amount = 20 }
+	}
+	36 = {
+		fighter_equipment_1 = { owner = "CSA" amount = 20 }
+	}
+}

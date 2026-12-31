@@ -1,0 +1,24 @@
+state={
+	id=230
+	name="STATE_230"
+	resources={
+		coal=6
+		aluminium=4
+	}
+
+	history={
+		owner = WAG
+		add_core_of = WAG
+		victory_points = { 2384 2 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		1865 2384 5899 6770 6834 
+	}
+	manpower=120000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

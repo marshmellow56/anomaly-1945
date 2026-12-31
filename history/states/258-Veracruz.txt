@@ -1,0 +1,35 @@
+state={
+	id=258
+	name="STATE_258"
+	resources={
+		oil=26
+	}
+
+	history={
+		owner = RPE
+		add_core_of = RPE
+		victory_points = { 3278 10 }
+		victory_points = { 8741 5 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 1
+			anti_air_building = 1
+			3278 = {
+				naval_base = 4
+			}
+			8741 = {
+				naval_base = 2
+			}
+		}
+	}
+
+	provinces={
+		252 442 466 673 861 1616 2298 2436 2443 2452 3049 3278 3525 3548 3776 3982 4210 4469 4871 5081 5105 5335 5464 5758 5765 5958 8732 8741 8790 8793 8810 8823 8854 8896 8898 8912 8923 8928 8934 8941 8943 8964 8971 8973 
+	}
+	manpower=900000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

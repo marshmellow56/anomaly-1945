@@ -1,0 +1,124 @@
+# Mexican Government overhaul. Built by kit/build_kit.py
+characters = {
+	HM_MEX_l1 = {
+		name = HM_MEX_l1
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_avila_civil
+				small = GFX_portrait_MEX_avila_civil_small
+			}
+			army = {
+				large = GFX_portrait_MEX_avila_civil
+				small = GFX_portrait_MEX_avila_civil_small
+			}
+			navy = {
+				large = GFX_portrait_MEX_avila_civil
+				small = GFX_portrait_MEX_avila_civil_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_MEX_l2 = {
+		name = HM_MEX_l2
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_2
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+			army = {
+				large = GFX_Portrait_South_America_Generic_2
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+			navy = {
+				large = GFX_Portrait_South_America_Generic_2
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_MEX_l3 = {
+		name = HM_MEX_l3
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_juan_andreu
+				small = GFX_portrait_MEX_juan_andreu_small
+			}
+			army = {
+				large = GFX_portrait_MEX_juan_andreu
+				small = GFX_portrait_MEX_juan_andreu_small
+			}
+			navy = {
+				large = GFX_portrait_MEX_juan_andreu
+				small = GFX_portrait_MEX_juan_andreu_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_MEX_l4 = {
+		name = HM_MEX_l4
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_MEX_Dionisio_Encina
+				small = GFX_Portrait_MEX_Dionisio_Encina_small
+			}
+			army = {
+				large = GFX_Portrait_MEX_Dionisio_Encina
+				small = GFX_Portrait_MEX_Dionisio_Encina_small
+			}
+			navy = {
+				large = GFX_Portrait_MEX_Dionisio_Encina
+				small = GFX_Portrait_MEX_Dionisio_Encina_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_MEX_l5 = {
+		name = HM_MEX_l5
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_pablo_gonzalez
+				small = GFX_portrait_MEX_pablo_gonzalez_small
+			}
+			army = {
+				large = GFX_portrait_MEX_pablo_gonzalez
+				small = GFX_portrait_MEX_pablo_gonzalez_small
+			}
+			navy = {
+				large = GFX_portrait_MEX_pablo_gonzalez
+				small = GFX_portrait_MEX_pablo_gonzalez_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+}
+

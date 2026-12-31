@@ -1,0 +1,88 @@
+# The Imperial Protectorate overhaul. Built by kit/build_kit.py
+HM_IPC_balance = {
+	initial_value = 0.25
+	left_side = HM_IPC_bop_left
+	right_side = HM_IPC_bop_right
+	decision_category = HM_IPC_council_category
+	range = {
+		id = HM_IPC_bop_center
+		min = -0.1
+		max = 0.1
+		modifier = {
+			coordination_bonus = 0.05
+			political_power_factor = -0.05
+		}
+	}
+
+	side = {
+		id = HM_IPC_bop_left
+		icon = GFX_bop_CZE_army_readiness_good_side
+		range = {
+			id = HM_IPC_bop_l3
+			min = -1
+			max = -0.7
+			modifier = {
+				army_attack_factor = 0.08
+				army_org_factor = 0.05
+				industrial_capacity_dockyard = -0.25
+				navy_org_factor = -0.10
+			}
+		}
+		range = {
+			id = HM_IPC_bop_l2
+			min = -0.7
+			max = -0.4
+			modifier = {
+				army_attack_factor = 0.05
+				land_reinforce_rate = 0.02
+				industrial_capacity_dockyard = -0.10
+			}
+		}
+		range = {
+			id = HM_IPC_bop_l1
+			min = -0.4
+			max = -0.1
+			modifier = {
+				army_attack_factor = 0.03
+				experience_gain_army_factor = 0.05
+			}
+		}
+	}
+
+	side = {
+		id = HM_IPC_bop_right
+		icon = GFX_bop_DEN_warfare_side
+		range = {
+			id = HM_IPC_bop_r1
+			min = 0.1
+			max = 0.4
+			modifier = {
+				naval_defense_factor = 0.03
+				experience_gain_navy_factor = 0.05
+			}
+		}
+		range = {
+			id = HM_IPC_bop_r2
+			min = 0.4
+			max = 0.7
+			modifier = {
+				industrial_capacity_dockyard = 0.10
+				amphibious_invasion = 0.05
+				army_attack_factor = -0.03
+			}
+		}
+		range = {
+			id = HM_IPC_bop_r3
+			min = 0.7
+			max = 1
+			modifier = {
+				industrial_capacity_dockyard = 0.20
+				navy_org_factor = 0.10
+				amphibious_invasion = 0.10
+				army_attack_factor = -0.08
+			}
+		}
+	}
+
+}
+

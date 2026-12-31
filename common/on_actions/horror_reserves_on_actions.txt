@@ -1,0 +1,151 @@
+# Men in reserve at the start for nations whose army is bigger than their draft. Built by dec24/playfix.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = BCY }
+				BCY = { add_manpower = 10000 }
+			}
+			if = {
+				limit = { country_exists = BFT }
+				BFT = { add_manpower = 10000 }
+			}
+			if = {
+				limit = { country_exists = BMM }
+				BMM = { add_manpower = 5000 }
+			}
+			if = {
+				limit = { country_exists = BRW }
+				BRW = { add_manpower = 7000 }
+			}
+			if = {
+				limit = { country_exists = BWK }
+				BWK = { add_manpower = 20000 }
+			}
+			if = {
+				limit = { country_exists = CBL }
+				CBL = { add_manpower = 7000 }
+			}
+			if = {
+				limit = { country_exists = CBR }
+				CBR = { add_manpower = 14000 }
+			}
+			if = {
+				limit = { country_exists = DJG }
+				DJG = { add_manpower = 3000 }
+			}
+			if = {
+				limit = { country_exists = DLC }
+				DLC = { add_manpower = 4000 }
+			}
+			if = {
+				limit = { country_exists = FHC }
+				FHC = { add_manpower = 24000 }
+			}
+			if = {
+				limit = { country_exists = GRN }
+				GRN = { add_manpower = 3000 }
+			}
+			if = {
+				limit = { country_exists = GXT }
+				GXT = { add_manpower = 11000 }
+			}
+			if = {
+				limit = { country_exists = HDB }
+				HDB = { add_manpower = 3000 }
+			}
+			if = {
+				limit = { country_exists = HDC }
+				HDC = { add_manpower = 5000 }
+			}
+			if = {
+				limit = { country_exists = IPC }
+				IPC = { add_manpower = 66000 }
+			}
+			if = {
+				limit = { country_exists = JDM }
+				JDM = { add_manpower = 4000 }
+			}
+			if = {
+				limit = { country_exists = JVB }
+				JVB = { add_manpower = 7000 }
+			}
+			if = {
+				limit = { country_exists = KLM }
+				KLM = { add_manpower = 7000 }
+			}
+			if = {
+				limit = { country_exists = KWS }
+				KWS = { add_manpower = 4000 }
+			}
+			if = {
+				limit = { country_exists = LLO }
+				LLO = { add_manpower = 12000 }
+			}
+			if = {
+				limit = { country_exists = LMU }
+				LMU = { add_manpower = 3000 }
+			}
+			if = {
+				limit = { country_exists = MBR }
+				MBR = { add_manpower = 5000 }
+			}
+			if = {
+				limit = { country_exists = OCV }
+				OCV = { add_manpower = 6000 }
+			}
+			if = {
+				limit = { country_exists = OJV }
+				OJV = { add_manpower = 3000 }
+			}
+			if = {
+				limit = { country_exists = OKB }
+				OKB = { add_manpower = 6000 }
+			}
+			if = {
+				limit = { country_exists = RRB }
+				RRB = { add_manpower = 5000 }
+			}
+			if = {
+				limit = { country_exists = RSA }
+				RSA = { add_manpower = 163000 }
+			}
+			if = {
+				limit = { country_exists = SHC }
+				SHC = { add_manpower = 10000 }
+			}
+			if = {
+				limit = { country_exists = SKA }
+				SKA = { add_manpower = 6000 }
+			}
+			if = {
+				limit = { country_exists = SLI }
+				SLI = { add_manpower = 3000 }
+			}
+			if = {
+				limit = { country_exists = SPT }
+				SPT = { add_manpower = 4000 }
+			}
+			if = {
+				limit = { country_exists = TNN }
+				TNN = { add_manpower = 14000 }
+			}
+			if = {
+				limit = { country_exists = UMC }
+				UMC = { add_manpower = 8000 }
+			}
+			if = {
+				limit = { country_exists = YVM }
+				YVM = { add_manpower = 3000 }
+			}
+			if = {
+				limit = { country_exists = BLA }
+				BLA = { add_timed_idea = { idea = HM_trenches_idea days = 240 } }
+			}
+			if = {
+				limit = { country_exists = CSA }
+				CSA = { add_timed_idea = { idea = HM_trenches_idea days = 240 } }
+			}
+		}
+	}
+}

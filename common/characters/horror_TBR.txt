@@ -1,0 +1,52 @@
+# Red Shirts of Tabasco overhaul. Built by kit/build_kit.py
+characters = {
+	HM_TBR_l1 = {
+		name = HM_TBR_l1
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_1
+				small = GFX_Portrait_South_America_Generic_1_small
+			}
+			army = {
+				large = GFX_Portrait_South_America_Generic_1
+				small = GFX_Portrait_South_America_Generic_1_small
+			}
+			navy = {
+				large = GFX_Portrait_South_America_Generic_1
+				small = GFX_Portrait_South_America_Generic_1_small
+			}
+		}
+		country_leader = {
+			ideology = guided_democracy
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+	HM_TBR_l2 = {
+		name = HM_TBR_l2
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_land_2
+				small = GFX_Portrait_South_America_Generic_land_2_small
+			}
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_2
+				small = GFX_Portrait_South_America_Generic_land_2_small
+			}
+			navy = {
+				large = GFX_Portrait_South_America_Generic_land_2
+				small = GFX_Portrait_South_America_Generic_land_2_small
+			}
+		}
+		country_leader = {
+			ideology = progressivism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+
+}
+

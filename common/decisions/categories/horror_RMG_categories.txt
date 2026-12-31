@@ -1,0 +1,54 @@
+# Colorado Command overhaul. Built by kit/build_kit.py
+HM_RMG_complex_category = {
+	icon = GFX_decision_category_generic_mountain_fortification
+	priority = 100
+	allowed = {
+		original_tag = RMG
+	}
+
+	visible = {
+		has_country_flag = HM_RMG_complex
+	}
+
+}
+
+HM_RMG_deep_category = {
+	icon = GFX_decision_category_generic_industry
+	priority = 99
+	allowed = {
+		original_tag = RMG
+	}
+
+	visible = {
+		has_completed_focus = HM_RMG_e_dig
+	}
+
+}
+
+HM_RMG_desk_category = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 97
+	allowed = {
+		original_tag = RMG
+	}
+
+	visible = {
+		has_country_flag = HM_RMG_desk
+	}
+
+}
+
+HM_RMG_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = RMG
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

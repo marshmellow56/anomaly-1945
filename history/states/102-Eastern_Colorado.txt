@@ -1,0 +1,32 @@
+state={
+	id=102
+	name="STATE_102"
+	resources={
+		oil=14
+		coal=6
+		steel=14
+	}
+
+	history={
+		owner = RMG
+		add_core_of = RMG
+		victory_points = { 4093 15 }
+		victory_points = { 5011 5 }
+		victory_points = { 7737 1 }
+		victory_points = { 4933 1 }
+		victory_points = { 3281 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 5
+		}
+	}
+
+	provinces={
+		16 742 940 1021 1442 1512 1540 1581 1747 1761 2200 2433 2525 2630 3136 3137 3281 3513 3602 3628 3634 3858 4093 4096 4742 4933 5011 5182 5346 5370 5690 7399 7424 7438 7468 7497 7511 7525 7555 7583 7620 7660 7688 7703 7722 7737 7747 7748 7761 7765 7798 
+	}
+	manpower=900000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

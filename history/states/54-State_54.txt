@@ -1,0 +1,33 @@
+state={
+	id=54
+	name="STATE_54"
+	resources={
+		oil=10
+		tungsten=1
+	}
+
+	history={
+		owner = IPC
+		add_core_of = IPC
+		victory_points = { 7749 3 }
+		victory_points = { 7964 3 }
+		victory_points = { 3641 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 3
+			dockyard = 2
+			air_base = 3
+			7749 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces={
+		467 1406 1876 2177 2780 3641 3768 3830 7749 7762 7846 7873 7930 7964 9593 9594 
+	}
+	manpower=260000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

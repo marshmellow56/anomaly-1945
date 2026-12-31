@@ -1,0 +1,629 @@
+# The People's Army overhaul. Built by bla/build_bla.py
+add_namespace = hm_bla
+country_event = {
+	id = hm_bla.1
+	title = hm_bla.1.t
+	desc = hm_bla.1.d
+	picture = GFX_report_event_generic_battle
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.1.a
+	}
+
+}
+
+country_event = {
+	id = hm_bla.4
+	title = hm_bla.4.t
+	desc = hm_bla.4.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.4.a
+		HM_BLA_enter_phase2 = yes
+	}
+
+}
+
+country_event = {
+	id = hm_bla.5
+	title = hm_bla.5.t
+	desc = hm_bla.5.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	immediate = {
+		HM_BLA_retreat = yes
+	}
+
+	option = {
+		name = hm_bla.5.a
+		custom_effect_tooltip = HM_BLA_retreat_tt
+		HM_BLA_takeover_sherman = yes
+	}
+
+}
+
+country_event = {
+	id = hm_bla.2
+	title = hm_bla.2.t
+	desc = hm_bla.2.d
+	picture = GFX_report_event_generic_parliament
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.2.a
+	}
+
+}
+
+country_event = {
+	id = hm_bla.6
+	title = hm_bla.6.t
+	desc = hm_bla.6.d
+	picture = GFX_report_event_usa_election_generic
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.6.a
+		add_stability = 0.05
+	}
+
+}
+
+country_event = {
+	id = hm_bla.7
+	title = hm_bla.7.t
+	desc = hm_bla.7.d
+	picture = GFX_report_event_generic_strike
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.7.a
+	}
+
+}
+
+country_event = {
+	id = hm_bla.14
+	title = hm_bla.14.t
+	desc = hm_bla.14.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.14.a
+		HM_BLA_takeover_occult = yes
+	}
+
+}
+
+country_event = {
+	id = hm_bla.9
+	title = hm_bla.9.t
+	desc = hm_bla.9.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.9.a
+		add_manpower = -40000
+		add_stability = -0.10
+		set_variable = {
+			HM_BLA_debt = 30
+		}
+		clr_country_flag = HM_BLA_collecting
+		add_timed_idea = {
+			idea = HM_BLA_claimed_idea
+			days = 180
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_bla.17
+	title = hm_bla.17.t
+	desc = hm_bla.17.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.17.a
+		HM_BLA_takeover_yaqub = yes
+	}
+
+}
+
+country_event = {
+	id = hm_bla.18
+	title = hm_bla.18.t
+	desc = hm_bla.18.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.18.a
+		add_manpower = -15000
+		add_stability = -0.08
+		set_variable = {
+			HM_BLA_strain = 35
+		}
+		clr_country_flag = HM_BLA_collecting
+		random_owned_controlled_state = {
+			limit = {
+				arms_factory > 0
+			}
+			damage_building = {
+				type = arms_factory
+				damage = 2
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_bla.50
+	title = hm_bla.50.t
+	desc = hm_bla.50.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.50.a
+		add_war_support = 0.05
+		add_stability = 0.05
+	}
+
+}
+
+country_event = {
+	id = hm_bla.10
+	title = hm_bla.10.t
+	desc = hm_bla.10.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.10.a
+		ai_chance = {
+			base = 80
+		}
+		if = {
+			limit = {
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = HM_faction_template_allies
+				name = HM_allies_faction
+				icon = GFX_faction_icon_allies
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+			}
+			add_to_faction = FROM
+		}
+		FROM = {
+			country_event = {
+				id = hm_bla.13
+			}
+		}
+	}
+
+	option = {
+		name = hm_bla.10.b
+		ai_chance = {
+			base = 20
+		}
+		FROM = {
+			country_event = {
+				id = hm_bla.12
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_bla.11
+	title = hm_bla.11.t
+	desc = hm_bla.11.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.11.a
+		ai_chance = {
+			base = 80
+		}
+		puppet = FROM
+		if = {
+			limit = {
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = HM_faction_template_allies
+				name = HM_allies_faction
+				icon = GFX_faction_icon_allies
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+			}
+			add_to_faction = FROM
+		}
+		FROM = {
+			country_event = {
+				id = hm_bla.13
+			}
+		}
+	}
+
+	option = {
+		name = hm_bla.11.b
+		ai_chance = {
+			base = 20
+		}
+		FROM = {
+			country_event = {
+				id = hm_bla.12
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_bla.12
+	title = hm_bla.12.t
+	desc = hm_bla.12.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.12.a
+	}
+
+}
+
+country_event = {
+	id = hm_bla.13
+	title = hm_bla.13.t
+	desc = hm_bla.13.d
+	picture = GFX_report_event_generic_sign_treaty3
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.13.a
+		add_war_support = 0.05
+		add_stability = 0.05
+	}
+
+}
+
+country_event = {
+	id = hm_bla.16
+	title = hm_bla.16.t
+	desc = hm_bla.16.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.16.a
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_BLA_template_LincolnVolunteers
+				}
+			}
+			set_country_flag = HM_BLA_template_LincolnVolunteers
+			division_template = {
+				name = "Lincoln Volunteers"
+				regiments = {
+					infantry = {
+						x = 0
+						y = 0
+					}
+					infantry = {
+						x = 0
+						y = 1
+					}
+					infantry = {
+						x = 0
+						y = 2
+					}
+					infantry = {
+						x = 1
+						y = 0
+					}
+					infantry = {
+						x = 1
+						y = 1
+					}
+					infantry = {
+						x = 1
+						y = 2
+					}
+				}
+				support = {
+					artillery = {
+						x = 0
+						y = 0
+					}
+					engineer = {
+						x = 0
+						y = 1
+					}
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				ROOT = {
+					has_full_control_of_state = PREV
+				}
+			}
+			create_unit = {
+				division = "name = \"1st Lincoln Volunteers\" division_template = \"Lincoln Volunteers\" start_experience_factor = 0.3"
+				owner = ROOT
+			}
+			create_unit = {
+				division = "name = \"2nd Lincoln Volunteers\" division_template = \"Lincoln Volunteers\" start_experience_factor = 0.3"
+				owner = ROOT
+			}
+		}
+		add_war_support = 0.03
+	}
+
+}
+
+country_event = {
+	id = hm_bla.61
+	title = hm_bla.61.t
+	desc = hm_bla.61.d
+	picture = GFX_report_event_generic_battle
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = {
+				has_country_flag = HM_BLA_bw_on_34
+			}
+			clr_country_flag = HM_BLA_bw_on_34
+			set_country_flag = HM_BLA_bw_won_34
+			34 = {
+				save_event_target_as = HM_BLA_bw_state
+				set_state_flag = HM_BLA_bw_spoils
+			}
+			transfer_state = 34
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_BLA_bw_on_85
+			}
+			clr_country_flag = HM_BLA_bw_on_85
+			set_country_flag = HM_BLA_bw_won_85
+			85 = {
+				save_event_target_as = HM_BLA_bw_state
+				set_state_flag = HM_BLA_bw_spoils
+			}
+			transfer_state = 85
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_BLA_bw_on_84
+			}
+			clr_country_flag = HM_BLA_bw_on_84
+			set_country_flag = HM_BLA_bw_won_84
+			84 = {
+				save_event_target_as = HM_BLA_bw_state
+				set_state_flag = HM_BLA_bw_spoils
+			}
+			transfer_state = 84
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_BLA_bw_on_128
+			}
+			clr_country_flag = HM_BLA_bw_on_128
+			set_country_flag = HM_BLA_bw_won_128
+			128 = {
+				save_event_target_as = HM_BLA_bw_state
+				set_state_flag = HM_BLA_bw_spoils
+			}
+			transfer_state = 128
+			128 = {
+				add_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_BLA_bw_on_127
+			}
+			clr_country_flag = HM_BLA_bw_on_127
+			set_country_flag = HM_BLA_bw_won_127
+			127 = {
+				save_event_target_as = HM_BLA_bw_state
+				set_state_flag = HM_BLA_bw_spoils
+			}
+			transfer_state = 127
+			127 = {
+				add_core_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_BLA_bw_on_126
+			}
+			clr_country_flag = HM_BLA_bw_on_126
+			set_country_flag = HM_BLA_bw_won_126
+			126 = {
+				save_event_target_as = HM_BLA_bw_state
+				set_state_flag = HM_BLA_bw_spoils
+			}
+			transfer_state = 126
+			126 = {
+				add_core_of = ROOT
+			}
+		}
+	}
+
+	option = {
+		name = hm_bla.61.a
+		add_war_support = 0.03
+	}
+
+}
+
+country_event = {
+	id = hm_bla.62
+	title = hm_bla.62.t
+	desc = hm_bla.62.d
+	picture = GFX_report_event_dead_soldiers
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		clr_country_flag = HM_BLA_bw_on_34
+		clr_country_flag = HM_BLA_bw_on_85
+		clr_country_flag = HM_BLA_bw_on_84
+		clr_country_flag = HM_BLA_bw_on_128
+		clr_country_flag = HM_BLA_bw_on_127
+		clr_country_flag = HM_BLA_bw_on_126
+	}
+
+	option = {
+		name = hm_bla.62.a
+		add_war_support = -0.03
+	}
+
+}
+
+country_event = {
+	id = hm_bla.63
+	title = hm_bla.63.t
+	desc = hm_bla.63.d
+	picture = GFX_report_event_generic_defensive_preparations
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		clr_country_flag = HM_BLA_bw_on_34
+		clr_country_flag = HM_BLA_bw_on_85
+		clr_country_flag = HM_BLA_bw_on_84
+		clr_country_flag = HM_BLA_bw_on_128
+		clr_country_flag = HM_BLA_bw_on_127
+		clr_country_flag = HM_BLA_bw_on_126
+	}
+
+	option = {
+		name = hm_bla.63.a
+	}
+
+}
+
+country_event = {
+	id = hm_bla.64
+	title = hm_bla.64.t
+	desc = hm_bla.64.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = no
+	is_triggered_only = yes
+	hidden = yes
+	option = {
+		name = hm_bla.64.a
+		if = {
+			limit = {
+				has_template = "Border Garrison"
+			}
+			delete_unit_template_and_units = {
+				division_template = "Border Garrison"
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_bla.65
+	title = hm_bla.65.t
+	desc = hm_bla.65.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.65.a
+		ai_chance = {
+			base = 100
+		}
+		FROM = {
+			add_to_faction = ROOT
+		}
+		FROM = {
+			country_event = {
+				id = hm_bla.66
+			}
+		}
+	}
+
+	option = {
+		name = hm_bla.65.b
+		ai_chance = {
+			base = 0
+		}
+		FROM = {
+			country_event = {
+				id = hm_bla.67
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_bla.66
+	title = hm_bla.66.t
+	desc = hm_bla.66.d
+	picture = GFX_report_event_generic_sign_treaty3
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.66.a
+		add_political_power = 25
+	}
+
+}
+
+country_event = {
+	id = hm_bla.67
+	title = hm_bla.67.t
+	desc = hm_bla.67.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.67.a
+	}
+
+}
+
+country_event = {
+	id = hm_bla.60
+	title = hm_bla.60.t
+	desc = hm_bla.60.d
+	picture = GFX_report_event_generic_military_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_bla.60.a
+		add_war_support = 0.05
+		add_stability = 0.05
+	}
+
+}
+

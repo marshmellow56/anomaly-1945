@@ -1,0 +1,148 @@
+# The Burning City overhaul. Built by kit/build_kit.py
+HM_BCY_take_fire = {
+	hidden_effect = {
+		clr_country_flag = HM_BCY_path_coven
+		clr_country_flag = HM_BCY_path_saved
+		set_country_flag = HM_BCY_path_fire
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BCY_rule_coven_idea
+		}
+		remove_ideas = HM_BCY_rule_coven_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BCY_rule_saved_idea
+		}
+		remove_ideas = HM_BCY_rule_saved_idea
+	}
+
+	add_ideas = HM_BCY_rule_fire_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_BCY_party_TheFire
+		name = HM_BCY_party_TheFire
+	}
+
+}
+
+HM_BCY_take_coven = {
+	hidden_effect = {
+		clr_country_flag = HM_BCY_path_fire
+		clr_country_flag = HM_BCY_path_saved
+		set_country_flag = HM_BCY_path_coven
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BCY_rule_fire_idea
+		}
+		remove_ideas = HM_BCY_rule_fire_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BCY_rule_saved_idea
+		}
+		remove_ideas = HM_BCY_rule_saved_idea
+	}
+
+	add_ideas = HM_BCY_rule_coven_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_BCY_coven
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_BCY_party_TheWitchofLafayette
+		name = HM_BCY_party_TheWitchofLafayette
+	}
+
+	HM_BCY_witch = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = anomalous_rule
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+
+HM_BCY_take_saved = {
+	hidden_effect = {
+		clr_country_flag = HM_BCY_path_fire
+		clr_country_flag = HM_BCY_path_coven
+		set_country_flag = HM_BCY_path_saved
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BCY_rule_fire_idea
+		}
+		remove_ideas = HM_BCY_rule_fire_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_BCY_rule_coven_idea
+		}
+		remove_ideas = HM_BCY_rule_coven_idea
+	}
+
+	add_ideas = HM_BCY_rule_saved_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_BCY_saved
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_BCY_party_TheEverlastingForge
+		name = HM_BCY_party_TheEverlastingForge
+	}
+
+	HM_BCY_smith = {
+		add_country_leader_role = {
+			promote_leader = yes
+			country_leader = {
+				ideology = anomalous_rule
+				expire = "1975.1.1.1"
+				traits = { }
+			}
+		}
+	}
+
+}
+

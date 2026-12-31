@@ -1,0 +1,26 @@
+# The Committee for Self-Defense overhaul. Built by kit/build_kit.py
+add_namespace = hm_csd
+country_event = {
+	id = hm_csd.1
+	title = hm_csd.1.t
+	desc = hm_csd.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_csd.1.a
+		ai_chance = {
+			base = 100
+		}
+		puppet = FROM
+	}
+
+	option = {
+		name = hm_csd.1.b
+		ai_chance = {
+			base = 0
+		}
+	}
+
+}
+

@@ -1,0 +1,659 @@
+# Portland Anti-Fascist Organization overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_PAF_siege_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.1
+				local_resources_factor = -0.4
+				monthly_population = -0.3
+				supply_consumption_factor = 0.15
+			}
+		}
+		HM_PAF_siegeb_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.05
+				local_resources_factor = -0.2
+				monthly_population = -0.15
+				supply_consumption_factor = 0.075
+			}
+		}
+		HM_PAF_argue_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.3
+				command_power_gain_mult = -0.25
+				planning_speed = -0.2
+				stability_factor = -0.1
+			}
+		}
+		HM_PAF_argueb_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.15
+				command_power_gain_mult = -0.125
+				planning_speed = -0.1
+				stability_factor = -0.05
+			}
+		}
+		HM_PAF_nofight_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.15
+				army_armor_defence_factor = -0.2
+				army_strength_factor = -0.1
+				experience_gain_army_factor = -0.1
+			}
+		}
+		HM_PAF_nofightb_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.075
+				army_armor_defence_factor = -0.1
+				army_strength_factor = -0.05
+				experience_gain_army_factor = -0.05
+			}
+		}
+		HM_PAF_nopasaran_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.15
+				army_core_defence_factor = 0.10
+				fascism_drift = -0.05
+				foreign_subversive_activites = -0.25
+			}
+		}
+		HM_PAF_rule_front_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				conscription_factor = 0.1
+				army_morale_factor = 0.08
+			}
+		}
+		HM_PAF_rule_free_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.3
+				casualty_trickleback = 0.2
+				conscription_factor = 0.15
+				planning_speed = -0.1
+			}
+		}
+		HM_PAF_rule_red_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				command_power_gain_mult = 0.2
+				army_org_factor = 0.06
+				stability_factor = -0.05
+			}
+		}
+		HM_PAF_rule_rose_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.2
+				stability_factor = 0.08
+				trade_opinion_factor = 0.2
+			}
+		}
+		HM_PAF_p_dock_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				trade_opinion_factor = 0.1
+			}
+		}
+		HM_PAF_p_tunn_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.15
+				army_intel_to_others = -10
+			}
+		}
+		HM_PAF_p_vanp_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.08
+				compliance_growth = 0.1
+			}
+		}
+		HM_PAF_fr_2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				monthly_population = 0.2
+			}
+		}
+		HM_PAF_fr_3_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_PAF_fr_4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.12
+				army_morale_factor = 0.1
+				defensive_war_stability_factor = 0.2
+				foreign_subversive_activites = -0.3
+			}
+		}
+		HM_PAF_an_2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.2
+				drift_defence_factor = 0.3
+			}
+		}
+		HM_PAF_an_3_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_capture_factor = 0.2
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_PAF_an_4_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+				casualty_trickleback = 0.2
+				army_morale_factor = 0.12
+				enemy_attrition = 0.08
+			}
+		}
+		HM_PAF_re_2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.5
+				command_power_gain_mult = 0.15
+			}
+		}
+		HM_PAF_re_4_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				army_org_factor = 0.08
+				command_power_gain_mult = 0.15
+				planning_speed = 0.15
+			}
+		}
+		HM_PAF_ro_2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.15
+				stability_factor = 0.06
+			}
+		}
+		HM_PAF_ro_3_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.25
+			}
+		}
+		HM_PAF_ro_4_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.2
+				political_power_factor = 0.1
+				conscription_factor = 0.1
+			}
+		}
+		HM_PAF_e_swan_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_conversion_speed = 0.15
+			}
+		}
+		HM_PAF_e_beer_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.3
+				base_fuel_gain_factor = 0.1
+			}
+		}
+		HM_PAF_e_wool_idea = {
+			picture = generic_mountain_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				winter_attrition_factor = -0.2
+				attrition = -0.08
+			}
+		}
+		HM_PAF_e_clin_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_regain = 0.12
+				monthly_population = 0.25
+			}
+		}
+		HM_PAF_e_harb_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.2
+				local_resources_factor = 0.2
+			}
+		}
+		HM_PAF_e_cap_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.08
+			}
+		}
+		HM_PAF_m_tun_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.15
+				initiative_factor = 0.08
+			}
+		}
+		HM_PAF_m_int_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_PAF_m_nur_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.2
+				experience_loss_factor = -0.15
+			}
+		}
+		HM_PAF_m_cap_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				army_core_defence_factor = 0.12
+				army_org_factor = 0.08
+				army_morale_factor = 0.1
+			}
+		}
+		HM_PAF_c_harn_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.05
+			}
+		}
+		HM_PAF_c_burn_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				heat_attrition_factor = -0.3
+				enemy_attrition = 0.05
+			}
+		}
+		HM_PAF_c_arc_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.1
+				army_intel_factor = 0.15
+			}
+		}
+		HM_PAF_c_mon_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.06
+			}
+		}
+		HM_PAF_w_des_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				heat_attrition_factor = -0.3
+			}
+		}
+		HM_PAF_w_cmou_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.2
+			}
+		}
+		HM_PAF_w_pla_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_PAF_f_ger_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.06
+				army_attack_against_major_factor = 0.12
+			}
+		}
+		HM_PAF_f_csou_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.2
+				monthly_population = 0.2
+			}
+		}
+		HM_PAF_t_drill_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.15
+				army_attack_factor = 0.08
+				conscription_factor = 0.08
+			}
+		}
+	}
+
+}
+

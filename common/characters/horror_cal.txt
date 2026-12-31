@@ -1,0 +1,33 @@
+# Haakapainizi, the giant grasshopper of the Kawaiisu stories: leads the Kawaiisu if his path is taken
+characters = {
+	HM_KWS_basket = {
+		name = HM_KWS_basket
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_KWS_basket
+				small = GFX_portrait_HM_KWS_basket_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+	HM_BRW_pair = {
+		name = HM_BRW_pair
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BRW_pair
+				small = GFX_portrait_HM_BRW_pair_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+}

@@ -1,0 +1,12 @@
+units = {
+	fleet = {
+		name = "Louisiana State Navy"
+		naval_base = 1231
+		task_force = {
+			name = "Patrol Force"
+			location = 1231
+			ship = { name = "Pelican" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = LOU version_name = "Fleet Destroyer" } } }
+			ship = { name = "Jean Lafitte" definition = destroyer start_experience_factor = 0.10 equipment = { ship_hull_light_2 = { amount = 1 owner = LOU version_name = "Fleet Destroyer" } } }
+		}
+	}
+}

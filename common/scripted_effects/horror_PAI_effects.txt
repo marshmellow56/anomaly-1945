@@ -1,0 +1,286 @@
+# Paiute overhaul. Built by kit/build_kit.py
+HM_PAI_take_a = {
+	hidden_effect = {
+		clr_country_flag = HM_PAI_path_b
+		clr_country_flag = HM_PAI_path_c
+		clr_country_flag = HM_PAI_path_d
+		clr_country_flag = HM_PAI_path_e
+		set_country_flag = HM_PAI_path_a
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_b_idea
+		}
+		remove_ideas = HM_PAI_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_c_idea
+		}
+		remove_ideas = HM_PAI_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_d_idea
+		}
+		remove_ideas = HM_PAI_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_e_idea
+		}
+		remove_ideas = HM_PAI_rule_e_idea
+	}
+
+	add_ideas = HM_PAI_rule_a_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_PAI_party_TheFamilyBands
+		name = HM_PAI_party_TheFamilyBands
+	}
+
+}
+
+HM_PAI_take_b = {
+	hidden_effect = {
+		clr_country_flag = HM_PAI_path_a
+		clr_country_flag = HM_PAI_path_c
+		clr_country_flag = HM_PAI_path_d
+		clr_country_flag = HM_PAI_path_e
+		set_country_flag = HM_PAI_path_b
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_a_idea
+		}
+		remove_ideas = HM_PAI_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_c_idea
+		}
+		remove_ideas = HM_PAI_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_d_idea
+		}
+		remove_ideas = HM_PAI_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_e_idea
+		}
+		remove_ideas = HM_PAI_rule_e_idea
+	}
+
+	add_ideas = HM_PAI_rule_b_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_PAI_party_TheWinnemuccaFamily
+		name = HM_PAI_party_TheWinnemuccaFamily
+	}
+
+}
+
+HM_PAI_take_c = {
+	hidden_effect = {
+		clr_country_flag = HM_PAI_path_a
+		clr_country_flag = HM_PAI_path_b
+		clr_country_flag = HM_PAI_path_d
+		clr_country_flag = HM_PAI_path_e
+		set_country_flag = HM_PAI_path_c
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_a_idea
+		}
+		remove_ideas = HM_PAI_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_b_idea
+		}
+		remove_ideas = HM_PAI_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_d_idea
+		}
+		remove_ideas = HM_PAI_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_e_idea
+		}
+		remove_ideas = HM_PAI_rule_e_idea
+	}
+
+	add_ideas = HM_PAI_rule_c_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_PAI_party_ThePyramidLakeCouncil
+		name = HM_PAI_party_ThePyramidLakeCouncil
+	}
+
+}
+
+HM_PAI_take_d = {
+	hidden_effect = {
+		clr_country_flag = HM_PAI_path_a
+		clr_country_flag = HM_PAI_path_b
+		clr_country_flag = HM_PAI_path_c
+		clr_country_flag = HM_PAI_path_e
+		set_country_flag = HM_PAI_path_d
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_a_idea
+		}
+		remove_ideas = HM_PAI_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_b_idea
+		}
+		remove_ideas = HM_PAI_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_c_idea
+		}
+		remove_ideas = HM_PAI_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_e_idea
+		}
+		remove_ideas = HM_PAI_rule_e_idea
+	}
+
+	add_ideas = HM_PAI_rule_d_idea
+	add_popularity = {
+		ideology = communism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = communism
+		long_name = HM_PAI_party_TheRenoSparksColony
+		name = HM_PAI_party_TheRenoSparksColony
+	}
+
+}
+
+HM_PAI_take_e = {
+	hidden_effect = {
+		clr_country_flag = HM_PAI_path_a
+		clr_country_flag = HM_PAI_path_b
+		clr_country_flag = HM_PAI_path_c
+		clr_country_flag = HM_PAI_path_d
+		set_country_flag = HM_PAI_path_e
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_a_idea
+		}
+		remove_ideas = HM_PAI_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_b_idea
+		}
+		remove_ideas = HM_PAI_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_c_idea
+		}
+		remove_ideas = HM_PAI_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_PAI_rule_d_idea
+		}
+		remove_ideas = HM_PAI_rule_d_idea
+	}
+
+	add_ideas = HM_PAI_rule_e_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = occult
+		long_name = HM_PAI_party_TheGhostDance
+		name = HM_PAI_party_TheGhostDance
+	}
+
+}
+

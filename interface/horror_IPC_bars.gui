@@ -1,0 +1,85 @@
+# Meters over the decisions of IPC. Built by kit/kbars.py
+guiTypes = {
+	containerWindowType = {
+		name = "HM_IPC_coast_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 192 }
+
+		instantTextBoxType = {
+			name = "txt_dem"
+			position = { x = 20 y = 6 }
+			font = "hoi_18mbs"
+			text = "HM_IPC_bar_dem_txt"
+			format = left
+			maxWidth = 470
+			maxHeight = 20
+		}
+		iconType = {
+			name = "bar_dem"
+			spriteType = "GFX_horror_bar_blue"
+			position = { x = 20 y = 27 }
+		}
+		instantTextBoxType = {
+			name = "txt_red"
+			position = { x = 20 y = 52 }
+			font = "hoi_18mbs"
+			text = "HM_IPC_bar_red_txt"
+			format = left
+			maxWidth = 470
+			maxHeight = 20
+		}
+		iconType = {
+			name = "bar_red"
+			spriteType = "GFX_horror_bar_red"
+			position = { x = 20 y = 73 }
+		}
+		instantTextBoxType = {
+			name = "txt_chi"
+			position = { x = 20 y = 98 }
+			font = "hoi_18mbs"
+			text = "HM_IPC_bar_chi_txt"
+			format = left
+			maxWidth = 470
+			maxHeight = 20
+		}
+		iconType = {
+			name = "bar_chi"
+			spriteType = "GFX_horror_bar_green"
+			position = { x = 20 y = 119 }
+		}
+		instantTextBoxType = {
+			name = "txt_kem"
+			position = { x = 20 y = 144 }
+			font = "hoi_18mbs"
+			text = "HM_IPC_bar_kem_txt"
+			format = left
+			maxWidth = 470
+			maxHeight = 20
+		}
+		iconType = {
+			name = "bar_kem"
+			spriteType = "GFX_horror_bar_gray"
+			position = { x = 20 y = 165 }
+		}
+	}
+	containerWindowType = {
+		name = "HM_IPC_ward_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 54 }
+
+		instantTextBoxType = {
+			name = "txt_leak"
+			position = { x = 20 y = 6 }
+			font = "hoi_18mbs"
+			text = "HM_IPC_bar_leak_txt"
+			format = left
+			maxWidth = 470
+			maxHeight = 20
+		}
+		iconType = {
+			name = "bar_leak"
+			spriteType = "GFX_horror_bar_violet"
+			position = { x = 20 y = 27 }
+		}
+	}
+}

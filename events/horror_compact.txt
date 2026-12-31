@@ -1,0 +1,14 @@
+# The world hears about it when an alliance is founded. Built by dec24/playfix.py
+add_namespace = hm_compact
+news_event = {
+	id = hm_compact.1
+	title = hm_compact.1.t
+	desc = hm_compact.1.d
+	picture = GFX_news_event_generic_sign_treaty1
+	major = yes
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_compact.1.a
+	}
+}

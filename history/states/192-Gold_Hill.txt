@@ -1,0 +1,25 @@
+state={
+	id=192
+	name="STATE_192"
+	resources={
+		chromium=4
+	}
+
+	history={
+		owner = RRB
+		add_core_of = RRB
+		victory_points = { 1760 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		1760 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

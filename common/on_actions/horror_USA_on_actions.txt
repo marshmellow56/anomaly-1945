@@ -1,0 +1,125 @@
+# The United States overhaul. Built by usa/build_usa.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = USA
+				}
+				USA = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_USA_started
+							}
+							NOT = {
+								has_power_balance = {
+									id = HM_USA_legitimacy
+								}
+							}
+						}
+						set_country_flag = HM_USA_started
+						set_power_balance = {
+							id = HM_USA_legitimacy
+							set_default = yes
+						}
+						country_event = {
+							id = hm_usa.10
+							days = 2
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_daily_USA = {
+		effect = {
+			HM_USA_daily_check = yes
+		}
+	}
+
+	on_weekly_USA = {
+		effect = {
+			if = {
+				limit = {
+					has_active_mission = HM_USA_case_reds
+				}
+				add_to_variable = {
+					HM_USA_reds = 2
+				}
+				clamp_variable = {
+					var = HM_USA_reds
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					has_active_mission = HM_USA_case_fascists
+				}
+				add_to_variable = {
+					HM_USA_fascists = 2
+				}
+				clamp_variable = {
+					var = HM_USA_fascists
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					has_active_mission = HM_USA_case_army
+				}
+				add_to_variable = {
+					HM_USA_army = 2
+				}
+				clamp_variable = {
+					var = HM_USA_army
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					has_active_mission = HM_USA_case_mob
+				}
+				add_to_variable = {
+					HM_USA_mob = 2
+				}
+				clamp_variable = {
+					var = HM_USA_mob
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					has_active_mission = HM_USA_case_occult
+				}
+				add_to_variable = {
+					HM_USA_occult = 2
+				}
+				clamp_variable = {
+					var = HM_USA_occult
+					min = 0
+					max = 100
+				}
+			}
+			if = {
+				limit = {
+					is_ai = yes
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = 0.015
+				}
+			}
+		}
+	}
+
+}
+

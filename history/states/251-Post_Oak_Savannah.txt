@@ -1,0 +1,30 @@
+state={
+	id=251
+	name="STATE_251"
+	resources={
+		steel=12
+		coal=12
+		oil=10
+		aluminium=6
+	}
+
+	history={
+		owner = TEX
+		add_core_of = TEX
+		victory_points = { 2570 3 }
+		victory_points = { 8357 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		1731 1953 2114 2570 2994 3315 3757 4208 4593 5014 5096 5188 5793 5798 8287 8305 8328 8357 8361 8375 8377 
+	}
+	manpower=270000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,297 @@
+# The Imperial Protectorate of California overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = IPC
+				}
+				IPC = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_IPC_started
+							}
+						}
+						set_country_flag = HM_IPC_started
+						set_variable = {
+							HM_IPC_dem = 25
+						}
+						set_variable = {
+							HM_IPC_red = 25
+						}
+						set_variable = {
+							HM_IPC_chi = 20
+						}
+						set_variable = {
+							HM_IPC_kem = 15
+						}
+						set_variable = {
+							HM_IPC_service = 25
+						}
+						set_power_balance = {
+							id = HM_IPC_balance
+							set_default = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = IPC
+				}
+				IPC = {
+					HM_IPC_bars = yes
+				}
+			}
+		}
+	}
+
+	on_daily_IPC = {
+		effect = {
+			HM_IPC_bars = yes
+		}
+	}
+
+	on_weekly_IPC = {
+		effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_IPC_quiet
+					}
+					NOT = {
+						has_country_flag = HM_IPC_kmt
+					}
+				}
+				if = {
+					limit = {
+						is_ai = no
+					}
+					if = {
+						limit = {
+							country_exists = CAG
+						}
+						add_to_variable = {
+							HM_IPC_dem = 1
+						}
+					}
+					if = {
+						limit = {
+							country_exists = CLA
+						}
+						add_to_variable = {
+							HM_IPC_red = 1
+						}
+					}
+					if = {
+						limit = {
+							always = yes
+						}
+						add_to_variable = {
+							HM_IPC_chi = 1
+						}
+					}
+				}
+				random_list = {
+					34 = {
+						if = {
+							limit = {
+								country_exists = CAG
+							}
+							add_to_variable = {
+								HM_IPC_dem = 1
+							}
+						}
+					}
+					34 = {
+						if = {
+							limit = {
+								country_exists = CLA
+							}
+							add_to_variable = {
+								HM_IPC_red = 1
+							}
+						}
+					}
+					34 = {
+						if = {
+							limit = {
+								always = yes
+							}
+							add_to_variable = {
+								HM_IPC_chi = 1
+							}
+						}
+					}
+				}
+				clamp_variable = {
+					var = HM_IPC_dem
+					min = 0
+					max = 100
+				}
+				clamp_variable = {
+					var = HM_IPC_red
+					min = 0
+					max = 100
+				}
+				clamp_variable = {
+					var = HM_IPC_chi
+					min = 0
+					max = 100
+				}
+				if = {
+					limit = {
+						check_variable = {
+							HM_IPC_dem > 59
+						}
+						NOT = {
+							has_country_flag = HM_IPC_warned_dem
+						}
+					}
+					set_country_flag = HM_IPC_warned_dem
+					country_event = {
+						id = hm_ipc.101
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							HM_IPC_red > 59
+						}
+						NOT = {
+							has_country_flag = HM_IPC_warned_red
+						}
+					}
+					set_country_flag = HM_IPC_warned_red
+					country_event = {
+						id = hm_ipc.102
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							HM_IPC_chi > 59
+						}
+						NOT = {
+							has_country_flag = HM_IPC_warned_chi
+						}
+					}
+					set_country_flag = HM_IPC_warned_chi
+					country_event = {
+						id = hm_ipc.103
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							HM_IPC_dem > 99
+						}
+						NOT = {
+							has_country_flag = HM_IPC_rising
+						}
+					}
+					set_country_flag = {
+						flag = HM_IPC_rising
+						value = 1
+						days = 20
+					}
+					country_event = {
+						id = hm_ipc.111
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							HM_IPC_red > 99
+						}
+						NOT = {
+							has_country_flag = HM_IPC_rising
+						}
+					}
+					set_country_flag = {
+						flag = HM_IPC_rising
+						value = 1
+						days = 20
+					}
+					country_event = {
+						id = hm_ipc.112
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							HM_IPC_chi > 99
+						}
+						NOT = {
+							has_country_flag = HM_IPC_rising
+						}
+					}
+					set_country_flag = {
+						flag = HM_IPC_rising
+						value = 1
+						days = 20
+					}
+					country_event = {
+						id = hm_ipc.113
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							HM_IPC_kem > 99
+						}
+						NOT = {
+							has_country_flag = HM_IPC_rising
+						}
+					}
+					set_country_flag = {
+						flag = HM_IPC_rising
+						value = 1
+						days = 20
+					}
+					country_event = {
+						id = hm_ipc.114
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_completed_focus = HM_IPC_un_r1
+					has_country_flag = HM_IPC_path_unit
+					NOT = {
+						has_country_flag = HM_IPC_cured
+					}
+				}
+				add_to_variable = {
+					HM_IPC_leak = 1
+				}
+				clamp_variable = {
+					var = HM_IPC_leak
+					min = 0
+					max = 100
+				}
+				if = {
+					limit = {
+						check_variable = {
+							HM_IPC_leak > 99
+						}
+						NOT = {
+							has_country_flag = HM_IPC_outbreak
+						}
+					}
+					set_country_flag = {
+						flag = HM_IPC_outbreak
+						value = 1
+						days = 30
+					}
+					country_event = {
+						id = hm_ipc.121
+					}
+				}
+			}
+		}
+	}
+
+}
+

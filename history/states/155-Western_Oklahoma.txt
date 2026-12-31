@@ -1,0 +1,26 @@
+state={
+	id=155
+	name="STATE_155"
+	resources={
+		oil=10
+	}
+
+	history={
+		owner = BUT
+		add_core_of = BUT
+		victory_points = { 3556 3 }
+		victory_points = { 2511 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		7 284 976 1401 1447 2064 2221 2381 2511 3296 3556 3631 4703 5299 5759 7928 7940 7962 
+	}
+	manpower=250000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

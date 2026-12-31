@@ -1,0 +1,59 @@
+# The Cult of the Scarlet God overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = SCG
+				}
+				SCG = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_SCG_started
+							}
+						}
+						set_country_flag = HM_SCG_started
+						set_variable = {
+							HM_SCG_sac = 25
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SCG
+				}
+				SCG = {
+					HM_SCG_bars = yes
+				}
+			}
+		}
+	}
+
+	on_daily_SCG = {
+		effect = {
+			HM_SCG_bars = yes
+		}
+	}
+
+	on_weekly_SCG = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = HM_SCG_moon
+				}
+				add_to_variable = {
+					HM_SCG_sac = 5
+				}
+				clamp_variable = {
+					var = HM_SCG_sac
+					min = 0
+					max = 1000
+				}
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,28 @@
+state={
+	id=87
+	name="STATE_87"
+	resources={
+		oil=2
+	}
+
+	history={
+		owner = CSA
+		add_core_of = CSA
+		victory_points = { 8303 2 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+			8325 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		1104 2734 4855 8303 8310 8323 8325 
+	}
+	manpower=170000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

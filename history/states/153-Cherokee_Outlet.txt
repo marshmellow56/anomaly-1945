@@ -1,0 +1,29 @@
+state={
+	id=153
+	name="STATE_153"
+	resources={
+		coal=4
+		oil=4
+		tungsten=4
+	}
+
+	history={
+		owner = CHK
+		add_core_of = CHK
+		victory_points = { 7869 5 }
+		victory_points = { 7891 2 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		1453 1917 2826 2915 3096 3696 7783 7826 7869 7878 7891 7901 14919 
+	}
+	manpower=380000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,696 @@
+# The Free State of Jefferson overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_JKS_roads_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.45
+				supply_consumption_factor = 0.3
+				army_speed_factor = -0.2
+				supply_node_range = -0.15
+			}
+		}
+		HM_JKS_roadsb_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.225
+				supply_consumption_factor = 0.15
+				army_speed_factor = -0.1
+				supply_node_range = -0.075
+			}
+		}
+		HM_JKS_money_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.35
+				consumer_goods_factor = 0.12
+				research_speed_factor = -0.25
+				army_strength_factor = -0.1
+			}
+		}
+		HM_JKS_moneyb_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.175
+				consumer_goods_factor = 0.06
+				research_speed_factor = -0.125
+				army_strength_factor = -0.05
+			}
+		}
+		HM_JKS_landlock_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = -0.5
+				local_resources_factor = -0.25
+				trade_opinion_factor = -0.2
+			}
+		}
+		HM_JKS_landlockb_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = -0.25
+				local_resources_factor = -0.125
+				trade_opinion_factor = -0.1
+			}
+		}
+		HM_JKS_roadblocks_idea = {
+			picture = generic_mountain_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.15
+				enemy_army_speed_factor = -0.05
+			}
+		}
+		HM_JKS_hunters_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				conscription_factor = 0.05
+				winter_attrition_factor = -0.10
+			}
+		}
+		HM_JKS_rule_free_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.15
+				conscription_factor = 0.15
+				production_speed_buildings_factor = 0.15
+				political_power_factor = -0.1
+			}
+		}
+		HM_JKS_rule_cross_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				war_support_factor = 0.15
+				required_garrison_factor = -0.25
+				stability_factor = -0.05
+				trade_opinion_factor = -0.2
+			}
+		}
+		HM_JKS_rule_lights_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.12
+				research_speed_factor = 0.1
+				special_forces_attack_factor = 0.15
+				drift_defence_factor = 0.3
+				conscription_factor = -0.1
+			}
+		}
+		HM_JKS_p_proc_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.08
+				compliance_growth = 0.15
+				defensive_war_stability_factor = 0.15
+			}
+		}
+		HM_JKS_p_deputy_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.3
+				recon_factor = 0.15
+				army_intel_to_others = -15
+			}
+		}
+		HM_JKS_fr_3_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.12
+				land_night_attack = 0.2
+				out_of_supply_factor = -0.2
+				army_org_factor = -0.04
+			}
+		}
+		HM_JKS_fr_4_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.5
+				foreign_subversive_activites = -0.4
+				stability_factor = 0.08
+			}
+		}
+		HM_JKS_fr_6_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.12
+				enemy_attrition = 0.12
+				max_dig_in_factor = 0.2
+				weekly_manpower = 150
+			}
+		}
+		HM_JKS_dx_2_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				justify_war_goal_time = -0.4
+				required_garrison_factor = -0.2
+				compliance_growth = -0.1
+			}
+		}
+		HM_JKS_dx_3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.2
+				training_time_factor = -0.2
+				army_morale_factor = 0.08
+				consumer_goods_factor = 0.03
+			}
+		}
+		HM_JKS_dx_5_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.12
+				breakthrough_factor = 0.1
+				army_attack_against_major_factor = 0.12
+				compliance_growth = -0.15
+			}
+		}
+		HM_JKS_li_2_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				sickness_chance = -0.3
+				drift_defence_factor = 0.2
+			}
+		}
+		HM_JKS_li_3_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				propaganda_mission_factor = 0.4
+			}
+		}
+		HM_JKS_li_4_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.15
+				supply_node_range = 0.2
+				attrition = -0.15
+			}
+		}
+		HM_JKS_li_8_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				factory_energy_consumption = -0.3
+				production_factory_max_efficiency_factor = 0.08
+				industrial_capacity_factory = 0.05
+			}
+		}
+		HM_JKS_li_9_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.1
+				experience_gain_army_factor = 0.1
+			}
+		}
+		HM_JKS_li_10_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.2
+				enemy_attrition = 0.15
+				recon_factor = 0.25
+				army_org_regain = 0.15
+			}
+		}
+		HM_JKS_e_cop_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.35
+				industrial_capacity_factory = 0.05
+			}
+		}
+		HM_JKS_e_dam_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				factory_energy_consumption = -0.2
+				production_speed_buildings_factor = 0.12
+			}
+		}
+		HM_JKS_e_cap_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.15
+				consumer_goods_factor = -0.06
+				production_factory_max_efficiency_factor = 0.08
+				industry_repair_factor = 0.15
+			}
+		}
+		HM_JKS_m_ho2_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.25
+				enemy_attrition = 0.08
+			}
+		}
+		HM_JKS_m_ho3_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_planning_factor = 0.2
+				planning_speed = 0.15
+				army_org_factor = 0.06
+			}
+		}
+		HM_JKS_m_ho4_idea = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.12
+			}
+		}
+		HM_JKS_m_ho5_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_bunker_effectiveness_factor = 0.1
+				army_defence_factor = 0.08
+			}
+		}
+		HM_JKS_m_ho6_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.12
+				max_planning_factor = 0.15
+				army_attack_factor = 0.08
+				coordination_bonus = 0.1
+			}
+		}
+		HM_JKS_m_raid_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.15
+				recon_factor = 0.15
+			}
+		}
+		HM_JKS_m_ra2_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				initiative_factor = 0.12
+				out_of_supply_factor = -0.2
+			}
+		}
+		HM_JKS_m_ra4_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				supply_consumption_factor = -0.15
+			}
+		}
+		HM_JKS_m_ra5_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.15
+				enemy_attrition = 0.12
+				conscription_factor = 0.1
+				casualty_trickleback = 0.15
+			}
+		}
+		HM_JKS_m_ra6_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_infantry_attack_factor = 0.15
+				max_dig_in_factor = 0.15
+				army_morale_factor = 0.12
+				training_time_factor = -0.3
+			}
+		}
+		HM_JKS_m_rifle_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_infantry_attack_factor = 0.1
+				army_core_defence_factor = 0.08
+			}
+		}
+		HM_JKS_m_truck_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.12
+				army_fuel_consumption_factor = -0.12
+			}
+		}
+		HM_JKS_m_min_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.12
+				winter_attrition_factor = -0.2
+			}
+		}
+		HM_JKS_m_axe_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				dig_in_speed_factor = 0.3
+				river_crossing_factor = 0.15
+			}
+		}
+		HM_JKS_m_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				army_defence_factor = 0.08
+				army_org_factor = 0.06
+				experience_gain_army_factor = 0.15
+			}
+		}
+		HM_JKS_c_odd_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.06
+				war_support_factor = 0.05
+			}
+		}
+		HM_JKS_c_five_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.12
+				supply_node_range = 0.15
+			}
+		}
+		HM_JKS_w_old_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.08
+				attrition = -0.1
+			}
+		}
+	}
+
+}
+

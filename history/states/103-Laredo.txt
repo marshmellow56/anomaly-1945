@@ -1,0 +1,28 @@
+state={
+	id=103
+	name="STATE_103"
+	resources={
+		oil=4
+		coal=1
+	}
+
+	history={
+		owner = LLO
+		add_core_of = LLO
+		add_claim_by = RRG
+		victory_points = { 2101 5 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		1943 2101 2520 8452 8471 
+	}
+	manpower=70000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

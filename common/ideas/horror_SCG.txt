@@ -1,0 +1,942 @@
+# The Cult of the Scarlet God overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_SCG_flesh_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.3
+				army_org_factor = -0.15
+				monthly_population = -0.5
+				training_time_factor = 0.2
+			}
+		}
+		HM_SCG_fleshb_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.15
+				army_org_factor = -0.075
+				monthly_population = -0.25
+				training_time_factor = 0.1
+			}
+		}
+		HM_SCG_arms_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.35
+				production_factory_max_efficiency_factor = -0.15
+				local_resources_factor = -0.25
+				research_speed_factor = -0.1
+			}
+		}
+		HM_SCG_armsb_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.175
+				production_factory_max_efficiency_factor = -0.075
+				local_resources_factor = -0.125
+				research_speed_factor = -0.05
+			}
+		}
+		HM_SCG_dream_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.2
+				planning_speed = -0.3
+				coordination_bonus = -0.15
+				compliance_growth = -0.15
+			}
+		}
+		HM_SCG_dreamb_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.1
+				planning_speed = -0.15
+				coordination_bonus = -0.075
+				compliance_growth = -0.075
+			}
+		}
+		HM_SCG_stairs_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.25
+				max_dig_in_factor = 0.15
+				land_night_attack = 0.10
+			}
+		}
+		HM_SCG_dreams_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				propaganda_mission_factor = 0.30
+				foreign_subversive_activites = -0.30
+				occult_drift = 0.03
+			}
+		}
+		HM_SCG_rule_needle_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.12
+				army_morale_factor = 0.12
+				experience_gain_army_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+		HM_SCG_rule_bride_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.2
+				enemy_attrition = 0.12
+				army_attack_against_major_factor = 0.1
+				stability_factor = 0.05
+			}
+		}
+		HM_SCG_rule_butch_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.15
+				army_attack_factor = 0.08
+				consumer_goods_factor = -0.05
+				required_garrison_factor = -0.2
+			}
+		}
+		HM_SCG_rule_hands_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.25
+				monthly_population = 0.3
+				training_time_factor = -0.25
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		HM_SCG_rule_choir_idea = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.15
+				coordination_bonus = 0.12
+				drift_defence_factor = 0.3
+				propaganda_mission_factor = 0.5
+			}
+		}
+		HM_SCG_rule_tallow_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.12
+				factory_energy_consumption = -0.15
+				army_org_regain = 0.15
+				winter_attrition_factor = -0.3
+			}
+		}
+		HM_SCG_rule_god__idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.18
+				breakthrough_factor = 0.15
+				enemy_attrition = 0.15
+				army_morale_factor = 0.2
+				conscription_factor = 0.2
+				sickness_chance = -0.3
+				trade_opinion_factor = -0.4
+			}
+		}
+		HM_SCG_p_gate_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.15
+				army_core_defence_factor = 0.08
+			}
+		}
+		HM_SCG_n_tai_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.4
+				army_intel_to_others = -20
+				stability_factor = 0.03
+			}
+		}
+		HM_SCG_n_pit_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+			}
+		}
+		HM_SCG_n_hand_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.12
+				army_morale_factor = 0.1
+			}
+		}
+		HM_SCG_n_thr_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				coordination_bonus = 0.12
+				planning_speed = 0.2
+				encryption_factor = 0.15
+			}
+		}
+		HM_SCG_n_lis_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.25
+				conscription_factor = 0.12
+			}
+		}
+		HM_SCG_n_sch_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				training_time_factor = -0.2
+				army_org_factor = 0.06
+			}
+		}
+		HM_SCG_n_lot_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+			}
+		}
+		HM_SCG_n_pins_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.12
+				experience_loss_factor = -0.15
+				army_org_factor = 0.05
+			}
+		}
+		HM_SCG_n_pain_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_regain = 0.25
+				industry_repair_factor = 0.1
+				surrender_limit = 0.2
+			}
+		}
+		HM_SCG_n_wks_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.12
+				army_attack_speed_factor = 0.08
+			}
+		}
+		HM_SCG_n_sil_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				compliance_growth = 0.2
+				surrender_limit = 0.15
+			}
+		}
+		HM_SCG_n_reg_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_strength_factor = 0.1
+				army_defence_factor = 0.08
+			}
+		}
+		HM_SCG_n_sur_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_regain = 0.12
+				casualty_trickleback = 0.15
+			}
+		}
+		HM_SCG_n_pro_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.12
+				war_support_factor = 0.08
+				drift_defence_factor = 0.2
+			}
+		}
+		HM_SCG_n_poi_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.15
+				equipment_capture_factor = 0.2
+				initiative_factor = 0.15
+			}
+		}
+		HM_SCG_n_loo_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.25
+				monthly_population = 0.25
+			}
+		}
+		HM_SCG_n_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_org_factor = 0.12
+				army_attack_against_major_factor = 0.12
+			}
+		}
+		HM_SCG_s_bri_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.2
+				army_defence_factor = 0.15
+				enemy_army_speed_factor = -0.1
+			}
+		}
+		HM_SCG_s_but_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.18
+				army_attack_factor = 0.12
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_SCG_s_han_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.2
+				training_time_factor = -0.25
+				dig_in_speed_factor = 0.25
+			}
+		}
+		HM_SCG_s_cho_idea = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.2
+				coordination_bonus = 0.1
+				army_attack_against_major_factor = 0.12
+			}
+		}
+		HM_SCG_s_tal_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.15
+				fuel_gain_factor = 0.25
+				army_org_regain = 0.15
+			}
+		}
+		HM_SCG_go_1_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_morale_factor = 0.1
+				army_org_factor = 0.1
+			}
+		}
+		HM_SCG_go_2_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.15
+				enemy_army_speed_factor = -0.1
+				land_night_attack = 0.2
+			}
+		}
+		HM_SCG_go_3_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.3
+				foreign_subversive_activites = -0.4
+				army_attack_against_major_factor = 0.1
+			}
+		}
+		HM_SCG_go_4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.15
+				breakthrough_factor = 0.15
+				army_defence_factor = 0.1
+				surrender_limit = 0.2
+			}
+		}
+		HM_SCG_e_lit_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				factory_energy_consumption = -0.2
+				land_night_attack = 0.1
+			}
+		}
+		HM_SCG_e_nit_idea = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.12
+				local_resources_factor = 0.1
+			}
+		}
+		HM_SCG_e_pal_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				production_factory_efficiency_gain_factor = 0.15
+				stability_factor = -0.03
+			}
+		}
+		HM_SCG_e_cat_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				supply_consumption_factor = -0.15
+			}
+		}
+		HM_SCG_e_cap_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.2
+				global_building_slots_factor = 0.15
+				industrial_capacity_factory = 0.1
+				supply_node_range = 0.1
+			}
+		}
+		HM_SCG_m_face_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_strength_factor = 0.05
+			}
+		}
+		HM_SCG_m_stu_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.15
+				equipment_capture_factor = 0.1
+			}
+		}
+		HM_SCG_m_hor_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.2
+				army_speed_factor = 0.06
+			}
+		}
+		HM_SCG_m_axe_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.1
+				breakthrough_factor = 0.1
+			}
+		}
+		HM_SCG_m_vig_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.15
+				initiative_factor = 0.12
+				land_night_attack = 0.15
+			}
+		}
+		HM_SCG_m_gun_idea = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.12
+				max_dig_in_factor = 0.15
+			}
+		}
+		HM_SCG_m_rob_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.12
+				army_morale_factor = 0.08
+			}
+		}
+		HM_SCG_m_run_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.12
+				casualty_trickleback = 0.12
+			}
+		}
+		HM_SCG_m_con_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				army_org_regain = 0.1
+				army_org_factor = 0.08
+			}
+		}
+		HM_SCG_a_two_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.15
+				experience_gain_air_factor = 0.15
+			}
+		}
+		HM_SCG_m_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				conscription_factor = 0.15
+			}
+		}
+		HM_SCG_c_odd_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.06
+				war_support_factor = 0.04
+			}
+		}
+		HM_SCG_c_sf_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_SCG_c_dre_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+				compliance_growth = 0.2
+			}
+		}
+		HM_SCG_w_ang_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.08
+				army_attack_factor = 0.05
+			}
+		}
+		HM_SCG_t_mir_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.15
+				army_morale_factor = 0.15
+				casualty_trickleback = 0.15
+			}
+		}
+	}
+
+}
+

@@ -1,0 +1,2241 @@
+# The United States overhaul. Built by usa/build_usa.py
+HM_USA_legitimacy_category = {
+	HM_USA_fireside_chat = {
+		icon = GFX_decision_generic_speech
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 30
+		visible = { }
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = 0.05
+					tooltip_side = HM_USA_bop_right
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+	}
+
+	HM_USA_town_hall = {
+		icon = GFX_decision_generic_political_rally
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = 0.1
+					tooltip_side = HM_USA_bop_right
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 15
+		}
+	}
+
+	HM_USA_decree = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 30
+		visible = { }
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.08
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_political_power = 40
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_postpone = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.15
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+
+HM_USA_threats_category = {
+	HM_USA_open_reds = {
+		icon = GFX_decision_generic_decision
+		cost = 15
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_reds_purged
+			}
+			NOT = {
+				has_active_mission = HM_USA_case_reds
+			}
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = HM_USA_case_reds
+					}
+					NOT = {
+						has_country_flag = HM_USA_reds_purged
+					}
+				}
+				activate_mission = HM_USA_case_reds
+			}
+		}
+		ai_will_do = {
+			factor = 60
+		}
+	}
+
+	HM_USA_case_reds = {
+		icon = GFX_decision_generic_intelligence_operation
+		allowed = {
+			original_tag = USA
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		days_mission_timeout = 240
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_won_reds_tt
+				has_country_flag = HM_USA_reds_purged
+			}
+		}
+		complete_effect = { }
+		timeout_effect = {
+			custom_effect_tooltip = HM_USA_case_lost_tt
+			hidden_effect = {
+				set_variable = {
+					HM_USA_reds = 0
+				}
+				country_event = {
+					id = hm_usa.11
+				}
+			}
+		}
+	}
+
+	HM_USA_reds_wiretap = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 25
+		fire_only_once = no
+		days_remove = 21
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_reds_purged
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_reds_tt
+				has_active_mission = HM_USA_case_reds
+			}
+		}
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_reds_up10_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_reds
+					}
+					add_to_variable = {
+						HM_USA_reds = 10
+					}
+					clamp_variable = {
+						var = HM_USA_reds
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_USA_reds_raids = {
+		icon = GFX_decision_generic_police_action
+		cost = 35
+		fire_only_once = no
+		days_remove = 30
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_reds_purged
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_reds_tt
+				has_active_mission = HM_USA_case_reds
+			}
+		}
+		complete_effect = {
+			add_stability = -0.02
+		}
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_reds_up20_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_reds
+					}
+					add_to_variable = {
+						HM_USA_reds = 20
+					}
+					clamp_variable = {
+						var = HM_USA_reds
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_USA_reds_jobs = {
+		icon = GFX_decision_generic_welfare
+		cost = 50
+		fire_only_once = no
+		days_remove = 45
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_reds_purged
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_reds_tt
+				has_active_mission = HM_USA_case_reds
+			}
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = 0.04
+					tooltip_side = HM_USA_bop_right
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_reds_up15_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_reds
+					}
+					add_to_variable = {
+						HM_USA_reds = 15
+					}
+					clamp_variable = {
+						var = HM_USA_reds
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_USA_reds_outlaw = {
+		icon = GFX_decision_generic_arrest
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_reds_purged
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_reds_above79_req
+				check_variable = {
+					HM_USA_reds > 79
+				}
+			}
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = 0.15
+					tooltip_side = HM_USA_bop_right
+				}
+			}
+			set_country_flag = HM_USA_reds_purged
+			if = {
+				limit = {
+					has_idea = HM_USA_red_scare
+				}
+				remove_ideas = HM_USA_red_scare
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = -0.15
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.05
+			}
+		}
+		ai_will_do = {
+			factor = 80
+		}
+	}
+
+	HM_USA_open_fascists = {
+		icon = GFX_decision_generic_decision
+		cost = 15
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_fascists_purged
+			}
+			NOT = {
+				has_active_mission = HM_USA_case_fascists
+			}
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = HM_USA_case_fascists
+					}
+					NOT = {
+						has_country_flag = HM_USA_fascists_purged
+					}
+				}
+				activate_mission = HM_USA_case_fascists
+			}
+		}
+		ai_will_do = {
+			factor = 60
+		}
+	}
+
+	HM_USA_case_fascists = {
+		icon = GFX_decision_generic_intelligence_operation
+		allowed = {
+			original_tag = USA
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		days_mission_timeout = 240
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_won_fascists_tt
+				has_country_flag = HM_USA_fascists_purged
+			}
+		}
+		complete_effect = { }
+		timeout_effect = {
+			custom_effect_tooltip = HM_USA_case_lost_tt
+			hidden_effect = {
+				set_variable = {
+					HM_USA_fascists = 0
+				}
+				country_event = {
+					id = hm_usa.11
+				}
+			}
+		}
+	}
+
+	HM_USA_fas_infiltrate = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 25
+		fire_only_once = no
+		days_remove = 21
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_fascists_purged
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_fascists_tt
+				has_active_mission = HM_USA_case_fascists
+			}
+		}
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_fascists_up10_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_fascists
+					}
+					add_to_variable = {
+						HM_USA_fascists = 10
+					}
+					clamp_variable = {
+						var = HM_USA_fascists
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_USA_fas_raids = {
+		icon = GFX_decision_generic_police_action
+		cost = 35
+		fire_only_once = no
+		days_remove = 30
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_fascists_purged
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_fascists_tt
+				has_active_mission = HM_USA_case_fascists
+			}
+		}
+		complete_effect = {
+			add_stability = -0.02
+		}
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_fascists_up20_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_fascists
+					}
+					add_to_variable = {
+						HM_USA_fascists = 20
+					}
+					clamp_variable = {
+						var = HM_USA_fascists
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_USA_fas_money = {
+		icon = GFX_decision_generic_confiscation
+		cost = 50
+		fire_only_once = no
+		days_remove = 45
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_fascists_purged
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_fascists_tt
+				has_active_mission = HM_USA_case_fascists
+			}
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = 0.04
+					tooltip_side = HM_USA_bop_right
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_fascists_up15_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_fascists
+					}
+					add_to_variable = {
+						HM_USA_fascists = 15
+					}
+					clamp_variable = {
+						var = HM_USA_fascists
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	HM_USA_fas_outlaw = {
+		icon = GFX_decision_generic_arrest
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_fascists_purged
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_fascists_above79_req
+				check_variable = {
+					HM_USA_fascists > 79
+				}
+			}
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = 0.15
+					tooltip_side = HM_USA_bop_right
+				}
+			}
+			set_country_flag = HM_USA_fascists_purged
+			if = {
+				limit = {
+					has_idea = HM_USA_fascist_threat
+				}
+				remove_ideas = HM_USA_fascist_threat
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = -0.15
+			}
+			add_popularity = {
+				ideology = national_socialist
+				popularity = -0.1
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.05
+			}
+		}
+		ai_will_do = {
+			factor = 80
+		}
+	}
+
+
+	HM_USA_open_mob = {
+		icon = GFX_decision_generic_decision
+		cost = 15
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_mob_broken
+			}
+			NOT = {
+				has_country_flag = HM_USA_path_syndicate
+			}
+			NOT = {
+				has_active_mission = HM_USA_case_mob
+			}
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = HM_USA_case_mob
+					}
+					NOT = {
+						OR = {
+							has_country_flag = HM_USA_mob_broken
+							has_country_flag = HM_USA_path_syndicate
+						}
+					}
+				}
+				activate_mission = HM_USA_case_mob
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				has_power_balance = {
+					id = HM_USA_legitimacy
+				}
+			}
+			modifier = {
+				factor = 20
+				has_country_flag = HM_USA_path_clique
+			}
+		}
+	}
+
+	HM_USA_case_mob = {
+		icon = GFX_decision_generic_intelligence_operation
+		allowed = {
+			original_tag = USA
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		days_mission_timeout = 240
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_won_mob_tt
+				OR = {
+					has_country_flag = HM_USA_mob_broken
+					has_country_flag = HM_USA_path_syndicate
+				}
+			}
+		}
+		complete_effect = { }
+		timeout_effect = {
+			custom_effect_tooltip = HM_USA_case_lost_tt
+			hidden_effect = {
+				set_variable = {
+					HM_USA_mob = 0
+				}
+				country_event = {
+					id = hm_usa.11
+				}
+			}
+		}
+	}
+
+	HM_USA_mob_raids = {
+		icon = GFX_decision_generic_police_action
+		cost = 30
+		fire_only_once = no
+		days_remove = 30
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_mob_broken
+			}
+			NOT = {
+				has_country_flag = HM_USA_path_syndicate
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_mob_tt
+				has_active_mission = HM_USA_case_mob
+			}
+		}
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_mob_up15_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_mob
+					}
+					add_to_variable = {
+						HM_USA_mob = 15
+					}
+					clamp_variable = {
+						var = HM_USA_mob
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				has_power_balance = {
+					id = HM_USA_legitimacy
+				}
+			}
+			modifier = {
+				factor = 20
+				has_country_flag = HM_USA_path_clique
+			}
+		}
+	}
+
+	HM_USA_mob_taxes = {
+		icon = GFX_decision_generic_fundraising
+		cost = 50
+		fire_only_once = no
+		days_remove = 45
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_mob_broken
+			}
+			NOT = {
+				has_country_flag = HM_USA_path_syndicate
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_mob_tt
+				has_active_mission = HM_USA_case_mob
+			}
+		}
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_mob_up25_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_mob
+					}
+					add_to_variable = {
+						HM_USA_mob = 25
+					}
+					clamp_variable = {
+						var = HM_USA_mob
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				has_power_balance = {
+					id = HM_USA_legitimacy
+				}
+			}
+			modifier = {
+				factor = 20
+				has_country_flag = HM_USA_path_clique
+			}
+		}
+	}
+
+	HM_USA_mob_break = {
+		icon = GFX_decision_generic_arrest
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_mob_broken
+			}
+			NOT = {
+				has_country_flag = HM_USA_path_syndicate
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_mob_above79_req
+				check_variable = {
+					HM_USA_mob > 79
+				}
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_USA_mob_broken
+			if = {
+				limit = {
+					has_idea = HM_USA_organized_crime
+				}
+				remove_ideas = HM_USA_organized_crime
+			}
+			add_stability = 0.03
+		}
+		ai_will_do = {
+			factor = 100
+		}
+	}
+
+	HM_USA_open_occult = {
+		icon = GFX_decision_generic_decision
+		cost = 15
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_occult_broken
+			}
+			NOT = {
+				has_country_flag = HM_USA_path_cult
+			}
+			NOT = {
+				has_active_mission = HM_USA_case_occult
+			}
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = HM_USA_case_occult
+					}
+					NOT = {
+						OR = {
+							has_country_flag = HM_USA_occult_broken
+							has_country_flag = HM_USA_path_cult
+						}
+					}
+				}
+				activate_mission = HM_USA_case_occult
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				has_power_balance = {
+					id = HM_USA_legitimacy
+				}
+			}
+			modifier = {
+				factor = 20
+				has_country_flag = HM_USA_path_clique
+			}
+		}
+	}
+
+	HM_USA_case_occult = {
+		icon = GFX_decision_generic_intelligence_operation
+		allowed = {
+			original_tag = USA
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		days_mission_timeout = 240
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_won_occult_tt
+				OR = {
+					has_country_flag = HM_USA_occult_broken
+					has_country_flag = HM_USA_path_cult
+				}
+			}
+		}
+		complete_effect = { }
+		timeout_effect = {
+			custom_effect_tooltip = HM_USA_case_lost_tt
+			hidden_effect = {
+				set_variable = {
+					HM_USA_occult = 0
+				}
+				country_event = {
+					id = hm_usa.11
+				}
+			}
+		}
+	}
+
+	HM_USA_occult_lodges = {
+		icon = GFX_decision_generic_police_action
+		cost = 30
+		fire_only_once = no
+		days_remove = 30
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_occult_broken
+			}
+			NOT = {
+				has_country_flag = HM_USA_path_cult
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_occult_tt
+				has_active_mission = HM_USA_case_occult
+			}
+		}
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_occult_up15_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_occult
+					}
+					add_to_variable = {
+						HM_USA_occult = 15
+					}
+					clamp_variable = {
+						var = HM_USA_occult
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				has_power_balance = {
+					id = HM_USA_legitimacy
+				}
+			}
+			modifier = {
+				factor = 20
+				has_country_flag = HM_USA_path_clique
+			}
+		}
+	}
+
+	HM_USA_occult_files = {
+		icon = GFX_decision_generic_research
+		cost = 50
+		fire_only_once = no
+		days_remove = 45
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_occult_broken
+			}
+			NOT = {
+				has_country_flag = HM_USA_path_cult
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_occult_tt
+				has_active_mission = HM_USA_case_occult
+			}
+		}
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_occult_up25_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_occult
+					}
+					add_to_variable = {
+						HM_USA_occult = 25
+					}
+					clamp_variable = {
+						var = HM_USA_occult
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				has_power_balance = {
+					id = HM_USA_legitimacy
+				}
+			}
+			modifier = {
+				factor = 20
+				has_country_flag = HM_USA_path_clique
+			}
+		}
+	}
+
+	HM_USA_occult_break = {
+		icon = GFX_decision_generic_scorched_earth
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_occult_broken
+			}
+			NOT = {
+				has_country_flag = HM_USA_path_cult
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_occult_above79_req
+				check_variable = {
+					HM_USA_occult > 79
+				}
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_USA_occult_broken
+			if = {
+				limit = {
+					has_idea = HM_USA_rising_occultism
+				}
+				remove_ideas = HM_USA_rising_occultism
+			}
+			add_stability = 0.03
+		}
+		ai_will_do = {
+			factor = 100
+		}
+	}
+
+}
+
+HM_USA_army_category = {
+	HM_USA_open_army = {
+		icon = GFX_decision_generic_decision
+		cost = 15
+		fire_only_once = no
+		visible = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+			NOT = {
+				has_country_flag = HM_USA_army_purged
+			}
+			NOT = {
+				has_country_flag = HM_USA_army_reined
+			}
+			NOT = {
+				has_active_mission = HM_USA_case_army
+			}
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = HM_USA_case_army
+					}
+					NOT = {
+						OR = {
+							has_country_flag = HM_USA_army_purged
+							has_country_flag = HM_USA_army_reined
+						}
+					}
+				}
+				activate_mission = HM_USA_case_army
+			}
+		}
+		ai_will_do = {
+			factor = 60
+		}
+	}
+
+	HM_USA_case_army = {
+		icon = GFX_decision_generic_intelligence_operation
+		allowed = {
+			original_tag = USA
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		days_mission_timeout = 240
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_won_army_tt
+				OR = {
+					has_country_flag = HM_USA_army_purged
+					has_country_flag = HM_USA_army_reined
+				}
+			}
+		}
+		complete_effect = { }
+		timeout_effect = {
+			custom_effect_tooltip = HM_USA_case_lost_tt
+			hidden_effect = {
+				set_variable = {
+					HM_USA_army = 0
+				}
+				country_event = {
+					id = hm_usa.11
+				}
+			}
+		}
+	}
+
+	HM_USA_army_reassign = {
+		icon = GFX_decision_generic_military
+		cost = 30
+		fire_only_once = no
+		days_remove = 30
+		visible = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+			NOT = {
+				has_country_flag = HM_USA_army_purged
+			}
+			NOT = {
+				has_country_flag = HM_USA_army_reined
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_army_tt
+				has_active_mission = HM_USA_case_army
+			}
+		}
+		complete_effect = { }
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_army_up15_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_army
+					}
+					add_to_variable = {
+						HM_USA_army = 15
+					}
+					clamp_variable = {
+						var = HM_USA_army
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_USA_army_pay = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = no
+		days_remove = 45
+		visible = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+			NOT = {
+				has_country_flag = HM_USA_army_purged
+			}
+			NOT = {
+				has_country_flag = HM_USA_army_reined
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_case_open_army_tt
+				has_active_mission = HM_USA_case_army
+			}
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = 0.02
+					tooltip_side = HM_USA_bop_right
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = HM_USA_army_up20_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_active_mission = HM_USA_case_army
+					}
+					add_to_variable = {
+						HM_USA_army = 20
+					}
+					clamp_variable = {
+						var = HM_USA_army
+						min = 0
+						max = 100
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_USA_army_restore = {
+		icon = GFX_decision_generic_protection
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+			NOT = {
+				has_country_flag = HM_USA_army_purged
+			}
+			NOT = {
+				has_country_flag = HM_USA_army_reined
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_army_above79_req
+				check_variable = {
+					HM_USA_army > 79
+				}
+			}
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = 0.1
+					tooltip_side = HM_USA_bop_right
+				}
+			}
+			set_country_flag = HM_USA_army_reined
+			if = {
+				limit = {
+					has_idea = HM_USA_disobedient_military
+				}
+				remove_ideas = HM_USA_disobedient_military
+			}
+			add_ideas = HM_USA_grumbling_officers
+		}
+		ai_will_do = {
+			factor = 80
+		}
+	}
+
+	HM_USA_army_purge = {
+		icon = GFX_decision_generic_assassination
+		cost = 75
+		fire_only_once = yes
+		visible = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+			NOT = {
+				has_country_flag = HM_USA_army_purged
+			}
+		}
+		available = {
+			OR = {
+				has_completed_focus = HM_USA_pol_hunt
+				custom_trigger_tooltip = {
+					tooltip = HM_USA_army_above49_req
+					check_variable = {
+						HM_USA_army > 49
+					}
+				}
+			}
+			NOT = {
+				has_completed_focus = HM_USA_pol_generals
+			}
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.05
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+			set_country_flag = HM_USA_army_purged
+			clr_country_flag = HM_USA_army_reined
+			if = {
+				limit = {
+					has_idea = HM_USA_disobedient_military
+				}
+				remove_ideas = HM_USA_disobedient_military
+			}
+			if = {
+				limit = {
+					has_idea = HM_USA_grumbling_officers
+				}
+				remove_ideas = HM_USA_grumbling_officers
+			}
+			add_ideas = HM_USA_gutted_officer_corps
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_army_rebuild = {
+		icon = GFX_decision_generic_military
+		cost = 75
+		fire_only_once = no
+		days_remove = 120
+		visible = {
+			has_country_flag = HM_USA_army_purged
+		}
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			if = {
+				limit = {
+					has_idea = HM_USA_gutted_officer_corps
+				}
+				remove_ideas = HM_USA_gutted_officer_corps
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = HM_USA_army_purged
+					}
+					clr_country_flag = HM_USA_army_purged
+					set_country_flag = HM_USA_army_reined
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+	}
+
+}
+
+HM_USA_agency_category = {
+	HM_USA_agency_fbi = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_USA_agency_up20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_agency = 20
+				}
+				clamp_variable = {
+					var = HM_USA_agency
+					min = 0
+					max = 100
+				}
+			}
+			add_political_power = 60
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_USA_agency_oss = {
+		icon = GFX_decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_USA_agency_up20_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_agency = 20
+				}
+				clamp_variable = {
+					var = HM_USA_agency
+					min = 0
+					max = 100
+				}
+			}
+			army_experience = 15
+			air_experience = 15
+			navy_experience = 15
+		}
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	HM_USA_agency_rein = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 30
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_agency_above0_req
+				check_variable = {
+					HM_USA_agency > 0
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_USA_agency_down25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_agency = -25
+				}
+				clamp_variable = {
+					var = HM_USA_agency
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+}
+
+HM_USA_clique_category = {
+	HM_USA_clique_mission = {
+		icon = GFX_decision_generic_intelligence_operation
+		allowed = {
+			original_tag = USA
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		days_mission_timeout = 90
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_flag_mob_broken_tt
+				has_country_flag = HM_USA_mob_broken
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_flag_occult_broken_tt
+				has_country_flag = HM_USA_occult_broken
+			}
+		}
+		complete_effect = {
+			country_event = {
+				id = hm_usa.7
+			}
+		}
+		timeout_effect = {
+			custom_effect_tooltip = HM_USA_clique_mission_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = HM_USA_mob_broken
+						NOT = {
+							has_country_flag = HM_USA_occult_broken
+						}
+					}
+					country_event = {
+						id = hm_usa.9
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = HM_USA_occult_broken
+						NOT = {
+							has_country_flag = HM_USA_mob_broken
+						}
+					}
+					country_event = {
+						id = hm_usa.8
+					}
+				}
+				else = {
+					random_list = {
+						50 = {
+							country_event = {
+								id = hm_usa.8
+							}
+						}
+						50 = {
+							country_event = {
+								id = hm_usa.9
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+}
+
+HM_USA_test_category = {
+	HM_USA_test_up = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = 0.25
+					tooltip_side = HM_USA_bop_right
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_down = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					has_power_balance = {
+						id = HM_USA_legitimacy
+					}
+				}
+				add_power_balance_value = {
+					id = HM_USA_legitimacy
+					value = -0.25
+					tooltip_side = HM_USA_bop_left
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_reds = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+			NOT = {
+				has_country_flag = HM_USA_reds_purged
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_USA_reds_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_reds = 100
+				}
+				clamp_variable = {
+					var = HM_USA_reds
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_fas = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+			NOT = {
+				has_country_flag = HM_USA_fascists_purged
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_USA_fascists_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_fascists = 100
+				}
+				clamp_variable = {
+					var = HM_USA_fascists
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_army = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_power_balance = {
+				id = HM_USA_legitimacy
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_USA_army_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_army = 100
+				}
+				clamp_variable = {
+					var = HM_USA_army
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_mob = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_mob_broken
+			}
+			NOT = {
+				has_country_flag = HM_USA_path_syndicate
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_USA_mob_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_mob = 100
+				}
+				clamp_variable = {
+					var = HM_USA_mob
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_occult = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_USA_occult_broken
+			}
+			NOT = {
+				has_country_flag = HM_USA_path_cult
+			}
+		}
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_USA_occult_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_USA_occult = 100
+				}
+				clamp_variable = {
+					var = HM_USA_occult
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_year = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_USA_path_clique
+			has_active_mission = HM_USA_clique_mission
+		}
+		available = { }
+		complete_effect = {
+			remove_mission = HM_USA_clique_mission
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = HM_USA_mob_broken
+						NOT = {
+							has_country_flag = HM_USA_occult_broken
+						}
+					}
+					country_event = {
+						id = hm_usa.9
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = HM_USA_occult_broken
+						NOT = {
+							has_country_flag = HM_USA_mob_broken
+						}
+					}
+					country_event = {
+						id = hm_usa.8
+					}
+				}
+				else = {
+					random_list = {
+						50 = {
+							country_event = {
+								id = hm_usa.8
+							}
+						}
+						50 = {
+							country_event = {
+								id = hm_usa.9
+							}
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_vote48 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = HM_USA_path_democracy
+			NOT = {
+				has_country_flag = HM_USA_early48
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_USA_early48
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_south = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			OR = {
+				BLA = {
+					has_war_with = CSA
+				}
+				OR = {
+					FMM = {
+						has_war_with = CSD
+					}
+					FMM = {
+						has_war_with = SRF
+					}
+					CSD = {
+						has_war_with = SRF
+					}
+				}
+			}
+		}
+		available = { }
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = BLA
+					country_exists = CSA
+					BLA = {
+						has_war_with = CSA
+					}
+				}
+				BLA = {
+					white_peace = CSA
+				}
+			}
+			if = {
+				limit = {
+					country_exists = FMM
+					country_exists = SRF
+					FMM = {
+						has_war_with = SRF
+					}
+				}
+				FMM = {
+					white_peace = SRF
+				}
+			}
+			if = {
+				limit = {
+					country_exists = CSD
+					country_exists = SRF
+					CSD = {
+						has_war_with = SRF
+					}
+				}
+				CSD = {
+					white_peace = SRF
+				}
+			}
+			if = {
+				limit = {
+					country_exists = FMM
+					country_exists = CSD
+					FMM = {
+						has_war_with = CSD
+					}
+				}
+				FMM = {
+					white_peace = CSD
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_USA_test_csa = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			country_exists = CSA
+			NOT = {
+				CSA = {
+					has_government = conservative
+				}
+			}
+		}
+		available = { }
+		complete_effect = {
+			CSA = {
+				add_popularity = {
+					ideology = conservative
+					popularity = 0.4
+				}
+				HM_CSA_takeover_conservative = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+
+HM_USA_reunion_category = {
+	HM_USA_ask_BLA = {
+		icon = GFX_decision_generic_form_nation
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 120
+		visible = {
+			country_exists = BLA
+			has_completed_focus = HM_USA_rec_black
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_free_us_tt
+				OR = {
+					has_government = conservative
+					has_government = democratic
+					has_government = progressive
+					has_government = democratic_socialist
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_gov_BLA_tt
+				BLA = {
+					NOT = {
+						OR = {
+							has_government = fascism
+							has_government = national_socialist
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_peace_BLA_tt
+				BLA = {
+					has_war = no
+				}
+			}
+		}
+		complete_effect = {
+			BLA = {
+				country_event = {
+					id = hm_usa.20
+					days = 2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+	}
+
+	HM_USA_ask_FMM = {
+		icon = GFX_decision_generic_form_nation
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 120
+		visible = {
+			country_exists = FMM
+			has_completed_focus = HM_USA_rec_flo
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_free_us_tt
+				OR = {
+					has_government = conservative
+					has_government = democratic
+					has_government = progressive
+					has_government = democratic_socialist
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_gov_FMM_tt
+				FMM = {
+					NOT = {
+						OR = {
+							has_government = fascism
+							has_government = national_socialist
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_peace_FMM_tt
+				FMM = {
+					has_war = no
+				}
+			}
+		}
+		complete_effect = {
+			FMM = {
+				country_event = {
+					id = hm_usa.20
+					days = 2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+	}
+
+	HM_USA_ask_CSD = {
+		icon = GFX_decision_generic_form_nation
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 120
+		visible = {
+			country_exists = CSD
+			has_completed_focus = HM_USA_rec_flo
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_free_us_tt
+				OR = {
+					has_government = conservative
+					has_government = democratic
+					has_government = progressive
+					has_government = democratic_socialist
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_gov_CSD_tt
+				OR = {
+					has_country_flag = HM_USA_helped_CSD
+					CSD = {
+						NOT = {
+							OR = {
+								has_government = communism
+								has_government = anarchist
+							}
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_peace_CSD_tt
+				CSD = {
+					has_war = no
+				}
+			}
+		}
+		complete_effect = {
+			CSD = {
+				country_event = {
+					id = hm_usa.20
+					days = 2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+	}
+
+	HM_USA_ask_CSA = {
+		icon = GFX_decision_generic_form_nation
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 120
+		visible = {
+			country_exists = CSA
+			has_completed_focus = HM_USA_csa_treaty
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_mod_us_tt
+				OR = {
+					has_government = conservative
+					has_government = democratic
+					has_government = progressive
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_mod_csa_tt
+				CSA = {
+					OR = {
+						has_government = conservative
+						has_government = democratic
+						has_government = progressive
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_peace_CSA_tt
+				CSA = {
+					has_war = no
+				}
+			}
+		}
+		complete_effect = {
+			CSA = {
+				country_event = {
+					id = hm_usa.20
+					days = 2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 80
+		}
+	}
+
+	HM_USA_csa_mods = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			country_exists = CSA
+			has_completed_focus = HM_USA_csa_root
+			NOT = {
+				CSA = {
+					OR = {
+						has_government = conservative
+						has_government = democratic
+						has_government = progressive
+					}
+				}
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_mod_us_tt
+				OR = {
+					has_government = conservative
+					has_government = democratic
+					has_government = progressive
+				}
+			}
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = CSA
+				}
+				CSA = {
+					add_popularity = {
+						ideology = conservative
+						popularity = 0.07
+					}
+					add_popularity = {
+						ideology = democratic
+						popularity = 0.03
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+	}
+
+	HM_USA_csa_vote = {
+		icon = GFX_decision_generic_political_rally
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		visible = {
+			country_exists = CSA
+			has_completed_focus = HM_USA_csa_radio
+			NOT = {
+				CSA = {
+					OR = {
+						has_government = conservative
+						has_government = democratic
+						has_government = progressive
+					}
+				}
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_USA_csa_ready_tt
+				CSA = {
+					OR = {
+						conservative > 0.35
+						democratic > 0.35
+						progressive > 0.35
+					}
+				}
+			}
+		}
+		complete_effect = {
+			CSA = {
+				country_event = {
+					id = hm_usa.23
+					days = 2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+}
+

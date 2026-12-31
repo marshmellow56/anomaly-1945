@@ -1,0 +1,13 @@
+add_namespace = hm_arc_open
+
+country_event = {
+	id = hm_arc_open.1
+	title = hm_arc_open.1.t
+	desc = hm_arc_open.1.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_arc_open.1.a
+	}
+}

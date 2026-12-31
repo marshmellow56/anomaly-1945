@@ -1,0 +1,656 @@
+# Bigfoot overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_BFT_few_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.35
+				monthly_population = -0.4
+				weekly_manpower = -30
+			}
+		}
+		HM_BFT_fewb_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.175
+				monthly_population = -0.2
+				weekly_manpower = -15
+			}
+		}
+		HM_BFT_hands_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.35
+				production_factory_max_efficiency_factor = -0.1
+				training_time_factor = 0.15
+				army_strength_factor = -0.1
+			}
+		}
+		HM_BFT_handsb_idea = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.175
+				production_factory_max_efficiency_factor = -0.05
+				training_time_factor = 0.075
+				army_strength_factor = -0.05
+			}
+		}
+		HM_BFT_shy_idea = {
+			picture = generic_neglected_military
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				planning_speed = -0.35
+				coordination_bonus = -0.15
+				trade_opinion_factor = -0.4
+			}
+		}
+		HM_BFT_shyb_idea = {
+			picture = generic_neglected_military
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				planning_speed = -0.175
+				coordination_bonus = -0.075
+				trade_opinion_factor = -0.2
+			}
+		}
+		HM_BFT_tracks_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.10
+				land_night_attack = 0.15
+				winter_attrition_factor = -0.30
+				army_attack_factor = 0.05
+			}
+		}
+		HM_BFT_rule_wrath_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.12
+				breakthrough_factor = 0.1
+				army_morale_factor = 0.08
+				trade_opinion_factor = -0.2
+			}
+		}
+		HM_BFT_rule_hide_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.12
+				max_dig_in_factor = 0.2
+				enemy_attrition = 0.12
+				army_intel_to_others = -30
+			}
+		}
+		HM_BFT_rule_treaty_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.2
+				winter_attrition_factor = -0.3
+				army_speed_factor = 0.08
+				attrition = -0.15
+			}
+		}
+		HM_BFT_p_drum_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.05
+				enemy_attrition = 0.05
+			}
+		}
+		HM_BFT_p_salm_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.3
+				consumer_goods_factor = -0.05
+			}
+		}
+		HM_BFT_p_whis_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				coordination_bonus = 0.08
+				recon_factor = 0.15
+			}
+		}
+		HM_BFT_wr_2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.1
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_BFT_wr_3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				army_armor_defence_factor = 0.15
+				army_strength_factor = 0.08
+			}
+		}
+		HM_BFT_wr_5_idea = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.15
+				land_bunker_effectiveness_factor = 0.1
+			}
+		}
+		HM_BFT_wr_4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_morale_factor = 0.1
+				enemy_army_speed_factor = -0.15
+				weekly_manpower = 200
+			}
+		}
+		HM_BFT_hd_2_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_local_supplies = -0.2
+				enemy_army_speed_factor = -0.1
+			}
+		}
+		HM_BFT_hd_3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.5
+				army_org_regain = 0.15
+			}
+		}
+		HM_BFT_hd_5_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.15
+				army_attack_factor = 0.06
+			}
+		}
+		HM_BFT_hd_4_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.12
+				max_dig_in_factor = 0.25
+				defensive_war_stability_factor = 0.3
+				army_intel_factor = 0.2
+			}
+		}
+		HM_BFT_tr_2_idea = {
+			picture = generic_mountain_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				winter_attrition_factor = -0.3
+				special_forces_attack_factor = 0.15
+			}
+		}
+		HM_BFT_tr_3_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.15
+				attrition = -0.1
+			}
+		}
+		HM_BFT_tr_5_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_speed_factor = -0.1
+				army_defence_factor = 0.06
+			}
+		}
+		HM_BFT_tr_4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				special_forces_attack_factor = 0.15
+				army_morale_factor = 0.1
+			}
+		}
+		HM_BFT_e_root_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				no_supply_grace = 48
+			}
+		}
+		HM_BFT_e_whee_idea = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				factory_energy_consumption = -0.1
+			}
+		}
+		HM_BFT_e_hous_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industry_air_damage_factor = -0.4
+				global_building_slots_factor = 0.15
+			}
+		}
+		HM_BFT_e_road_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_node_range = 0.15
+				supply_consumption_factor = -0.12
+			}
+		}
+		HM_BFT_e_iron_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_conversion_speed = 0.15
+			}
+		}
+		HM_BFT_e_cap_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.2
+				consumer_goods_factor = -0.04
+				local_resources_factor = 0.2
+			}
+		}
+		HM_BFT_m_amb_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.15
+			}
+		}
+		HM_BFT_m_cha_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.08
+			}
+		}
+		HM_BFT_m_rock_idea = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.12
+			}
+		}
+		HM_BFT_m_ridg_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				special_forces_attack_factor = 0.15
+			}
+		}
+		HM_BFT_m_skin_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.08
+				winter_attrition_factor = -0.4
+				experience_loss_factor = -0.15
+			}
+		}
+		HM_BFT_m_owl_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.15
+				air_home_defence_factor = 0.15
+				recon_factor = 0.15
+			}
+		}
+		HM_BFT_m_smel_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_speed_factor = -0.1
+				army_org_factor = 0.06
+			}
+		}
+		HM_BFT_m_cap_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = 0.1
+				army_attack_against_major_factor = 0.1
+			}
+		}
+		HM_BFT_c_fire_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				heat_attrition_factor = -0.3
+			}
+		}
+		HM_BFT_c_hide_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				encryption_factor = 0.2
+			}
+		}
+		HM_BFT_w_des_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				heat_attrition_factor = -0.4
+			}
+		}
+		HM_BFT_w_cmou_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.4
+				weekly_manpower = 200
+			}
+		}
+		HM_BFT_f_csou_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.3
+			}
+		}
+		HM_BFT_t_drill_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.1
+				land_night_attack = 0.2
+				max_dig_in_factor = 0.15
+			}
+		}
+	}
+
+}
+

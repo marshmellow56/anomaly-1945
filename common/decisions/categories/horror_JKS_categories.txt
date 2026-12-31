@@ -1,0 +1,28 @@
+# The Free State of Jefferson overhaul. Built by kit/build_kit.py
+HM_JKS_pet_category = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 95
+	allowed = {
+		original_tag = JKS
+	}
+
+	visible = {
+		has_country_flag = HM_JKS_stage2
+	}
+
+}
+
+HM_JKS_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = JKS
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+

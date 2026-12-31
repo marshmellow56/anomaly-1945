@@ -1,0 +1,701 @@
+# The Imperial Protectorate of California overhaul. Built by kit/build_kit.py
+add_namespace = hm_ipc
+country_event = {
+	id = hm_ipc.242
+	title = hm_ipc.242.t
+	desc = hm_ipc.242.d
+	picture = GFX_report_event_chinese_army_training
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.242.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.243
+	title = hm_ipc.243.t
+	desc = hm_ipc.243.d
+	picture = GFX_report_event_chinese_soldiers_mountain
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.243.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.101
+	title = hm_ipc.101.t
+	desc = hm_ipc.101.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.101.a
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_IPC_dem_down20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_dem = -20
+			}
+			clamp_variable = {
+				var = HM_IPC_dem
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		custom_effect_tooltip = HM_IPC_kem_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_kem = 8
+			}
+			clamp_variable = {
+				var = HM_IPC_kem
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_stability = -0.03
+	}
+
+	option = {
+		name = hm_ipc.101.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_IPC_dem_down12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_dem = -12
+			}
+			clamp_variable = {
+				var = HM_IPC_dem
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_political_power = -50
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.102
+	title = hm_ipc.102.t
+	desc = hm_ipc.102.d
+	picture = GFX_report_event_generic_strike
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.102.a
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_IPC_red_down20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_red = -20
+			}
+			clamp_variable = {
+				var = HM_IPC_red
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		custom_effect_tooltip = HM_IPC_kem_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_kem = 8
+			}
+			clamp_variable = {
+				var = HM_IPC_kem
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_stability = -0.03
+	}
+
+	option = {
+		name = hm_ipc.102.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_IPC_red_down12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_red = -12
+			}
+			clamp_variable = {
+				var = HM_IPC_red
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_political_power = -50
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.103
+	title = hm_ipc.103.t
+	desc = hm_ipc.103.d
+	picture = GFX_report_event_chinese_officers
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.103.a
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_IPC_chi_down20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_chi = -20
+			}
+			clamp_variable = {
+				var = HM_IPC_chi
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		custom_effect_tooltip = HM_IPC_kem_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_kem = 8
+			}
+			clamp_variable = {
+				var = HM_IPC_kem
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_stability = -0.03
+	}
+
+	option = {
+		name = hm_ipc.103.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_IPC_chi_down12_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_chi = -12
+			}
+			clamp_variable = {
+				var = HM_IPC_chi
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_political_power = -50
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.111
+	title = hm_ipc.111.t
+	desc = hm_ipc.111.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.111.a
+		ai_chance = {
+			base = 70
+		}
+		custom_effect_tooltip = HM_IPC_lose_cag_tt
+		hidden_effect = {
+			CAG = {
+				if = {
+					limit = {
+						ROOT = {
+							is_ai = no
+						}
+					}
+					change_tag_from = ROOT
+				}
+				annex_country = {
+					target = ROOT
+					transfer_troops = no
+				}
+			}
+		}
+	}
+
+	option = {
+		name = hm_ipc.111.b
+		trigger = {
+			NOT = {
+				has_country_flag = HM_IPC_fought_dem
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+		set_country_flag = HM_IPC_fought_dem
+		custom_effect_tooltip = HM_IPC_dem_down50_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_dem = -50
+			}
+			clamp_variable = {
+				var = HM_IPC_dem
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_stability = -0.15
+		add_manpower = -8000
+		army_experience = -10
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.112
+	title = hm_ipc.112.t
+	desc = hm_ipc.112.d
+	picture = GFX_report_event_communists_cheer
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.112.a
+		ai_chance = {
+			base = 70
+		}
+		custom_effect_tooltip = HM_IPC_lose_cla_tt
+		hidden_effect = {
+			CLA = {
+				if = {
+					limit = {
+						ROOT = {
+							is_ai = no
+						}
+					}
+					change_tag_from = ROOT
+				}
+				annex_country = {
+					target = ROOT
+					transfer_troops = no
+				}
+			}
+		}
+	}
+
+	option = {
+		name = hm_ipc.112.b
+		trigger = {
+			NOT = {
+				has_country_flag = HM_IPC_fought_red
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+		set_country_flag = HM_IPC_fought_red
+		custom_effect_tooltip = HM_IPC_red_down50_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_red = -50
+			}
+			clamp_variable = {
+				var = HM_IPC_red
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_stability = -0.15
+		add_manpower = -8000
+		army_experience = -10
+		navy_experience = -10
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.113
+	title = hm_ipc.113.t
+	desc = hm_ipc.113.d
+	picture = GFX_report_event_chinese_soldiers_city_ruin
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.113.a
+		ai_chance = {
+			base = 70
+		}
+		HM_IPC_take_kmt = yes
+	}
+
+	option = {
+		name = hm_ipc.113.b
+		trigger = {
+			NOT = {
+				has_country_flag = HM_IPC_fought_chi
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+		set_country_flag = HM_IPC_fought_chi
+		custom_effect_tooltip = HM_IPC_chi_down50_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_chi = -50
+			}
+			clamp_variable = {
+				var = HM_IPC_chi
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_stability = -0.15
+		add_manpower = -8000
+		army_experience = -10
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.114
+	title = hm_ipc.114.t
+	desc = hm_ipc.114.d
+	picture = GFX_report_event_JAP_kodoha_coup_attempt_occupation
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.114.a
+		HM_IPC_take_kempei = yes
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.121
+	title = hm_ipc.121.t
+	desc = hm_ipc.121.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.121.a
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_IPC_leak_down70_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_leak = -70
+			}
+			clamp_variable = {
+				var = HM_IPC_leak
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_manpower = -25000
+		add_stability = -0.08
+	}
+
+	option = {
+		name = hm_ipc.121.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_IPC_leak_down55_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_IPC_leak = -55
+			}
+			clamp_variable = {
+				var = HM_IPC_leak
+				min = 0
+				max = 100
+			}
+			HM_IPC_bars = yes
+		}
+		add_timed_idea = {
+			idea = HM_IPC_w_out_idea
+			days = 120
+		}
+		add_manpower = -9000
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.220
+	title = hm_ipc.220.t
+	desc = hm_ipc.220.d
+	picture = GFX_report_event_japanese_officers
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.220.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_ipc.220.b
+		ai_chance = {
+			base = 50
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.222
+	title = hm_ipc.222.t
+	desc = hm_ipc.222.d
+	picture = GFX_report_event_chinese_japanese_handshake
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.222.a
+		ai_chance = {
+			base = 60
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_ipc.222.b
+		ai_chance = {
+			base = 40
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.221
+	title = hm_ipc.221.t
+	desc = hm_ipc.221.d
+	picture = GFX_report_event_generic_handshake
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.221.a
+		ai_chance = {
+			base = 45
+			modifier = {
+				factor = 0
+				is_ai = no
+			}
+			modifier = {
+				factor = 0
+				is_major = yes
+			}
+			modifier = {
+				factor = 0.3
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.35
+				}
+			}
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_ipc.221.b
+		ai_chance = {
+			base = 55
+		}
+		FROM = {
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
+			create_wargoal = {
+				type = annex_everything
+				target = ROOT
+			}
+			} # conquest lock
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.202
+	title = hm_ipc.202.t
+	desc = hm_ipc.202.d
+	picture = GFX_report_event_japanese_officers
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_ipc.203
+	title = hm_ipc.203.t
+	desc = hm_ipc.203.d
+	picture = GFX_report_event_JAP_army_occupation
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_ipc.203.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

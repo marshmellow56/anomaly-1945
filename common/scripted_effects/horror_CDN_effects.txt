@@ -1,0 +1,217 @@
+# Socialist Republic of the Pacific overhaul. Built by kit/build_kit.py
+HM_CDN_take_a = {
+	hidden_effect = {
+		clr_country_flag = HM_CDN_path_b
+		clr_country_flag = HM_CDN_path_c
+		clr_country_flag = HM_CDN_path_d
+		set_country_flag = HM_CDN_path_a
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_b_idea
+		}
+		remove_ideas = HM_CDN_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_c_idea
+		}
+		remove_ideas = HM_CDN_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_d_idea
+		}
+		remove_ideas = HM_CDN_rule_d_idea
+	}
+
+	add_ideas = HM_CDN_rule_a_idea
+	add_popularity = {
+		ideology = democratic_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic_socialist
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = democratic_socialist
+		long_name = HM_CDN_party_CardenistaFront
+		name = HM_CDN_party_CardenistaFront
+	}
+
+	promote_character = {
+		character = HM_CDN_l1
+		ideology = democratic_socialism
+	}
+
+}
+
+HM_CDN_take_b = {
+	hidden_effect = {
+		clr_country_flag = HM_CDN_path_a
+		clr_country_flag = HM_CDN_path_c
+		clr_country_flag = HM_CDN_path_d
+		set_country_flag = HM_CDN_path_b
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_a_idea
+		}
+		remove_ideas = HM_CDN_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_c_idea
+		}
+		remove_ideas = HM_CDN_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_d_idea
+		}
+		remove_ideas = HM_CDN_rule_d_idea
+	}
+
+	add_ideas = HM_CDN_rule_b_idea
+	add_popularity = {
+		ideology = progressive
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = progressive
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = progressive
+		long_name = HM_CDN_party_Constitutionalistsof1917
+		name = HM_CDN_party_Constitutionalistsof1917
+	}
+
+	promote_character = {
+		character = HM_CDN_l2
+		ideology = progressivism
+	}
+
+}
+
+HM_CDN_take_c = {
+	hidden_effect = {
+		clr_country_flag = HM_CDN_path_a
+		clr_country_flag = HM_CDN_path_b
+		clr_country_flag = HM_CDN_path_d
+		set_country_flag = HM_CDN_path_c
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_a_idea
+		}
+		remove_ideas = HM_CDN_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_b_idea
+		}
+		remove_ideas = HM_CDN_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_d_idea
+		}
+		remove_ideas = HM_CDN_rule_d_idea
+	}
+
+	add_ideas = HM_CDN_rule_c_idea
+	add_popularity = {
+		ideology = communism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = communism
+		long_name = HM_CDN_party_WorkersConfederation
+		name = HM_CDN_party_WorkersConfederation
+	}
+
+	promote_character = {
+		character = HM_CDN_l3
+		ideology = marxism
+	}
+
+}
+
+HM_CDN_take_d = {
+	hidden_effect = {
+		clr_country_flag = HM_CDN_path_a
+		clr_country_flag = HM_CDN_path_b
+		clr_country_flag = HM_CDN_path_c
+		set_country_flag = HM_CDN_path_d
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_a_idea
+		}
+		remove_ideas = HM_CDN_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_b_idea
+		}
+		remove_ideas = HM_CDN_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_CDN_rule_c_idea
+		}
+		remove_ideas = HM_CDN_rule_c_idea
+	}
+
+	add_ideas = HM_CDN_rule_d_idea
+	add_popularity = {
+		ideology = anarchist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anarchist
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anarchist
+		long_name = HM_CDN_party_ZapatistasofMorelos
+		name = HM_CDN_party_ZapatistasofMorelos
+	}
+
+	promote_character = {
+		character = HM_CDN_l4
+		ideology = anarchism
+	}
+
+}
+

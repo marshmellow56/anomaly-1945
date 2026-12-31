@@ -1,0 +1,528 @@
+# The California Liberation Army overhaul. Built by kit/build_kit.py
+HM_CLA_front_category = {
+	HM_CLA_mass = {
+		icon = GFX_decision_generic_political_rally
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 45
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CLA_unity_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CLA_unity = 15
+				}
+				clamp_variable = {
+					var = HM_CLA_unity
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 14
+		}
+	}
+
+	HM_CLA_sold = {
+		icon = GFX_decision_generic_army_support
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 90
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CLA_unity_least20_req
+				NOT = {
+					check_variable = {
+						HM_CLA_unity < 20
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CLA_unity_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CLA_unity = -10
+				}
+				clamp_variable = {
+					var = HM_CLA_unity
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 20000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_CLA_template_StreetBattalion
+					}
+				}
+				set_country_flag = HM_CLA_template_StreetBattalion
+				division_template = {
+					name = "Street Battalion"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Street Battalion\" division_template = \"Street Battalion\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_war = yes
+			}
+		}
+	}
+
+	HM_CLA_shift = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 200
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CLA_unity_least20_req
+				NOT = {
+					check_variable = {
+						HM_CLA_unity < 20
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CLA_unity_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CLA_unity = -10
+				}
+				clamp_variable = {
+					var = HM_CLA_unity
+					min = 0
+					max = 100
+				}
+			}
+			add_timed_idea = {
+				idea = HM_CLA_t_shift_idea
+				days = 120
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_CLA_tools = {
+		icon = GFX_decision_generic_industry
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 120
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CLA_unity_least15_req
+				NOT = {
+					check_variable = {
+						HM_CLA_unity < 15
+					}
+				}
+			}
+		}
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = HM_CLA_unity_down5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CLA_unity = -5
+				}
+				clamp_variable = {
+					var = HM_CLA_unity
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	HM_CLA_strike = {
+		icon = GFX_decision_generic_ignite_civil_war
+		cost = 35
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_CLA_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_CLA_stage2
+						}
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_CLA_stage3
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CLA_unity_least20_req
+				NOT = {
+					check_variable = {
+						HM_CLA_unity < 20
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CLA_unity_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CLA_unity = -10
+				}
+				clamp_variable = {
+					var = HM_CLA_unity
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				add_timed_idea = {
+					idea = HM_CLA_t_struck_idea
+					days = 120
+				}
+				add_stability = -0.08
+				add_popularity = {
+					ideology = communism
+					popularity = 0.05
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 8
+		}
+	}
+
+	HM_CLA_join = {
+		icon = GFX_decision_generic_form_nation
+		cost = 50
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_CLA_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_CLA_stage2
+						}
+						any_owned_state = {
+							HM_region_calif = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_CLA_stage3
+						}
+						any_owned_state = {
+							HM_region_coast = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+				NOT = {
+					has_government = fascism
+				}
+				NOT = {
+					has_government = national_socialist
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 180
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_CLA_unity_least40_req
+				NOT = {
+					check_variable = {
+						HM_CLA_unity < 40
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_CLA_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_CLA_unity_down25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CLA_unity = -25
+				}
+				clamp_variable = {
+					var = HM_CLA_unity
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				country_event = {
+					id = hm_cla.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 12
+		}
+	}
+
+}
+
+HM_CLA_test_category = {
+	HM_CLA_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_CLA_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_CLA_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CLA_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_CLA_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_CLA_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CLA_test_path_commune = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_CLA_path_commune
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_CLA_take_commune = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CLA_test_path_wob = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_CLA_path_wob
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_CLA_take_wob = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CLA_test_path_stalin = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_CLA_path_stalin
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_CLA_take_stalin = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CLA_test_unity = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_CLA_unity_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_CLA_unity = 100
+				}
+				clamp_variable = {
+					var = HM_CLA_unity
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_CLA_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

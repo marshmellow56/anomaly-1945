@@ -1,0 +1,22 @@
+air_wings = {
+	16 = {
+		small_plane_airframe_1 = { owner = "ENG" amount = 40 version_name = "Fighter" }
+		small_plane_cas_airframe_1 = { owner = "ENG" amount = 20 version_name = "Attack Plane" }
+		medium_plane_airframe_1 = { owner = "ENG" amount = 20 version_name = "Medium Bomber" }
+	}
+	22 = {
+		small_plane_airframe_1 = { owner = "ENG" amount = 40 version_name = "Fighter" }
+		small_plane_cas_airframe_1 = { owner = "ENG" amount = 20 version_name = "Attack Plane" }
+		medium_plane_airframe_1 = { owner = "ENG" amount = 20 version_name = "Medium Bomber" }
+	}
+	17 = {
+		small_plane_airframe_1 = { owner = "ENG" amount = 40 version_name = "Fighter" }
+		medium_plane_airframe_1 = { owner = "ENG" amount = 20 version_name = "Medium Bomber" }
+	}
+	26 = {
+		small_plane_airframe_1 = { owner = "ENG" amount = 40 version_name = "Fighter" }
+		small_plane_naval_bomber_airframe_1 = { owner = "ENG" amount = 40 version_name = "Torpedo Bomber" }
+		cv_small_plane_airframe_1 = { owner = "ENG" amount = 30 version_name = "Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = "ENG" amount = 30 version_name = "Carrier Torpedo Bomber" }
+	}
+}

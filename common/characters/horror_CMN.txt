@@ -1,0 +1,363 @@
+# Comanche Nation overhaul. Built by kit/build_kit.py
+characters = {
+	HM_CMN_lucille = {
+		name = HM_CMN_lucille
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_02
+				small = GFX_portrait_generic_southamerica_female_02_small
+			}
+		}
+		country_leader = {
+			ideology = libertarianism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CMN_lucille_political_advisor
+			allowed = {
+				original_tag = CMN
+			}
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CMN_amos = {
+		name = HM_CMN_amos
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_03
+				small = GFX_portrait_generic_southamerica_male_03_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_CMN_amos_political_advisor
+			allowed = {
+				original_tag = CMN
+			}
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CMN_hollis = {
+		name = HM_CMN_hollis
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_05
+				small = GFX_portrait_generic_southamerica_male_05_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { cavalry_leader }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	HM_CMN_cliff = {
+		name = HM_CMN_cliff
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = HM_CMN_cliff_theorist
+			ledger = army
+			allowed = {
+				original_tag = CMN
+			}
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_CMN_ruby = {
+		name = HM_CMN_ruby
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_03
+				small = GFX_portrait_generic_southamerica_female_03_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HM_CMN_ruby_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CMN
+			}
+			traits = { army_chief_maneuver_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CMN_m_trade = {
+		name = HM_CMN_m_trade
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_04
+				small = GFX_portrait_generic_southamerica_male_04_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CMN_m_trade_political_advisor
+			allowed = {
+				original_tag = CMN
+			}
+			traits = { smooth_talking_charmer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CMN_m_school = {
+		name = HM_CMN_m_school
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_female_06
+				small = GFX_portrait_generic_southamerica_female_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_female_06
+				small = GFX_portrait_generic_southamerica_female_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_female_06
+				small = GFX_portrait_generic_southamerica_female_06_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CMN_m_school_political_advisor
+			allowed = {
+				original_tag = CMN
+			}
+			traits = { democratic_reformer }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CMN_m_scouts = {
+		name = HM_CMN_m_scouts
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_07
+				small = GFX_portrait_generic_southamerica_male_07_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HM_CMN_m_scouts_high_command
+			ledger = army
+			allowed = {
+				original_tag = CMN
+			}
+			traits = { army_cavalry_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CMN_m_signal = {
+		name = HM_CMN_m_signal
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_5
+				small = GFX_Portrait_USA_Generic_land_5_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_5
+				small = GFX_Portrait_USA_Generic_land_5_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_5
+				small = GFX_Portrait_USA_Generic_land_5_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HM_CMN_m_signal_political_advisor
+			allowed = {
+				original_tag = CMN
+			}
+			traits = { head_of_intelligence }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CMN_m_horse = {
+		name = HM_CMN_m_horse
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+			army = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+			navy = {
+				large = GFX_portrait_generic_southamerica_male_06
+				small = GFX_portrait_generic_southamerica_male_06_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HM_CMN_m_horse_theorist
+			ledger = army
+			allowed = {
+				original_tag = CMN
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_CMN_m_air = {
+		name = HM_CMN_m_air
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_australia_male_01
+				small = GFX_portrait_generic_australia_male_01_small
+			}
+			army = {
+				large = GFX_portrait_generic_australia_male_01
+				small = GFX_portrait_generic_australia_male_01_small
+			}
+			navy = {
+				large = GFX_portrait_generic_australia_male_01
+				small = GFX_portrait_generic_australia_male_01_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HM_CMN_m_air_air_chief
+			ledger = air
+			allowed = {
+				original_tag = CMN
+			}
+			traits = { air_chief_ground_support_2 }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+}
+

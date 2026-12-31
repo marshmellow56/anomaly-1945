@@ -1,0 +1,25 @@
+state={
+	id=203
+	name="STATE_203"
+	resources={
+		coal=12
+	}
+
+	history={
+		owner = GNT
+		add_core_of = GNT
+		victory_points = { 1023 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		1023 1517 7504 
+	}
+	manpower=100000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

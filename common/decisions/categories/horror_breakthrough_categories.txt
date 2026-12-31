@@ -1,0 +1,7 @@
+# horror: occult breakthroughs. Built by dec27/breakthrough.py
+HM_breakthrough_category = {
+	icon = GFX_decision_category_HM_containment
+	priority = 55
+	allowed = { always = yes }
+	visible = { HM_can_seek_breakthrough = yes }
+}

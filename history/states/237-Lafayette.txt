@@ -1,0 +1,25 @@
+state={
+	id=237
+	name="STATE_237"
+	resources={
+		coal=6
+	}
+
+	history={
+		owner = BCY
+		add_core_of = BCY
+		victory_points = { 6881 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		6881 
+	}
+	manpower=40000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

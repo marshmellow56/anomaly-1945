@@ -1,0 +1,37 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_horror_bar_red"
+		texturefile = "gfx/interface/horror_bars/bar_red.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_horror_bar_blue"
+		texturefile = "gfx/interface/horror_bars/bar_blue.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_horror_bar_green"
+		texturefile = "gfx/interface/horror_bars/bar_green.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_horror_bar_gold"
+		texturefile = "gfx/interface/horror_bars/bar_gold.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_horror_bar_violet"
+		texturefile = "gfx/interface/horror_bars/bar_violet.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_horror_bar_gray"
+		texturefile = "gfx/interface/horror_bars/bar_gray.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_horror_bar_orange"
+		texturefile = "gfx/interface/horror_bars/bar_orange.dds"
+		noOfFrames = 21
+	}
+}

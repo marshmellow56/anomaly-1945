@@ -1,0 +1,13 @@
+# Meters over the decisions of BWK. Built by kit/kbars.py
+scripted_gui = {
+	HM_BWK_lab_ui = {
+		context_type = decision_category
+		window_name = "HM_BWK_lab_ui_window"
+
+		properties = {
+			bar_files = {
+				frame = HM_BWK_bar_files
+			}
+		}
+	}
+}

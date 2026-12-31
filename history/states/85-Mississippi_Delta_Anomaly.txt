@@ -1,0 +1,32 @@
+state={
+	id=85
+	name="STATE_85"
+	resources={
+		oil=16
+		rubber=10
+		aluminium=8
+	}
+
+	history={
+		owner = BTW
+		add_core_of = BTW
+		victory_points = { 2132 20 }
+		victory_points = { 8301 10 }
+		buildings = {
+			dockyard = 2
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			2132 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces={
+		1796 2115 2132 2292 2539 3552 5494 5619 8281 8301 8359 8367 8368 
+	}
+	manpower=800000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

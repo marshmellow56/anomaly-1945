@@ -1,0 +1,29 @@
+state={
+	id=250
+	name="STATE_250"
+	resources={
+		steel=14
+		aluminium=10
+	}
+
+	history={
+		owner = TEX
+		add_core_of = TEX
+		victory_points = { 5452 20 }
+		victory_points = { 5436 5 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 3
+			air_base = 3
+			anti_air_building = 1
+		}
+	}
+
+	provinces={
+		438 1258 1652 1687 3469 3883 3914 4640 4662 5139 5255 5436 5452 5724 5808 8119 8144 8151 8185 8211 8227 8233 8242 
+	}
+	manpower=800000
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

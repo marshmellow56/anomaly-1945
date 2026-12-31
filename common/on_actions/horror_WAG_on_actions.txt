@@ -1,0 +1,27 @@
+# Washington State Government overhaul. Built by kit/build_kit.py
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = WAG
+				}
+				WAG = {
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = HM_WAG_started
+							}
+						}
+						set_country_flag = HM_WAG_started
+						set_variable = {
+							HM_WAG_power = 10
+						}
+					}
+				}
+			}
+		}
+	}
+
+}
+

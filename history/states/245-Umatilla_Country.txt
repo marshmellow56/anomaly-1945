@@ -1,0 +1,25 @@
+state={
+	id=245
+	name="STATE_245"
+
+	history={
+		owner = UMC
+		add_core_of = UMC
+		add_claim_by = ORG
+		victory_points = { 6872 5 }
+		victory_points = { 4088 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		2025 2223 3135 4088 4938 6864 6872 6896 
+	}
+	manpower=42000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,96 @@
+# British Canada overhaul. Built by kit/build_kit.py
+add_namespace = hm_eng
+country_event = {
+	id = hm_eng.10
+	title = hm_eng.10.t
+	desc = hm_eng.10.d
+	picture = GFX_report_event_generic_conference
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_eng.10.a
+		custom_effect_tooltip = HM_ENG_concord_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_ENG_concord = 8
+			}
+			clamp_variable = {
+				var = HM_ENG_concord
+				min = 0
+				max = 100
+			}
+			HM_ENG_bars = yes
+		}
+		add_political_power = 25
+	}
+
+	option = {
+		name = hm_eng.10.b
+		add_political_power = 50
+	}
+
+}
+
+country_event = {
+	id = hm_eng.11
+	title = hm_eng.11.t
+	desc = hm_eng.11.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_eng.11.a
+		army_experience = 15
+		add_manpower = -500
+	}
+
+	option = {
+		name = hm_eng.11.b
+		add_stability = -0.02
+		add_war_support = 0.05
+		custom_effect_tooltip = HM_ENG_concord_down4_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_ENG_concord = -4
+			}
+			clamp_variable = {
+				var = HM_ENG_concord
+				min = 0
+				max = 100
+			}
+			HM_ENG_bars = yes
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_eng.202
+	title = hm_eng.202.t
+	desc = hm_eng.202.d
+	picture = GFX_report_event_soldiers_marching
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_eng.202.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+
+country_event = {
+	id = hm_eng.203
+	title = hm_eng.203.t
+	desc = hm_eng.203.d
+	picture = GFX_report_event_generic_conference
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_eng.203.a
+		add_political_power = 50
+		army_experience = 10
+	}
+
+}
+

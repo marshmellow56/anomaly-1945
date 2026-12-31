@@ -1,0 +1,33 @@
+state={
+	id=34
+	name="STATE_34"
+	resources={
+		oil=6
+	}
+
+	history={
+		owner = CSA
+		add_core_of = CSA
+		victory_points = { 3578 3 }
+		victory_points = { 8121 2 }
+		victory_points = { 7945 2 }
+		victory_points = { 796 2 }
+		victory_points = { 2553 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 2
+			3578 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		267 431 519 563 796 1735 1959 2010 2553 2864 3302 3345 3462 3475 3484 3547 3578 3635 3660 3954 3995 4039 4061 4122 4281 4408 4510 4641 4645 4761 5084 5192 5250 5381 5429 5525 5803 7916 7941 7945 7960 7969 7972 7988 7993 8027 8031 8057 8077 8085 8093 8105 8121 8161 8162 8187 8190 8203 8206 8207 8212 8218 8230 8231 8234 8261 8273 8278 8284 8288 8306 8327 
+	}
+	manpower=1000000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

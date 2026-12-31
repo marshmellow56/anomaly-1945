@@ -1,0 +1,32 @@
+state={
+	id=60
+	name="STATE_60"
+	resources={
+		coal=44
+		steel=8
+		rubber=8
+	}
+
+	history={
+		owner = WVC
+		add_core_of = WVC
+		victory_points = { 7460 10 }
+		victory_points = { 7300 3 }
+		victory_points = { 3142 3 }
+		victory_points = { 2992 3 }
+		victory_points = { 7348 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 1
+		}
+	}
+
+	provinces={
+		33 1441 2141 2910 2992 3142 3694 4221 4260 4552 5256 5920 7269 7300 7301 7340 7343 7348 7365 7390 7403 7412 7428 7460 
+	}
+	manpower=950000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

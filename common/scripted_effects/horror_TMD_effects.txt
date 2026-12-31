@@ -1,0 +1,311 @@
+# Anderson's New Raiders overhaul. Built by kit/build_kit.py
+HM_TMD_take_bill = {
+	hidden_effect = {
+		clr_country_flag = HM_TMD_path_dept
+		clr_country_flag = HM_TMD_path_circle
+		clr_country_flag = HM_TMD_path_outlaw
+		clr_country_flag = HM_TMD_path_cordp
+		set_country_flag = HM_TMD_path_bill
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_dept_idea
+		}
+		remove_ideas = HM_TMD_rule_dept_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_circle_idea
+		}
+		remove_ideas = HM_TMD_rule_circle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_outlaw_idea
+		}
+		remove_ideas = HM_TMD_rule_outlaw_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_cordp_idea
+		}
+		remove_ideas = HM_TMD_rule_cordp_idea
+	}
+
+	add_ideas = HM_TMD_rule_bill_idea
+	add_popularity = {
+		ideology = fascism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TMD_texas
+	set_party_name = {
+		ideology = fascism
+		long_name = HM_TMD_party_TheBushwhackers
+		name = HM_TMD_party_TheBushwhackers
+	}
+
+}
+
+HM_TMD_take_dept = {
+	hidden_effect = {
+		clr_country_flag = HM_TMD_path_bill
+		clr_country_flag = HM_TMD_path_circle
+		clr_country_flag = HM_TMD_path_outlaw
+		clr_country_flag = HM_TMD_path_cordp
+		set_country_flag = HM_TMD_path_dept
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_bill_idea
+		}
+		remove_ideas = HM_TMD_rule_bill_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_circle_idea
+		}
+		remove_ideas = HM_TMD_rule_circle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_outlaw_idea
+		}
+		remove_ideas = HM_TMD_rule_outlaw_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_cordp_idea
+		}
+		remove_ideas = HM_TMD_rule_cordp_idea
+	}
+
+	add_ideas = HM_TMD_rule_dept_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TMD_dept
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_TMD_party_TheOldDepartment
+		name = HM_TMD_party_TheOldDepartment
+	}
+
+	promote_character = {
+		character = HM_TMD_kirby
+		ideology = guided_democracy
+	}
+
+}
+
+HM_TMD_take_circle = {
+	hidden_effect = {
+		clr_country_flag = HM_TMD_path_bill
+		clr_country_flag = HM_TMD_path_dept
+		clr_country_flag = HM_TMD_path_outlaw
+		clr_country_flag = HM_TMD_path_cordp
+		set_country_flag = HM_TMD_path_circle
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_bill_idea
+		}
+		remove_ideas = HM_TMD_rule_bill_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_dept_idea
+		}
+		remove_ideas = HM_TMD_rule_dept_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_outlaw_idea
+		}
+		remove_ideas = HM_TMD_rule_outlaw_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_cordp_idea
+		}
+		remove_ideas = HM_TMD_rule_cordp_idea
+	}
+
+	add_ideas = HM_TMD_rule_circle_idea
+	add_popularity = {
+		ideology = monarchy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = monarchy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TMD_circle
+	set_party_name = {
+		ideology = monarchy
+		long_name = HM_TMD_party_TheGoldenCircle
+		name = HM_TMD_party_TheGoldenCircle
+	}
+
+	promote_character = {
+		character = HM_TMD_magee
+		ideology = monarchism
+	}
+
+}
+
+HM_TMD_take_outlaw = {
+	hidden_effect = {
+		clr_country_flag = HM_TMD_path_bill
+		clr_country_flag = HM_TMD_path_dept
+		clr_country_flag = HM_TMD_path_circle
+		clr_country_flag = HM_TMD_path_cordp
+		set_country_flag = HM_TMD_path_outlaw
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_bill_idea
+		}
+		remove_ideas = HM_TMD_rule_bill_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_dept_idea
+		}
+		remove_ideas = HM_TMD_rule_dept_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_circle_idea
+		}
+		remove_ideas = HM_TMD_rule_circle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_cordp_idea
+		}
+		remove_ideas = HM_TMD_rule_cordp_idea
+	}
+
+	add_ideas = HM_TMD_rule_outlaw_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TMD_outlaw
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_TMD_party_TheCaptains
+		name = HM_TMD_party_TheCaptains
+	}
+
+	promote_character = {
+		character = HM_TMD_archie
+		ideology = despotism
+	}
+
+}
+
+HM_TMD_take_cordp = {
+	hidden_effect = {
+		clr_country_flag = HM_TMD_path_bill
+		clr_country_flag = HM_TMD_path_dept
+		clr_country_flag = HM_TMD_path_circle
+		clr_country_flag = HM_TMD_path_outlaw
+		set_country_flag = HM_TMD_path_cordp
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_bill_idea
+		}
+		remove_ideas = HM_TMD_rule_bill_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_dept_idea
+		}
+		remove_ideas = HM_TMD_rule_dept_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_circle_idea
+		}
+		remove_ideas = HM_TMD_rule_circle_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_TMD_rule_outlaw_idea
+		}
+		remove_ideas = HM_TMD_rule_outlaw_idea
+	}
+
+	add_ideas = HM_TMD_rule_cordp_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_TMD_cord
+	set_party_name = {
+		ideology = occult
+		long_name = HM_TMD_party_TheKnottedCord
+		name = HM_TMD_party_TheKnottedCord
+	}
+
+	promote_character = {
+		character = HM_TMD_josie
+		ideology = occultism
+	}
+
+}
+

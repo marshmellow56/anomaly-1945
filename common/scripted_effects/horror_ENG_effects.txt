@@ -1,0 +1,718 @@
+# British Canada overhaul. Built by kit/build_kit.py
+HM_ENG_take_tory = {
+	hidden_effect = {
+		clr_country_flag = HM_ENG_path_grit
+		clr_country_flag = HM_ENG_path_ccf
+		clr_country_flag = HM_ENG_path_crown
+		clr_country_flag = HM_ENG_path_staff
+		clr_country_flag = HM_ENG_path_red
+		clr_country_flag = HM_ENG_path_black
+		clr_country_flag = HM_ENG_path_seance
+		set_country_flag = HM_ENG_path_tory
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_grit_idea
+		}
+		remove_ideas = HM_ENG_rule_grit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_ccf_idea
+		}
+		remove_ideas = HM_ENG_rule_ccf_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_crown_idea
+		}
+		remove_ideas = HM_ENG_rule_crown_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_staff_idea
+		}
+		remove_ideas = HM_ENG_rule_staff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_red_idea
+		}
+		remove_ideas = HM_ENG_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_black_idea
+		}
+		remove_ideas = HM_ENG_rule_black_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_seance_idea
+		}
+		remove_ideas = HM_ENG_rule_seance_idea
+	}
+
+	add_ideas = HM_ENG_rule_tory_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_ENG_party_ConservativeParty
+		name = HM_ENG_party_ConservativeParty
+	}
+
+	promote_character = {
+		character = HM_ENG_churchill
+		ideology = conservatism
+	}
+
+}
+
+HM_ENG_take_grit = {
+	hidden_effect = {
+		clr_country_flag = HM_ENG_path_tory
+		clr_country_flag = HM_ENG_path_ccf
+		clr_country_flag = HM_ENG_path_crown
+		clr_country_flag = HM_ENG_path_staff
+		clr_country_flag = HM_ENG_path_red
+		clr_country_flag = HM_ENG_path_black
+		clr_country_flag = HM_ENG_path_seance
+		set_country_flag = HM_ENG_path_grit
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_tory_idea
+		}
+		remove_ideas = HM_ENG_rule_tory_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_ccf_idea
+		}
+		remove_ideas = HM_ENG_rule_ccf_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_crown_idea
+		}
+		remove_ideas = HM_ENG_rule_crown_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_staff_idea
+		}
+		remove_ideas = HM_ENG_rule_staff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_red_idea
+		}
+		remove_ideas = HM_ENG_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_black_idea
+		}
+		remove_ideas = HM_ENG_rule_black_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_seance_idea
+		}
+		remove_ideas = HM_ENG_rule_seance_idea
+	}
+
+	add_ideas = HM_ENG_rule_grit_idea
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_ENG_canada
+	set_party_name = {
+		ideology = democratic
+		long_name = HM_ENG_party_LiberalParty
+		name = HM_ENG_party_LiberalParty
+	}
+
+	promote_character = {
+		character = HM_ENG_king
+		ideology = liberalism
+	}
+
+}
+
+HM_ENG_take_ccf = {
+	hidden_effect = {
+		clr_country_flag = HM_ENG_path_tory
+		clr_country_flag = HM_ENG_path_grit
+		clr_country_flag = HM_ENG_path_crown
+		clr_country_flag = HM_ENG_path_staff
+		clr_country_flag = HM_ENG_path_red
+		clr_country_flag = HM_ENG_path_black
+		clr_country_flag = HM_ENG_path_seance
+		set_country_flag = HM_ENG_path_ccf
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_tory_idea
+		}
+		remove_ideas = HM_ENG_rule_tory_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_grit_idea
+		}
+		remove_ideas = HM_ENG_rule_grit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_crown_idea
+		}
+		remove_ideas = HM_ENG_rule_crown_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_staff_idea
+		}
+		remove_ideas = HM_ENG_rule_staff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_red_idea
+		}
+		remove_ideas = HM_ENG_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_black_idea
+		}
+		remove_ideas = HM_ENG_rule_black_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_seance_idea
+		}
+		remove_ideas = HM_ENG_rule_seance_idea
+	}
+
+	add_ideas = HM_ENG_rule_ccf_idea
+	add_popularity = {
+		ideology = democratic_socialist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = democratic_socialist
+		elections_allowed = yes
+	}
+
+	set_cosmetic_tag = HM_ENG_ccf
+	set_party_name = {
+		ideology = democratic_socialist
+		long_name = HM_ENG_party_CooperativeCommonwealthFederation
+		name = HM_ENG_party_CooperativeCommonwealthFederation
+	}
+
+	promote_character = {
+		character = HM_ENG_coldwell
+		ideology = democratic_socialism
+	}
+
+}
+
+HM_ENG_take_crown = {
+	hidden_effect = {
+		clr_country_flag = HM_ENG_path_tory
+		clr_country_flag = HM_ENG_path_grit
+		clr_country_flag = HM_ENG_path_ccf
+		clr_country_flag = HM_ENG_path_staff
+		clr_country_flag = HM_ENG_path_red
+		clr_country_flag = HM_ENG_path_black
+		clr_country_flag = HM_ENG_path_seance
+		set_country_flag = HM_ENG_path_crown
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_tory_idea
+		}
+		remove_ideas = HM_ENG_rule_tory_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_grit_idea
+		}
+		remove_ideas = HM_ENG_rule_grit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_ccf_idea
+		}
+		remove_ideas = HM_ENG_rule_ccf_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_staff_idea
+		}
+		remove_ideas = HM_ENG_rule_staff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_red_idea
+		}
+		remove_ideas = HM_ENG_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_black_idea
+		}
+		remove_ideas = HM_ENG_rule_black_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_seance_idea
+		}
+		remove_ideas = HM_ENG_rule_seance_idea
+	}
+
+	add_ideas = HM_ENG_rule_crown_idea
+	add_popularity = {
+		ideology = monarchy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = monarchy
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_ENG_crown
+	set_party_name = {
+		ideology = monarchy
+		long_name = HM_ENG_party_HouseofWindsor
+		name = HM_ENG_party_HouseofWindsor
+	}
+
+	promote_character = {
+		character = HM_ENG_george
+		ideology = monarchism
+	}
+
+}
+
+HM_ENG_take_staff = {
+	hidden_effect = {
+		clr_country_flag = HM_ENG_path_tory
+		clr_country_flag = HM_ENG_path_grit
+		clr_country_flag = HM_ENG_path_ccf
+		clr_country_flag = HM_ENG_path_crown
+		clr_country_flag = HM_ENG_path_red
+		clr_country_flag = HM_ENG_path_black
+		clr_country_flag = HM_ENG_path_seance
+		set_country_flag = HM_ENG_path_staff
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_tory_idea
+		}
+		remove_ideas = HM_ENG_rule_tory_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_grit_idea
+		}
+		remove_ideas = HM_ENG_rule_grit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_ccf_idea
+		}
+		remove_ideas = HM_ENG_rule_ccf_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_crown_idea
+		}
+		remove_ideas = HM_ENG_rule_crown_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_red_idea
+		}
+		remove_ideas = HM_ENG_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_black_idea
+		}
+		remove_ideas = HM_ENG_rule_black_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_seance_idea
+		}
+		remove_ideas = HM_ENG_rule_seance_idea
+	}
+
+	add_ideas = HM_ENG_rule_staff_idea
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_ENG_staff
+	set_party_name = {
+		ideology = neutrality
+		long_name = HM_ENG_party_ImperialGeneralStaff
+		name = HM_ENG_party_ImperialGeneralStaff
+	}
+
+	promote_character = {
+		character = HM_ENG_brooke
+		ideology = despotism
+	}
+
+}
+
+HM_ENG_take_red = {
+	hidden_effect = {
+		clr_country_flag = HM_ENG_path_tory
+		clr_country_flag = HM_ENG_path_grit
+		clr_country_flag = HM_ENG_path_ccf
+		clr_country_flag = HM_ENG_path_crown
+		clr_country_flag = HM_ENG_path_staff
+		clr_country_flag = HM_ENG_path_black
+		clr_country_flag = HM_ENG_path_seance
+		set_country_flag = HM_ENG_path_red
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_tory_idea
+		}
+		remove_ideas = HM_ENG_rule_tory_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_grit_idea
+		}
+		remove_ideas = HM_ENG_rule_grit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_ccf_idea
+		}
+		remove_ideas = HM_ENG_rule_ccf_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_crown_idea
+		}
+		remove_ideas = HM_ENG_rule_crown_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_staff_idea
+		}
+		remove_ideas = HM_ENG_rule_staff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_black_idea
+		}
+		remove_ideas = HM_ENG_rule_black_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_seance_idea
+		}
+		remove_ideas = HM_ENG_rule_seance_idea
+	}
+
+	add_ideas = HM_ENG_rule_red_idea
+	add_popularity = {
+		ideology = communism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_ENG_red
+	set_party_name = {
+		ideology = communism
+		long_name = HM_ENG_party_LabourProgressiveParty
+		name = HM_ENG_party_LabourProgressiveParty
+	}
+
+	promote_character = {
+		character = HM_ENG_buck
+		ideology = marxism
+	}
+
+}
+
+HM_ENG_take_black = {
+	hidden_effect = {
+		clr_country_flag = HM_ENG_path_tory
+		clr_country_flag = HM_ENG_path_grit
+		clr_country_flag = HM_ENG_path_ccf
+		clr_country_flag = HM_ENG_path_crown
+		clr_country_flag = HM_ENG_path_staff
+		clr_country_flag = HM_ENG_path_red
+		clr_country_flag = HM_ENG_path_seance
+		set_country_flag = HM_ENG_path_black
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_tory_idea
+		}
+		remove_ideas = HM_ENG_rule_tory_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_grit_idea
+		}
+		remove_ideas = HM_ENG_rule_grit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_ccf_idea
+		}
+		remove_ideas = HM_ENG_rule_ccf_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_crown_idea
+		}
+		remove_ideas = HM_ENG_rule_crown_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_staff_idea
+		}
+		remove_ideas = HM_ENG_rule_staff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_red_idea
+		}
+		remove_ideas = HM_ENG_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_seance_idea
+		}
+		remove_ideas = HM_ENG_rule_seance_idea
+	}
+
+	add_ideas = HM_ENG_rule_black_idea
+	add_popularity = {
+		ideology = fascism
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_ENG_union
+	set_party_name = {
+		ideology = fascism
+		long_name = HM_ENG_party_BritishUnion
+		name = HM_ENG_party_BritishUnion
+	}
+
+	promote_character = {
+		character = HM_ENG_mosley
+		ideology = fascism_ideology
+	}
+
+}
+
+HM_ENG_take_seance = {
+	hidden_effect = {
+		clr_country_flag = HM_ENG_path_tory
+		clr_country_flag = HM_ENG_path_grit
+		clr_country_flag = HM_ENG_path_ccf
+		clr_country_flag = HM_ENG_path_crown
+		clr_country_flag = HM_ENG_path_staff
+		clr_country_flag = HM_ENG_path_red
+		clr_country_flag = HM_ENG_path_black
+		set_country_flag = HM_ENG_path_seance
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_tory_idea
+		}
+		remove_ideas = HM_ENG_rule_tory_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_grit_idea
+		}
+		remove_ideas = HM_ENG_rule_grit_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_ccf_idea
+		}
+		remove_ideas = HM_ENG_rule_ccf_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_crown_idea
+		}
+		remove_ideas = HM_ENG_rule_crown_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_staff_idea
+		}
+		remove_ideas = HM_ENG_rule_staff_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_red_idea
+		}
+		remove_ideas = HM_ENG_rule_red_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ENG_rule_black_idea
+		}
+		remove_ideas = HM_ENG_rule_black_idea
+	}
+
+	add_ideas = HM_ENG_rule_seance_idea
+	add_popularity = {
+		ideology = occult
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = occult
+		elections_allowed = no
+	}
+
+	set_cosmetic_tag = HM_ENG_seance
+	set_party_name = {
+		ideology = occult
+		long_name = HM_ENG_party_TheKingsmereCircle
+		name = HM_ENG_party_TheKingsmereCircle
+	}
+
+	promote_character = {
+		character = HM_ENG_king
+		ideology = occultism
+	}
+
+}
+
+HM_ENG_bars = {
+	set_variable = {
+		HM_ENG_bar_concord = HM_ENG_concord
+	}
+
+	multiply_variable = {
+		HM_ENG_bar_concord = 0.2000
+	}
+
+	round_variable = HM_ENG_bar_concord
+	add_to_variable = {
+		HM_ENG_bar_concord = 1
+	}
+
+	clamp_variable = {
+		var = HM_ENG_bar_concord
+		min = 1
+		max = 21
+	}
+
+}
+

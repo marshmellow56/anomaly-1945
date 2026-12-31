@@ -1,0 +1,507 @@
+# The Reichskommissariat overhaul. Built by kit/build_kit.py
+add_namespace = hm_rsa
+country_event = {
+	id = hm_rsa.1
+	title = hm_rsa.1.t
+	desc = hm_rsa.1.d
+	picture = GFX_report_event_german_inspect_troops
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.1.a
+		add_political_power = 25
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.2
+	title = hm_rsa.2.t
+	desc = hm_rsa.2.d
+	picture = GFX_report_event_german_speech
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.2.a
+		ai_chance = {
+			base = 70
+		}
+		custom_effect_tooltip = HM_RSA_ss_down10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RSA_ss = -10
+			}
+			clamp_variable = {
+				var = HM_RSA_ss
+				min = 0
+				max = 100
+			}
+			HM_RSA_bars = yes
+		}
+		add_political_power = -50
+	}
+
+	option = {
+		name = hm_rsa.2.b
+		ai_chance = {
+			base = 20
+		}
+		custom_effect_tooltip = HM_RSA_ss_up5_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RSA_ss = 5
+			}
+			clamp_variable = {
+				var = HM_RSA_ss
+				min = 0
+				max = 100
+			}
+			HM_RSA_bars = yes
+		}
+		add_political_power = 75
+		add_stability = -0.05
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.3
+	title = hm_rsa.3.t
+	desc = hm_rsa.3.d
+	picture = GFX_report_event_ITA_partisans
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.3.a
+		ai_chance = {
+			base = 60
+		}
+		custom_effect_tooltip = HM_RSA_partisans_down10_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RSA_partisans = -10
+			}
+			clamp_variable = {
+				var = HM_RSA_partisans
+				min = 0
+				max = 100
+			}
+			HM_RSA_bars = yes
+		}
+		add_war_support = -0.05
+	}
+
+	option = {
+		name = hm_rsa.3.b
+		ai_chance = {
+			base = 40
+		}
+		custom_effect_tooltip = HM_RSA_partisans_down15_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_RSA_partisans = -15
+			}
+			clamp_variable = {
+				var = HM_RSA_partisans
+				min = 0
+				max = 100
+			}
+			HM_RSA_bars = yes
+		}
+		add_stability = -0.08
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.4
+	title = hm_rsa.4.t
+	desc = hm_rsa.4.d
+	picture = GFX_report_event_german_reichstag_bombed
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.4.a
+		HM_RSA_takeover_order = yes
+		hidden_effect = {
+			HM_RSA_enter_phase2 = yes
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.5
+	title = hm_rsa.5.t
+	desc = hm_rsa.5.d
+	picture = GFX_report_event_ITA_partisans
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.5.a
+		HM_RSA_takeover_rebel = yes
+		hidden_effect = {
+			HM_RSA_enter_phase2 = yes
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.10
+	title = hm_rsa.10.t
+	desc = hm_rsa.10.d
+	picture = GFX_report_event_german_reichstag_gathering
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.10.a
+		trigger = {
+			check_variable = {
+				HM_RSA_service < 11
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = HM_RSA_turn_tt
+		HM_RSA_takeover_army = yes
+		hidden_effect = {
+			HM_RSA_enter_phase2 = yes
+		}
+	}
+
+	option = {
+		name = hm_rsa.10.b
+		trigger = {
+			check_variable = {
+				HM_RSA_service > -11
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+		custom_effect_tooltip = HM_RSA_turn_tt
+		HM_RSA_takeover_navy = yes
+		hidden_effect = {
+			HM_RSA_enter_phase2 = yes
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.11
+	title = hm_rsa.11.t
+	desc = hm_rsa.11.d
+	picture = GFX_report_event_germany_victory
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.11.a
+		if = {
+			limit = {
+				has_idea = HM_RSA_no_replacements_idea
+			}
+			remove_ideas = HM_RSA_no_replacements_idea
+		}
+		if = {
+			limit = {
+				has_idea = HM_RSA_no_replacements2_idea
+			}
+			remove_ideas = HM_RSA_no_replacements2_idea
+		}
+		if = {
+			limit = {
+				has_idea = HM_RSA_silent_reich_idea
+			}
+			remove_ideas = HM_RSA_silent_reich_idea
+		}
+		add_ideas = HM_RSA_l_home_idea
+		set_global_flag = HM_lock_open
+		add_manpower = 150000
+		add_stability = 0.15
+		add_war_support = 0.20
+		add_equipment_to_stockpile = {
+			type = convoy_1
+			amount = 200
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 15000
+		}
+		add_equipment_to_stockpile = {
+			type = artillery_equipment
+			amount = 1000
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = HM_RSA_template_InfanterieDivision
+				}
+			}
+			set_country_flag = HM_RSA_template_InfanterieDivision
+			division_template = {
+				name = "Infanterie-Division"
+				regiments = {
+					infantry = {
+						x = 0
+						y = 0
+					}
+					infantry = {
+						x = 0
+						y = 1
+					}
+					infantry = {
+						x = 0
+						y = 2
+					}
+					infantry = {
+						x = 1
+						y = 0
+					}
+					infantry = {
+						x = 1
+						y = 1
+					}
+					infantry = {
+						x = 1
+						y = 2
+					}
+					infantry = {
+						x = 2
+						y = 0
+					}
+					infantry = {
+						x = 2
+						y = 1
+					}
+					infantry = {
+						x = 2
+						y = 2
+					}
+				}
+				support = {
+					engineer = {
+						x = 0
+						y = 0
+					}
+					artillery = {
+						x = 0
+						y = 1
+					}
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				ROOT = {
+					has_full_control_of_state = PREV
+				}
+			}
+			create_unit = {
+				division = "name = \"1st Infanterie-Division\" division_template = \"Infanterie-Division\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+			create_unit = {
+				division = "name = \"2nd Infanterie-Division\" division_template = \"Infanterie-Division\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+			create_unit = {
+				division = "name = \"3rd Infanterie-Division\" division_template = \"Infanterie-Division\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+			create_unit = {
+				division = "name = \"4th Infanterie-Division\" division_template = \"Infanterie-Division\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+			create_unit = {
+				division = "name = \"5th Infanterie-Division\" division_template = \"Infanterie-Division\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+			create_unit = {
+				division = "name = \"6th Infanterie-Division\" division_template = \"Infanterie-Division\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+			create_unit = {
+				division = "name = \"7th Infanterie-Division\" division_template = \"Infanterie-Division\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+			create_unit = {
+				division = "name = \"8th Infanterie-Division\" division_template = \"Infanterie-Division\" start_experience_factor = 0.5"
+				owner = ROOT
+			}
+		}
+		hidden_effect = {
+			every_country = {
+				limit = {
+					NOT = {
+						tag = ROOT
+					}
+				}
+				country_event = {
+					id = hm_rsa.13
+					days = 2
+				}
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.12
+	title = hm_rsa.12.t
+	desc = hm_rsa.12.d
+	picture = GFX_report_event_german_troops
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.12.a
+		ai_chance = {
+			base = 75
+			modifier = { # who says yes
+				factor = 0
+				is_ai = yes
+				OR = {
+					has_government = anomalous
+					is_in_faction = yes
+					AND = {
+						OR = { has_government = neutrality has_government = anarchist }
+						FROM = { is_democratic_ideology = yes }
+					}
+				}
+			}
+			modifier = { # who says yes
+				factor = 0.2
+				OR = {
+					FROM = { has_government = anomalous }
+					AND = { is_democratic_ideology = yes FROM = { is_democratic_ideology = no } }
+					AND = { is_democratic_ideology = no FROM = { is_democratic_ideology = yes } }
+				}
+			}
+		}
+		FROM = {
+			puppet = ROOT
+		}
+	}
+
+	option = {
+		name = hm_rsa.12.b
+		ai_chance = {
+			base = 25
+		}
+		add_war_support = 0.05
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.13
+	title = hm_rsa.13.t
+	desc = hm_rsa.13.d
+	picture = GFX_report_event_generic_ruins
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.13.a
+		add_war_support = 0.10
+		add_stability = -0.05
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.14
+	title = hm_rsa.14.t
+	desc = hm_rsa.14.d
+	picture = GFX_report_event_generic_parliament
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.14.a
+		if = {
+			limit = {
+				FROM = {
+					is_ai = yes
+				}
+			}
+			annex_country = {
+				target = FROM
+				transfer_troops = yes
+			}
+		}
+		else = {
+			add_opinion_modifier = {
+				target = FROM
+				modifier = trade_agreement
+			}
+			FROM = {
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = trade_agreement
+				}
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.15
+	title = hm_rsa.15.t
+	desc = hm_rsa.15.d
+	picture = GFX_report_event_generic_parliament
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.15.a
+		if = {
+			limit = {
+				FROM = {
+					is_ai = yes
+				}
+			}
+			annex_country = {
+				target = FROM
+				transfer_troops = yes
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					is_faction_leader = yes
+					FROM = {
+						is_in_faction = no
+					}
+				}
+				add_to_faction = FROM
+			}
+			else = {
+				add_opinion_modifier = {
+					target = FROM
+					modifier = trade_agreement
+				}
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = hm_rsa.16
+	title = hm_rsa.16.t
+	desc = hm_rsa.16.d
+	picture = GFX_report_event_german_troops
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = hm_rsa.16.a
+		army_experience = 25
+		navy_experience = 15
+		air_experience = 15
+	}
+
+}
+

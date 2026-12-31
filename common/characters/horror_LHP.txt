@@ -1,0 +1,94 @@
+# The Little House on the Prairie overhaul. Built by kit/build_kit.py
+characters = {
+	HM_LHP_homesteader = {
+		name = HM_LHP_homesteader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_LHP_homesteader
+				small = GFX_portrait_HM_LHP_homesteader_small
+			}
+			army = {
+				large = GFX_portrait_HM_LHP_homesteader
+				small = GFX_portrait_HM_LHP_homesteader_small
+			}
+			navy = {
+				large = GFX_portrait_HM_LHP_homesteader
+				small = GFX_portrait_HM_LHP_homesteader_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { trickster }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	HM_LHP_wife = {
+		name = HM_LHP_wife
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_female_01
+				small = GFX_portrait_generic_europe_female_01_small
+			}
+			army = {
+				large = GFX_portrait_generic_europe_female_01
+				small = GFX_portrait_generic_europe_female_01_small
+			}
+			navy = {
+				large = GFX_portrait_generic_europe_female_01
+				small = GFX_portrait_generic_europe_female_01_small
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = HM_LHP_wife_political_advisor
+			allowed = {
+				original_tag = LHP
+			}
+			traits = { silent_workhorse }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+
+	HM_LHP_hired = {
+		name = HM_LHP_hired
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			army = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+			navy = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+		}
+		corps_commander = {
+			traits = { hill_fighter }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+}
+

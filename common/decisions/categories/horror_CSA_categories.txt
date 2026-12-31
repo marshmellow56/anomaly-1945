@@ -1,0 +1,139 @@
+# The Confederate overhaul. Built by csa/build_csa.py
+HM_CSA_war_category = {
+	icon = GFX_decision_category_power_struggle
+	priority = 100
+	allowed = {
+		original_tag = CSA
+	}
+
+	visible = {
+		has_country_flag = HM_CSA_phase1
+	}
+
+}
+
+HM_CSA_vote_category = {
+	icon = GFX_decision_category_usa_congress
+	priority = 105
+	allowed = {
+		original_tag = CSA
+	}
+
+	visible = {
+		has_country_flag = HM_CSA_campaign
+	}
+
+}
+
+HM_CSA_circle_category = {
+	icon = GFX_decision_category_generic_economy
+	priority = 95
+	allowed = {
+		original_tag = CSA
+	}
+
+	visible = {
+		has_country_flag = HM_CSA_path_emergency
+	}
+
+}
+
+HM_CSA_rites_category = {
+	icon = GFX_decision_category_generic_crisis
+	priority = 95
+	allowed = {
+		original_tag = CSA
+	}
+
+	visible = {
+		has_country_flag = HM_CSA_path_klan
+	}
+
+}
+
+HM_CSA_hunt_category = {
+	icon = GFX_decision_category_generic_crisis
+	priority = 95
+	allowed = {
+		original_tag = CSA
+	}
+
+	visible = {
+		has_country_flag = HM_CSA_path_nazi
+	}
+
+}
+
+HM_CSA_councils_category = {
+	icon = GFX_decision_category_generic_communism
+	priority = 95
+	allowed = {
+		original_tag = CSA
+	}
+
+	visible = {
+		has_country_flag = HM_CSA_path_red
+	}
+
+}
+
+HM_CSA_test_category = {
+	icon = GFX_decision_category_generic
+	priority = 1
+	allowed = {
+		original_tag = CSA
+	}
+
+	visible = {
+		is_ai = no
+		is_debug = yes
+	}
+
+}
+
+HM_CSA_reverse_category = {
+	icon = GFX_decision_category_generic_formable_nations
+	priority = 90
+	allowed = {
+		original_tag = CSA
+	}
+
+	visible = {
+		has_country_flag = HM_CSA_phase3
+		OR = {
+			has_completed_focus = HM_CSA_i_root
+			has_completed_focus = HM_CSA_dr_south
+		}
+	}
+
+}
+
+HM_CSA_border_category = {
+	icon = GFX_decision_category_border_war
+	priority = 95
+	allowed = {
+		original_tag = CSA
+	}
+
+	visible = {
+		has_country_flag = HM_CSA_path_devil
+		has_completed_focus = HM_CSA_dv_border
+	}
+
+}
+
+HM_CSA_compact_category = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 92
+	allowed = {
+		original_tag = CSA
+	}
+
+	visible = {
+		has_country_flag = HM_CSA_path_devil
+		has_completed_focus = HM_CSA_db_root
+		is_faction_leader = yes
+	}
+
+}
+

@@ -1,0 +1,99 @@
+capital = 100
+
+oob = "horror_JKS"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 0
+
+set_politics = {
+	ruling_party = libertarian
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	libertarian = 55
+	conservative = 35
+	fascism = 10
+}
+
+# >>> horror JKS people and politics
+set_politics = {
+	ruling_party = libertarian
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	libertarian = 45
+	conservative = 25
+	fascism = 8
+	democratic = 6
+	authoritarian_democracy = 6
+	neutrality = 4
+	progressive = 2
+	fundamentalist = 2
+	occult = 2
+}
+
+recruit_character = HM_JKS_childs
+recruit_character = HM_JKS_collier
+recruit_character = HM_JKS_engle
+recruit_character = HM_JKS_marsh
+recruit_character = HM_JKS_bowen
+recruit_character = HM_JKS_reed
+recruit_character = HM_JKS_pierce
+recruit_character = HM_JKS_hagen
+recruit_character = HM_JKS_larsen
+recruit_character = HM_JKS_ballard
+recruit_character = HM_JKS_prior
+recruit_character = HM_JKS_mcclure
+recruit_character = HM_JKS_m_hale
+recruit_character = HM_JKS_m_tibbs
+recruit_character = HM_JKS_m_garrow
+recruit_character = HM_JKS_m_lind
+recruit_character = HM_JKS_m_deer
+recruit_character = HM_JKS_m_sloan
+recruit_character = HM_JKS_m_kemper
+recruit_character = HM_JKS_m_rudd
+recruit_character = HM_JKS_m_cole
+recruit_character = HM_JKS_m_finch
+recruit_character = HM_JKS_m_oakes
+add_ideas = { HM_JKS_roads_idea HM_JKS_money_idea HM_JKS_landlock_idea HM_JKS_roadblocks_idea HM_JKS_hunters_idea }
+# <<< horror JKS people and politics
+
+# >>> horror start setup
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_artillery = 1
+	basic_train = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+		}
+	}
+}
+add_manpower = 26000
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 600
+	producer = JKS
+}
+# <<< horror start setup
+add_ideas = limited_conscription # start law

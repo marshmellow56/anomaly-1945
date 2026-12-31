@@ -1,0 +1,13 @@
+# Meters over the decisions of SCG. Built by kit/kbars.py
+scripted_gui = {
+	HM_SCG_altar_ui = {
+		context_type = decision_category
+		window_name = "HM_SCG_altar_ui_window"
+
+		properties = {
+			bar_sac = {
+				frame = HM_SCG_bar_sac
+			}
+		}
+	}
+}

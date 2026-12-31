@@ -1,0 +1,26 @@
+state={
+	id=122
+	name="STATE_122"
+	resources={
+		coal=44
+	}
+
+	history={
+		owner = APP
+		add_core_of = APP
+		victory_points = { 2077 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces={
+		1631 2040 2077 3108 3748 5460 5898 7258 7332 7356 7381 7391 7413 7419 7440 7457 7482 7494 7501 7507 7520 
+	}
+	manpower=900000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

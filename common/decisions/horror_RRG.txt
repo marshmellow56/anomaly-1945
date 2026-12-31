@@ -1,0 +1,523 @@
+# The Republic of the Rio Grande overhaul. Built by kit/build_kit.py
+HM_RRG_front_category = {
+	HM_RRG_y_fair = {
+		icon = GFX_decision_generic_civil_support
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 60
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RRG_trust_up12_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RRG_trust = 12
+				}
+				clamp_variable = {
+					var = HM_RRG_trust
+					min = 0
+					max = 100
+				}
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_RRG_y_truck = {
+		icon = GFX_decision_generic_trucks
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 170
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RRG_trust_least20_req
+				NOT = {
+					check_variable = {
+						HM_RRG_trust < 20
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RRG_trust_down10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RRG_trust = -10
+				}
+				clamp_variable = {
+					var = HM_RRG_trust
+					min = 0
+					max = 100
+				}
+			}
+			add_timed_idea = {
+				idea = HM_RRG_t_truck_idea
+				days = 150
+			}
+		}
+		ai_will_do = {
+			factor = 7
+		}
+	}
+
+	HM_RRG_y_call = {
+		icon = GFX_decision_generic_military
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 80
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RRG_trust_least25_req
+				NOT = {
+					check_variable = {
+						HM_RRG_trust < 25
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RRG_trust_down15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RRG_trust = -15
+				}
+				clamp_variable = {
+					var = HM_RRG_trust
+					min = 0
+					max = 100
+				}
+			}
+			add_manpower = 5000
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_RRG_template_MiliciaFronteriza
+					}
+				}
+				set_country_flag = HM_RRG_template_MiliciaFronteriza
+				division_template = {
+					name = "Milicia Fronteriza"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Milicia Fronteriza\" division_template = \"Milicia Fronteriza\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_RRG_y_corr = {
+		icon = GFX_decision_generic_speech
+		cost = 20
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_RRG_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_RRG_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_RRG_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_remove = 25
+		days_re_enable = 100
+		visible = { }
+		available = { }
+		complete_effect = { }
+		remove_effect = {
+			add_war_support = 0.02
+			FROM = {
+				add_stability = -0.06
+			}
+		}
+		ai_will_do = {
+			factor = 6
+		}
+	}
+
+	HM_RRG_y_join = {
+		icon = GFX_decision_generic_form_nation
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_RRG_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_RRG_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_RRG_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+				NOT = {
+					has_government = anomalous
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 150
+		visible = { }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_RRG_trust_least35_req
+				NOT = {
+					check_variable = {
+						HM_RRG_trust < 35
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_RRG_weaker_tt
+				FROM = {
+					strength_ratio = {
+						tag = ROOT
+						ratio < 0.75
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_RRG_trust_down25_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RRG_trust = -25
+				}
+				clamp_variable = {
+					var = HM_RRG_trust
+					min = 0
+					max = 100
+				}
+			}
+			FROM = {
+				country_event = {
+					id = hm_rrg.220
+					days = 3
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 9
+		}
+	}
+
+	HM_RRG_y_war = {
+		icon = GFX_decision_generic_cavalry
+		cost = 45
+		fire_only_once = no
+		target_array = global.countries
+		target_root_trigger = {
+			has_country_flag = HM_RRG_stage2
+			is_subject = no
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				exists = yes
+				NOT = {
+					tag = ROOT
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+				is_neighbor_of = ROOT
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = HM_RRG_stage2
+						}
+						any_owned_state = {
+							HM_region_texas = yes
+						}
+					}
+					AND = {
+						ROOT = {
+							has_country_flag = HM_RRG_stage3
+						}
+						any_owned_state = {
+							HM_region_border = yes
+						}
+					}
+					ROOT = {
+						has_country_flag = HM_free_hand
+					}
+				}
+			}
+		}
+		targets_dynamic = yes
+		days_re_enable = 90
+		visible = { }
+		available = {
+			HM_ai_war_date = yes # conquest lock
+ }
+		complete_effect = {
+			custom_effect_tooltip = HM_RRG_trust_down5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RRG_trust = -5
+				}
+				clamp_variable = {
+					var = HM_RRG_trust
+					min = 0
+					max = 100
+				}
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+}
+
+HM_RRG_test_category = {
+	HM_RRG_test_stage2 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RRG_stage2
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_RRG_stage2
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RRG_test_stage3 = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RRG_stage3
+			}
+		}
+		available = { }
+		complete_effect = {
+			set_country_flag = HM_RRG_stage3
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RRG_test_path_cons = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RRG_path_cons
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_RRG_take_cons = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RRG_test_path_rural = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RRG_path_rural
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_RRG_take_rural = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RRG_test_path_mago = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = {
+			NOT = {
+				has_country_flag = HM_RRG_path_mago
+			}
+		}
+		available = { }
+		complete_effect = {
+			HM_RRG_take_mago = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RRG_test_trust = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			custom_effect_tooltip = HM_RRG_trust_up100_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_RRG_trust = 100
+				}
+				clamp_variable = {
+					var = HM_RRG_trust
+					min = 0
+					max = 100
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HM_RRG_test_pp = {
+		icon = GFX_decision_generic_decision
+		cost = 0
+		fire_only_once = no
+		visible = { }
+		available = { }
+		complete_effect = {
+			add_political_power = 250
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+

@@ -1,0 +1,60 @@
+units = {
+	fleet = {
+		name = "United States Atlantic Fleet"
+		naval_base = 3979
+		task_force = {
+			name = "Battle Force"
+			location = 3979
+			ship = { name = "USS Enterprise" definition = carrier start_experience_factor = 0.25 equipment = { carrier_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Intrepid" definition = carrier start_experience_factor = 0.25 equipment = { carrier_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Washington" definition = battleship start_experience_factor = 0.25 equipment = { battleship_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Massachusetts" definition = battleship start_experience_factor = 0.25 equipment = { battleship_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Texas" definition = battleship start_experience_factor = 0.25 equipment = { battleship_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Augusta" definition = heavy_cruiser start_experience_factor = 0.25 equipment = { heavy_cruiser_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Wichita" definition = heavy_cruiser start_experience_factor = 0.25 equipment = { heavy_cruiser_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Quincy" definition = heavy_cruiser start_experience_factor = 0.25 equipment = { heavy_cruiser_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Brooklyn" definition = light_cruiser start_experience_factor = 0.25 equipment = { light_cruiser_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Philadelphia" definition = light_cruiser start_experience_factor = 0.25 equipment = { light_cruiser_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Savannah" definition = light_cruiser start_experience_factor = 0.25 equipment = { light_cruiser_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Cleveland" definition = light_cruiser start_experience_factor = 0.25 equipment = { light_cruiser_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Laffey" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Sullivan" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Benson" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Gleaves" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Niblack" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Plunkett" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Kearny" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Nicholson" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Swanson" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Ericsson" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+		}
+		task_force = {
+			name = "Patrol Force"
+			location = 6832
+			ship = { name = "USS Mayo" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Corry" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Hobson" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Forrest" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Fitch" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Emmons" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Carmick" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Doyle" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS Endicott" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS McCook" definition = destroyer start_experience_factor = 0.25 equipment = { destroyer_2 = { amount = 1 owner = USA } } }
+		}
+		task_force = {
+			name = "Submarine Force"
+			location = 6893
+			ship = { name = "USS SS-301" definition = submarine start_experience_factor = 0.25 equipment = { submarine_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS SS-302" definition = submarine start_experience_factor = 0.25 equipment = { submarine_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS SS-303" definition = submarine start_experience_factor = 0.25 equipment = { submarine_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS SS-304" definition = submarine start_experience_factor = 0.25 equipment = { submarine_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS SS-305" definition = submarine start_experience_factor = 0.25 equipment = { submarine_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS SS-306" definition = submarine start_experience_factor = 0.25 equipment = { submarine_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS SS-307" definition = submarine start_experience_factor = 0.25 equipment = { submarine_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS SS-308" definition = submarine start_experience_factor = 0.25 equipment = { submarine_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS SS-309" definition = submarine start_experience_factor = 0.25 equipment = { submarine_2 = { amount = 1 owner = USA } } }
+			ship = { name = "USS SS-310" definition = submarine start_experience_factor = 0.25 equipment = { submarine_2 = { amount = 1 owner = USA } } }
+		}
+	}
+}

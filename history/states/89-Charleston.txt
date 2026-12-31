@@ -1,0 +1,34 @@
+state={
+	id=89
+	name="STATE_89"
+	resources={
+		steel=2
+	}
+
+	history={
+		owner = RSA
+		add_core_of = RSA
+		victory_points = { 2771 10 }
+		victory_points = { 7984 1 }
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			dockyard = 1
+			air_base = 3
+			anti_air_building = 1
+			2771 = {
+				naval_base = 5
+			}
+			7872 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		1303 2705 2771 2979 4998 5200 5272 7829 7872 7897 7952 7961 7984 
+	}
+	manpower=400000
+	state_category=town
+	buildings_max_level_factor=1.000
+}
