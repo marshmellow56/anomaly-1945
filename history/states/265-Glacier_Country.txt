@@ -1,0 +1,23 @@
+state={
+	id=265
+	name="STATE_265"
+	resources={
+		tungsten=2
+	}
+
+	history={
+		owner = MTG
+		add_core_of = MTG
+		victory_points = { 1492 2 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		23 1492 2603 2612 3524 3921 4309 4572 4722 4886 5274 6668 6756 14889 
+	}
+	manpower=35000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

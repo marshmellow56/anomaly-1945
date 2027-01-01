@@ -269,6 +269,54 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
+							owns_state = 269
+						}
+					}
+					add_state_claim = 269
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 270
+						}
+					}
+					add_state_claim = 270
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 271
+						}
+					}
+					add_state_claim = 271
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 272
+						}
+					}
+					add_state_claim = 272
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 273
+						}
+					}
+					add_state_claim = 273
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 274
+						}
+					}
+					add_state_claim = 274
+				}
+				if = {
+					limit = {
+						NOT = {
 							owns_state = 173
 						}
 					}
@@ -331,6 +379,72 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = HM_SHS_need_S_WY_tt
 				49 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				269 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				270 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				271 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				272 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				273 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				274 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

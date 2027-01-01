@@ -1,0 +1,26 @@
+state={
+	id=280
+	name="STATE_280"
+	resources={
+		oil=3
+		coal=4
+	}
+
+	history={
+		owner = ROW
+		add_core_of = ROW
+		victory_points = { 5906 5 }
+		victory_points = { 1641 2 }
+		victory_points = { 4807 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		1493 1641 1887 2029 2846 3349 3394 3409 4101 4464 4807 5600 5906 7562 7614 7622 7641 7723 7730 7731 
+	}
+	manpower=360000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

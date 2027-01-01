@@ -1,0 +1,24 @@
+state={
+	id=275
+	name="STATE_275"
+	resources={
+		oil=4
+	}
+
+	history={
+		owner = HOR
+		add_core_of = HOR
+		victory_points = { 5896 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+
+	provinces={
+		155 239 474 496 621 2184 3032 3448 3581 4755 4818 5409 5613 5896 7569 7603 7607 7707 7782 
+	}
+	manpower=130000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

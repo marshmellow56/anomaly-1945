@@ -1,0 +1,21 @@
+state={
+	id=302
+	name="STATE_302"
+
+	history={
+		owner = IAG
+		add_core_of = IAG
+		victory_points = { 7177 3 }
+		victory_points = { 1028 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		178 829 1009 1028 1668 4157 4472 7093 7126 7149 7177 7179 
+	}
+	manpower=250000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

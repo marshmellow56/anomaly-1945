@@ -1,0 +1,21 @@
+state={
+	id=304
+	name="STATE_304"
+
+	history={
+		owner = IAG
+		add_core_of = IAG
+		victory_points = { 3870 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+
+	provinces={
+		3870 4381 
+	}
+	manpower=140000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

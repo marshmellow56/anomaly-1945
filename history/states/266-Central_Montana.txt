@@ -1,0 +1,23 @@
+state={
+	id=266
+	name="STATE_266"
+	resources={
+		oil=4
+	}
+
+	history={
+		owner = MTG
+		add_core_of = MTG
+		victory_points = { 6725 2 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		142 443 1160 1472 2373 2441 3308 3472 4244 4696 4812 6676 6699 6725 6747 6749 6808 6844 
+	}
+	manpower=35000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

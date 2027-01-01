@@ -1,0 +1,21 @@
+state={
+	id=297
+	name="STATE_297"
+
+	history={
+		owner = MNG
+		add_core_of = MNG
+		victory_points = { 7048 3 }
+		victory_points = { 2088 2 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		1301 1520 2088 3569 4148 4432 7015 7032 7048 7052 7074 7083 
+	}
+	manpower=230000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

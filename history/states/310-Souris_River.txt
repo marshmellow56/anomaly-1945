@@ -1,0 +1,23 @@
+state={
+	id=310
+	name="STATE_310"
+	resources={
+		oil=2
+	}
+
+	history={
+		owner = NDG
+		add_core_of = NDG
+		victory_points = { 6741 3 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		741 4597 6741 
+	}
+	manpower=50000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

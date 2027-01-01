@@ -328,6 +328,26 @@ HM_RSA_division_category = {
 							HM_RSA_artifacts = 1
 						}
 					}
+					278 = {
+						add_to_variable = {
+							HM_RSA_artifacts = 1
+						}
+					}
+					279 = {
+						add_to_variable = {
+							HM_RSA_artifacts = 1
+						}
+					}
+					280 = {
+						add_to_variable = {
+							HM_RSA_artifacts = 1
+						}
+					}
+					281 = {
+						add_to_variable = {
+							HM_RSA_artifacts = 1
+						}
+					}
 					30 = {
 						add_manpower = -800
 						add_war_support = -0.01

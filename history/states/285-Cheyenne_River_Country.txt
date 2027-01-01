@@ -1,0 +1,24 @@
+state={
+	id=285
+	name="STATE_285"
+	resources={
+		coal=1
+	}
+
+	history={
+		owner = LAK
+		add_core_of = LAK
+		victory_points = { 3988 3 }
+		victory_points = { 4031 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		587 1292 1321 1585 1929 2533 2621 2802 2820 3639 3988 4011 4014 4031 4114 4706 4828 4839 5341 6909 6910 6913 6929 6949 6996 7013 7028 7046 14897 
+	}
+	manpower=65000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -12,7 +12,6 @@ state={
 		add_core_of = OZV
 		victory_points = { 3408 5 }
 		victory_points = { 7758 3 }
-		victory_points = { 4711 2 }
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -22,9 +21,9 @@ state={
 	}
 
 	provinces={
-		61 609 945 1547 1828 3221 3408 3463 3650 3693 4233 4367 4711 5032 5240 5689 5792 7674 7705 7728 7739 7758 7773 7780 7784 7797 14920 14921 
+		61 609 945 1547 1828 3221 3408 3463 3650 4233 4367 5032 5240 5689 5792 7674 7705 7728 7758 7773 7780 7784 7797 14920 14921 
 	}
-	manpower=430000
+	manpower=300000
 	state_category=town
 	buildings_max_level_factor=1.000
 }

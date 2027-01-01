@@ -1042,6 +1042,30 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
+							owns_state = 282
+						}
+					}
+					add_state_claim = 282
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 283
+						}
+					}
+					add_state_claim = 283
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 310
+						}
+					}
+					add_state_claim = 310
+				}
+				if = {
+					limit = {
+						NOT = {
 							owns_state = 176
 						}
 					}
@@ -1120,6 +1144,39 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = HM_RRV_need_S_ND_tt
 				33 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				282 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				283 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				310 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

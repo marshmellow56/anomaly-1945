@@ -1370,6 +1370,17 @@ focus_tree = {
 						}
 					}
 				}
+				284 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
 				114 = {
 					OR = {
 						is_owned_by = ROOT
@@ -1382,6 +1393,17 @@ focus_tree = {
 					}
 				}
 				115 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				285 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

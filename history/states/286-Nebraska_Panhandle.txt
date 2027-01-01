@@ -1,0 +1,20 @@
+state={
+	id=286
+	name="STATE_286"
+
+	history={
+		owner = NBG
+		add_core_of = NBG
+		victory_points = { 5743 2 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		331 1619 2327 4289 4319 4825 5743 5754 7309 7344 7359 
+	}
+	manpower=60000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

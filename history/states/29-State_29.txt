@@ -2,19 +2,13 @@ state={
 	id=29
 	name="STATE_29"
 	resources={
-		tungsten=14
-		steel=8
-		chromium=1
+		tungsten=3
 	}
 
 	history={
 		owner = IDG
 		add_core_of = IDG
 		victory_points = { 5507 10 }
-		victory_points = { 7111 3 }
-		victory_points = { 6737 2 }
-		victory_points = { 6952 1 }
-		victory_points = { 6716 1 }
 		victory_points = { 3151 1 }
 		victory_points = { 133 1 }
 		buildings = {
@@ -26,9 +20,9 @@ state={
 	}
 
 	provinces={
-		97 133 256 777 909 964 983 1047 1325 1818 1971 2014 2163 2254 2275 2343 2686 2756 2912 2984 3151 3242 3392 3535 3541 3577 3875 3882 4130 4300 4537 4730 5066 5149 5236 5404 5507 5520 5710 5869 6716 6737 6798 6816 6865 6891 6952 6972 6997 7005 7051 7060 7063 7081 7111 7125 7137 7139 7173 7223 14883 
+		133 983 1325 1971 2014 2163 2275 2343 2984 3151 3535 3577 3875 4730 5507 5520 6972 6997 7005 7137 7139 7173 7223 
 	}
-	manpower=200000
+	manpower=80000
 	state_category=town
 	buildings_max_level_factor=1.000
 }

@@ -1,0 +1,23 @@
+state={
+	id=292
+	name="STATE_292"
+	resources={
+		steel=1
+	}
+
+	history={
+		owner = IDG
+		add_core_of = IDG
+		victory_points = { 5404 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		97 777 2254 2686 3882 5404 6798 6816 6865 
+	}
+	manpower=20000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

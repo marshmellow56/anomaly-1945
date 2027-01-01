@@ -1,0 +1,23 @@
+state={
+	id=273
+	name="STATE_273"
+	resources={
+		oil=2
+	}
+
+	history={
+		owner = WYG
+		add_core_of = WYG
+		victory_points = { 4235 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		971 3125 4235 4767 5568 7197 7316 
+	}
+	manpower=10000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

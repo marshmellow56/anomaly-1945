@@ -1,0 +1,25 @@
+state={
+	id=270
+	name="STATE_270"
+	resources={
+		coal=4
+		oil=1
+	}
+
+	history={
+		owner = WYG
+		add_core_of = WYG
+		victory_points = { 694 2 }
+		victory_points = { 7070 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		554 694 1285 1371 4144 4330 5003 5825 7054 7070 7103 
+	}
+	manpower=30000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

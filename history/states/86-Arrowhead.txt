@@ -2,7 +2,7 @@ state={
 	id=86
 	name="STATE_86"
 	resources={
-		steel=90
+		steel=10
 	}
 
 	history={
@@ -19,10 +19,9 @@ state={
 	}
 
 	provinces={
-		101 1297 1674 2094 2804 3191 3400 3593 3962 4516 4866 5006 5231 6698 14509 14510 14887 14896 
+		1297 2094 3400 3962 4516 5231 6698 14509 14510 
 	}
-	manpower=250000
+	manpower=120000
 	state_category=town
 	buildings_max_level_factor=1.000
 }
-# fewer civilian factories

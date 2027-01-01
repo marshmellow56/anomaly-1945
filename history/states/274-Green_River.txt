@@ -1,0 +1,23 @@
+state={
+	id=274
+	name="STATE_274"
+	resources={
+		coal=3
+	}
+
+	history={
+		owner = WYG
+		add_core_of = WYG
+		victory_points = { 2411 2 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		310 318 1147 1298 1435 2019 2411 3212 3826 3985 5537 5890 7259 7273 7333 7357 
+	}
+	manpower=25000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

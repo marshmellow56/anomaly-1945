@@ -1,0 +1,25 @@
+state={
+	id=306
+	name="STATE_306"
+	resources={
+		coal=1
+	}
+
+	history={
+		owner = MOG
+		add_core_of = MOG
+		victory_points = { 4573 12 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		938 1752 1816 2894 4370 4573 7518 7541 7565 7586 7594 7635 7665 7697 
+	}
+	manpower=650000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

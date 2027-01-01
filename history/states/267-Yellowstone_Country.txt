@@ -1,0 +1,24 @@
+state={
+	id=267
+	name="STATE_267"
+	resources={
+		chromium=3
+	}
+
+	history={
+		owner = MTG
+		add_core_of = MTG
+		victory_points = { 3314 5 }
+		victory_points = { 1597 2 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		312 706 1475 1597 1840 2067 2152 2195 2715 3269 3314 3406 3720 4006 5650 6892 6920 6950 
+	}
+	manpower=55000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

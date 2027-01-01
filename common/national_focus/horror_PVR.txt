@@ -397,6 +397,46 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
+							owns_state = 286
+						}
+					}
+					add_state_claim = 286
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 287
+						}
+					}
+					add_state_claim = 287
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 288
+						}
+					}
+					add_state_claim = 288
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 289
+						}
+					}
+					add_state_claim = 289
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 290
+						}
+					}
+					add_state_claim = 290
+				}
+				if = {
+					limit = {
+						NOT = {
 							owns_state = 132
 						}
 					}
@@ -483,6 +523,61 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = HM_PVR_need_S_NE_tt
 				57 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				286 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				287 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				288 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				289 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				290 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

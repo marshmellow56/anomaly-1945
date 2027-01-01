@@ -1,0 +1,23 @@
+state={
+	id=279
+	name="STATE_279"
+	resources={
+		oil=2
+	}
+
+	history={
+		owner = ROW
+		add_core_of = ROW
+		victory_points = { 7626 2 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		1679 1740 4010 7598 7626 
+	}
+	manpower=90000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

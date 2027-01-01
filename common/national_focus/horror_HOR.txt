@@ -249,6 +249,38 @@ focus_tree = {
 			if = {
 				limit = {
 					NOT = {
+						owns_state = 278
+					}
+				}
+				add_state_claim = 278
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 279
+					}
+				}
+				add_state_claim = 279
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 280
+					}
+				}
+				add_state_claim = 280
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 281
+					}
+				}
+				add_state_claim = 281
+			}
+			if = {
+				limit = {
+					NOT = {
 						owns_state = 152
 					}
 				}
@@ -446,6 +478,10 @@ focus_tree = {
 						any_owned_state = {
 							OR = {
 								state = 70
+								state = 278
+								state = 279
+								state = 280
+								state = 281
 								state = 152
 								state = 137
 								state = 155
@@ -493,6 +529,38 @@ focus_tree = {
 						}
 					}
 				}
+				278 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				279 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				280 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				281 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
 				152 = {
 					OR = {
 						is_owned_by = ROOT
@@ -514,6 +582,10 @@ focus_tree = {
 					any_owned_state = {
 						OR = {
 							state = 70
+							state = 278
+							state = 279
+							state = 280
+							state = 281
 							state = 152
 							state = 137
 							state = 155
@@ -532,6 +604,30 @@ focus_tree = {
 					owns_state = 70
 				}
 				add_state_core = 70
+			}
+			if = {
+				limit = {
+					owns_state = 278
+				}
+				add_state_core = 278
+			}
+			if = {
+				limit = {
+					owns_state = 279
+				}
+				add_state_core = 279
+			}
+			if = {
+				limit = {
+					owns_state = 280
+				}
+				add_state_core = 280
+			}
+			if = {
+				limit = {
+					owns_state = 281
+				}
+				add_state_core = 281
 			}
 			if = {
 				limit = {
@@ -578,7 +674,63 @@ focus_tree = {
 						}
 					}
 				}
+				278 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				279 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				280 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				281 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
 				113 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				275 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				276 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				277 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -598,7 +750,14 @@ focus_tree = {
 					any_owned_state = {
 						OR = {
 							state = 70
+							state = 278
+							state = 279
+							state = 280
+							state = 281
 							state = 113
+							state = 275
+							state = 276
+							state = 277
 						}
 					}
 				}
@@ -617,9 +776,51 @@ focus_tree = {
 			}
 			if = {
 				limit = {
+					owns_state = 278
+				}
+				add_state_core = 278
+			}
+			if = {
+				limit = {
+					owns_state = 279
+				}
+				add_state_core = 279
+			}
+			if = {
+				limit = {
+					owns_state = 280
+				}
+				add_state_core = 280
+			}
+			if = {
+				limit = {
+					owns_state = 281
+				}
+				add_state_core = 281
+			}
+			if = {
+				limit = {
 					owns_state = 113
 				}
 				add_state_core = 113
+			}
+			if = {
+				limit = {
+					owns_state = 275
+				}
+				add_state_core = 275
+			}
+			if = {
+				limit = {
+					owns_state = 276
+				}
+				add_state_core = 276
+			}
+			if = {
+				limit = {
+					owns_state = 277
+				}
+				add_state_core = 277
 			}
 		}
 	}
@@ -652,6 +853,46 @@ focus_tree = {
 					}
 				}
 				add_state_claim = 57
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 286
+					}
+				}
+				add_state_claim = 286
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 287
+					}
+				}
+				add_state_claim = 287
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 288
+					}
+				}
+				add_state_claim = 288
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 289
+					}
+				}
+				add_state_claim = 289
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 290
+					}
+				}
+				add_state_claim = 290
 			}
 			if = {
 				limit = {
@@ -853,6 +1094,11 @@ focus_tree = {
 						any_owned_state = {
 							OR = {
 								state = 57
+								state = 286
+								state = 287
+								state = 288
+								state = 289
+								state = 290
 								state = 139
 								state = 177
 								state = 138
@@ -900,6 +1146,46 @@ focus_tree = {
 						}
 					}
 				}
+				286 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				287 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				288 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				289 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				290 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
 			}
 		}
 		ai_will_do = {
@@ -912,6 +1198,11 @@ focus_tree = {
 					any_owned_state = {
 						OR = {
 							state = 57
+							state = 286
+							state = 287
+							state = 288
+							state = 289
+							state = 290
 							state = 139
 							state = 177
 							state = 138
@@ -930,6 +1221,36 @@ focus_tree = {
 					owns_state = 57
 				}
 				add_state_core = 57
+			}
+			if = {
+				limit = {
+					owns_state = 286
+				}
+				add_state_core = 286
+			}
+			if = {
+				limit = {
+					owns_state = 287
+				}
+				add_state_core = 287
+			}
+			if = {
+				limit = {
+					owns_state = 288
+				}
+				add_state_core = 288
+			}
+			if = {
+				limit = {
+					owns_state = 289
+				}
+				add_state_core = 289
+			}
+			if = {
+				limit = {
+					owns_state = 290
+				}
+				add_state_core = 290
 			}
 			if = {
 				limit = {

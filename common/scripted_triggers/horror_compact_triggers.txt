@@ -24,6 +24,12 @@ HM_compact_won_WYG = {
 		tooltip = HM_compact_won_WYG_tt
 		has_war = no
 		owns_state = 49
+		owns_state = 269
+		owns_state = 270
+		owns_state = 271
+		owns_state = 272
+		owns_state = 273
+		owns_state = 274
 		173 = { OWNER = { HM_compact_friend = yes } }
 		174 = { OWNER = { HM_compact_friend = yes } }
 	}
@@ -33,6 +39,11 @@ HM_compact_won_NBG = {
 		tooltip = HM_compact_won_NBG_tt
 		has_war = no
 		owns_state = 57
+		owns_state = 286
+		owns_state = 287
+		owns_state = 288
+		owns_state = 289
+		owns_state = 290
 		132 = { OWNER = { HM_compact_friend = yes } }
 		137 = { OWNER = { HM_compact_friend = yes } }
 		138 = { OWNER = { HM_compact_friend = yes } }

@@ -1,0 +1,25 @@
+state={
+	id=305
+	name="STATE_305"
+	resources={
+		coal=4
+	}
+
+	history={
+		owner = MOG
+		add_core_of = MOG
+		victory_points = { 5795 2 }
+		victory_points = { 5729 2 }
+		victory_points = { 4813 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		547 968 1209 1688 2823 3452 4286 4419 4427 4465 4499 4624 4813 5384 5478 5729 5795 7400 7406 7407 7411 7417 7455 7464 7476 7488 7516 7528 7529 
+	}
+	manpower=420000
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

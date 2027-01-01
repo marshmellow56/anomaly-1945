@@ -672,6 +672,30 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
+							owns_state = 305
+						}
+					}
+					add_state_claim = 305
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 306
+						}
+					}
+					add_state_claim = 306
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 307
+						}
+					}
+					add_state_claim = 307
+				}
+				if = {
+					limit = {
+						NOT = {
 							owns_state = 133
 						}
 					}
@@ -688,10 +712,26 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
+							owns_state = 308
+						}
+					}
+					add_state_claim = 308
+				}
+				if = {
+					limit = {
+						NOT = {
 							owns_state = 181
 						}
 					}
 					add_state_claim = 181
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 309
+						}
+					}
+					add_state_claim = 309
 				}
 			}
 			custom_effect_tooltip = HM_OZV_goals_S_MO_tt
@@ -752,6 +792,39 @@ focus_tree = {
 						}
 					}
 				}
+				305 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				306 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				307 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
 				133 = {
 					OR = {
 						is_owned_by = ROOT
@@ -774,7 +847,29 @@ focus_tree = {
 						}
 					}
 				}
+				308 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
 				181 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				309 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

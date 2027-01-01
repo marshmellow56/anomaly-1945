@@ -1,0 +1,20 @@
+state={
+	id=300
+	name="STATE_300"
+
+	history={
+		owner = IAG
+		add_core_of = IAG
+		victory_points = { 2892 2 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		1458 2601 2892 4438 
+	}
+	manpower=160000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

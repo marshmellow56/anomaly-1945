@@ -2,22 +2,14 @@ state={
 	id=31
 	name="STATE_31"
 	resources={
-		tungsten=6
-		coal=4
-		oil=4
-		chromium=3
+		tungsten=4
 	}
 
 	history={
 		owner = MTG
 		add_core_of = MTG
 		victory_points = { 6833 10 }
-		victory_points = { 3314 5 }
 		victory_points = { 6800 3 }
-		victory_points = { 6725 2 }
-		victory_points = { 4334 2 }
-		victory_points = { 1597 2 }
-		victory_points = { 1492 2 }
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -27,9 +19,9 @@ state={
 	}
 
 	provinces={
-		23 142 312 443 706 923 1160 1387 1472 1475 1477 1492 1597 1710 1840 1885 2067 2152 2160 2195 2373 2439 2441 2445 2489 2603 2612 2715 3269 3308 3314 3396 3406 3472 3524 3670 3720 3877 3921 4006 4032 4244 4309 4334 4572 4696 4722 4812 4882 4886 5152 5274 5391 5467 5650 6668 6676 6699 6725 6747 6749 6756 6771 6800 6808 6833 6844 6850 6853 6876 6892 6920 6932 6950 6993 6998 14889 
+		923 1885 2160 2445 2489 3670 4032 5467 6771 6800 6833 6853 6993 
 	}
-	manpower=200000
+	manpower=60000
 	state_category=town
 	buildings_max_level_factor=1.000
 }

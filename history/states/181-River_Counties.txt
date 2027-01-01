@@ -2,7 +2,7 @@ state={
 	id=181
 	name="STATE_181"
 	resources={
-		steel=6
+		steel=1
 	}
 
 	history={
@@ -17,9 +17,9 @@ state={
 	}
 
 	provinces={
-		450 3061 5608 7558 7595 7610 7647 7661 7675 
+		3061 5608 7558 7595 7610 
 	}
-	manpower=150000
+	manpower=100000
 	state_category=town
 	buildings_max_level_factor=1.000
 }

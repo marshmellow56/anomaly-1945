@@ -346,8 +346,10 @@ focus_tree = {
 			HM_dealt_BHM = yes # conquest lock
 			HM_dealt_LAK = yes # conquest lock
 			owns_state = 46
+			owns_state = 284
 			owns_state = 114
 			owns_state = 115
+			owns_state = 285
 		}
 		ai_will_do = {
 			factor = 20
@@ -355,8 +357,10 @@ focus_tree = {
 		completion_reward = {
 			HM_open_breakthrough_state = yes
 			add_state_core = 46
+			add_state_core = 284
 			add_state_core = 114
 			add_state_core = 115
+			add_state_core = 285
 			add_political_power = 100
 			add_stability = 0.10
 		}

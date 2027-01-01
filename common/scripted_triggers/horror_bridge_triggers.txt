@@ -3,25 +3,63 @@ HM_holds_west = {
 	24 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	28 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	29 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	291 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	292 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	293 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	294 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	31 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	265 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	266 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	267 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	268 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	32 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	295 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	296 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	297 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	33 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	282 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	283 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	310 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	38 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	41 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	44 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	46 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	284 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	47 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	49 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	269 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	270 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	271 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	272 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	273 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	274 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	52 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	300 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	301 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	302 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	303 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	304 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	54 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	56 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	57 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	286 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	287 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	288 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	289 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	290 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	59 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	61 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	63 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	67 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	305 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	306 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	307 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	68 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	70 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	278 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	279 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	280 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	281 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	96 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	98 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	99 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
@@ -36,8 +74,12 @@ HM_holds_west = {
 	111 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	112 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	113 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	275 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	276 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	277 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	114 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	115 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	285 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	116 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	129 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	130 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
@@ -88,7 +130,9 @@ HM_holds_west = {
 	178 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	179 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	180 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	308 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	181 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	309 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	182 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	183 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	185 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
@@ -165,29 +209,67 @@ HM_holds_west = {
 }
 HM_most_west = {
 	count_triggers = {
-		amount = 122
+		amount = 155
 		24 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		28 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		29 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		291 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		292 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		293 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		294 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		31 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		265 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		266 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		267 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		268 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		32 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		295 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		296 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		297 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		33 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		282 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		283 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		310 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		38 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		41 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		44 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		46 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		284 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		47 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		49 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		269 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		270 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		271 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		272 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		273 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		274 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		52 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		300 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		301 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		302 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		303 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		304 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		54 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		56 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		57 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		286 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		287 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		288 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		289 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		290 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		59 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		61 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		63 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		67 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		305 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		306 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		307 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		68 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		70 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		278 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		279 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		280 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		281 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		96 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		98 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		99 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
@@ -202,8 +284,12 @@ HM_most_west = {
 		111 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		112 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		113 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		275 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		276 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		277 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		114 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		115 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		285 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		116 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		129 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		130 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
@@ -254,7 +340,9 @@ HM_most_west = {
 		178 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		179 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		180 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		308 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		181 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		309 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		182 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		183 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		185 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
@@ -372,6 +460,8 @@ HM_holds_east = {
 	79 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	81 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	86 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	298 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+	299 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	87 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	88 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 	89 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
@@ -402,7 +492,7 @@ HM_holds_east = {
 }
 HM_most_east = {
 	count_triggers = {
-		amount = 51
+		amount = 52
 		3 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		4 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		5 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
@@ -444,6 +534,8 @@ HM_most_east = {
 		79 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		81 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		86 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		298 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
+		299 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		87 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		88 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }
 		89 = { OR = { is_owned_by = ROOT OWNER = { is_subject_of = ROOT } } }

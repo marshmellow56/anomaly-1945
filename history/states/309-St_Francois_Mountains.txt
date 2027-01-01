@@ -1,0 +1,23 @@
+state={
+	id=309
+	name="STATE_309"
+	resources={
+		steel=5
+	}
+
+	history={
+		owner = CGW
+		add_core_of = CGW
+		victory_points = { 7675 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		450 7647 7661 7675 
+	}
+	manpower=50000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

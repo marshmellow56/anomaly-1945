@@ -1,0 +1,24 @@
+state={
+	id=287
+	name="STATE_287"
+	resources={
+		oil=1
+	}
+
+	history={
+		owner = NBG
+		add_core_of = NBG
+		victory_points = { 3268 2 }
+		victory_points = { 2967 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		2896 2967 3042 3115 3268 3326 7401 7447 7451 7487 
+	}
+	manpower=60000
+	state_category=town
+	buildings_max_level_factor=1.000
+}
