@@ -389,28 +389,10 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		available_if_capitulated = yes
 		available = {
-			is_subject = no
 			country_exists = USA
 			NOT = {
 				has_war_with = USA
 			}
-			NOT = {
-				is_in_faction_with = USA
-			}
-			USA = {
-				OR = {
-					is_in_faction = no
-					is_faction_leader = yes
-				}
-				OR = {
-					has_government = conservative
-					has_government = democratic
-					has_government = progressive
-					has_government = democratic_socialist
-					has_government = authoritarian_democracy
-				}
-			}
-			is_in_faction = no
 		}
 		ai_will_do = {
 			factor = 40
@@ -418,29 +400,31 @@ focus_tree = {
 		completion_reward = {
 			if = {
 				limit = {
-					is_in_faction = yes
+					country_exists = USA
+					NOT = {
+						has_war_with = USA
+					}
 				}
-				leave_faction = yes
+				diplomatic_relation = {
+					country = USA
+					relation = non_aggression_pact
+					active = yes
+				}
+				USA = {
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = trade_agreement
+					}
+				}
+				add_opinion_modifier = {
+					target = USA
+					modifier = trade_agreement
+				}
 			}
-			USA = {
-				if = {
-					limit = {
-						is_in_faction = no
-					}
-					create_faction_from_template = {
-						template = HM_faction_template_allies
-						name = HM_allies_faction
-						icon = GFX_faction_icon_allies
-					}
-				}
-				if = {
-					limit = {
-						is_faction_leader = yes
-					}
-					add_to_faction = ROOT
-				}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
 			}
-			custom_effect_tooltip = HM_CSD_allies_tt
 		}
 	}
 

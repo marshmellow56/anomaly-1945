@@ -653,10 +653,9 @@ focus_tree = {
 			factor = 10
 		}
 		completion_reward = {
+			custom_effect_tooltip = HM_allies_ask_tt
+			HM_join_the_allies = yes
 			custom_effect_tooltip = HM_WLV_west_tt
-			hidden_effect = {
-				HM_join_the_allies = yes
-			}
 		}
 	}
 

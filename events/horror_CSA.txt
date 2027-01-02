@@ -1032,9 +1032,7 @@ country_event = {
 		ai_chance = {
 			base = 100
 		}
-		FROM = {
-			add_to_faction = ROOT
-		}
+		FROM = { if = { limit = { is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } } add_to_faction = ROOT } }
 		FROM = {
 			country_event = {
 				id = hm_csa.86

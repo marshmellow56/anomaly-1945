@@ -1,32 +1,13 @@
 state={
 	id=74
 	name="STATE_74"
-	resources={
-		aluminium=4
-		chromium=2
-		rubber=2
-	}
-	history={
-		owner = SLI
-		add_core_of = SLI
-		victory_points = { 8694 10 }
-		victory_points = { 8645 2 }
-		victory_points = { 4139 1 }
-		buildings = {
-			infrastructure = 1
-			industrial_complex = 1
-			arms_factory = 1
-			air_base = 1
-			8694 = {
-				naval_base = 1
-			}
-		}
-	}
+	impassable = yes
 
 	provinces={
 		895 1515 1727 2682 3200 4139 4525 5111 5490 5540 5862 8625 8635 8642 8645 8646 8672 8694 8703 8714 9622 9623 
 	}
-	manpower=3000000
-	state_category=metropolis
+	manpower=1
+	state_category=wasteland
 	buildings_max_level_factor=1.000
+	local_supplies=0.0
 }

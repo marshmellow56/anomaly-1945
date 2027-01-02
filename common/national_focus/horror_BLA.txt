@@ -1592,13 +1592,13 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_POLITICAL }
 	available_if_capitulated = yes
 	available = {
+		HM_allies_near = yes
 		custom_trigger_tooltip = {
 			tooltip = HM_BLA_dem_bla_tt
 			OR = {
 				has_government = conservative
 				has_government = democratic
 				has_government = progressive
-				has_government = democratic_socialist
 			}
 		}
 		country_exists = USA
@@ -1657,13 +1657,13 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_POLITICAL }
 	available_if_capitulated = yes
 	available = {
+		HM_allies_near = yes
 		custom_trigger_tooltip = {
 			tooltip = HM_BLA_dem_bla_tt
 			OR = {
 				has_government = conservative
 				has_government = democratic
 				has_government = progressive
-				has_government = democratic_socialist
 			}
 		}
 		country_exists = USA
@@ -6114,7 +6114,7 @@ shared_focus = {
 		add_political_power = 25
 		if = {
 			limit = {
-				custom_trigger_tooltip = {
+				is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } custom_trigger_tooltip = {
 					tooltip = HM_BLA_fl_csd_tt
 					country_exists = CSD
 					CSD = {
@@ -6146,7 +6146,7 @@ shared_focus = {
 		}
 		if = {
 			limit = {
-				custom_trigger_tooltip = {
+				is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } custom_trigger_tooltip = {
 					tooltip = HM_BLA_fl_fmm_tt
 					country_exists = FMM
 					FMM = {

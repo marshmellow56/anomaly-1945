@@ -552,56 +552,6 @@ ideas = {
 				defense_bonus_against = 0.1
 			}
 			targeted_modifier = {
-				tag = BSH
-				attack_bonus_against = 0.15
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = SPI
-				attack_bonus_against = 0.15
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = BEA
-				attack_bonus_against = 0.15
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = NIX
-				attack_bonus_against = 0.15
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = JBP
-				attack_bonus_against = 0.15
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = IDR
-				attack_bonus_against = 0.15
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = ICM
-				attack_bonus_against = 0.15
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = SHK
-				attack_bonus_against = 0.15
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = NIN
-				attack_bonus_against = 0.15
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = MUM
-				attack_bonus_against = 0.15
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
 				tag = BWK
 				attack_bonus_against = 0.15
 				defense_bonus_against = 0.1
@@ -668,6 +618,56 @@ ideas = {
 			}
 			targeted_modifier = {
 				tag = TCX
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = BSH
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = SPI
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = BEA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = NIX
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = JBP
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = IDR
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = ICM
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = SHK
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = NIN
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = MUM
 				attack_bonus_against = 0.15
 				defense_bonus_against = 0.1
 			}
@@ -815,56 +815,6 @@ ideas = {
 				defense_bonus_against = 0.15
 			}
 			targeted_modifier = {
-				tag = BSH
-				attack_bonus_against = 0.25
-				defense_bonus_against = 0.15
-			}
-			targeted_modifier = {
-				tag = SPI
-				attack_bonus_against = 0.25
-				defense_bonus_against = 0.15
-			}
-			targeted_modifier = {
-				tag = BEA
-				attack_bonus_against = 0.25
-				defense_bonus_against = 0.15
-			}
-			targeted_modifier = {
-				tag = NIX
-				attack_bonus_against = 0.25
-				defense_bonus_against = 0.15
-			}
-			targeted_modifier = {
-				tag = JBP
-				attack_bonus_against = 0.25
-				defense_bonus_against = 0.15
-			}
-			targeted_modifier = {
-				tag = IDR
-				attack_bonus_against = 0.25
-				defense_bonus_against = 0.15
-			}
-			targeted_modifier = {
-				tag = ICM
-				attack_bonus_against = 0.25
-				defense_bonus_against = 0.15
-			}
-			targeted_modifier = {
-				tag = SHK
-				attack_bonus_against = 0.25
-				defense_bonus_against = 0.15
-			}
-			targeted_modifier = {
-				tag = NIN
-				attack_bonus_against = 0.25
-				defense_bonus_against = 0.15
-			}
-			targeted_modifier = {
-				tag = MUM
-				attack_bonus_against = 0.25
-				defense_bonus_against = 0.15
-			}
-			targeted_modifier = {
 				tag = BWK
 				attack_bonus_against = 0.25
 				defense_bonus_against = 0.15
@@ -931,6 +881,56 @@ ideas = {
 			}
 			targeted_modifier = {
 				tag = TCX
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = BSH
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = SPI
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = BEA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = NIX
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = JBP
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = IDR
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = ICM
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = SHK
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = NIN
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = MUM
 				attack_bonus_against = 0.25
 				defense_bonus_against = 0.15
 			}

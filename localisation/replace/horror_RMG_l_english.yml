@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_RMG_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_RMG_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
- HM_RMG_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_RMG_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask Washington to let us join them. If not, we can ask later by decision."
+ HM_RMG_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask Washington to let us join them. If not, we can ask later by decision."
  HM_RMG_full_idea: "The Mountain Is Full"
  HM_RMG_full_idea_desc: "The shelters are holding far more people than they were built for, all of them on half rations."
  HM_RMG_fullb_idea: "The Mountain Is Full (Easing)"
@@ -27,7 +27,7 @@
  HM_RMG_rule_under_idea: "The Lanterns Are Lit"
  HM_RMG_rule_under_idea_desc: "They have never wanted to govern. But the ones upstairs keep making noise, and somebody has to think about the ceiling."
  HM_RMG_rules_tt: "All limits on our diplomacy are gone: we may declare war, guarantee, make puppets and lead a faction as we please."
- HM_RMG_goallies_tt: "We join the §YAllies§!, led by the §YUnited States§!, and every member of our own alliance comes with us."
+ HM_RMG_goallies_tt: "If Washington says yes, our own alliance ends, and each of its members may ask for itself. If the §YAllies§! have not reached our border yet, we can ask later by decision."
  HM_WLV_west_faction: "The Western Compact"
  HM_RMG_t_warm_idea: "Something Warm Underfoot"
  HM_RMG_t_warm_idea_desc: "The floors in the lower dormitories do not need heating any more."

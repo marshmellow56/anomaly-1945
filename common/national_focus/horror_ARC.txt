@@ -2439,14 +2439,6 @@ focus_tree = {
 			if = {
 				limit = {
 					NOT = {
-						owns_state = 318
-					}
-				}
-				add_state_claim = 318
-			}
-			if = {
-				limit = {
-					NOT = {
 						owns_state = 295
 					}
 				}
@@ -2467,6 +2459,14 @@ focus_tree = {
 					}
 				}
 				add_state_claim = 297
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 318
+					}
+				}
+				add_state_claim = 318
 			}
 			if = {
 				limit = {
@@ -2527,18 +2527,18 @@ focus_tree = {
 			if = {
 				limit = {
 					NOT = {
-						owns_state = 312
-					}
-				}
-				add_state_claim = 312
-			}
-			if = {
-				limit = {
-					NOT = {
 						owns_state = 284
 					}
 				}
 				add_state_claim = 284
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 312
+					}
+				}
+				add_state_claim = 312
 			}
 			if = {
 				limit = {
@@ -2555,14 +2555,6 @@ focus_tree = {
 					}
 				}
 				add_state_claim = 49
-			}
-			if = {
-				limit = {
-					NOT = {
-						owns_state = 319
-					}
-				}
-				add_state_claim = 319
 			}
 			if = {
 				limit = {
@@ -2611,6 +2603,14 @@ focus_tree = {
 					}
 				}
 				add_state_claim = 274
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 319
+					}
+				}
+				add_state_claim = 319
 			}
 			if = {
 				limit = {
@@ -2751,6 +2751,30 @@ focus_tree = {
 			if = {
 				limit = {
 					NOT = {
+						owns_state = 305
+					}
+				}
+				add_state_claim = 305
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 306
+					}
+				}
+				add_state_claim = 306
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 307
+					}
+				}
+				add_state_claim = 307
+			}
+			if = {
+				limit = {
+					NOT = {
 						owns_state = 314
 					}
 				}
@@ -2783,30 +2807,6 @@ focus_tree = {
 			if = {
 				limit = {
 					NOT = {
-						owns_state = 305
-					}
-				}
-				add_state_claim = 305
-			}
-			if = {
-				limit = {
-					NOT = {
-						owns_state = 306
-					}
-				}
-				add_state_claim = 306
-			}
-			if = {
-				limit = {
-					NOT = {
-						owns_state = 307
-					}
-				}
-				add_state_claim = 307
-			}
-			if = {
-				limit = {
-					NOT = {
 						owns_state = 68
 					}
 				}
@@ -2819,14 +2819,6 @@ focus_tree = {
 					}
 				}
 				add_state_claim = 70
-			}
-			if = {
-				limit = {
-					NOT = {
-						owns_state = 320
-					}
-				}
-				add_state_claim = 320
 			}
 			if = {
 				limit = {
@@ -2859,6 +2851,14 @@ focus_tree = {
 					}
 				}
 				add_state_claim = 281
+			}
+			if = {
+				limit = {
+					NOT = {
+						owns_state = 320
+					}
+				}
+				add_state_claim = 320
 			}
 			if = {
 				limit = {
@@ -2967,6 +2967,14 @@ focus_tree = {
 			if = {
 				limit = {
 					NOT = {
+						owns_state = 285
+					}
+				}
+				add_state_claim = 285
+			}
+			if = {
+				limit = {
+					NOT = {
 						owns_state = 311
 					}
 				}
@@ -2979,14 +2987,6 @@ focus_tree = {
 					}
 				}
 				add_state_claim = 313
-			}
-			if = {
-				limit = {
-					NOT = {
-						owns_state = 285
-					}
-				}
-				add_state_claim = 285
 			}
 			if = {
 				limit = {
@@ -3830,10 +3830,10 @@ focus_tree = {
 								state = 267
 								state = 268
 								state = 32
-								state = 318
 								state = 295
 								state = 296
 								state = 297
+								state = 318
 								state = 33
 								state = 282
 								state = 283
@@ -3841,17 +3841,17 @@ focus_tree = {
 								state = 38
 								state = 44
 								state = 46
-								state = 312
 								state = 284
+								state = 312
 								state = 47
 								state = 49
-								state = 319
 								state = 269
 								state = 270
 								state = 271
 								state = 272
 								state = 273
 								state = 274
+								state = 319
 								state = 52
 								state = 300
 								state = 301
@@ -3869,20 +3869,20 @@ focus_tree = {
 								state = 61
 								state = 63
 								state = 67
+								state = 305
+								state = 306
+								state = 307
 								state = 314
 								state = 315
 								state = 316
 								state = 317
-								state = 305
-								state = 306
-								state = 307
 								state = 68
 								state = 70
-								state = 320
 								state = 278
 								state = 279
 								state = 280
 								state = 281
+								state = 320
 								state = 96
 								state = 102
 								state = 103
@@ -3896,9 +3896,9 @@ focus_tree = {
 								state = 277
 								state = 114
 								state = 115
+								state = 285
 								state = 311
 								state = 313
-								state = 285
 								state = 116
 								state = 129
 								state = 130
@@ -4053,10 +4053,10 @@ focus_tree = {
 							state = 267
 							state = 268
 							state = 32
-							state = 318
 							state = 295
 							state = 296
 							state = 297
+							state = 318
 							state = 33
 							state = 282
 							state = 283
@@ -4064,17 +4064,17 @@ focus_tree = {
 							state = 38
 							state = 44
 							state = 46
-							state = 312
 							state = 284
+							state = 312
 							state = 47
 							state = 49
-							state = 319
 							state = 269
 							state = 270
 							state = 271
 							state = 272
 							state = 273
 							state = 274
+							state = 319
 							state = 52
 							state = 300
 							state = 301
@@ -4092,20 +4092,20 @@ focus_tree = {
 							state = 61
 							state = 63
 							state = 67
+							state = 305
+							state = 306
+							state = 307
 							state = 314
 							state = 315
 							state = 316
 							state = 317
-							state = 305
-							state = 306
-							state = 307
 							state = 68
 							state = 70
-							state = 320
 							state = 278
 							state = 279
 							state = 280
 							state = 281
+							state = 320
 							state = 96
 							state = 102
 							state = 103
@@ -4119,9 +4119,9 @@ focus_tree = {
 							state = 277
 							state = 114
 							state = 115
+							state = 285
 							state = 311
 							state = 313
-							state = 285
 							state = 116
 							state = 129
 							state = 130
@@ -4280,12 +4280,6 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					owns_state = 318
-				}
-				add_state_core = 318
-			}
-			if = {
-				limit = {
 					owns_state = 295
 				}
 				add_state_core = 295
@@ -4301,6 +4295,12 @@ focus_tree = {
 					owns_state = 297
 				}
 				add_state_core = 297
+			}
+			if = {
+				limit = {
+					owns_state = 318
+				}
+				add_state_core = 318
 			}
 			if = {
 				limit = {
@@ -4346,15 +4346,15 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					owns_state = 312
-				}
-				add_state_core = 312
-			}
-			if = {
-				limit = {
 					owns_state = 284
 				}
 				add_state_core = 284
+			}
+			if = {
+				limit = {
+					owns_state = 312
+				}
+				add_state_core = 312
 			}
 			if = {
 				limit = {
@@ -4367,12 +4367,6 @@ focus_tree = {
 					owns_state = 49
 				}
 				add_state_core = 49
-			}
-			if = {
-				limit = {
-					owns_state = 319
-				}
-				add_state_core = 319
 			}
 			if = {
 				limit = {
@@ -4409,6 +4403,12 @@ focus_tree = {
 					owns_state = 274
 				}
 				add_state_core = 274
+			}
+			if = {
+				limit = {
+					owns_state = 319
+				}
+				add_state_core = 319
 			}
 			if = {
 				limit = {
@@ -4514,6 +4514,24 @@ focus_tree = {
 			}
 			if = {
 				limit = {
+					owns_state = 305
+				}
+				add_state_core = 305
+			}
+			if = {
+				limit = {
+					owns_state = 306
+				}
+				add_state_core = 306
+			}
+			if = {
+				limit = {
+					owns_state = 307
+				}
+				add_state_core = 307
+			}
+			if = {
+				limit = {
 					owns_state = 314
 				}
 				add_state_core = 314
@@ -4538,24 +4556,6 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					owns_state = 305
-				}
-				add_state_core = 305
-			}
-			if = {
-				limit = {
-					owns_state = 306
-				}
-				add_state_core = 306
-			}
-			if = {
-				limit = {
-					owns_state = 307
-				}
-				add_state_core = 307
-			}
-			if = {
-				limit = {
 					owns_state = 68
 				}
 				add_state_core = 68
@@ -4565,12 +4565,6 @@ focus_tree = {
 					owns_state = 70
 				}
 				add_state_core = 70
-			}
-			if = {
-				limit = {
-					owns_state = 320
-				}
-				add_state_core = 320
 			}
 			if = {
 				limit = {
@@ -4595,6 +4589,12 @@ focus_tree = {
 					owns_state = 281
 				}
 				add_state_core = 281
+			}
+			if = {
+				limit = {
+					owns_state = 320
+				}
+				add_state_core = 320
 			}
 			if = {
 				limit = {
@@ -4676,6 +4676,12 @@ focus_tree = {
 			}
 			if = {
 				limit = {
+					owns_state = 285
+				}
+				add_state_core = 285
+			}
+			if = {
+				limit = {
 					owns_state = 311
 				}
 				add_state_core = 311
@@ -4685,12 +4691,6 @@ focus_tree = {
 					owns_state = 313
 				}
 				add_state_core = 313
-			}
-			if = {
-				limit = {
-					owns_state = 285
-				}
-				add_state_core = 285
 			}
 			if = {
 				limit = {
@@ -5306,14 +5306,6 @@ focus_tree = {
 				}
 				add_state_claim = 263
 			}
-			if = {
-				limit = {
-					NOT = {
-						owns_state = 72
-					}
-				}
-				add_state_claim = 72
-			}
 			add_political_power = 25
 		}
 	}
@@ -5373,7 +5365,6 @@ focus_tree = {
 								state = 261
 								state = 262
 								state = 263
-								state = 72
 							}
 						}
 					}
@@ -5460,7 +5451,6 @@ focus_tree = {
 							state = 261
 							state = 262
 							state = 263
-							state = 72
 						}
 					}
 				}
@@ -5578,12 +5568,6 @@ focus_tree = {
 					owns_state = 263
 				}
 				add_state_core = 263
-			}
-			if = {
-				limit = {
-					owns_state = 72
-				}
-				add_state_core = 72
 			}
 			add_stability = 0.05
 			add_war_support = 0.05

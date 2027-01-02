@@ -1,42 +1,14 @@
 # Joining Colorado Command, or the Allies. Built by dec23/compact.py
 HM_join_the_allies = {
 	hidden_effect = {
+		set_country_flag = HM_loyal
 		if = {
-			limit = { is_in_faction = yes is_faction_leader = yes }
-			every_other_country = {
-				limit = { is_in_faction_with = ROOT }
-				set_country_flag = HM_comes_along
+			limit = {
+				HM_allies_near = yes
+				NOT = { has_country_flag = HM_allies_asked }
 			}
-			dismantle_faction = yes
-		}
-		else_if = {
-			limit = { is_in_faction = yes }
-			leave_faction = yes
-		}
-	}
-	USA = {
-		if = {
-			limit = { is_in_faction = no }
-			create_faction_from_template = { template = HM_faction_template_allies name = HM_allies_faction icon = GFX_faction_icon_allies }
-		}
-		if = {
-			limit = { is_faction_leader = yes }
-			add_to_faction = ROOT
-		}
-	}
-	hidden_effect = {
-		every_other_country = {
-			limit = { has_country_flag = HM_comes_along }
-			if = {
-				limit = { is_in_faction = no NOT = { has_war_with = USA } }
-				USA = {
-					if = {
-						limit = { is_faction_leader = yes }
-						add_to_faction = PREV
-					}
-				}
-			}
-			clr_country_flag = HM_comes_along
+			set_country_flag = { flag = HM_allies_asked value = 1 days = 30 }
+			USA = { country_event = { id = hm_allies.1 days = 1 } }
 		}
 	}
 }
@@ -109,4 +81,36 @@ HM_join_union_near = {
 # Colorado Command goes into the Allies with everyone who followed it
 HM_colorado_joins_allies = {
 	HM_join_the_allies = yes
+}
+HM_enter_the_allies = {
+	if = {
+		limit = { HM_allies_near = yes }
+		if = {
+			limit = { is_in_faction = yes is_faction_leader = yes }
+			every_other_country = {
+				limit = { is_in_faction_with = ROOT is_subject = no }
+				set_country_flag = HM_comes_along
+			}
+			dismantle_faction = yes
+		}
+		else_if = {
+			limit = { is_in_faction = yes }
+			leave_faction = yes
+		}
+		USA = {
+			if = {
+				limit = { is_in_faction = no }
+				create_faction_from_template = { template = HM_faction_template_allies name = HM_allies_faction icon = GFX_faction_icon_allies }
+			}
+			if = {
+				limit = { is_faction_leader = yes }
+				add_to_faction = ROOT
+			}
+		}
+		every_other_country = {
+			limit = { has_country_flag = HM_comes_along }
+			clr_country_flag = HM_comes_along
+			country_event = { id = hm_allies.4 days = 2 }
+		}
+	}
 }

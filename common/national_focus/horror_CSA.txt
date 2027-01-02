@@ -6489,7 +6489,7 @@ shared_focus = {
 		add_political_power = 25
 		if = {
 			limit = {
-				custom_trigger_tooltip = {
+				is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } custom_trigger_tooltip = {
 					tooltip = HM_CSA_fl_dixie_tt
 					country_exists = FMM
 					FMM = {

@@ -1030,9 +1030,7 @@ country_event = {
 			}
 			leave_faction = yes
 		}
-		FROM = {
-			add_to_faction = ROOT
-		}
+		FROM = { if = { limit = { is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } } add_to_faction = ROOT } }
 	}
 
 	option = {

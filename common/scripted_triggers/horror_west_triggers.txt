@@ -258,22 +258,7 @@ HM_region_south = {
 }
 HM_region_florida = {
 	OR = {
-		state = 3
-		state = 4
-		state = 5
-		state = 9
-		state = 10
-		state = 11
-		state = 12
-		state = 14
-		state = 15
 		state = 23
-		state = 74
-		state = 75
-		state = 76
-		state = 77
-		state = 78
-		state = 79
 		state = 94
 		state = 95
 	}
@@ -374,11 +359,6 @@ HM_region_mexico = {
 HM_region_caribbean = {
 	OR = {
 		state = 73
-	}
-}
-HM_region_hawaii = {
-	OR = {
-		state = 72
 	}
 }
 HM_region_greenland = {

@@ -109,6 +109,7 @@ HM_colorado_open = {
 	}
 }
 HM_allies_open = {
+	HM_allies_government = yes
 	is_subject = no
 	country_exists = USA
 	NOT = { has_war_with = USA }
@@ -116,9 +117,12 @@ HM_allies_open = {
 	USA = {
 		OR = {
 			is_in_faction = no
-			is_faction_leader = yes
+			AND = {
+				is_faction_leader = yes
+				has_faction_template = HM_faction_template_allies
+			}
 		}
-		OR = { has_government = conservative has_government = democratic has_government = progressive has_government = democratic_socialist has_government = authoritarian_democracy }
+		OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy has_government = democratic_socialist }
 	}
 }
 # near: they or their allies are on our border
@@ -127,11 +131,29 @@ HM_colorado_near = {
 }
 HM_allies_near = {
 	HM_allies_open = yes
-	any_neighbor_country = {
+	custom_trigger_tooltip = {
+		tooltip = HM_allies_near_tt
 		OR = {
-			tag = USA
-			is_in_faction_with = USA
-			is_subject_of = USA
+			original_tag = BLA
+			original_tag = CRB
+			original_tag = CSA
+			original_tag = CSD
+			original_tag = FMM
+			original_tag = RSA
+			original_tag = SRF
+			any_neighbor_country = {
+				OR = {
+					tag = USA
+					is_in_faction_with = USA
+					is_subject_of = USA
+				}
+			}
 		}
+	}
+}
+HM_allies_government = {
+	custom_trigger_tooltip = {
+		tooltip = HM_allies_government_tt
+		OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy }
 	}
 }

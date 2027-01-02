@@ -43,7 +43,7 @@ on_actions = {
 			CSN = { set_variable = { HM_home_state = 19 } }
 			CUB = { set_variable = { HM_home_state = 139 } }
 			DET = { set_variable = { HM_home_state = 140 } }
-			DJG = { set_variable = { HM_home_state = 3 } }
+			DJG = { set_variable = { HM_home_state = 141 } }
 			DKG = { set_variable = { HM_home_state = 11 } }
 			DLC = { set_variable = { HM_home_state = 21 } }
 			DNE = { set_variable = { HM_home_state = 8 } }
@@ -147,7 +147,7 @@ on_actions = {
 			SHS = { set_variable = { HM_home_state = 25 } }
 			SKA = { set_variable = { HM_home_state = 1 } }
 			SLF = { set_variable = { HM_home_state = 18 } }
-			SLI = { set_variable = { HM_home_state = 3 } }
+			SLI = { set_variable = { HM_home_state = 245 } }
 			SLP = { set_variable = { HM_home_state = 24 } }
 			SNQ = { set_variable = { HM_home_state = 6 } }
 			SOV = { set_variable = { HM_home_state = 4 } }

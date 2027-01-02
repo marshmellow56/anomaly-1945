@@ -1,0 +1,54 @@
+# A nation asks to join the Allies, and the United States answers. Built by jan3/allies.py
+add_namespace = hm_allies
+country_event = { # to Washington
+	id = hm_allies.1
+	title = hm_allies.1.t
+	desc = hm_allies.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = hm_allies.1.a
+		trigger = { FROM = { HM_allies_near = yes } }
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = hm_allies.1.a_tt
+		hidden_effect = { FROM = { country_event = { id = hm_allies.2 } } }
+	}
+	option = {
+		name = hm_allies.1.b
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = hm_allies.1.b_tt
+		hidden_effect = { FROM = { country_event = { id = hm_allies.3 } } }
+	}
+}
+country_event = { # Washington said yes
+	id = hm_allies.2
+	title = hm_allies.2.t
+	desc = hm_allies.2.d
+	picture = GFX_report_event_generic_handshake
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = { hidden_effect = { HM_enter_the_allies = yes } }
+	option = { name = hm_allies.2.a }
+}
+country_event = { # Washington said no
+	id = hm_allies.3
+	title = hm_allies.3.t
+	desc = hm_allies.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { name = hm_allies.3.a }
+}
+country_event = { # a former partner of a new member asks for itself
+	id = hm_allies.4
+	hidden = yes
+	fire_only_once = no
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { is_in_faction = no }
+			HM_join_the_allies = yes
+		}
+	}
+}
