@@ -702,6 +702,7 @@ country_event = {
 	fire_only_once = no
 	is_triggered_only = yes
 	option = {
+		trigger = { FROM = { HM_axis_government = yes } }
 		name = hm_csa.71.a
 		ai_chance = {
 			base = 80
@@ -791,6 +792,7 @@ country_event = {
 	fire_only_once = no
 	is_triggered_only = yes
 	option = {
+		trigger = { HM_axis_government = yes }
 		name = hm_csa.75.a
 		ai_chance = {
 			base = 50

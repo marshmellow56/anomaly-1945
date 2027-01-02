@@ -1401,7 +1401,7 @@ HM_CSA_takeover_nazi = {
 			}
 			if = {
 				limit = {
-					is_faction_leader = yes
+					is_faction_leader = yes ROOT = { HM_axis_government = yes }
 				}
 				add_to_faction = ROOT
 			}

@@ -381,22 +381,7 @@ focus_tree = {
 				remove_ideas = HM_GXT_hateb_idea
 			}
 			custom_effect_tooltip = HM_GXT_reichj_tt
-			if = {
-				limit = {
-					RSA = {
-						is_faction_leader = yes
-					}
-				}
-				if = {
-					limit = {
-						is_in_faction = yes
-					}
-					leave_faction = yes
-				}
-				RSA = {
-					add_to_faction = ROOT
-				}
-			}
+			HM_join_the_axis = yes
 			random_owned_controlled_state = {
 				limit = {
 					is_core_of = ROOT

@@ -1593,6 +1593,7 @@ shared_focus = {
 	available_if_capitulated = yes
 	available = {
 		HM_allies_near = yes
+		custom_trigger_tooltip = { tooltip = HM_usa_leads_tt USA = { HM_allies_leader = yes } }
 		custom_trigger_tooltip = {
 			tooltip = HM_BLA_dem_bla_tt
 			OR = {
@@ -1658,6 +1659,7 @@ shared_focus = {
 	available_if_capitulated = yes
 	available = {
 		HM_allies_near = yes
+		custom_trigger_tooltip = { tooltip = HM_usa_leads_tt USA = { HM_allies_leader = yes } }
 		custom_trigger_tooltip = {
 			tooltip = HM_BLA_dem_bla_tt
 			OR = {

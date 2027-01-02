@@ -700,11 +700,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		available_if_capitulated = yes
 		available = {
-			is_subject = no
-			country_exists = USA
-			NOT = {
-				has_war_with = USA
-			}
+			HM_allies_open = yes
 		}
 		bypass = {
 			is_in_faction_with = USA
@@ -713,29 +709,8 @@ focus_tree = {
 			factor = 10
 		}
 		completion_reward = {
-			if = {
-				limit = {
-					country_exists = USA
-					NOT = {
-						has_war_with = USA
-					}
-				}
-				diplomatic_relation = {
-					country = USA
-					relation = non_aggression_pact
-					active = yes
-				}
-				USA = {
-					add_opinion_modifier = {
-						target = ROOT
-						modifier = trade_agreement
-					}
-				}
-				add_opinion_modifier = {
-					target = USA
-					modifier = trade_agreement
-				}
-			}
+			custom_effect_tooltip = HM_allies_ask_tt
+			HM_join_the_allies = yes
 		}
 	}
 

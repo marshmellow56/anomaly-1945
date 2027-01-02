@@ -16,7 +16,8 @@ HM_compact_government = {
 	custom_trigger_tooltip = {
 		tooltip = HM_compact_government_tt
 		HM_compact_state = yes
-		is_democratic_ideology = yes
+		OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy }
+		any_neighbor_country = { OR = { original_tag = RMG is_in_faction_with = RMG is_subject_of = RMG } }
 	}
 }
 HM_compact_won_WYG = {
@@ -104,25 +105,20 @@ HM_colorado_open = {
 		OR = {
 			is_in_faction = no
 			is_faction_leader = yes
-			is_in_faction_with = USA
+			has_faction_template = HM_faction_template_allies
 		}
 	}
 }
 HM_allies_open = {
 	HM_allies_government = yes
 	is_subject = no
-	country_exists = USA
-	NOT = { has_war_with = USA }
-	NOT = { is_in_faction_with = USA }
-	USA = {
+	custom_trigger_tooltip = {
+		tooltip = HM_allies_open_tt
+		NOT = { HM_allies_leader = yes }
 		OR = {
-			is_in_faction = no
-			AND = {
-				is_faction_leader = yes
-				has_faction_template = HM_faction_template_allies
-			}
+			AND = { country_exists = USA USA = { HM_allies_leader = yes } NOT = { has_war_with = USA } NOT = { is_in_faction_with = USA } }
+			AND = { country_exists = ENG ENG = { HM_allies_leader = yes } NOT = { has_war_with = ENG } NOT = { is_in_faction_with = ENG } }
 		}
-		OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy has_government = democratic_socialist }
 	}
 }
 # near: they or their allies are on our border
@@ -141,11 +137,13 @@ HM_allies_near = {
 			original_tag = FMM
 			original_tag = RSA
 			original_tag = SRF
+			original_tag = SOV
+			original_tag = USA
 			any_neighbor_country = {
 				OR = {
-					tag = USA
-					is_in_faction_with = USA
-					is_subject_of = USA
+					HM_allies_leader = yes
+					AND = { country_exists = USA USA = { HM_allies_leader = yes } OR = { is_in_faction_with = USA is_subject_of = USA } }
+					AND = { country_exists = ENG ENG = { HM_allies_leader = yes } OR = { is_in_faction_with = ENG is_subject_of = ENG } }
 				}
 			}
 		}
@@ -154,6 +152,53 @@ HM_allies_near = {
 HM_allies_government = {
 	custom_trigger_tooltip = {
 		tooltip = HM_allies_government_tt
-		OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy }
+		OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy original_tag = CSD original_tag = SOV }
+	}
+}
+# the one country that may take members into the Allies: the United States, or Canada once it has taken over
+HM_allies_leader = {
+	OR = {
+		AND = { original_tag = USA NOT = { has_global_flag = HM_canada_leads } }
+		AND = { original_tag = ENG has_global_flag = HM_canada_leads }
+	}
+	is_subject = no
+	OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy has_government = democratic_socialist }
+	OR = {
+		is_in_faction = no
+		AND = { is_faction_leader = yes has_faction_template = HM_faction_template_allies }
+	}
+}
+# Washington is gone, somebody's subject, or no democracy any more
+HM_canada_may_lead = {
+	HM_allies_government = yes
+	is_subject = no
+	NOT = { has_global_flag = HM_canada_leads }
+	custom_trigger_tooltip = {
+		tooltip = HM_usa_lost_tt
+		OR = {
+			NOT = { country_exists = USA }
+			USA = { is_subject = yes }
+			USA = { NOT = { OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy has_government = democratic_socialist } } }
+		}
+	}
+}
+HM_axis_government = {
+	custom_trigger_tooltip = {
+		tooltip = HM_axis_government_tt
+		OR = { has_government = national_socialist has_government = fascism has_government = neutrality }
+	}
+}
+HM_axis_open = {
+	HM_axis_government = yes
+	is_subject = no
+	country_exists = RSA
+	NOT = { has_war_with = RSA }
+	NOT = { is_in_faction_with = RSA }
+	RSA = {
+		is_subject = no
+		OR = {
+			is_in_faction = no
+			AND = { is_faction_leader = yes has_faction_template = HM_faction_template_axis }
+		}
 	}
 }

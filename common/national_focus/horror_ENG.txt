@@ -37,6 +37,28 @@ focus_tree = {
 	}
 
 	focus = {
+		id = HM_ENG_al_lead
+		icon = GFX_goal_generic_alliance
+		x = 22
+		y = 0
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			HM_canada_may_lead = yes
+		}
+		ai_will_do = {
+			factor = 300
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_ENG_allylead_tt
+			HM_canada_leads = yes
+			add_political_power = 50
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
 		id = HM_ENG_p_room
 		icon = GFX_focus_generic_improve_the_administration
 		prerequisite = {

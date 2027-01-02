@@ -926,7 +926,7 @@ country_event = {
 				limit = {
 					HM_colorado_open = yes
 				}
-				HM_join_colorado = yes
+				HM_enter_colorado = yes
 			}
 		}
 	}

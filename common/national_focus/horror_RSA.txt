@@ -3507,10 +3507,7 @@ shared_focus = {
 				has_country_flag = HM_CSA_phase2
 				has_country_flag = HM_CSA_phase3
 			}
-			OR = {
-				has_government = fascism
-				has_government = authoritarian_democracy
-			}
+			HM_axis_government = yes
 			is_in_faction = no
 			is_subject = no
 		}

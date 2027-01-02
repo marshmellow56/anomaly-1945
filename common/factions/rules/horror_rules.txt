@@ -1,4 +1,4 @@
-# The Allies take democracies only, and no democratic socialists. Built by jan3/allies.py
+# Who may join the Allies, the Western Compact and the Axis. Built by jan3/allies.py
 HM_joining_rule_democracies = {
 	type = joining_rules
 	visible = { has_faction_template = HM_faction_template_allies }
@@ -11,4 +11,30 @@ HM_dismissal_rule_not_democracy = {
 	visible = { has_faction_template = HM_faction_template_allies }
 	ai_will_do = { base = 10 }
 	dismiss_member_trigger = { NOT = { HM_allies_government = yes } }
+}
+HM_joining_rule_compact = {
+	type = joining_rules
+	visible = { has_faction_template = HM_faction_template_west }
+	can_remove = { always = no }
+	ai_will_do = { base = 10 }
+	trigger = { HM_compact_government = yes }
+}
+HM_dismissal_rule_not_compact = {
+	type = dismissal_rules
+	visible = { has_faction_template = HM_faction_template_west }
+	ai_will_do = { base = 10 }
+	dismiss_member_trigger = { NOT = { OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy } } }
+}
+HM_joining_rule_axis = {
+	type = joining_rules
+	visible = { has_faction_template = HM_faction_template_axis }
+	can_remove = { always = no }
+	ai_will_do = { base = 10 }
+	trigger = { HM_axis_government = yes }
+}
+HM_dismissal_rule_not_axis = {
+	type = dismissal_rules
+	visible = { has_faction_template = HM_faction_template_axis }
+	ai_will_do = { base = 10 }
+	dismiss_member_trigger = { NOT = { HM_axis_government = yes } }
 }

@@ -623,10 +623,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_POLITICAL }
 	available_if_capitulated = yes
 	available = {
-		OR = {
-			has_government = fascism
-			has_government = authoritarian_democracy
-		}
+		HM_axis_government = yes
 		is_in_faction = no
 		country_exists = RSA
 		NOT = {

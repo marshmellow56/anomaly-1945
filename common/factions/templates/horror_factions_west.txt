@@ -10,5 +10,5 @@ HM_faction_template_west = {
 		always = yes
 	}
 	goals = { faction_goal_a_military_base faction_goal_the_atomic_race }
-	default_rules = { joining_rule_has_no_offensive_war dismissal_rule_offensive_war change_leader_rule_manpower }
+	default_rules = { HM_joining_rule_compact joining_rule_has_no_offensive_war change_leader_rule_manpower dismissal_rule_offensive_war HM_dismissal_rule_not_compact }
 }
