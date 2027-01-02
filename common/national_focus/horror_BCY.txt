@@ -2271,7 +2271,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = ORG
@@ -2310,10 +2310,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { ORG = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = ORG ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -2344,7 +2340,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = PAF
@@ -2382,10 +2378,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { PAF = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = PAF ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -2427,7 +2419,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = BFT
@@ -2486,10 +2478,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { BFT = { is_in_faction = yes } BDG = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = BFT ratio < 0.5 } strength_ratio = { tag = BDG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -2596,10 +2584,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { WAG = { is_in_faction = yes } FLS = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = WAG ratio < 0.5 } strength_ratio = { tag = FLS ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -2691,10 +2675,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { ARC = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = ARC ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -2788,10 +2768,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { SLP = { is_in_faction = yes } MTN = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = SLP ratio < 0.5 } strength_ratio = { tag = MTN ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -2863,11 +2839,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_BCY_goals_COAST_tt
@@ -3011,7 +2982,7 @@ focus_tree = {
 			factor = 30
 		}
 		available = { # conquest lock
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_ORG = yes # conquest lock
 			HM_dealt_PAF = yes # conquest lock
 			HM_dealt_BDG = yes # conquest lock
@@ -3984,11 +3955,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_BCY_goals_CALIF_tt
@@ -4042,11 +4008,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_BCY_goals_MOUNTAIN_tt
@@ -4145,11 +4106,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_BCY_claim_DESERT_tt
@@ -4831,11 +4787,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_BCY_claim_PLAINS_tt
@@ -6769,11 +6720,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_BCY_goals_MIDWEST_tt
@@ -6838,11 +6784,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_BCY_goals_SOUTH_tt
@@ -6943,10 +6884,11 @@ focus_tree = {
 		will_lead_to_war_with = SRF
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
+			modifier = { # alliance check
 				factor = 0
 				is_major = no
-				num_of_controlled_states < 6
+				is_in_faction = no
+				OR = { RSA = { is_in_faction = yes } SRF = { is_in_faction = yes } }
 			}
 		}
 		completion_reward = {
@@ -7138,11 +7080,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_BCY_goals_NORTHEAST_tt

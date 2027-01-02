@@ -5731,10 +5731,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { CSA = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = CSA ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			army_experience = 10
@@ -5785,10 +5781,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { RSA = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = RSA ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -5841,10 +5833,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { WVC = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = WVC ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			army_experience = 10
@@ -5895,10 +5883,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { APP = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = APP ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

@@ -1,12 +1,30 @@
 # The conquest rules of Dec 24. Built by dec24/conquest.py
-# an AI nation starts no wars of its own before 1947
+# an AI nation attacks outside its own state from 1947
 HM_ai_war_date = {
 	hidden_trigger = {
 		OR = {
 			is_ai = no
+			date > 1946.12.31
+		}
+	}
+}
+# and inside it from 1946
+HM_ai_home_war_date = {
+	hidden_trigger = {
+		OR = {
+			is_ai = no
+			date > 1945.12.31
+		}
+	}
+}
+# an AI nation finishes one target before it looks for the next: no war, and no war goal it has not used yet
+HM_ai_ready_for_war = {
+	hidden_trigger = {
+		OR = {
+			is_ai = no
 			AND = {
-				date > 1946.12.31
-				has_country_flag = HM_ai_turn # handed out by HM_ai_war_turn, a few nations at a time
+				has_war = no
+				NOT = { any_other_country = { ROOT = { has_wargoal_against = PREV } NOT = { is_in_faction_with = ROOT } NOT = { is_subject_of = ROOT } NOT = { has_truce_with = ROOT } } }
 			}
 		}
 	}
@@ -15,6 +33,12 @@ HM_ai_war_date = {
 HM_conquest_ready = {
 	has_war = no
 	HM_ai_war_date = yes
+	HM_ai_ready_for_war = yes
+}
+HM_conquest_home_ready = {
+	has_war = no
+	HM_ai_home_war_date = yes
+	HM_ai_ready_for_war = yes
 }
 HM_dealt_ACT = {
 	custom_trigger_tooltip = {

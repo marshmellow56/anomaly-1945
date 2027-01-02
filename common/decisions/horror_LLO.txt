@@ -588,7 +588,8 @@ HM_LLO_river_category = {
 		days_re_enable = 90
 		visible = { }
 		available = {
-			HM_ai_war_date = yes # conquest lock
+			OR = { HM_ai_war_date = yes AND = { HM_ai_home_war_date = yes check_variable = { HM_home_state = FROM.HM_home_state } } } # conquest lock
+			HM_ai_ready_for_war = yes # conquest lock
 			custom_trigger_tooltip = {
 				tooltip = HM_LLO_tears_least10_req
 				NOT = {

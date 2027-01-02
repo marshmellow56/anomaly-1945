@@ -638,7 +638,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			country_exists = SRF
 			NOT = {
 				has_war_with = SRF
@@ -673,10 +673,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { SRF = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = SRF ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -706,7 +702,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			country_exists = CSD
 			NOT = {
 				has_war_with = CSD
@@ -740,10 +736,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { CSD = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = CSD ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

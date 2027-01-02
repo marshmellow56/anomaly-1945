@@ -81,6 +81,7 @@ add_ideas = limited_conscription # start law
 
 
 
+
 add_ideas = { HM_HOR_problem1 HM_HOR_problem2 } # spirits
 
 # >>> horror anomalous start

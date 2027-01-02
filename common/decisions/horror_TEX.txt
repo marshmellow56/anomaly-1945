@@ -81,15 +81,18 @@ HM_TEX_vote_category = {
 					max = 100
 				}
 			}
-			custom_effect_tooltip = HM_TEX_ranger_up9_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 9
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
+			if = { # rangers settled
+				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
+				custom_effect_tooltip = HM_TEX_ranger_up9_tt
+				hidden_effect = {
+					add_to_variable = {
+						HM_TEX_ranger = 9
+					}
+					clamp_variable = {
+						var = HM_TEX_ranger
+						min = 0
+						max = 100
+					}
 				}
 			}
 		}
@@ -297,15 +300,18 @@ HM_TEX_vote_category = {
 			add_political_power = 50
 		}
 		timeout_effect = {
-			custom_effect_tooltip = HM_TEX_ranger_up30_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 30
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
+			if = { # rangers settled
+				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
+				custom_effect_tooltip = HM_TEX_ranger_up30_tt
+				hidden_effect = {
+					add_to_variable = {
+						HM_TEX_ranger = 30
+					}
+					clamp_variable = {
+						var = HM_TEX_ranger
+						min = 0
+						max = 100
+					}
 				}
 			}
 			add_stability = -0.10
@@ -346,15 +352,18 @@ HM_TEX_house_category = {
 		complete_effect = {
 			white_peace = TMD
 			add_war_support = -0.06
-			custom_effect_tooltip = HM_TEX_ranger_up8_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 8
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
+			if = { # rangers settled
+				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
+				custom_effect_tooltip = HM_TEX_ranger_up8_tt
+				hidden_effect = {
+					add_to_variable = {
+						HM_TEX_ranger = 8
+					}
+					clamp_variable = {
+						var = HM_TEX_ranger
+						min = 0
+						max = 100
+					}
 				}
 			}
 		}
@@ -434,6 +443,32 @@ HM_TEX_house_category = {
 		}
 	}
 
+	HM_TEX_h_settle = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 75
+		fire_only_once = yes
+		visible = {
+			has_country_flag = HM_TEX_elected
+			NOT = { has_country_flag = HM_TEX_path_rang }
+			NOT = { has_country_flag = HM_TEX_path_guided }
+			NOT = { has_country_flag = HM_TEX_rangers_settled }
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_TEX_ranger_below20_tt
+				check_variable = { HM_TEX_ranger < 20 }
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = HM_TEX_h_settle_tt
+			hidden_effect = { set_country_flag = HM_TEX_rangers_settled }
+			add_stability = 0.05
+		}
+		ai_will_do = {
+			factor = 50
+		}
+	}
+
 	HM_TEX_h_ride = {
 		icon = GFX_decision_generic_cavalry
 		cost = 0
@@ -449,15 +484,18 @@ HM_TEX_house_category = {
 		}
 		available = { }
 		complete_effect = {
-			custom_effect_tooltip = HM_TEX_ranger_up10_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 10
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
+			if = { # rangers settled
+				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
+				custom_effect_tooltip = HM_TEX_ranger_up10_tt
+				hidden_effect = {
+					add_to_variable = {
+						HM_TEX_ranger = 10
+					}
+					clamp_variable = {
+						var = HM_TEX_ranger
+						min = 0
+						max = 100
+					}
 				}
 			}
 			add_stability = 0.05
@@ -849,7 +887,8 @@ HM_TEX_road_category = {
 			}
 		}
 		available = {
-			HM_ai_war_date = yes # conquest lock
+			OR = { HM_ai_war_date = yes AND = { HM_ai_home_war_date = yes check_variable = { HM_home_state = FROM.HM_home_state } } } # conquest lock
+			HM_ai_ready_for_war = yes # conquest lock
  }
 		complete_effect = {
 			add_named_threat = {
@@ -1090,15 +1129,18 @@ HM_TEX_road_category = {
 				add_war_support = -0.05
 				add_manpower = -1500
 			}
-			custom_effect_tooltip = HM_TEX_ranger_up3_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 3
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
+			if = { # rangers settled
+				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
+				custom_effect_tooltip = HM_TEX_ranger_up3_tt
+				hidden_effect = {
+					add_to_variable = {
+						HM_TEX_ranger = 3
+					}
+					clamp_variable = {
+						var = HM_TEX_ranger
+						min = 0
+						max = 100
+					}
 				}
 			}
 		}
@@ -1557,15 +1599,18 @@ HM_TEX_test_category = {
 		visible = { }
 		available = { }
 		complete_effect = {
-			custom_effect_tooltip = HM_TEX_ranger_up100_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 100
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
+			if = { # rangers settled
+				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
+				custom_effect_tooltip = HM_TEX_ranger_up100_tt
+				hidden_effect = {
+					add_to_variable = {
+						HM_TEX_ranger = 100
+					}
+					clamp_variable = {
+						var = HM_TEX_ranger
+						min = 0
+						max = 100
+					}
 				}
 			}
 		}

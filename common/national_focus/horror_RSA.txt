@@ -6832,10 +6832,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { USA = { is_in_faction = yes } CSA = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = USA ratio < 0.5 } strength_ratio = { tag = CSA ratio < 0.5 } }
-			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
@@ -7359,10 +7355,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { USA = { is_in_faction = yes } ENG = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = USA ratio < 0.5 } strength_ratio = { tag = ENG ratio < 0.5 } }
-			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
@@ -7816,10 +7808,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { USA = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = USA ratio < 0.5 } }
 			}
 		}
 		available = { # conquest lock
@@ -8654,10 +8642,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { USA = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = USA ratio < 0.5 } }
-			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
@@ -9418,10 +9402,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { USA = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = USA ratio < 0.5 } }
 			}
 		}
 		available = { # conquest lock

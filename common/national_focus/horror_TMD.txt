@@ -3849,7 +3849,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = GXT
@@ -3888,10 +3888,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { GXT = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = GXT ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -3929,7 +3925,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = FHC
@@ -3988,10 +3984,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { FHC = { is_in_faction = yes } RRG = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = FHC ratio < 0.5 } strength_ratio = { tag = RRG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -4094,14 +4086,9 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 20
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		available = { # conquest lock
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_TMD_hunt_TEXAS_tt
@@ -4152,7 +4139,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = CMN
@@ -4232,10 +4219,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { CMN = { is_in_faction = yes } ACT = { is_in_faction = yes } LHP = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = CMN ratio < 0.5 } strength_ratio = { tag = ACT ratio < 0.5 } strength_ratio = { tag = LHP ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -4440,11 +4423,6 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 20
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
