@@ -202,4 +202,25 @@ units = {
 		start_experience_factor = 0.1
 		start_equipment_factor = 1.0
 	}
+	division = {
+		name = "5. Militia"
+		location = 5357
+		division_template = "Militia"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "6. Militia"
+		location = 7041
+		division_template = "Militia"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "7. Militia"
+		location = 165
+		division_template = "Militia"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
 }

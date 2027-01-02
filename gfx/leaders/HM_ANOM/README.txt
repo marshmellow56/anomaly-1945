@@ -47,9 +47,6 @@ BLA_yaqub: Ùhúnmwèlaò (head of an ọ́bà), by Ìgùn Ẹ́rọ̀nwwọ̀n 
 BLM_leader: Feathered serpent head, by Teotihuacan artist(s)
   https://www.metmuseum.org/art/collection/search/320347
   license: CC0
-BNZ_leader: Plate 3 from "Los Caprichos": Here comes the bogey-man (Que viene el Coco), by Goya (Francisco de Goya y Lucientes)
-  https://www.metmuseum.org/art/collection/search/360412
-  license: CC0
 BTW_leader: Charon, The Ferryman of Hell v2.jpg, by Gustave Dore
   https://commons.wikimedia.org/wiki/File:Charon,_The_Ferryman_of_Hell_v2.jpg
   license: Public domain
@@ -224,6 +221,36 @@ IPC_kasha: SekienKasha.jpg, by Toriyama Sekien
 IPC_kiyomori: Taira no Kiyomori.jpg
   https://commons.wikimedia.org/wiki/File:Taira_no_Kiyomori.jpg
   license: Public domain
+BSH_leader: Head of a Weeping Woman
+  https://clevelandart.org/art/1933.172
+  license: CC0
+SPI_leader: Netsuke: Mask of Unhappy Old Man
+  https://www.metmuseum.org/art/collection/search/59595
+  license: CC0
+BEA_leader: A seated orang-utan. Coloured etching by L. F. Couché and E. S. Rebel Massard after A.C. Vauthier., by Vauthier, Antoine Charles, 1790-after 1831.; François Louis Couché; Rebel Massard, Eléonore Sophie, 
+  https://wellcomecollection.org/works/d2mkknkc
+  license: Public Domain Mark
+NIX_leader: A wolf in a mountainous landscape. Etching by J. E. Ridinger., by Johann Elias Ridinger
+  https://wellcomecollection.org/works/qhg2gm6b
+  license: Public Domain Mark
+JBP_leader: A Seraph (Cartoon for an Embroidery), by Raffaellino del Garbo (also known as Raffaelle de' Capponi and Raffaelle de' Carli)
+  https://www.metmuseum.org/art/collection/search/338838
+  license: CC0
+IDR_leader: Dragon, by Giacomo Laurenziani
+  https://www.metmuseum.org/art/collection/search/195357
+  license: CC0
+ICM_leader: Wild Man
+  https://www.metmuseum.org/art/collection/search/207027
+  license: CC0
+SHK_leader: A striped hyena. Etching by J. Le Keux., by John Le Keux
+  https://wellcomecollection.org/works/a38czykb
+  license: Public Domain Mark
+NIN_leader: Head of a Yaksha
+  https://clevelandart.org/art/1962.45
+  license: CC0
+MUM_leader: A mummy from the Chulpas of Bolivia. Photograph, 19--.
+  https://wellcomecollection.org/works/detat7au
+  license: Attribution 4.0 International (CC BY 4.0)
 
 Creatures of the tech tree (cut out and tinted)
 A whale. Engraving, ca 1793.

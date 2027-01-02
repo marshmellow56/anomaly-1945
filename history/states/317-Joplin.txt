@@ -1,0 +1,22 @@
+state={
+	id=317
+	name="STATE_317"
+
+	history={
+		owner = JBP
+		add_core_of = JBP
+		victory_points = { 7757 3 }
+		buildings = {
+			arms_factory = 1
+			industrial_complex = 1
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		5953 7757 
+	}
+	manpower=110000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

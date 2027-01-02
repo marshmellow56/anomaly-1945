@@ -41,16 +41,6 @@ BLM = {
 }
 
 
-BNZ = {
-	male = {
-		names = { "Foreman" "Hired" "Overseer" "Thresher" "Salaried" "Dayshift" "Nightshift" "Combine" }
-	}
-	female = {
-		names = { "Cook" "Milkmaid" }
-	}
-	surnames = { "Chaff" "Sickle" "Furrow" "Overtime" "Handless" "Silo" "Paymaster" "Grainlung" }
-}
-
 CBR = {
 	male = {
 		names = { "Thirsty" "Flaco" "Seco" "Colmillo" "Spined" "Empty" "Hopping" "Sediento" }
@@ -421,4 +411,104 @@ TCX = {
 		names = { "Sister" "Mother" }
 	}
 	surnames = { "of the Sanctuary" "Cedarwood" "of the Cenote" "Whispered-To" "of Chan Santa Cruz" "Greenvoice" "of the Four Roads" "Candlekeeper" }
+}
+
+BSH = {
+	male = {
+		names = { "Wailing" "Old" "Hollow" "Windy" "Pale" "Moaning" "Cracked" "Late" }
+	}
+	female = {
+		names = { "Aunt" "Widow" }
+	}
+	surnames = { "of the Butte" "Dryfiddle" "Loose-Jaw" "of Interior" "Chalkhair" "No-Answer" "of Cedar Pass" "Bonebow" }
+}
+
+SPI = {
+	male = {
+		names = { "Little" "Elder" "Long-Headed" "Third" "Quick" "Grave" "Sharp" "Clever" }
+	}
+	female = {
+		names = { "Grandmother" "Little" }
+	}
+	surnames = { "Quickarrow" "Under-the-Hill" "Swallowfriend" "Ninesteps" "Flintnail" "of the Doorway" "Widehead" "Grassroof" }
+}
+
+BEA = {
+	male = {
+		names = { "Big" "Shy" "Hairy" "Young" "Left-Handed" "Gentle" "Barn" "Muddy" }
+	}
+	female = {
+		names = { "Bearded" "Tall" }
+	}
+	surnames = { "of Flat Creek" "Tentpole" "Boxcar" "Peanuts" "the Strong" "of the Katy" "Haybreaker" "Sawdust" }
+}
+
+NIX = {
+	male = {
+		names = { "Black" "Red-Eyed" "Good" "Old" "Bad" "Third" "Lean" "Quiet" }
+	}
+	female = {
+		names = { "Old" "Good" }
+	}
+	surnames = { "Chainbreaker" "of the Crossroads" "Long-Tooth" "Nine-Howls" "Gatekeeper" "Cinder" "of Smallin Cave" "Bootthief" }
+}
+
+JBP = {
+	male = {
+		names = { "Bright" "Hovering" "Patient" "Early" "Tall" "Kind" "Yellow" "Still" }
+	}
+	female = {
+		names = { "Sister" "Mother" }
+	}
+	surnames = { "Windholder" "Coverall" "Storm-Early" "Bluewing" "of the Long Cloud" "Rooflifter" "Hush" "of Twentieth Street" }
+}
+
+IDR = {
+	male = {
+		names = { "Old" "Golden" "Smoking" "Green" "Sleeping" "Great" "Bitter" "Brass" }
+	}
+	female = {
+		names = { "Old" "Green" }
+	}
+	surnames = { "of the Yellow River" "Bellswallower" "Bluffcoil" "Cowtaker" "Buttonhoard" "of Effigy Mounds" "Ironmelt" "Longshadow" }
+}
+
+ICM = {
+	male = {
+		names = { "Cold" "One-Eyed" "Blue" "Thawing" "Silent" "Shaggy" "Slow" "Dripping" }
+	}
+	female = {
+		names = { "Cold" "Shaggy" }
+	}
+	surnames = { "of the Trailer" "Frostbeard" "Quarter-a-Look" "Sawdust" "of the Ninth Block" "Icepick" "Breathless" "Rubber" }
+}
+
+SHK = {
+	male = {
+		names = { "High-Shouldered" "Crying" "Lame" "Wide-Mouthed" "Gray" "Hungry" "Last" "Stuffed" }
+	}
+	female = {
+		names = { "Old" "Gray" }
+	}
+	surnames = { "Dogcarrier" "of Tongue River" "Tentripper" "Slopeback" "Backwards-Tracks" "of the Inn Window" "Collarspitter" "Downwind" }
+}
+
+NIN = {
+	male = {
+		names = { "Short" "Unseen" "Old" "Angry" "Polite" "Small" "Stone" "Early" }
+	}
+	female = {
+		names = { "Small" "Old" }
+	}
+	surnames = { "Two-to-a-Rifle" "Cliffdoor" "Elksaddle" "of Union Pass" "Bootmender" "Invisible-Arrow" "of the Third Ledge" "Counts-Debts" }
+}
+
+MUM = {
+	male = {
+		names = { "Folded" "Seated" "Dry" "Ancient" "Frowning" "Small" "Patient" "Brown" }
+	}
+	female = {
+		names = { "Seated" "Old" }
+	}
+	surnames = { "of the Second Room" "Crossed-Arms" "Ledge-Sitter" "Full-Stomach" "of Pathfinder" "Under-Glass" "Bad-Luck" "Linenless" }
 }

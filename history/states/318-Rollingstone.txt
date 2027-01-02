@@ -1,0 +1,22 @@
+state={
+	id=318
+	name="STATE_318"
+
+	history={
+		owner = ICM
+		add_core_of = ICM
+		victory_points = { 7032 3 }
+		buildings = {
+			arms_factory = 1
+			industrial_complex = 1
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		7032 
+	}
+	manpower=25000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

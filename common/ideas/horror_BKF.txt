@@ -141,6 +141,62 @@ ideas = {
 				stability_factor = -0.05
 			}
 		}
+		HM_BKF_x4a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				army_morale_factor = 0.12
+			}
+		}
+		HM_BKF_x4b_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		HM_BKF_x4c_idea = {
+			picture = generic_naval_invasion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				river_crossing_factor = 0.15
+				research_speed_factor = 0.05
+			}
+		}
+		HM_BKF_x4d_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.2
+				army_defence_factor = 0.1
+				army_attack_factor = 0.08
+			}
+		}
 		HM_BKF_s1_idea = {
 			picture = generic_fuel_reserves
 			allowed = {
@@ -426,6 +482,163 @@ ideas = {
 			modifier = {
 				monthly_population = 0.2
 				stability_factor = 0.05
+			}
+		}
+		HM_BKF_x1a_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.18
+				army_speed_factor = 0.1
+			}
+		}
+		HM_BKF_x1b_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.1
+				experience_gain_army_factor = 0.15
+				army_morale_factor = 0.1
+			}
+		}
+		HM_BKF_x1c_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				special_forces_attack_factor = 0.12
+			}
+		}
+		HM_BKF_x1d_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.15
+				defensive_war_stability_factor = 0.15
+			}
+		}
+		HM_BKF_x2a_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				factory_energy_consumption = -0.1
+				opinion_gain_monthly_factor = 0.1
+			}
+		}
+		HM_BKF_x2b_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.25
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_BKF_x2d_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.15
+				army_speed_factor = 0.06
+			}
+		}
+		HM_BKF_x3a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				opinion_gain_monthly_factor = 0.25
+				trade_opinion_factor = 0.15
+			}
+		}
+		HM_BKF_x3b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.15
+				stability_factor = 0.06
+			}
+		}
+		HM_BKF_x3c_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.25
+				encryption_factor = 0.15
+				recon_factor = 0.12
+			}
+		}
+		HM_BKF_x3d_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				coordination_bonus = 0.12
+				army_attack_factor = 0.1
+				breakthrough_factor = 0.08
 			}
 		}
 	}

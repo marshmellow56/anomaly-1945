@@ -24,6 +24,7 @@ HM_compact_won_WYG = {
 		tooltip = HM_compact_won_WYG_tt
 		has_war = no
 		owns_state = 49
+		owns_state = 319
 		owns_state = 269
 		owns_state = 270
 		owns_state = 271

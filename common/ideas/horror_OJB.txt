@@ -142,6 +142,22 @@ ideas = {
 			}
 		}
 		HM_OJB_rule_f_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				river_crossing_factor = 0.3
+				weekly_manpower = 100
+				trade_opinion_factor = -0.25
+			}
+		}
+		HM_OJB_rule_g_idea = {
 			picture = generic_mountain_warfare
 			allowed = {
 				always = no
@@ -442,11 +458,41 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				enemy_attrition = 0.15
+				enemy_army_speed_factor = -0.12
+				river_crossing_factor = 0.2
+			}
+		}
+		HM_OJB_f3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.12
+				army_attack_against_major_factor = 0.12
+				army_morale_factor = 0.1
+			}
+		}
+		HM_OJB_g2_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
 				land_night_attack = 0.15
 				foreign_subversive_activites = -0.25
 			}
 		}
-		HM_OJB_f3_idea = {
+		HM_OJB_g3_idea = {
 			picture = generic_manpower_bonus
 			allowed = {
 				always = no

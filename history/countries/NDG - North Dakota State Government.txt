@@ -43,12 +43,30 @@ if = {
 		}
 	}
 }
-add_manpower = 16000
+add_manpower = 28000
 add_equipment_to_stockpile = {
 	type = infantry_equipment_0
-	amount = 400
+	amount = 1050
 	producer = NDG
 }
 # <<< horror start setup
 add_ideas = limited_conscription # start law
-add_ideas = { HM_NDG_problem1 HM_NDG_problem2 } # spirits
+
+# >>> horror NDG people and politics
+set_politics = {
+	ruling_party = communism
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	communism = 60
+	progressive = 17
+	democratic_socialist = 8
+	democratic = 8
+	anarchist = 7
+}
+
+add_ideas = { HM_NDG_prob1_idea HM_NDG_prob2_idea }
+# <<< horror NDG people and politics

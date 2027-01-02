@@ -1,0 +1,22 @@
+state={
+	id=311
+	name="STATE_311"
+
+	history={
+		owner = BSH
+		add_core_of = BSH
+		victory_points = { 3652 3 }
+		buildings = {
+			arms_factory = 1
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		2268 3652 7104 
+	}
+	manpower=20000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

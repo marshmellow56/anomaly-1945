@@ -808,14 +808,6 @@ spriteTypes = {
 		texturefile = "gfx/leaders/HM_ANOM/BLM_leader_small.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_HM_BNZ_leader"
-		texturefile = "gfx/leaders/HM_ANOM/BNZ_leader.dds"
-	}
-	spriteType = {
-		name = "GFX_portrait_HM_BNZ_leader_small"
-		texturefile = "gfx/leaders/HM_ANOM/BNZ_leader_small.dds"
-	}
-	spriteType = {
 		name = "GFX_portrait_HM_BTW_leader"
 		texturefile = "gfx/leaders/HM_ANOM/BTW_leader.dds"
 	}
@@ -1158,5 +1150,85 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_portrait_HM_TCX_leader_small"
 		texturefile = "gfx/leaders/HM_ANOM/TCX_leader_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_BSH_leader"
+		texturefile = "gfx/leaders/HM_ANOM/BSH_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_BSH_leader_small"
+		texturefile = "gfx/leaders/HM_ANOM/BSH_leader_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_SPI_leader"
+		texturefile = "gfx/leaders/HM_ANOM/SPI_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_SPI_leader_small"
+		texturefile = "gfx/leaders/HM_ANOM/SPI_leader_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_BEA_leader"
+		texturefile = "gfx/leaders/HM_ANOM/BEA_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_BEA_leader_small"
+		texturefile = "gfx/leaders/HM_ANOM/BEA_leader_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_NIX_leader"
+		texturefile = "gfx/leaders/HM_ANOM/NIX_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_NIX_leader_small"
+		texturefile = "gfx/leaders/HM_ANOM/NIX_leader_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_JBP_leader"
+		texturefile = "gfx/leaders/HM_ANOM/JBP_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_JBP_leader_small"
+		texturefile = "gfx/leaders/HM_ANOM/JBP_leader_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_IDR_leader"
+		texturefile = "gfx/leaders/HM_ANOM/IDR_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_IDR_leader_small"
+		texturefile = "gfx/leaders/HM_ANOM/IDR_leader_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_ICM_leader"
+		texturefile = "gfx/leaders/HM_ANOM/ICM_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_ICM_leader_small"
+		texturefile = "gfx/leaders/HM_ANOM/ICM_leader_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_SHK_leader"
+		texturefile = "gfx/leaders/HM_ANOM/SHK_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_SHK_leader_small"
+		texturefile = "gfx/leaders/HM_ANOM/SHK_leader_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_NIN_leader"
+		texturefile = "gfx/leaders/HM_ANOM/NIN_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_NIN_leader_small"
+		texturefile = "gfx/leaders/HM_ANOM/NIN_leader_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_MUM_leader"
+		texturefile = "gfx/leaders/HM_ANOM/MUM_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HM_MUM_leader_small"
+		texturefile = "gfx/leaders/HM_ANOM/MUM_leader_small.dds"
 	}
 }

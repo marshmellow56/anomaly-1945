@@ -1,4 +1,4 @@
-# Free Montana Militia overhaul. Built by kit/build_kit.py
+# Montana Minutemen overhaul. Built by kit/build_kit.py
 ideas = {
 	country = {
 		HM_MTM_prob1_idea = {

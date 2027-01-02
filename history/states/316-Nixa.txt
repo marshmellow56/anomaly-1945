@@ -1,0 +1,22 @@
+state={
+	id=316
+	name="STATE_316"
+
+	history={
+		owner = NIX
+		add_core_of = NIX
+		victory_points = { 2678 3 }
+		buildings = {
+			arms_factory = 1
+			industrial_complex = 1
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		2678 
+	}
+	manpower=60000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

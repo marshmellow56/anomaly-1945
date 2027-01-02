@@ -43,10 +43,10 @@ if = {
 		}
 	}
 }
-add_manpower = 16000
+add_manpower = 24000
 add_equipment_to_stockpile = {
 	type = infantry_equipment_0
-	amount = 400
+	amount = 900
 	producer = LAK
 }
 # <<< horror start setup

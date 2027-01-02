@@ -1,4 +1,4 @@
-# Free Montana Militia overhaul. Built by kit/build_kit.py
+# Montana Minutemen overhaul. Built by kit/build_kit.py
 HM_MTM_take_a = {
 	hidden_effect = {
 		clr_country_flag = HM_MTM_path_b
@@ -34,8 +34,8 @@ HM_MTM_take_a = {
 
 	set_party_name = {
 		ideology = libertarian
-		long_name = HM_MTM_party_TheFreeMontanaMilitia
-		name = HM_MTM_party_TheFreeMontanaMilitia
+		long_name = HM_MTM_party_TheMontanaMinutemen
+		name = HM_MTM_party_TheMontanaMinutemen
 	}
 
 }

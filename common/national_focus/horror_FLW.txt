@@ -1038,6 +1038,30 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
+							owns_state = 133
+						}
+					}
+					add_state_claim = 133
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 180
+						}
+					}
+					add_state_claim = 180
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 181
+						}
+					}
+					add_state_claim = 181
+				}
+				if = {
+					limit = {
+						NOT = {
 							owns_state = 305
 						}
 					}
@@ -1062,22 +1086,6 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 133
-						}
-					}
-					add_state_claim = 133
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 180
-						}
-					}
-					add_state_claim = 180
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 308
 						}
 					}
@@ -1086,18 +1094,42 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 181
-						}
-					}
-					add_state_claim = 181
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 309
 						}
 					}
 					add_state_claim = 309
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 314
+						}
+					}
+					add_state_claim = 314
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 315
+						}
+					}
+					add_state_claim = 315
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 316
+						}
+					}
+					add_state_claim = 316
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 317
+						}
+					}
+					add_state_claim = 317
 				}
 			}
 			custom_effect_tooltip = HM_FLW_goals_S_MO_tt
@@ -1158,6 +1190,39 @@ focus_tree = {
 						}
 					}
 				}
+				133 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				180 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				181 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
 				305 = {
 					OR = {
 						is_owned_by = ROOT
@@ -1191,28 +1256,6 @@ focus_tree = {
 						}
 					}
 				}
-				133 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				180 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
 				308 = {
 					OR = {
 						is_owned_by = ROOT
@@ -1224,7 +1267,7 @@ focus_tree = {
 						}
 					}
 				}
-				181 = {
+				309 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -1235,7 +1278,40 @@ focus_tree = {
 						}
 					}
 				}
-				309 = {
+				314 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				315 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				316 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				317 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

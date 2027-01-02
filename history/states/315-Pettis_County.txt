@@ -1,0 +1,22 @@
+state={
+	id=315
+	name="STATE_315"
+
+	history={
+		owner = BEA
+		add_core_of = BEA
+		victory_points = { 7541 3 }
+		buildings = {
+			arms_factory = 1
+			industrial_complex = 1
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		7541 
+	}
+	manpower=50000
+	state_category=town
+	buildings_max_level_factor=1.000
+}

@@ -185,6 +185,360 @@ ideas = {
 				army_attack_factor = 0.08
 			}
 		}
+		HM_HOR_s_root_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.06
+			}
+		}
+		HM_HOR_s_cabin_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+			}
+		}
+		HM_HOR_s_fiddle_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.1
+				conscription_factor = 0.1
+			}
+		}
+		HM_HOR_s_court_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.3
+				drift_defence_factor = 0.25
+			}
+		}
+		HM_HOR_s_verse_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_to_others = -25
+				army_attack_factor = 0.06
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_HOR_p_root_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				propaganda_mission_factor = 0.25
+				war_support_factor = 0.06
+			}
+		}
+		HM_HOR_p_child_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.2
+				stability_factor = 0.06
+			}
+		}
+		HM_HOR_p_march_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_capture_factor = 0.15
+				required_garrison_factor = -0.25
+			}
+		}
+		HM_HOR_p_enemy_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.15
+				enemy_army_speed_factor = -0.1
+				conscription_factor = 0.2
+			}
+		}
+		HM_HOR_p_far_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.25
+				foreign_subversive_activites = -0.25
+				army_attack_factor = 0.08
+			}
+		}
+		HM_HOR_g_root_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.04
+				monthly_population = 0.15
+			}
+		}
+		HM_HOR_g_sod_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.15
+				industry_air_damage_factor = -0.2
+				land_bunker_effectiveness_factor = 0.1
+			}
+		}
+		HM_HOR_g_well_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.15
+				out_of_supply_factor = -0.15
+			}
+		}
+		HM_HOR_g_oil_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.25
+			}
+		}
+		HM_HOR_g_dust_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				enemy_army_bonus_air_superiority_factor = -0.2
+				enemy_army_speed_factor = -0.1
+			}
+		}
+		HM_HOR_a_ante_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				equipment_capture_factor = 0.1
+			}
+		}
+		HM_HOR_a_bone_idea = {
+			picture = generic_naval_invasion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				river_crossing_factor = 0.2
+				research_speed_factor = 0.05
+			}
+		}
+		HM_HOR_a_bull_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.12
+				army_strength_factor = 0.08
+			}
+		}
+		HM_HOR_a_sky_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.2
+				air_home_defence_factor = 0.2
+			}
+		}
+		HM_HOR_k_all_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				compliance_growth = 0.25
+				consumer_goods_factor = -0.04
+			}
+		}
+		HM_HOR_e_root_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				political_power_factor = 0.1
+			}
+		}
+		HM_HOR_e_boot_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				experience_gain_army_factor = 0.15
+				recon_factor = 0.1
+			}
+		}
+		HM_HOR_e_rail_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.06
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_HOR_e_gun_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				production_factory_max_efficiency_factor = 0.06
+			}
+		}
+		HM_HOR_e_home_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.1
+				surrender_limit = 0.2
+				defensive_war_stability_factor = 0.2
+			}
+		}
 	}
 
 }

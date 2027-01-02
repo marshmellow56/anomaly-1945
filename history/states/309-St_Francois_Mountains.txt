@@ -6,8 +6,8 @@ state={
 	}
 
 	history={
-		owner = CGW
-		add_core_of = CGW
+		owner = ADT
+		add_core_of = ADT
 		victory_points = { 7675 1 }
 		buildings = {
 			infrastructure = 2

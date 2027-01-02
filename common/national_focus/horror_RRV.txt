@@ -1042,30 +1042,6 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 282
-						}
-					}
-					add_state_claim = 282
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 283
-						}
-					}
-					add_state_claim = 283
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 310
-						}
-					}
-					add_state_claim = 310
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 176
 						}
 					}
@@ -1094,6 +1070,30 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 206
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 282
+						}
+					}
+					add_state_claim = 282
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 283
+						}
+					}
+					add_state_claim = 283
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 310
+						}
+					}
+					add_state_claim = 310
 				}
 			}
 			custom_effect_tooltip = HM_RRV_goals_S_ND_tt
@@ -1154,39 +1154,6 @@ focus_tree = {
 						}
 					}
 				}
-				282 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				283 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				310 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
 				176 = {
 					OR = {
 						is_owned_by = ROOT
@@ -1221,6 +1188,39 @@ focus_tree = {
 					}
 				}
 				206 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				282 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				283 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				310 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

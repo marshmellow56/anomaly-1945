@@ -1,0 +1,1868 @@
+# Fundamentalist Zion overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_FZN_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = FZN
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_FZN_pol_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 1570
+	}
+
+	focus = {
+		id = HM_FZN_x3a
+		icon = GFX_focus_generic_education
+		x = 1
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_FZN_union
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = HM_FZN_x3a_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x3b
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = {
+			focus = HM_FZN_x3a
+		}
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = HM_FZN_anomalies
+				bonus = 1.0
+				uses = 1
+				category = cat_anomalous
+			}
+			add_ideas = HM_FZN_x3b_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x3c
+		icon = GFX_focus_generic_pope
+		prerequisite = {
+			focus = HM_FZN_x3a
+		}
+		x = 2
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_x3c_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x3d
+		icon = GFX_focus_generic_national_security
+		prerequisite = {
+			focus = HM_FZN_x3c
+		}
+		x = 2
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_x3d_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FZN_template_MinutemenofthePriesthood
+					}
+				}
+				set_country_flag = HM_FZN_template_MinutemenofthePriesthood
+				division_template = {
+					name = "Minutemen of the Priesthood"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+						cavalry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Minutemen of the Priesthood\" division_template = \"Minutemen of the Priesthood\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Minutemen of the Priesthood\" division_template = \"Minutemen of the Priesthood\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_m1
+		icon = GFX_focus_generic_farmland
+		x = 5
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_m1_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_m2
+		icon = GFX_focus_generic_agricultural_subsidies
+		prerequisite = {
+			focus = HM_FZN_m1
+		}
+		x = 4
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_FZN_prob2_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_FZN_prob2_idea
+					add_idea = HM_FZN_prob2b_idea
+				}
+			}
+			add_ideas = HM_FZN_m2_idea
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = HM_FZN_m3
+		icon = GFX_focus_generic_field_hostpital
+		prerequisite = {
+			focus = HM_FZN_m1
+		}
+		x = 6
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_m3_idea
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.0
+				uses = 1
+				category = support_tech
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_m4
+		icon = GFX_focus_generic_supply_line
+		prerequisite = {
+			focus = HM_FZN_m2
+		}
+		prerequisite = {
+			focus = HM_FZN_m3
+		}
+		x = 5
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_FZN_prob2_idea
+				}
+				remove_ideas = HM_FZN_prob2_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_FZN_prob2b_idea
+				}
+				remove_ideas = HM_FZN_prob2b_idea
+			}
+			add_ideas = HM_FZN_m4_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_pol_root
+		icon = GFX_focus_generic_catholic_dominion
+		x = 12
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			add_war_support = 0.06
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = HM_FZN_a1
+		icon = GFX_focus_generic_freedom_council
+		prerequisite = {
+			focus = HM_FZN_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_FZN_b1
+			focus = HM_FZN_c1
+			focus = HM_FZN_d1
+			focus = HM_FZN_e1
+		}
+		x = 8
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_FZN_take_a = yes
+			if = {
+				limit = {
+					has_idea = HM_FZN_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_FZN_prob1_idea
+					add_idea = HM_FZN_prob1b_idea
+				}
+			}
+			add_stability = 0.06
+			add_war_support = 0.04
+		}
+	}
+
+	focus = {
+		id = HM_FZN_a2
+		icon = GFX_focus_generic_population_growth
+		prerequisite = {
+			focus = HM_FZN_a1
+		}
+		x = 8
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_a2_idea
+			add_manpower = 6000
+		}
+	}
+
+	focus = {
+		id = HM_FZN_a3
+		icon = GFX_focus_generic_vatican_state
+		prerequisite = {
+			focus = HM_FZN_a2
+		}
+		x = 8
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_a3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FZN_template_ZionsCamp
+					}
+				}
+				set_country_flag = HM_FZN_template_ZionsCamp
+				division_template = {
+					name = "Zion's Camp"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						artillery_brigade = {
+							x = 2
+							y = 0
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Zion's Camp\" division_template = \"Zion's Camp\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Zion's Camp\" division_template = \"Zion's Camp\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_b1
+		icon = GFX_focus_generic_sympathetic_judges
+		prerequisite = {
+			focus = HM_FZN_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_FZN_a1
+			focus = HM_FZN_c1
+			focus = HM_FZN_d1
+			focus = HM_FZN_e1
+		}
+		x = 10
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			HM_FZN_take_b = yes
+			if = {
+				limit = {
+					has_idea = HM_FZN_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_FZN_prob1_idea
+					add_idea = HM_FZN_prob1b_idea
+				}
+			}
+			add_stability = 0.06
+		}
+	}
+
+	focus = {
+		id = HM_FZN_b2
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = {
+			focus = HM_FZN_b1
+		}
+		x = 10
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_b2_idea
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = HM_FZN_b3
+		icon = GFX_focus_generic_industrialists
+		prerequisite = {
+			focus = HM_FZN_b2
+		}
+		x = 10
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_b3_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_c1
+		icon = GFX_focus_generic_red_flags
+		prerequisite = {
+			focus = HM_FZN_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_FZN_a1
+			focus = HM_FZN_b1
+			focus = HM_FZN_d1
+			focus = HM_FZN_e1
+		}
+		x = 12
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 6
+		}
+		completion_reward = {
+			HM_FZN_take_c = yes
+			if = {
+				limit = {
+					has_idea = HM_FZN_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_FZN_prob1_idea
+					add_idea = HM_FZN_prob1b_idea
+				}
+			}
+			add_stability = 0.05
+			add_manpower = 2000
+		}
+	}
+
+	focus = {
+		id = HM_FZN_c2
+		icon = GFX_focus_generic_military_dictatorship
+		prerequisite = {
+			focus = HM_FZN_c1
+		}
+		x = 12
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_c2_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_c3
+		icon = GFX_focus_generic_workers
+		prerequisite = {
+			focus = HM_FZN_c2
+		}
+		x = 12
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_c3_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_d1
+		icon = GFX_focus_generic_spread_fascism
+		prerequisite = {
+			focus = HM_FZN_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_FZN_a1
+			focus = HM_FZN_b1
+			focus = HM_FZN_c1
+			focus = HM_FZN_e1
+		}
+		x = 14
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			HM_FZN_take_d = yes
+			if = {
+				limit = {
+					has_idea = HM_FZN_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_FZN_prob1_idea
+					add_idea = HM_FZN_prob1b_idea
+				}
+			}
+			add_war_support = 0.08
+		}
+	}
+
+	focus = {
+		id = HM_FZN_d2
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_FZN_d1
+		}
+		x = 14
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_d2_idea
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1200
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_d3
+		icon = GFX_focus_generic_fascist_troops
+		prerequisite = {
+			focus = HM_FZN_d2
+		}
+		x = 14
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_d3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FZN_template_MinutemenofthePriesthood
+					}
+				}
+				set_country_flag = HM_FZN_template_MinutemenofthePriesthood
+				division_template = {
+					name = "Minutemen of the Priesthood"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+						cavalry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Minutemen of the Priesthood\" division_template = \"Minutemen of the Priesthood\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Minutemen of the Priesthood\" division_template = \"Minutemen of the Priesthood\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_e1
+		icon = GFX_focus_generic_conference
+		prerequisite = {
+			focus = HM_FZN_pol_root
+		}
+		mutually_exclusive = {
+			focus = HM_FZN_a1
+			focus = HM_FZN_b1
+			focus = HM_FZN_c1
+			focus = HM_FZN_d1
+		}
+		x = 16
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 3
+		}
+		completion_reward = {
+			HM_FZN_take_e = yes
+			if = {
+				limit = {
+					has_idea = HM_FZN_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_FZN_prob1_idea
+					add_idea = HM_FZN_prob1b_idea
+				}
+			}
+			add_war_support = 0.05
+			add_stability = -0.03
+		}
+	}
+
+	focus = {
+		id = HM_FZN_e2
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_FZN_e1
+		}
+		x = 16
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_e2_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_e3
+		icon = GFX_focus_generic_court
+		prerequisite = {
+			focus = HM_FZN_e2
+		}
+		x = 16
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_e3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FZN_template_ZionsCamp
+					}
+				}
+				set_country_flag = HM_FZN_template_ZionsCamp
+				division_template = {
+					name = "Zion's Camp"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						artillery_brigade = {
+							x = 2
+							y = 0
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Zion's Camp\" division_template = \"Zion's Camp\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Zion's Camp\" division_template = \"Zion's Camp\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_union
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_FZN_a3
+			focus = HM_FZN_b3
+			focus = HM_FZN_c3
+			focus = HM_FZN_d3
+			focus = HM_FZN_e3
+		}
+		x = 12
+		y = 4
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_FZN_prob1_idea
+				}
+				remove_ideas = HM_FZN_prob1_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_FZN_prob1b_idea
+				}
+				remove_ideas = HM_FZN_prob1b_idea
+			}
+			add_political_power = 75
+			add_ideas = HM_FZN_union_idea
+			add_manpower = 6000
+		}
+	}
+
+	focus = {
+		id = HM_FZN_s1
+		icon = GFX_focus_generic_railroad
+		prerequisite = {
+			focus = HM_FZN_union
+		}
+		x = 12
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 60
+			}
+			add_ideas = HM_FZN_s1_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_s2
+		icon = GFX_focus_generic_mineral_prospecting
+		prerequisite = {
+			focus = HM_FZN_s1
+		}
+		x = 11
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_FZN_s2_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_s3
+		icon = GFX_focus_generic_printing_press
+		prerequisite = {
+			focus = HM_FZN_s1
+		}
+		x = 13
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_s3_idea
+			add_political_power = 40
+		}
+	}
+
+	focus = {
+		id = HM_FZN_w1
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_FZN_s2
+			focus = HM_FZN_s3
+		}
+		x = 11
+		y = 7
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = BLM
+					NOT = {
+						has_war_with = BLM
+					}
+					NOT = {
+						BLM = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = BLM
+				}
+				has_war_with = BLM
+				BLM = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = BLM
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { BLM = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = BLM ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = BLM
+					NOT = {
+						has_war_with = BLM
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BLM
+				}
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_FZN_w2
+		icon = GFX_focus_generic_provoke_border_clashes
+		prerequisite = {
+			focus = HM_FZN_s2
+			focus = HM_FZN_s3
+		}
+		x = 13
+		y = 7
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = IDG
+					NOT = {
+						has_war_with = IDG
+					}
+					NOT = {
+						IDG = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = IDG
+				}
+				has_war_with = IDG
+				IDG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = IDG
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { IDG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = IDG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = IDG
+					NOT = {
+						has_war_with = IDG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = IDG
+				}
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_FZN_reg1
+		icon = GFX_focus_generic_treaty
+		prerequisite = {
+			focus = HM_FZN_w1
+		}
+		prerequisite = {
+			focus = HM_FZN_w2
+		}
+		x = 12
+		y = 8
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
+			HM_dealt_BLM = yes # conquest lock
+			HM_dealt_IDG = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			custom_effect_tooltip = HM_FZN_claim_S_ID_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 29
+						}
+					}
+					add_state_claim = 29
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 166
+						}
+					}
+					add_state_claim = 166
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 167
+						}
+					}
+					add_state_claim = 167
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 168
+						}
+					}
+					add_state_claim = 168
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 202
+						}
+					}
+					add_state_claim = 202
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 291
+						}
+					}
+					add_state_claim = 291
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 292
+						}
+					}
+					add_state_claim = 292
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 293
+						}
+					}
+					add_state_claim = 293
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 294
+						}
+					}
+					add_state_claim = 294
+				}
+			}
+			custom_effect_tooltip = HM_FZN_goals_S_ID_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						any_owned_state = {
+							HM_region_s_id = yes
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_FZN_reg2
+		icon = GFX_focus_generic_annex_country_2
+		prerequisite = {
+			focus = HM_FZN_reg1
+		}
+		x = 12
+		y = 9
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_s_id = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_FZN_need_S_ID_tt
+				29 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				166 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				167 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				168 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				202 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				291 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				292 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				293 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				294 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_open_breakthrough_state = yes
+			custom_effect_tooltip = HM_FZN_core_S_ID_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = {
+							HM_region_s_id = yes
+						}
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						HM_region_s_id = yes
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+					add_core_of = ROOT
+				}
+			}
+			add_stability = 0.08
+			add_political_power = 100
+			add_manpower = 8000
+		}
+	}
+
+	focus = {
+		id = HM_FZN_own
+		icon = GFX_focus_generic_league_of_nations
+		prerequisite = {
+			focus = HM_FZN_reg2
+		}
+		x = 12
+		y = 10
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_FZN_av_human_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_free_hand_tt
+			hidden_effect = {
+				HM_take_free_hand = yes
+			}
+			add_political_power = 100
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_FZN_n1
+		icon = GFX_focus_generic_phone
+		x = 19
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_n1_idea
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_FZN_n2
+		icon = GFX_focus_generic_radio_communication
+		prerequisite = {
+			focus = HM_FZN_n1
+		}
+		x = 18
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = radar_station
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = radar_station
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_FZN_n2_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_n3
+		icon = GFX_focus_generic_cryptologic_bomb
+		prerequisite = {
+			focus = HM_FZN_n2
+		}
+		x = 19
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_n3_idea
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = HM_FZN_n4
+		icon = GFX_focus_generic_military_academy
+		prerequisite = {
+			focus = HM_FZN_n3
+		}
+		x = 18
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_n4_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x1a
+		icon = GFX_focus_generic_home_defense
+		x = 22
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_x1a_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_FZN_x1a
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_FZN_x1a
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x1b
+		icon = GFX_focus_generic_women_in_military
+		prerequisite = {
+			focus = HM_FZN_x1a
+		}
+		x = 21
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_x1b_idea
+			add_manpower = 3000
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x1c
+		icon = GFX_focus_generic_mine_warfare
+		prerequisite = {
+			focus = HM_FZN_x1a
+		}
+		x = 23
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_x1c_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x1d
+		icon = GFX_focus_generic_soldier_salute
+		prerequisite = {
+			focus = HM_FZN_x1b
+		}
+		prerequisite = {
+			focus = HM_FZN_x1c
+		}
+		x = 22
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FZN_template_ZionsCamp
+					}
+				}
+				set_country_flag = HM_FZN_template_ZionsCamp
+				division_template = {
+					name = "Zion's Camp"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						artillery_brigade = {
+							x = 2
+							y = 0
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Zion's Camp\" division_template = \"Zion's Camp\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Zion's Camp\" division_template = \"Zion's Camp\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_FZN_x1d_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x2a
+		icon = GFX_focus_generic_horse_studs
+		prerequisite = {
+			focus = HM_FZN_x1d
+		}
+		x = 22
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_x2a_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x2b
+		icon = GFX_focus_generic_hydroelectric_energy
+		prerequisite = {
+			focus = HM_FZN_x2a
+		}
+		x = 22
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_FZN_x2b_idea
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x2c
+		icon = GFX_focus_generic_industry_2
+		prerequisite = {
+			focus = HM_FZN_x2b
+		}
+		x = 23
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 100
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FZN_x2d
+		icon = GFX_focus_generic_battleship_guns
+		prerequisite = {
+			focus = HM_FZN_x2b
+		}
+		x = 21
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FZN_x2d_idea
+		}
+	}
+
+}
+

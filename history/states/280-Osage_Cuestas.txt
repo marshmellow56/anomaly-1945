@@ -7,12 +7,15 @@ state={
 	}
 
 	history={
-		owner = ROW
-		add_core_of = ROW
+		owner = KSG
+		add_core_of = KSG
 		victory_points = { 5906 5 }
 		victory_points = { 1641 2 }
 		victory_points = { 4807 1 }
 		buildings = {
+			air_base = 1
+			arms_factory = 1
+			industrial_complex = 1
 			infrastructure = 2
 		}
 	}

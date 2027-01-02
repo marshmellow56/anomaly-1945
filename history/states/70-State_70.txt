@@ -8,19 +8,19 @@ state={
 	history={
 		owner = ROW
 		add_core_of = ROW
-		victory_points = { 4470 10 }
+		victory_points = { 1439 5 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
-			arms_factory = 1
+			industrial_complex = 3
+			arms_factory = 3
 			air_base = 1
 		}
 	}
 
 	provinces={
-		656 1439 1807 2121 4470 5352 5685 5966 7691 7790 
+		656 1439 1807 2121 5352 5685 5966 7790 
 	}
-	manpower=420000
+	manpower=180000
 	state_category=city
 	buildings_max_level_factor=1.000
 }

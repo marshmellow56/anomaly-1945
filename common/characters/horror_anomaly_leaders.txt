@@ -45,6 +45,21 @@ characters = {
 			id = -1
 		}
 	}
+	HM_BEA_leader = {
+		name = HM_BEA_leader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_BEA_leader
+				small = GFX_portrait_HM_BEA_leader_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
 	HM_BFT_leader = {
 		name = HM_BFT_leader
 		portraits = {
@@ -90,12 +105,12 @@ characters = {
 			id = -1
 		}
 	}
-	HM_BNZ_leader = {
-		name = HM_BNZ_leader
+	HM_BSH_leader = {
+		name = HM_BSH_leader
 		portraits = {
 			civilian = {
-				large = GFX_portrait_HM_BNZ_leader
-				small = GFX_portrait_HM_BNZ_leader_small
+				large = GFX_portrait_HM_BSH_leader
+				small = GFX_portrait_HM_BSH_leader_small
 			}
 		}
 		country_leader = {
@@ -270,6 +285,51 @@ characters = {
 			id = -1
 		}
 	}
+	HM_ICM_leader = {
+		name = HM_ICM_leader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_ICM_leader
+				small = GFX_portrait_HM_ICM_leader_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+	HM_IDR_leader = {
+		name = HM_IDR_leader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_IDR_leader
+				small = GFX_portrait_HM_IDR_leader_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+	HM_JBP_leader = {
+		name = HM_JBP_leader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_JBP_leader
+				small = GFX_portrait_HM_JBP_leader_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
 	HM_LLO_leader = {
 		name = HM_LLO_leader
 		portraits = {
@@ -345,6 +405,21 @@ characters = {
 			id = -1
 		}
 	}
+	HM_MUM_leader = {
+		name = HM_MUM_leader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_MUM_leader
+				small = GFX_portrait_HM_MUM_leader_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
 	HM_NDW_leader = {
 		name = HM_NDW_leader
 		portraits = {
@@ -366,6 +441,36 @@ characters = {
 			civilian = {
 				large = GFX_portrait_HM_NGD_leader
 				small = GFX_portrait_HM_NGD_leader_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+	HM_NIN_leader = {
+		name = HM_NIN_leader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_NIN_leader
+				small = GFX_portrait_HM_NIN_leader_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+	HM_NIX_leader = {
+		name = HM_NIX_leader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_NIX_leader
+				small = GFX_portrait_HM_NIX_leader_small
 			}
 		}
 		country_leader = {
@@ -450,6 +555,21 @@ characters = {
 			id = -1
 		}
 	}
+	HM_SHK_leader = {
+		name = HM_SHK_leader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_SHK_leader
+				small = GFX_portrait_HM_SHK_leader_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
 	HM_SKA_leader = {
 		name = HM_SKA_leader
 		portraits = {
@@ -486,6 +606,21 @@ characters = {
 			civilian = {
 				large = GFX_portrait_HM_SLP_leader
 				small = GFX_portrait_HM_SLP_leader_small
+			}
+		}
+		country_leader = {
+			ideology = anomalous_rule
+			traits = { }
+			expire = "1975.1.1.1"
+			id = -1
+		}
+	}
+	HM_SPI_leader = {
+		name = HM_SPI_leader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HM_SPI_leader
+				small = GFX_portrait_HM_SPI_leader_small
 			}
 		}
 		country_leader = {

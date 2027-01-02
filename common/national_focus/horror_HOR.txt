@@ -281,6 +281,14 @@ focus_tree = {
 			if = {
 				limit = {
 					NOT = {
+						owns_state = 320
+					}
+				}
+				add_state_claim = 320
+			}
+			if = {
+				limit = {
+					NOT = {
 						owns_state = 152
 					}
 				}
@@ -312,7 +320,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_HOR_ks_claim
 		}
-		x = 5
+		x = 4
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -375,12 +383,80 @@ focus_tree = {
 	}
 
 	focus = {
+		id = HM_HOR_ks_KSG
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_HOR_ks_claim
+		}
+		x = 6
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			country_exists = KSG
+			NOT = {
+				has_war_with = KSG
+			}
+			NOT = {
+				KSG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = KSG
+				}
+				has_war_with = KSG
+				KSG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = KSG
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { KSG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = KSG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = KSG
+					NOT = {
+						has_war_with = KSG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = KSG
+				}
+			}
+		}
+	}
+
+	focus = {
 		id = HM_HOR_ks_PHR
 		icon = GFX_focus_generic_army_attack
 		prerequisite = {
 			focus = HM_HOR_ks_claim
 		}
-		x = 7
+		x = 8
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -482,6 +558,7 @@ focus_tree = {
 								state = 279
 								state = 280
 								state = 281
+								state = 320
 								state = 152
 								state = 137
 								state = 155
@@ -501,6 +578,7 @@ focus_tree = {
 		icon = GFX_focus_generic_annex_country
 		prerequisite = {
 			focus = HM_HOR_ks_ROW
+			focus = HM_HOR_ks_KSG
 			focus = HM_HOR_ks_PHR
 		}
 		prerequisite = {
@@ -513,6 +591,7 @@ focus_tree = {
 		available_if_capitulated = yes
 		available = {
 			if = { limit = { has_completed_focus = HM_HOR_ks_ROW } HM_dealt_ROW = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_HOR_ks_KSG } HM_dealt_KSG = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_HOR_ks_PHR } HM_dealt_PHR = yes } # conquest lock
 			HM_dealt_by_HOR_ks_offer = yes # conquest lock
 			custom_trigger_tooltip = {
@@ -561,6 +640,14 @@ focus_tree = {
 						}
 					}
 				}
+				320 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
 				152 = {
 					OR = {
 						is_owned_by = ROOT
@@ -586,6 +673,7 @@ focus_tree = {
 							state = 279
 							state = 280
 							state = 281
+							state = 320
 							state = 152
 							state = 137
 							state = 155
@@ -628,6 +716,12 @@ focus_tree = {
 					owns_state = 281
 				}
 				add_state_core = 281
+			}
+			if = {
+				limit = {
+					owns_state = 320
+				}
+				add_state_core = 320
 			}
 			if = {
 				limit = {
@@ -706,6 +800,14 @@ focus_tree = {
 						}
 					}
 				}
+				320 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
 				113 = {
 					OR = {
 						is_owned_by = ROOT
@@ -754,6 +856,7 @@ focus_tree = {
 							state = 279
 							state = 280
 							state = 281
+							state = 320
 							state = 113
 							state = 275
 							state = 276
@@ -797,6 +900,12 @@ focus_tree = {
 					owns_state = 281
 				}
 				add_state_core = 281
+			}
+			if = {
+				limit = {
+					owns_state = 320
+				}
+				add_state_core = 320
 			}
 			if = {
 				limit = {
@@ -1969,6 +2078,1212 @@ focus_tree = {
 					ROOT = {
 						has_full_control_of_state = PREV
 					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_HOR_s_root
+		icon = GFX_focus_generic_conspiracy
+		x = 23
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_political_power = 60
+			add_ideas = HM_HOR_s_root_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_s_cabin
+		icon = GFX_focus_generic_education
+		prerequisite = {
+			focus = HM_HOR_s_root
+		}
+		x = 21
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = HM_HOR_s_cabin_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_s_fiddle
+		icon = GFX_focus_generic_happy_cheer
+		prerequisite = {
+			focus = HM_HOR_s_root
+		}
+		x = 25
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_HOR_s_fiddle_idea
+			add_tech_bonus = {
+				name = HM_HOR_research
+				bonus = 0.5
+				uses = 1
+				category = cat_anomalous
+			}
+		}
+	}
+
+	focus = {
+		id = HM_HOR_s_court
+		icon = GFX_focus_generic_court
+		prerequisite = {
+			focus = HM_HOR_s_cabin
+		}
+		prerequisite = {
+			focus = HM_HOR_s_fiddle
+		}
+		x = 23
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_HOR_s_court_idea
+			add_political_power = 50
+			add_tech_bonus = {
+				name = HM_HOR_research
+				bonus = 0.5
+				uses = 2
+				category = cat_anomalous
+			}
+		}
+	}
+
+	focus = {
+		id = HM_HOR_s_verse
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_HOR_s_court
+		}
+		x = 23
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = HM_HOR_s_verse_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_p_root
+		icon = GFX_focus_generic_radio_communication
+		x = 29
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_HOR_p_root_idea
+			add_political_power = 40
+		}
+	}
+
+	focus = {
+		id = HM_HOR_p_child
+		icon = GFX_focus_generic_public_meetings
+		prerequisite = {
+			focus = HM_HOR_p_root
+		}
+		x = 27
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_HOR_p_child_idea
+			add_manpower = 5000
+		}
+	}
+
+	focus = {
+		id = HM_HOR_p_march
+		icon = GFX_focus_generic_soldier_salute
+		prerequisite = {
+			focus = HM_HOR_p_root
+		}
+		x = 31
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_HOR_p_march_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_HOR_template_ContentedInfantry
+					}
+				}
+				set_country_flag = HM_HOR_template_ContentedInfantry
+				division_template = {
+					name = "Contented Infantry"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Contented Infantry\" division_template = \"Contented Infantry\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_HOR_p_enemy
+		icon = GFX_focus_generic_subjugation
+		prerequisite = {
+			focus = HM_HOR_p_child
+		}
+		prerequisite = {
+			focus = HM_HOR_p_march
+		}
+		x = 29
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_HOR_p_enemy_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_HOR_template_ContentedInfantry
+					}
+				}
+				set_country_flag = HM_HOR_template_ContentedInfantry
+				division_template = {
+					name = "Contented Infantry"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Contented Infantry\" division_template = \"Contented Infantry\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_HOR_p_far
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_HOR_p_enemy
+		}
+		x = 29
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_HOR_p_far_idea
+			add_manpower = 8000
+		}
+	}
+
+	focus = {
+		id = HM_HOR_g_root
+		icon = GFX_focus_generic_farmland
+		x = 35
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_HOR_g_root_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_g_sod
+		icon = GFX_focus_generic_defensive_reorganization
+		prerequisite = {
+			focus = HM_HOR_g_root
+		}
+		x = 33
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_HOR_g_sod_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_g_well
+		icon = GFX_focus_generic_energy
+		prerequisite = {
+			focus = HM_HOR_g_root
+		}
+		x = 37
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_HOR_g_well_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_g_oil
+		icon = GFX_focus_generic_resource_extraction
+		prerequisite = {
+			focus = HM_HOR_g_sod
+		}
+		prerequisite = {
+			focus = HM_HOR_g_well
+		}
+		x = 35
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_HOR_g_oil_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_HOR_g_dust
+		icon = GFX_focus_generic_nighttime_bombing
+		prerequisite = {
+			focus = HM_HOR_g_oil
+		}
+		x = 35
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_HOR_g_dust_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_HOR_a_root
+		icon = GFX_focus_generic_sheep
+		x = 41
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_HOR_h_endless
+		}
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			HM_get_creatures = yes
+			add_war_support = 0.04
+		}
+	}
+
+	focus = {
+		id = HM_HOR_a_ante
+		icon = GFX_focus_generic_horse_studs
+		prerequisite = {
+			focus = HM_HOR_a_root
+		}
+		x = 39
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			HM_get_fast = yes
+			add_ideas = HM_HOR_a_ante_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_a_bone
+		icon = GFX_focus_generic_mineral_prospecting
+		prerequisite = {
+			focus = HM_HOR_a_root
+		}
+		x = 43
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			HM_get_aquatic = yes
+			add_ideas = HM_HOR_a_bone_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_a_bull
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_HOR_a_ante
+		}
+		prerequisite = {
+			focus = HM_HOR_a_bone
+		}
+		x = 41
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			HM_get_large = yes
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_HOR_template_TheBigBulls
+					}
+				}
+				set_country_flag = HM_HOR_template_TheBigBulls
+				division_template = {
+					name = "The Big Bulls"
+					regiments = {
+						fast_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 4
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 3
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 4
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Big Bulls\" division_template = \"The Big Bulls\" start_experience_factor = 0.7"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_HOR_a_bull_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_a_sky
+		icon = GFX_focus_generic_swooping_falcon
+		prerequisite = {
+			focus = HM_HOR_a_bull
+		}
+		x = 41
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			HM_get_aerial = yes
+			add_ideas = HM_HOR_a_sky_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_k_root
+		icon = GFX_focus_generic_home_defense
+		x = 47
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_political_power = 40
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HM_HOR_k_all
+		icon = GFX_focus_generic_public_meetings
+		prerequisite = {
+			focus = HM_HOR_k_DKG
+			focus = HM_HOR_k_WCH
+		}
+		x = 47
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		available = { # conquest lock
+			if = { limit = { has_completed_focus = HM_HOR_k_DKG } HM_dealt_DKG = yes } # conquest lock
+			if = { limit = { has_completed_focus = HM_HOR_k_WCH } HM_dealt_WCH = yes } # conquest lock
+		} # conquest lock
+		completion_reward = {
+			add_ideas = HM_HOR_k_all_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_manpower = 6000
+		}
+	}
+
+	focus = {
+		id = HM_HOR_e_root
+		icon = GFX_focus_generic_freedom_council
+		x = 53
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			add_ideas = HM_HOR_e_root_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_e_boot
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_HOR_e_root
+		}
+		x = 51
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_HOR_template_HerdRiders
+					}
+				}
+				set_country_flag = HM_HOR_template_HerdRiders
+				division_template = {
+					name = "Herd Riders"
+					regiments = {
+						fast_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Herd Riders\" division_template = \"Herd Riders\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_HOR_e_boot_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_e_rail
+		icon = GFX_focus_generic_railroad
+		prerequisite = {
+			focus = HM_HOR_e_root
+		}
+		x = 55
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_HOR_e_rail_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_e_gun
+		icon = GFX_focus_generic_strike_at_democracy2
+		prerequisite = {
+			focus = HM_HOR_e_boot
+		}
+		prerequisite = {
+			focus = HM_HOR_e_rail
+		}
+		x = 53
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_HOR_e_gun_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_e_home
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_HOR_e_gun
+		}
+		x = 53
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 12
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_HOR_template_HerdRiders
+					}
+				}
+				set_country_flag = HM_HOR_template_HerdRiders
+				division_template = {
+					name = "Herd Riders"
+					regiments = {
+						fast_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = { # fewer
+					division = "name = \"1st Herd Riders\" division_template = \"Herd Riders\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Herd Riders\" division_template = \"Herd Riders\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_HOR_template_TheBigBulls
+					}
+				}
+				set_country_flag = HM_HOR_template_TheBigBulls
+				division_template = {
+					name = "The Big Bulls"
+					regiments = {
+						fast_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						fast_anomalous_creature = {
+							x = 0
+							y = 4
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 3
+						}
+						fast_anomalous_creature = {
+							x = 1
+							y = 4
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+						engineer = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_HOR_template_ContentedInfantry
+					}
+				}
+				set_country_flag = HM_HOR_template_ContentedInfantry
+				division_template = {
+					name = "Contented Infantry"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 0
+							y = 3
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+			}
+			add_ideas = HM_HOR_e_home_idea
+		}
+	}
+
+	focus = {
+		id = HM_HOR_k_DKG
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_HOR_k_root
+		}
+		x = 45
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			country_exists = DKG
+			NOT = {
+				has_war_with = DKG
+			}
+			NOT = {
+				DKG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = DKG
+				}
+				has_war_with = DKG
+				DKG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = DKG
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { DKG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = DKG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = DKG
+					NOT = {
+						has_war_with = DKG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = DKG
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_HOR_k_WCH
+		icon = GFX_focus_generic_provoke_border_clashes
+		prerequisite = {
+			focus = HM_HOR_k_root
+		}
+		x = 49
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			country_exists = WCH
+			NOT = {
+				has_war_with = WCH
+			}
+			NOT = {
+				WCH = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = WCH
+				}
+				has_war_with = WCH
+				WCH = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = WCH
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { WCH = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = WCH ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = WCH
+					NOT = {
+						has_war_with = WCH
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = WCH
 				}
 			}
 		}

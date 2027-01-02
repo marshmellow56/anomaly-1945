@@ -1,0 +1,1458 @@
+# The Minnesota Iceman overhaul. Built by kit/build_kit.py
+focus_tree = {
+	id = HM_ICM_main_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = ICM
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = HM_ICM_pol_root
+	}
+
+	continuous_focus_position = {
+		x = 50
+		y = 1830
+	}
+
+	focus = {
+		id = HM_ICM_m1
+		icon = GFX_focus_generic_heavy_tank
+		x = 0
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = { add_doctrine_cost_reduction = { name = HM_doc_creature_walls cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_walls bonus = 0.25 days = 365 sub_doctrine = creature_walls }
+			add_ideas = HM_ICM_m1_idea
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HM_ICM_m2
+		icon = GFX_focus_generic_field_hostpital
+		prerequisite = {
+			focus = HM_ICM_m1
+		}
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_ICM_prob2_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_ICM_prob2_idea
+					add_idea = HM_ICM_prob2b_idea
+				}
+			}
+			add_ideas = HM_ICM_m2_idea
+		}
+	}
+
+	focus = {
+		id = HM_ICM_m3
+		icon = GFX_focus_generic_fortify_finland
+		prerequisite = {
+			focus = HM_ICM_m1
+		}
+		x = 2
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_ICM_m3
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_ICM_m3
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_ICM_m3
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_ICM_m3
+				}
+			}
+			add_ideas = HM_ICM_m3_idea
+		}
+	}
+
+	focus = {
+		id = HM_ICM_m4
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = {
+			focus = HM_ICM_m2
+		}
+		x = 0
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = { add_doctrine_cost_reduction = { name = HM_doc_creature_rams cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_rams bonus = 0.25 days = 365 sub_doctrine = creature_rams }
+			if = {
+				limit = {
+					has_idea = HM_ICM_prob2_idea
+				}
+				remove_ideas = HM_ICM_prob2_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_ICM_prob2b_idea
+				}
+				remove_ideas = HM_ICM_prob2b_idea
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ICM_template_CarnivalHands
+					}
+				}
+				set_country_flag = HM_ICM_template_CarnivalHands
+				division_template = {
+					name = "Carnival Hands"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Carnival Hands\" division_template = \"Carnival Hands\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ICM_template_TheThawed
+					}
+				}
+				set_country_flag = HM_ICM_template_TheThawed
+				division_template = {
+					name = "The Thawed"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+			}
+			add_ideas = HM_ICM_m4_idea
+		}
+	}
+
+	focus = {
+		id = HM_ICM_pol_root
+		icon = GFX_focus_generic_winter_warfare
+		x = 5
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ICM_template_TheThawed
+					}
+				}
+				set_country_flag = HM_ICM_template_TheThawed
+				division_template = {
+					name = "The Thawed"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Thawed\" division_template = \"The Thawed\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_ICM_s1
+		icon = GFX_focus_generic_nighttime_bombing
+		prerequisite = {
+			focus = HM_ICM_pol_root
+		}
+		x = 5
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ICM_s1_idea
+		}
+	}
+
+	focus = {
+		id = HM_ICM_s2
+		icon = GFX_focus_generic_farmland
+		prerequisite = {
+			focus = HM_ICM_s1
+		}
+		x = 5
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ICM_s2_idea
+			add_manpower = 5000
+		}
+	}
+
+	focus = {
+		id = HM_ICM_a1
+		icon = GFX_focus_generic_subjugation
+		prerequisite = {
+			focus = HM_ICM_s2
+		}
+		mutually_exclusive = {
+			focus = HM_ICM_b1
+		}
+		x = 4
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 30
+		}
+		completion_reward = {
+			HM_ICM_take_a = yes
+			if = {
+				limit = {
+					has_idea = HM_ICM_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_ICM_prob1_idea
+					add_idea = HM_ICM_prob1b_idea
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ICM_template_TheThawed
+					}
+				}
+				set_country_flag = HM_ICM_template_TheThawed
+				division_template = {
+					name = "The Thawed"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+		}
+	}
+
+	focus = {
+		id = HM_ICM_a2
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_ICM_a1
+		}
+		x = 4
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ICM_a2_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ICM_template_TheThawed
+					}
+				}
+				set_country_flag = HM_ICM_template_TheThawed
+				division_template = {
+					name = "The Thawed"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Thawed\" division_template = \"The Thawed\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ICM_a4
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_ICM_a2
+		}
+		x = 4
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ICM_a4_idea
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HM_ICM_a3
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_ICM_a4
+		}
+		x = 4
+		y = 6
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ICM_a3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ICM_template_TheThawed
+					}
+				}
+				set_country_flag = HM_ICM_template_TheThawed
+				division_template = {
+					name = "The Thawed"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Thawed\" division_template = \"The Thawed\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ICM_b1
+		icon = GFX_focus_generic_battleship_guns
+		prerequisite = {
+			focus = HM_ICM_s2
+		}
+		mutually_exclusive = {
+			focus = HM_ICM_a1
+		}
+		x = 6
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 30
+		}
+		completion_reward = {
+			HM_ICM_take_b = yes
+			if = {
+				limit = {
+					has_idea = HM_ICM_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_ICM_prob1_idea
+					add_idea = HM_ICM_prob1b_idea
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ICM_template_CarnivalHands
+					}
+				}
+				set_country_flag = HM_ICM_template_CarnivalHands
+				division_template = {
+					name = "Carnival Hands"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+		}
+	}
+
+	focus = {
+		id = HM_ICM_b2
+		icon = GFX_focus_generic_happy_cheer
+		prerequisite = {
+			focus = HM_ICM_b1
+		}
+		x = 6
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ICM_b2_idea
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = HM_ICM_b4
+		icon = GFX_focus_generic_motor_cycle
+		prerequisite = {
+			focus = HM_ICM_b2
+		}
+		x = 6
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = { add_doctrine_cost_reduction = { name = HM_doc_creature_running_hunt cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_running_hunt bonus = 0.25 days = 365 sub_doctrine = creature_running_hunt }
+			add_ideas = HM_ICM_b4_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ICM_template_TheThawed
+					}
+				}
+				set_country_flag = HM_ICM_template_TheThawed
+				division_template = {
+					name = "The Thawed"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st The Thawed\" division_template = \"The Thawed\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ICM_b3
+		icon = GFX_focus_generic_printing_press
+		prerequisite = {
+			focus = HM_ICM_b4
+		}
+		x = 6
+		y = 6
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ICM_b3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ICM_template_CarnivalHands
+					}
+				}
+				set_country_flag = HM_ICM_template_CarnivalHands
+				division_template = {
+					name = "Carnival Hands"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Carnival Hands\" division_template = \"Carnival Hands\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			add_tech_bonus = {
+				name = HM_ICM_anomalies
+				bonus = 1.0
+				uses = 1
+				category = cat_anomalous
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ICM_union
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_ICM_a3
+			focus = HM_ICM_b3
+		}
+		x = 5
+		y = 7
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = HM_ICM_prob1_idea
+				}
+				remove_ideas = HM_ICM_prob1_idea
+			}
+			if = {
+				limit = {
+					has_idea = HM_ICM_prob1b_idea
+				}
+				remove_ideas = HM_ICM_prob1b_idea
+			}
+			add_political_power = 75
+			add_ideas = HM_ICM_union_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ICM_template_TheThawed
+					}
+				}
+				set_country_flag = HM_ICM_template_TheThawed
+				division_template = {
+					name = "The Thawed"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			add_manpower = 1000
+			army_experience = 5
+		}
+	}
+
+	focus = {
+		id = HM_ICM_s3
+		icon = GFX_focus_generic_industry_1
+		prerequisite = {
+			focus = HM_ICM_union
+		}
+		x = 5
+		y = 8
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_ICM_s3_idea
+		}
+	}
+
+	focus = {
+		id = HM_ICM_w1
+		icon = GFX_focus_generic_provoke_border_clashes
+		prerequisite = {
+			focus = HM_ICM_s3
+		}
+		x = 5
+		y = 9
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_conquest_ready = yes # conquest lock
+			OR = {
+				AND = {
+					country_exists = MNG
+					NOT = {
+						has_war_with = MNG
+					}
+					NOT = {
+						MNG = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = MNG
+				}
+				has_war_with = MNG
+				MNG = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		will_lead_to_war_with = MNG
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+			modifier = { # alliance check
+				factor = 0
+				is_major = no
+				is_in_faction = no
+				OR = { MNG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = MNG ratio < 0.5 } }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = MNG
+					NOT = {
+						has_war_with = MNG
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = MNG
+				}
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = HM_ICM_reg1
+		icon = GFX_goal_generic_major_war
+		prerequisite = {
+			focus = HM_ICM_w1
+		}
+		x = 5
+		y = 10
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
+			HM_dealt_MNG = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			custom_effect_tooltip = HM_ICM_claim_S_MN_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 32
+						}
+					}
+					add_state_claim = 32
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 178
+						}
+					}
+					add_state_claim = 178
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 295
+						}
+					}
+					add_state_claim = 295
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 296
+						}
+					}
+					add_state_claim = 296
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 297
+						}
+					}
+					add_state_claim = 297
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 318
+						}
+					}
+					add_state_claim = 318
+				}
+			}
+			custom_effect_tooltip = HM_ICM_goals_S_MN_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						any_owned_state = {
+							HM_region_s_mn = yes
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_ICM_reg2
+		icon = GFX_focus_generic_annex_country_2
+		prerequisite = {
+			focus = HM_ICM_reg1
+		}
+		x = 5
+		y = 11
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_s_mn = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_ICM_need_S_MN_tt
+				32 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				178 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				295 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				296 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				297 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				318 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			HM_open_breakthrough_state = yes
+			custom_effect_tooltip = HM_ICM_core_S_MN_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = {
+							HM_region_s_mn = yes
+						}
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						HM_region_s_mn = yes
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+					add_core_of = ROOT
+				}
+			}
+			add_stability = 0.08
+			add_political_power = 100
+			add_manpower = 8000
+		}
+	}
+
+	focus = {
+		id = HM_ICM_own
+		icon = GFX_focus_generic_league_of_nations
+		prerequisite = {
+			focus = HM_ICM_reg2
+		}
+		x = 5
+		y = 12
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_ICM_av_human_tt
+				is_ai = no
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = HM_free_hand_tt
+			hidden_effect = {
+				HM_take_free_hand = yes
+			}
+			add_political_power = 100
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_ICM_n1
+		icon = GFX_focus_generic_workers
+		x = 9
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_ICM_n1_idea
+		}
+	}
+
+	focus = {
+		id = HM_ICM_n2
+		icon = GFX_focus_generic_university_1
+		prerequisite = {
+			focus = HM_ICM_n1
+		}
+		x = 8
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_tech_bonus = {
+				name = HM_ICM_research
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ICM_n3
+		icon = GFX_focus_generic_military_industry
+		prerequisite = {
+			focus = HM_ICM_n2
+		}
+		x = 9
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = { add_doctrine_cost_reduction = { name = HM_doc_creature_terror cost_reduction = 0.5 uses = 1 category = land_doctrine } add_mastery_bonus = { name = HM_doc_creature_terror bonus = 0.25 days = 365 sub_doctrine = creature_terror }
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_ICM_n3_idea
+		}
+	}
+
+	focus = {
+		id = HM_ICM_n4
+		icon = GFX_focus_generic_industry_3
+		prerequisite = {
+			focus = HM_ICM_n3
+		}
+		x = 8
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_ICM_n4_idea
+		}
+	}
+
+}
+

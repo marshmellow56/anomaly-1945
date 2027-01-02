@@ -42,11 +42,30 @@ if = {
 		}
 	}
 }
-add_manpower = 8000
+add_manpower = 24000
 add_equipment_to_stockpile = {
 	type = infantry_equipment_0
-	amount = 200
+	amount = 900
 	producer = FZN
 }
 # <<< horror start setup
 add_ideas = limited_conscription # start law
+
+# >>> horror FZN people and politics
+set_politics = {
+	ruling_party = fundamentalist
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	fundamentalist = 71
+	fascism = 12
+	conservative = 8
+	democratic_socialist = 7
+	anomalous = 2
+}
+
+add_ideas = { HM_FZN_prob1_idea HM_FZN_prob2_idea }
+# <<< horror FZN people and politics

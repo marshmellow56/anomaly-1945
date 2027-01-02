@@ -21,9 +21,107 @@ focus_tree = {
 	}
 
 	focus = {
+		id = HM_BKF_x4a
+		icon = GFX_focus_generic_befriend_mapuche
+		x = 1
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_BKF_union
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BKF_x4a_idea
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x4b
+		icon = GFX_focus_generic_education
+		prerequisite = {
+			focus = HM_BKF_x4a
+		}
+		x = 1
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = HM_BKF_x4b_idea
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x4c
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_BKF_x4b
+		}
+		x = 2
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = HM_BKF_anomalies
+				bonus = 1.0
+				uses = 1
+				category = cat_anomalous
+			}
+			add_ideas = HM_BKF_x4c_idea
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x4d
+		icon = GFX_focus_generic_swooping_falcon
+		prerequisite = {
+			focus = HM_BKF_x4b
+		}
+		x = 0
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BKF_x4d_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = anti_air_building
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
 		id = HM_BKF_pol_root
 		icon = GFX_focus_generic_freedom_council
-		x = 4
+		x = 8
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -43,7 +141,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_pol_root
 		}
-		x = 3
+		x = 7
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -73,7 +171,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_pol_root
 		}
-		x = 5
+		x = 9
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -107,7 +205,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_s2
 		}
-		x = 4
+		x = 8
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -133,7 +231,7 @@ focus_tree = {
 			focus = HM_BKF_d1
 			focus = HM_BKF_e1
 		}
-		x = 0
+		x = 4
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -158,11 +256,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_BKF_a2
-		icon = GFX_focus_generic_conference
+		icon = GFX_focus_generic_military_dictatorship
 		prerequisite = {
 			focus = HM_BKF_a1
 		}
-		x = 0
+		x = 4
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -178,11 +276,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_BKF_a3
-		icon = GFX_focus_generic_court
+		icon = GFX_focus_generic_the_giant_wakes
 		prerequisite = {
 			focus = HM_BKF_a2
 		}
-		x = 0
+		x = 4
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -262,7 +360,7 @@ focus_tree = {
 			focus = HM_BKF_d1
 			focus = HM_BKF_e1
 		}
-		x = 2
+		x = 6
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -292,7 +390,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_b1
 		}
-		x = 2
+		x = 6
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -308,11 +406,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_BKF_b3
-		icon = GFX_focus_generic_treaty
+		icon = GFX_focus_generic_freedom_council
 		prerequisite = {
 			focus = HM_BKF_b2
 		}
-		x = 2
+		x = 6
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -396,7 +494,7 @@ focus_tree = {
 			focus = HM_BKF_d1
 			focus = HM_BKF_e1
 		}
-		x = 4
+		x = 8
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -422,11 +520,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_BKF_c2
-		icon = GFX_focus_generic_military_dictatorship
+		icon = GFX_focus_generic_court
 		prerequisite = {
 			focus = HM_BKF_c1
 		}
-		x = 4
+		x = 8
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -473,7 +571,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_c2
 		}
-		x = 4
+		x = 8
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -509,7 +607,7 @@ focus_tree = {
 			focus = HM_BKF_c1
 			focus = HM_BKF_e1
 		}
-		x = 6
+		x = 10
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -535,11 +633,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_BKF_d2
-		icon = GFX_focus_generic_military_academy
+		icon = GFX_focus_generic_treaty
 		prerequisite = {
 			focus = HM_BKF_d1
 		}
-		x = 6
+		x = 10
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -555,11 +653,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_BKF_d3
-		icon = GFX_focus_generic_home_defense
+		icon = GFX_focus_generic_military_dictatorship
 		prerequisite = {
 			focus = HM_BKF_d2
 		}
-		x = 6
+		x = 10
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -629,7 +727,7 @@ focus_tree = {
 
 	focus = {
 		id = HM_BKF_e1
-		icon = GFX_focus_generic_whispers
+		icon = GFX_focus_generic_conference
 		prerequisite = {
 			focus = HM_BKF_s3
 		}
@@ -639,7 +737,7 @@ focus_tree = {
 			focus = HM_BKF_c1
 			focus = HM_BKF_d1
 		}
-		x = 8
+		x = 12
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -669,7 +767,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_e1
 		}
-		x = 8
+		x = 12
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -689,7 +787,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_e2
 		}
-		x = 8
+		x = 12
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -767,7 +865,7 @@ focus_tree = {
 			focus = HM_BKF_d3
 			focus = HM_BKF_e3
 		}
-		x = 4
+		x = 8
 		y = 6
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -796,11 +894,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_BKF_w1
-		icon = GFX_focus_generic_total_war
+		icon = GFX_focus_generic_mass_production
 		prerequisite = {
 			focus = HM_BKF_union
 		}
-		x = 4
+		x = 8
 		y = 7
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -877,7 +975,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_w1
 		}
-		x = 4
+		x = 8
 		y = 8
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -907,38 +1005,6 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 31
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 265
-						}
-					}
-					add_state_claim = 265
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 266
-						}
-					}
-					add_state_claim = 266
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 267
-						}
-					}
-					add_state_claim = 267
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 268
-						}
-					}
-					add_state_claim = 268
 				}
 				if = {
 					limit = {
@@ -980,6 +1046,38 @@ focus_tree = {
 					}
 					add_state_claim = 172
 				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 265
+						}
+					}
+					add_state_claim = 265
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 266
+						}
+					}
+					add_state_claim = 266
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 267
+						}
+					}
+					add_state_claim = 267
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 268
+						}
+					}
+					add_state_claim = 268
+				}
 			}
 			custom_effect_tooltip = HM_BKF_goals_S_MT_tt
 			hidden_effect = {
@@ -1019,7 +1117,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_reg1
 		}
-		x = 4
+		x = 8
 		y = 9
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -1029,50 +1127,6 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = HM_BKF_need_S_MT_tt
 				31 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				265 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				266 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				267 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				268 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -1138,6 +1192,50 @@ focus_tree = {
 						}
 					}
 				}
+				265 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				266 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				267 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				268 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
 			}
 		}
 		ai_will_do = {
@@ -1183,7 +1281,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_reg2
 		}
-		x = 4
+		x = 8
 		y = 10
 		cost = 10
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -1210,7 +1308,7 @@ focus_tree = {
 	focus = {
 		id = HM_BKF_m1
 		icon = GFX_focus_generic_manpower
-		x = 10
+		x = 14
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1230,7 +1328,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_m1
 		}
-		x = 10
+		x = 14
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1262,7 +1360,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_m2
 		}
-		x = 10
+		x = 14
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1277,11 +1375,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_BKF_m4
-		icon = GFX_focus_generic_army_attack
+		icon = GFX_focus_generic_total_war
 		prerequisite = {
 			focus = HM_BKF_m3
 		}
-		x = 10
+		x = 14
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1368,7 +1466,7 @@ focus_tree = {
 	focus = {
 		id = HM_BKF_n1
 		icon = GFX_focus_generic_public_works
-		x = 12
+		x = 16
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1394,11 +1492,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_BKF_n2
-		icon = GFX_focus_generic_education
+		icon = GFX_focus_generic_army_attack
 		prerequisite = {
 			focus = HM_BKF_n1
 		}
-		x = 12
+		x = 16
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1423,7 +1521,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_n2
 		}
-		x = 12
+		x = 16
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1443,7 +1541,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_BKF_n3
 		}
-		x = 12
+		x = 16
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1465,6 +1563,421 @@ focus_tree = {
 			}
 			add_ideas = HM_BKF_n4_idea
 			add_manpower = 5000
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x1a
+		icon = GFX_focus_generic_horse_studs
+		x = 20
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BKF_x1a_idea
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x1b
+		icon = GFX_focus_generic_military_academy
+		prerequisite = {
+			focus = HM_BKF_x1a
+		}
+		x = 19
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BKF_x1b_idea
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x1c
+		icon = GFX_focus_generic_mountain_fortification
+		prerequisite = {
+			focus = HM_BKF_x1a
+		}
+		x = 21
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_BKF_x1c
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_BKF_x1c
+				}
+			}
+			add_ideas = HM_BKF_x1c_idea
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x1d
+		icon = GFX_focus_generic_soldier_salute
+		prerequisite = {
+			focus = HM_BKF_x1b
+		}
+		prerequisite = {
+			focus = HM_BKF_x1c
+		}
+		x = 20
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_BKF_template_BlackfeetRiders
+					}
+				}
+				set_country_flag = HM_BKF_template_BlackfeetRiders
+				division_template = {
+					name = "Blackfeet Riders"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+						cavalry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Blackfeet Riders\" division_template = \"Blackfeet Riders\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Blackfeet Riders\" division_template = \"Blackfeet Riders\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_BKF_x1d_idea
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x2a
+		icon = GFX_focus_generic_hydroelectric_energy
+		prerequisite = {
+			focus = HM_BKF_x1d
+		}
+		x = 20
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_BKF_x2a_idea
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x2b
+		icon = GFX_focus_generic_home_defense
+		prerequisite = {
+			focus = HM_BKF_x2a
+		}
+		x = 20
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_BKF_x2b_idea
+			add_political_power = 40
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x2c
+		icon = GFX_focus_generic_industry_1
+		prerequisite = {
+			focus = HM_BKF_x2a
+		}
+		x = 18
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+			}
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x2d
+		icon = GFX_focus_generic_truck
+		prerequisite = {
+			focus = HM_BKF_x2b
+		}
+		x = 20
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 250
+			}
+			add_ideas = HM_BKF_x2d_idea
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x3a
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = {
+			focus = HM_BKF_x2d
+		}
+		x = 20
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BKF_x3a_idea
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x3b
+		icon = GFX_focus_generic_conference
+		prerequisite = {
+			focus = HM_BKF_x3a
+		}
+		x = 21
+		y = 7
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_manpower = 6000
+			add_ideas = HM_BKF_x3b_idea
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x3c
+		icon = GFX_focus_generic_radio_communication
+		prerequisite = {
+			focus = HM_BKF_x3b
+		}
+		x = 20
+		y = 8
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_BKF_x3c_idea
+		}
+	}
+
+	focus = {
+		id = HM_BKF_x3d
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_BKF_x3c
+		}
+		x = 21
+		y = 9
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_BKF_template_BlackfeetRiders
+					}
+				}
+				set_country_flag = HM_BKF_template_BlackfeetRiders
+				division_template = {
+					name = "Blackfeet Riders"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+						cavalry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Blackfeet Riders\" division_template = \"Blackfeet Riders\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Blackfeet Riders\" division_template = \"Blackfeet Riders\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_BKF_x3d_idea
 		}
 	}
 

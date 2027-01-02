@@ -1,4 +1,4 @@
-# Sandhills Raiders overhaul. Built by kit/build_kit.py
+# Ghost Gang overhaul. Built by kit/build_kit.py
 HM_SHR_take_a = {
 	hidden_effect = {
 		clr_country_flag = HM_SHR_path_b

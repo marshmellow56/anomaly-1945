@@ -1,0 +1,22 @@
+state={
+	id=312
+	name="STATE_312"
+
+	history={
+		owner = SPI
+		add_core_of = SPI
+		victory_points = { 7148 3 }
+		buildings = {
+			arms_factory = 1
+			industrial_complex = 1
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		7148 
+	}
+	manpower=25000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

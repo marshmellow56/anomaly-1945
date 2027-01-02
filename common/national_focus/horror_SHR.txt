@@ -1,4 +1,4 @@
-# Sandhills Raiders overhaul. Built by kit/build_kit.py
+# Ghost Gang overhaul. Built by kit/build_kit.py
 focus_tree = {
 	id = HM_SHR_main_focus
 	country = {
@@ -708,46 +708,6 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 286
-						}
-					}
-					add_state_claim = 286
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 287
-						}
-					}
-					add_state_claim = 287
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 288
-						}
-					}
-					add_state_claim = 288
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 289
-						}
-					}
-					add_state_claim = 289
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 290
-						}
-					}
-					add_state_claim = 290
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 132
 						}
 					}
@@ -784,6 +744,46 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 177
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 286
+						}
+					}
+					add_state_claim = 286
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 287
+						}
+					}
+					add_state_claim = 287
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 288
+						}
+					}
+					add_state_claim = 288
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 289
+						}
+					}
+					add_state_claim = 289
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 290
+						}
+					}
+					add_state_claim = 290
 				}
 			}
 			custom_effect_tooltip = HM_SHR_goals_S_NE_tt
@@ -844,61 +844,6 @@ focus_tree = {
 						}
 					}
 				}
-				286 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				287 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				288 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				289 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				290 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
 				132 = {
 					OR = {
 						is_owned_by = ROOT
@@ -944,6 +889,61 @@ focus_tree = {
 					}
 				}
 				177 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				286 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				287 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				288 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				289 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				290 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

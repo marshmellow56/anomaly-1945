@@ -1,0 +1,401 @@
+# Wichita Syndicate overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_WCH_prob1_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = -0.3
+				stability_factor = -0.08
+				production_lack_of_resource_penalty_factor = 0.15
+			}
+		}
+		HM_WCH_prob1b_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = -0.15
+				stability_factor = -0.04
+				production_lack_of_resource_penalty_factor = 0.075
+			}
+		}
+		HM_WCH_prob2_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.12
+				compliance_growth = -0.25
+				trade_opinion_factor = -0.25
+			}
+		}
+		HM_WCH_prob2b_idea = {
+			picture = generic_disjointed_gov
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.06
+				compliance_growth = -0.125
+				trade_opinion_factor = -0.125
+			}
+		}
+		HM_WCH_rule_a_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				planning_speed = 0.15
+				conscription_factor = 0.1
+				trade_opinion_factor = -0.15
+			}
+		}
+		HM_WCH_rule_b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+				enemy_attrition = 0.08
+				required_garrison_factor = -0.2
+				command_power_gain_mult = -0.1
+			}
+		}
+		HM_WCH_rule_c_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				command_power_gain_mult = 0.15
+				required_garrison_factor = -0.2
+				war_support_factor = 0.08
+				research_speed_factor = -0.04
+			}
+		}
+		HM_WCH_rule_d_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				conscription_factor = 0.15
+				trade_opinion_factor = -0.25
+				stability_factor = -0.04
+			}
+		}
+		HM_WCH_m1_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.1
+			}
+		}
+		HM_WCH_m2_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.06
+				enemy_local_supplies = -0.08
+			}
+		}
+		HM_WCH_m3_idea = {
+			picture = generic_improved_industries
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industry_repair_factor = 0.15
+				equipment_conversion_speed = 0.1
+			}
+		}
+		HM_WCH_m4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				motorized_attack_factor = 0.12
+				breakthrough_factor = 0.08
+			}
+		}
+		HM_WCH_n1_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.15
+			}
+		}
+		HM_WCH_n2_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.2
+				political_power_factor = 0.06
+			}
+		}
+		HM_WCH_n3_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.25
+			}
+		}
+		HM_WCH_n4_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.2
+				army_morale_factor = 0.1
+				stability_factor = 0.05
+			}
+		}
+		HM_WCH_a2_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.06
+				army_morale_factor = 0.08
+			}
+		}
+		HM_WCH_a3_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				experience_gain_army_factor = 0.1
+			}
+		}
+		HM_WCH_b2_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.25
+				local_resources_factor = 0.1
+			}
+		}
+		HM_WCH_b3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_WCH_c2_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.15
+				enemy_local_supplies = -0.1
+				industry_air_damage_factor = -0.15
+			}
+		}
+		HM_WCH_c3_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				foreign_subversive_activites = -0.3
+				equipment_capture_factor = 0.15
+				army_attack_factor = 0.06
+			}
+		}
+		HM_WCH_d2_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.08
+				army_org_factor = 0.06
+			}
+		}
+		HM_WCH_d3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				breakthrough_factor = 0.08
+				conscription_factor = 0.12
+			}
+		}
+		HM_WCH_union_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_capture_factor = 0.2
+				enemy_attrition = 0.08
+				army_morale_factor = 0.08
+			}
+		}
+		HM_WCH_s2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.1
+				winter_attrition_factor = -0.15
+				out_of_supply_factor = -0.1
+			}
+		}
+		HM_WCH_s3_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.25
+				trade_opinion_factor = 0.1
+			}
+		}
+	}
+
+}
+

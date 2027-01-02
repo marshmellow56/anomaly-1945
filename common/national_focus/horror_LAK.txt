@@ -17,13 +17,156 @@ focus_tree = {
 
 	continuous_focus_position = {
 		x = 50
-		y = 1440
+		y = 1570
+	}
+
+	focus = {
+		id = HM_LAK_x3a
+		icon = GFX_focus_generic_conference
+		x = 1
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_LAK_union
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = HM_LAK_x3a_idea
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x3b
+		icon = GFX_focus_generic_befriend_mapuche
+		prerequisite = {
+			focus = HM_LAK_x3a
+		}
+		x = 1
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_LAK_x3b_idea
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x3c
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = {
+			focus = HM_LAK_x3b
+		}
+		x = 2
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = HM_LAK_anomalies
+				bonus = 1.0
+				uses = 1
+				category = cat_anomalous
+			}
+			add_ideas = HM_LAK_x3c_idea
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x3d
+		icon = GFX_focus_generic_pope
+		prerequisite = {
+			focus = HM_LAK_x3b
+		}
+		x = 0
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_LAK_x3d_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LAK_template_GreasyGrassCompany
+					}
+				}
+				set_country_flag = HM_LAK_template_GreasyGrassCompany
+				division_template = {
+					name = "Greasy Grass Company"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Greasy Grass Company\" division_template = \"Greasy Grass Company\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Greasy Grass Company\" division_template = \"Greasy Grass Company\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			add_manpower = 5000
+		}
 	}
 
 	focus = {
 		id = HM_LAK_m1
 		icon = GFX_focus_generic_manpower
-		x = 1
+		x = 5
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -43,7 +186,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_m1
 		}
-		x = 1
+		x = 5
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -75,7 +218,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_m2
 		}
-		x = 2
+		x = 6
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -94,7 +237,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_m2
 		}
-		x = 0
+		x = 4
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -185,7 +328,7 @@ focus_tree = {
 			focus = HM_LAK_m3
 			focus = HM_LAK_m4
 		}
-		x = 1
+		x = 5
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -215,7 +358,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_n1
 		}
-		x = 1
+		x = 5
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -240,7 +383,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_n2
 		}
-		x = 0
+		x = 4
 		y = 5
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -260,7 +403,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_n2
 		}
-		x = 2
+		x = 6
 		y = 5
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -288,7 +431,7 @@ focus_tree = {
 	focus = {
 		id = HM_LAK_pol_root
 		icon = GFX_focus_generic_catholic_dominion
-		x = 9
+		x = 13
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -315,7 +458,7 @@ focus_tree = {
 			focus = HM_LAK_e1
 			focus = HM_LAK_f1
 		}
-		x = 14
+		x = 18
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -340,11 +483,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_LAK_a2
-		icon = GFX_focus_generic_national_security
+		icon = GFX_focus_generic_treaty
 		prerequisite = {
 			focus = HM_LAK_a1
 		}
-		x = 14
+		x = 18
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -360,11 +503,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_LAK_a3
-		icon = GFX_focus_generic_treaty
+		icon = GFX_focus_generic_the_giant_wakes
 		prerequisite = {
 			focus = HM_LAK_a2
 		}
-		x = 14
+		x = 18
 		y = 3
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -445,7 +588,7 @@ focus_tree = {
 			focus = HM_LAK_e1
 			focus = HM_LAK_f1
 		}
-		x = 12
+		x = 16
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -475,7 +618,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_b1
 		}
-		x = 12
+		x = 16
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -495,7 +638,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_b2
 		}
-		x = 12
+		x = 16
 		y = 3
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -526,7 +669,7 @@ focus_tree = {
 			focus = HM_LAK_e1
 			focus = HM_LAK_f1
 		}
-		x = 10
+		x = 14
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -555,7 +698,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_c1
 		}
-		x = 10
+		x = 14
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -575,7 +718,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_c2
 		}
-		x = 10
+		x = 14
 		y = 3
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -660,7 +803,7 @@ focus_tree = {
 			focus = HM_LAK_e1
 			focus = HM_LAK_f1
 		}
-		x = 8
+		x = 12
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -690,7 +833,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_d1
 		}
-		x = 8
+		x = 12
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -733,11 +876,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_LAK_d3
-		icon = GFX_focus_generic_court
+		icon = GFX_focus_generic_workers_and_farmers_rise
 		prerequisite = {
 			focus = HM_LAK_d2
 		}
-		x = 8
+		x = 12
 		y = 3
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -818,7 +961,7 @@ focus_tree = {
 			focus = HM_LAK_d1
 			focus = HM_LAK_f1
 		}
-		x = 6
+		x = 10
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -847,7 +990,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_e1
 		}
-		x = 6
+		x = 10
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -917,11 +1060,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_LAK_e3
-		icon = GFX_focus_generic_military_dictatorship
+		icon = GFX_focus_generic_freedom_council
 		prerequisite = {
 			focus = HM_LAK_e2
 		}
-		x = 6
+		x = 10
 		y = 3
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -937,7 +1080,7 @@ focus_tree = {
 
 	focus = {
 		id = HM_LAK_f1
-		icon = GFX_focus_generic_conference
+		icon = GFX_focus_generic_national_security
 		prerequisite = {
 			focus = HM_LAK_pol_root
 		}
@@ -948,7 +1091,7 @@ focus_tree = {
 			focus = HM_LAK_d1
 			focus = HM_LAK_e1
 		}
-		x = 4
+		x = 8
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -974,11 +1117,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_LAK_f2
-		icon = GFX_focus_generic_conspiracy
+		icon = GFX_focus_generic_court
 		prerequisite = {
 			focus = HM_LAK_f1
 		}
-		x = 4
+		x = 8
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -998,7 +1141,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_f2
 		}
-		x = 4
+		x = 8
 		y = 3
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1077,7 +1220,7 @@ focus_tree = {
 			focus = HM_LAK_e3
 			focus = HM_LAK_f3
 		}
-		x = 9
+		x = 13
 		y = 4
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1110,7 +1253,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_union
 		}
-		x = 9
+		x = 13
 		y = 5
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1130,7 +1273,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_s1
 		}
-		x = 10
+		x = 14
 		y = 6
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1160,7 +1303,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_s1
 		}
-		x = 8
+		x = 12
 		y = 6
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1191,7 +1334,7 @@ focus_tree = {
 			focus = HM_LAK_s2
 			focus = HM_LAK_s3
 		}
-		x = 10
+		x = 14
 		y = 7
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -1269,7 +1412,7 @@ focus_tree = {
 			focus = HM_LAK_s2
 			focus = HM_LAK_s3
 		}
-		x = 8
+		x = 12
 		y = 7
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -1341,36 +1484,151 @@ focus_tree = {
 	}
 
 	focus = {
-		id = HM_LAK_reg2
-		icon = GFX_focus_generic_annex_country_2
+		id = HM_LAK_reg1
+		icon = GFX_focus_generic_provoke_border_clashes
 		prerequisite = {
 			focus = HM_LAK_w1
 		}
 		prerequisite = {
 			focus = HM_LAK_w2
 		}
-		x = 9
+		x = 13
 		y = 8
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
-		available = {
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			HM_dealt_BHM = yes # conquest lock
 			HM_dealt_SDG = yes # conquest lock
-			custom_trigger_tooltip = {
-				tooltip = HM_LAK_need_S_SD_tt
-				46 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
+		} # conquest lock
+		completion_reward = {
+			custom_effect_tooltip = HM_LAK_claim_S_SD_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 46
+						}
+					}
+					add_state_claim = 46
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 114
+						}
+					}
+					add_state_claim = 114
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 115
+						}
+					}
+					add_state_claim = 115
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 284
+						}
+					}
+					add_state_claim = 284
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 285
+						}
+					}
+					add_state_claim = 285
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 311
+						}
+					}
+					add_state_claim = 311
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 312
+						}
+					}
+					add_state_claim = 312
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 313
+						}
+					}
+					add_state_claim = 313
+				}
+			}
+			custom_effect_tooltip = HM_LAK_goals_S_SD_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						any_owned_state = {
+							HM_region_s_sd = yes
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
 						}
 					}
 				}
-				284 = {
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_LAK_reg2
+		icon = GFX_focus_generic_annex_country_2
+		prerequisite = {
+			focus = HM_LAK_reg1
+		}
+		x = 13
+		y = 9
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_s_sd = yes # conquest lock
+			custom_trigger_tooltip = {
+				tooltip = HM_LAK_need_S_SD_tt
+				46 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -1403,7 +1661,51 @@ focus_tree = {
 						}
 					}
 				}
+				284 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
 				285 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				311 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				312 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				313 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -1459,8 +1761,8 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_LAK_reg2
 		}
-		x = 9
-		y = 9
+		x = 13
+		y = 10
 		cost = 10
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
@@ -1480,6 +1782,322 @@ focus_tree = {
 			}
 			add_political_power = 100
 			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x1a
+		icon = GFX_focus_generic_printing_press
+		x = 22
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_political_power = 60
+			add_ideas = HM_LAK_x1a_idea
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x1b
+		icon = GFX_focus_generic_military_dictatorship
+		prerequisite = {
+			focus = HM_LAK_x1a
+		}
+		x = 23
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_LAK_x1b_idea
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x1c
+		icon = GFX_focus_generic_home_defense
+		prerequisite = {
+			focus = HM_LAK_x1a
+		}
+		x = 21
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_LAK_x1c
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_LAK_x1c
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_LAK_x1c
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_LAK_x1c
+				}
+			}
+			add_ideas = HM_LAK_x1c_idea
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x1d
+		icon = GFX_focus_generic_soldier_salute
+		prerequisite = {
+			focus = HM_LAK_x1b
+		}
+		prerequisite = {
+			focus = HM_LAK_x1c
+		}
+		x = 22
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_LAK_template_LakotaRiders
+					}
+				}
+				set_country_flag = HM_LAK_template_LakotaRiders
+				division_template = {
+					name = "Lakota Riders"
+					regiments = {
+						cavalry = {
+							x = 0
+							y = 0
+						}
+						cavalry = {
+							x = 0
+							y = 1
+						}
+						cavalry = {
+							x = 0
+							y = 2
+						}
+						cavalry = {
+							x = 1
+							y = 0
+						}
+						cavalry = {
+							x = 1
+							y = 1
+						}
+						cavalry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Lakota Riders\" division_template = \"Lakota Riders\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Lakota Riders\" division_template = \"Lakota Riders\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_LAK_x1d_idea
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x2a
+		icon = GFX_focus_generic_horse_studs
+		prerequisite = {
+			focus = HM_LAK_x1d
+		}
+		x = 22
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_LAK_x2a_idea
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 800
+			}
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x2b
+		icon = GFX_focus_generic_phone
+		prerequisite = {
+			focus = HM_LAK_x2a
+		}
+		x = 20
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_LAK_x2b_idea
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x2c
+		icon = GFX_focus_generic_radio_communication
+		prerequisite = {
+			focus = HM_LAK_x2a
+		}
+		x = 22
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_LAK_x2c_idea
+		}
+	}
+
+	focus = {
+		id = HM_LAK_x2d
+		icon = GFX_focus_generic_mountain_fortification
+		prerequisite = {
+			focus = HM_LAK_x2a
+		}
+		x = 24
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_LAK_x2d_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_LAK_x2d
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_LAK_x2d
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_LAK_x2d
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_LAK_x2d
+				}
+			}
 		}
 	}
 

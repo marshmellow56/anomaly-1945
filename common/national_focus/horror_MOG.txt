@@ -1271,12 +1271,12 @@ focus_tree = {
 			HM_conquest_ready = yes # conquest lock
 			OR = {
 				AND = {
-					country_exists = CGW
+					country_exists = ADT
 					NOT = {
-						has_war_with = CGW
+						has_war_with = ADT
 					}
 					NOT = {
-						CGW = {
+						ADT = {
 							is_subject_of = ROOT
 						}
 					}
@@ -1286,15 +1286,15 @@ focus_tree = {
 		bypass = {
 			OR = {
 				NOT = {
-					country_exists = CGW
+					country_exists = ADT
 				}
-				has_war_with = CGW
-				CGW = {
+				has_war_with = ADT
+				ADT = {
 					is_subject_of = ROOT
 				}
 			}
 		}
-		will_lead_to_war_with = CGW
+		will_lead_to_war_with = ADT
 		ai_will_do = {
 			factor = 4
 			modifier = {
@@ -1309,24 +1309,24 @@ focus_tree = {
 				factor = 0
 				is_major = no
 				is_in_faction = no
-				OR = { CGW = { is_in_faction = yes } }
+				OR = { ADT = { is_in_faction = yes } }
 			}
 			modifier = { # strength check
 				factor = 0
-				OR = { strength_ratio = { tag = CGW ratio < 0.5 } }
+				OR = { strength_ratio = { tag = ADT ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
 			if = {
 				limit = {
-					country_exists = CGW
+					country_exists = ADT
 					NOT = {
-						has_war_with = CGW
+						has_war_with = ADT
 					}
 				}
 				create_wargoal = {
 					type = annex_everything
-					target = CGW
+					target = ADT
 				}
 			}
 			army_experience = 10
@@ -1361,7 +1361,7 @@ focus_tree = {
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
 			HM_dealt_FLW = yes # conquest lock
-			HM_dealt_CGW = yes # conquest lock
+			HM_dealt_ADT = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_MOG_claim_S_MO_tt
@@ -1373,6 +1373,30 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 67
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 133
+						}
+					}
+					add_state_claim = 133
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 180
+						}
+					}
+					add_state_claim = 180
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 181
+						}
+					}
+					add_state_claim = 181
 				}
 				if = {
 					limit = {
@@ -1401,22 +1425,6 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 133
-						}
-					}
-					add_state_claim = 133
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 180
-						}
-					}
-					add_state_claim = 180
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 308
 						}
 					}
@@ -1425,18 +1433,42 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 181
-						}
-					}
-					add_state_claim = 181
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 309
 						}
 					}
 					add_state_claim = 309
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 314
+						}
+					}
+					add_state_claim = 314
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 315
+						}
+					}
+					add_state_claim = 315
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 316
+						}
+					}
+					add_state_claim = 316
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 317
+						}
+					}
+					add_state_claim = 317
 				}
 			}
 			custom_effect_tooltip = HM_MOG_goals_S_MO_tt
@@ -1497,6 +1529,39 @@ focus_tree = {
 						}
 					}
 				}
+				133 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				180 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				181 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
 				305 = {
 					OR = {
 						is_owned_by = ROOT
@@ -1530,28 +1595,6 @@ focus_tree = {
 						}
 					}
 				}
-				133 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				180 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
 				308 = {
 					OR = {
 						is_owned_by = ROOT
@@ -1563,7 +1606,7 @@ focus_tree = {
 						}
 					}
 				}
-				181 = {
+				309 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -1574,7 +1617,40 @@ focus_tree = {
 						}
 					}
 				}
-				309 = {
+				314 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				315 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				316 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				317 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

@@ -1,0 +1,328 @@
+# The Ninumbee overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_NIN_prob1_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_strength_factor = -0.2
+				conscription_factor = -0.2
+				industrial_capacity_factory = -0.15
+			}
+		}
+		HM_NIN_prob1b_idea = {
+			picture = generic_army_problems
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_strength_factor = -0.1
+				conscription_factor = -0.1
+				industrial_capacity_factory = -0.075
+			}
+		}
+		HM_NIN_prob2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.3
+				army_org_factor = -0.1
+				planning_speed = -0.2
+			}
+		}
+		HM_NIN_prob2b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.15
+				army_org_factor = -0.05
+				planning_speed = -0.1
+			}
+		}
+		HM_NIN_rule_a_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.15
+				enemy_attrition = 0.1
+				army_morale_factor = 0.1
+				stability_factor = -0.05
+			}
+		}
+		HM_NIN_rule_b_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				enemy_army_speed_factor = -0.08
+				weekly_manpower = 80
+				industrial_capacity_factory = -0.08
+			}
+		}
+		HM_NIN_m1_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				army_strength_factor = 0.05
+			}
+		}
+		HM_NIN_m2_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.25
+				army_org_regain = 0.15
+			}
+		}
+		HM_NIN_m3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.1
+			}
+		}
+		HM_NIN_m4_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				army_armor_defence_factor = 0.1
+				army_org_regain = 0.1
+			}
+		}
+		HM_NIN_n1_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+			}
+		}
+		HM_NIN_n2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.1
+				army_armor_attack_factor = 0.05
+			}
+		}
+		HM_NIN_n3_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				recon_factor = 0.15
+			}
+		}
+		HM_NIN_n4_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				breakthrough_factor = 0.1
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_NIN_a2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				enemy_attrition = 0.15
+				initiative_factor = 0.1
+			}
+		}
+		HM_NIN_a3_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.2
+				max_dig_in_factor = 0.15
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_NIN_b2_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.2
+				out_of_supply_factor = -0.2
+				stability_factor = 0.08
+			}
+		}
+		HM_NIN_b3_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.2
+				army_morale_factor = 0.12
+				compliance_growth = 0.15
+			}
+		}
+		HM_NIN_union_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				weekly_manpower = 150
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_NIN_s1_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.12
+				winter_attrition_factor = -0.35
+				recon_factor = 0.15
+			}
+		}
+		HM_NIN_s2_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				cavalry_attack_factor = 0.15
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_NIN_s3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+			}
+		}
+	}
+
+}
+

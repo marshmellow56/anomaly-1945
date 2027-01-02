@@ -91,6 +91,87 @@ ideas = {
 				war_support_factor = 0.08
 			}
 		}
+		HM_FAC_x3a_idea = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.2
+			}
+		}
+		HM_FAC_x3b_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_FAC_x3c_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				factory_energy_consumption = -0.15
+			}
+		}
+		HM_FAC_x3d_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.2
+				supply_consumption_factor = -0.12
+			}
+		}
+		HM_FAC_x4a_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		HM_FAC_x4d_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.12
+				enemy_army_speed_factor = -0.15
+				army_core_defence_factor = 0.15
+			}
+		}
 		HM_FAC_m1_idea = {
 			picture = generic_fortify_the_borders
 			allowed = {
@@ -315,6 +396,179 @@ ideas = {
 			removal_cost = -1
 			modifier = {
 				local_resources_factor = 0.2
+			}
+		}
+		HM_FAC_x1a_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.25
+				initiative_factor = 0.12
+			}
+		}
+		HM_FAC_x1b_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.12
+				army_artillery_attack_factor = 0.12
+			}
+		}
+		HM_FAC_x1c_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.25
+				army_intel_to_others = -20
+				foreign_subversive_activites = -0.25
+			}
+		}
+		HM_FAC_x1d_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.12
+				army_attack_factor = 0.1
+				army_attack_against_major_factor = 0.12
+			}
+		}
+		HM_FAC_x2a_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+			}
+		}
+		HM_FAC_x2b_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.15
+				industry_air_damage_factor = -0.25
+				land_bunker_effectiveness_factor = 0.12
+			}
+		}
+		HM_FAC_x2c_idea = {
+			picture = generic_naval_invasion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				river_crossing_factor = 0.2
+				enemy_attrition = 0.15
+				winter_attrition_factor = -0.3
+			}
+		}
+		HM_FAC_x2d_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.12
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_FAC_x5a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				propaganda_mission_factor = 0.2
+				war_support_factor = 0.08
+				foreign_subversive_activites = -0.25
+			}
+		}
+		HM_FAC_x5b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.2
+				compliance_growth = 0.2
+			}
+		}
+		HM_FAC_x5c_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				coordination_bonus = 0.12
+				planning_speed = 0.15
+			}
+		}
+		HM_FAC_x5d_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.15
+				army_attack_factor = 0.12
+				war_support_factor = 0.1
 			}
 		}
 	}

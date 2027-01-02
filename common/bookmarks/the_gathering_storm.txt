@@ -286,6 +286,127 @@ bookmarks = {
 			}
 		}
 
+		"NDG"={
+			minor = yes
+			history = "HM_NDG_history"
+			ideology = communism
+			ideas = {
+				HM_NDG_prob1_idea
+				HM_NDG_prob2_idea
+			}
+			focuses = {
+			}
+		}
+
+		"SDG"={
+			minor = yes
+			history = "HM_SDG_history"
+			ideology = monarchy
+			ideas = {
+				HM_SDG_prob1_idea
+				HM_SDG_prob2_idea
+			}
+			focuses = {
+			}
+		}
+
+		"LAK"={
+			minor = yes
+			history = "HM_LAK_history"
+			ideology = conservative
+			ideas = {
+				HM_LAK_prob1_idea
+				HM_LAK_prob2_idea
+			}
+			focuses = {
+			}
+		}
+
+		"FZN"={
+			minor = yes
+			history = "HM_FZN_history"
+			ideology = fundamentalist
+			ideas = {
+				HM_FZN_prob1_idea
+				HM_FZN_prob2_idea
+			}
+			focuses = {
+			}
+		}
+
+		"BKF"={
+			minor = yes
+			history = "HM_BKF_history"
+			ideology = conservative
+			ideas = {
+				HM_BKF_prob1_idea
+				HM_BKF_prob2_idea
+			}
+			focuses = {
+			}
+		}
+
+		"FAC"={
+			minor = yes
+			history = "HM_FAC_history"
+			ideology = anomalous
+			ideas = {
+				HM_FAC_prob1_idea
+				HM_FAC_prob2_idea
+			}
+			focuses = {
+			}
+		}
+
+		"BHM"={
+			minor = yes
+			history = "HM_BHM_history"
+			ideology = anomalous
+			ideas = {
+				HM_BHM_prob1_idea
+				HM_BHM_prob2_idea
+			}
+			focuses = {
+			}
+		}
+
+		"EYE"={
+			minor = yes
+			history = "HM_EYE_history"
+			ideology = anomalous
+			ideas = {
+				HM_EYE_prob1_idea
+				HM_EYE_prob2_idea
+			}
+			focuses = {
+			}
+		}
+
+		"ROW"={
+			minor = yes
+			history = "HM_ROW_history"
+			ideology = anomalous
+			ideas = {
+				HM_ROW_prob1_idea
+				HM_ROW_prob2_idea
+			}
+			focuses = {
+			}
+		}
+
+		"HOR"={
+			minor = yes
+			history = "HM_HOR_history"
+			ideology = anomalous
+			ideas = {
+				HM_HOR_range_idea
+				HM_HOR_problem1
+				HM_HOR_problem2
+			}
+			focuses = {
+			}
+		}
+
 		effect = {
 			randomize_weather = 12345 # <- Obligatory in every bookmark !
 		}

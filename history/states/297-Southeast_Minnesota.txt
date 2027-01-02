@@ -13,9 +13,9 @@ state={
 	}
 
 	provinces={
-		1301 1520 2088 3569 4148 4432 7015 7032 7048 7052 7074 7083 
+		1301 1520 2088 3569 4148 4432 7015 7048 7052 7074 7083 
 	}
-	manpower=230000
+	manpower=205000
 	state_category=large_town
 	buildings_max_level_factor=1.000
 }

@@ -1,0 +1,313 @@
+# Spirit Mound overhaul. Built by kit/build_kit.py
+ideas = {
+	country = {
+		HM_SPI_prob1_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.25
+				production_speed_buildings_factor = -0.2
+				army_speed_factor = -0.1
+			}
+		}
+		HM_SPI_prob1b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.125
+				production_speed_buildings_factor = -0.1
+				army_speed_factor = -0.05
+			}
+		}
+		HM_SPI_prob2_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.3
+				army_org_factor = -0.1
+				planning_speed = -0.2
+			}
+		}
+		HM_SPI_prob2b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.15
+				army_org_factor = -0.05
+				planning_speed = -0.1
+			}
+		}
+		HM_SPI_rule_a_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.15
+				enemy_attrition = 0.1
+				army_morale_factor = 0.1
+				stability_factor = -0.05
+			}
+		}
+		HM_SPI_rule_b_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				enemy_army_speed_factor = -0.08
+				weekly_manpower = 80
+				industrial_capacity_factory = -0.08
+			}
+		}
+		HM_SPI_a2_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.12
+				enemy_attrition = 0.12
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_SPI_a3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.2
+				army_attack_factor = 0.1
+				initiative_factor = 0.1
+			}
+		}
+		HM_SPI_b2_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.1
+				encryption_factor = 0.15
+			}
+		}
+		HM_SPI_b3_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+				industrial_capacity_factory = 0.08
+				command_power_gain_mult = 0.1
+			}
+		}
+		HM_SPI_union_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				weekly_manpower = 150
+				army_attack_against_major_factor = 0.08
+			}
+		}
+		HM_SPI_s1_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.25
+				army_intel_factor = 0.15
+			}
+		}
+		HM_SPI_s2_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.1
+				stability_factor = 0.06
+			}
+		}
+		HM_SPI_s3_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.12
+				enemy_army_speed_factor = -0.1
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_SPI_m1_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				army_strength_factor = 0.05
+			}
+		}
+		HM_SPI_m2_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.25
+				army_org_regain = 0.15
+			}
+		}
+		HM_SPI_m3_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.1
+			}
+		}
+		HM_SPI_m4_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1
+				army_armor_defence_factor = 0.1
+				army_org_regain = 0.1
+			}
+		}
+		HM_SPI_n1_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.06
+			}
+		}
+		HM_SPI_n3_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.06
+			}
+		}
+		HM_SPI_n4_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth = 0.25
+				required_garrison_factor = -0.25
+				industrial_capacity_factory = 0.08
+			}
+		}
+	}
+
+}
+

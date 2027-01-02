@@ -176,28 +176,28 @@ division_template = {
 units = {
 	division = {
 		name = "1. Horde"
-		location = 4470
+		location = 7626
 		division_template = "Horde"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1.0
 	}
 	division = {
 		name = "2. Horde"
-		location = 5906
+		location = 1439
 		division_template = "Horde"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1.0
 	}
 	division = {
 		name = "3. Horde"
-		location = 7537
+		location = 3837
 		division_template = "Horde"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1.0
 	}
 	division = {
 		name = "4. Horde"
-		location = 1641
+		location = 7626
 		division_template = "Horde"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1.0
@@ -218,14 +218,21 @@ units = {
 	}
 	division = {
 		name = "7. Horde"
-		location = 4807
+		location = 3837
 		division_template = "Horde"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1.0
 	}
 	division = {
 		name = "8. Horde"
-		location = 4470
+		location = 7626
+		division_template = "Horde"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "9. Horde"
+		location = 7626
 		division_template = "Horde"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1.0

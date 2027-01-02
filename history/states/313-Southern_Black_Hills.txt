@@ -1,0 +1,22 @@
+state={
+	id=313
+	name="STATE_313"
+
+	history={
+		owner = ORD
+		add_core_of = ORD
+		victory_points = { 1956 3 }
+		buildings = {
+			arms_factory = 1
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		1956 
+	}
+	manpower=25000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

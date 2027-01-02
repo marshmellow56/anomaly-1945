@@ -181,6 +181,14 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
+							owns_state = 178
+						}
+					}
+					add_state_claim = 178
+				}
+				if = {
+					limit = {
+						NOT = {
 							owns_state = 295
 						}
 					}
@@ -205,10 +213,10 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 178
+							owns_state = 318
 						}
 					}
-					add_state_claim = 178
+					add_state_claim = 318
 				}
 			}
 			custom_effect_tooltip = HM_MNG_goals_S_MN_tt
@@ -269,6 +277,17 @@ focus_tree = {
 						}
 					}
 				}
+				178 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
 				295 = {
 					OR = {
 						is_owned_by = ROOT
@@ -302,7 +321,7 @@ focus_tree = {
 						}
 					}
 				}
-				178 = {
+				318 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

@@ -21,9 +21,453 @@ focus_tree = {
 	}
 
 	focus = {
+		id = HM_ROW_x8a
+		icon = GFX_focus_generic_court
+		x = 1
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_ROW_union
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x8a_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x8b
+		icon = GFX_focus_generic_agricultural_subsidies
+		prerequisite = {
+			focus = HM_ROW_x8a
+		}
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x8b_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x8c
+		icon = GFX_focus_generic_happy_cheer
+		prerequisite = {
+			focus = HM_ROW_x8a
+		}
+		x = 2
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x8c_idea
+			add_manpower = 8000
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x8d
+		icon = GFX_focus_generic_freedom_council
+		prerequisite = {
+			focus = HM_ROW_x8b
+		}
+		prerequisite = {
+			focus = HM_ROW_x8c
+		}
+		x = 1
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x8d_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x3a
+		icon = GFX_focus_generic_mass_production
+		x = 6
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_ROW_x3a_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x3b
+		icon = GFX_focus_generic_steel_mill
+		prerequisite = {
+			focus = HM_ROW_x3a
+		}
+		x = 8
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2500
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x3c
+		icon = GFX_focus_generic_energy
+		prerequisite = {
+			focus = HM_ROW_x3a
+		}
+		x = 6
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_ROW_x3c_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x3d
+		icon = GFX_focus_generic_railroad
+		prerequisite = {
+			focus = HM_ROW_x3a
+		}
+		x = 4
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_ROW_x3d_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x4a
+		icon = GFX_focus_generic_tank_assault
+		prerequisite = {
+			focus = HM_ROW_x3b
+			focus = HM_ROW_x3c
+			focus = HM_ROW_x3d
+		}
+		x = 6
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_learn_large = yes
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ROW_template_BlackThreshers
+					}
+				}
+				set_country_flag = HM_ROW_template_BlackThreshers
+				division_template = {
+					name = "Black Threshers"
+					regiments = {
+						large_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						large_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						motorized = {
+							x = 1
+							y = 0
+						}
+						motorized = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						maintenance_company = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Black Threshers\" division_template = \"Black Threshers\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_ROW_x4a_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x4b
+		icon = GFX_focus_generic_tank_production
+		prerequisite = {
+			focus = HM_ROW_x4a
+		}
+		x = 6
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 200
+			}
+			add_ideas = HM_ROW_x4b_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x4c
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ROW_x4a
+		}
+		x = 8
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x4c_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x4d
+		icon = GFX_focus_generic_battleship_guns
+		prerequisite = {
+			focus = HM_ROW_x4b
+		}
+		x = 6
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x4d_idea
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 120
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x5a
+		icon = GFX_focus_generic_swooping_falcon
+		prerequisite = {
+			focus = HM_ROW_x4d
+		}
+		x = 6
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_ROW_a2
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_get_aerial = yes
+			air_experience = 20
+			add_ideas = HM_ROW_x5a_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x5b
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_ROW_x5a
+		}
+		x = 7
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x5b_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x5c
+		icon = GFX_focus_generic_horse_studs
+		prerequisite = {
+			focus = HM_ROW_x5a
+		}
+		x = 5
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_get_fast = yes
+			add_ideas = HM_ROW_x5c_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x5d
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_ROW_x5b
+		}
+		prerequisite = {
+			focus = HM_ROW_x5c
+		}
+		x = 6
+		y = 7
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_ROW_x5d_idea
+		}
+	}
+
+	focus = {
 		id = HM_ROW_pol_root
 		icon = GFX_focus_generic_farmland
-		x = 2
+		x = 12
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -99,7 +543,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_pol_root
 		}
-		x = 2
+		x = 12
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -114,11 +558,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_ROW_s2
-		icon = GFX_focus_generic_infiltration
+		icon = GFX_focus_generic_nighttime_bombing
 		prerequisite = {
 			focus = HM_ROW_s1
 		}
-		x = 2
+		x = 12
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -134,14 +578,14 @@ focus_tree = {
 
 	focus = {
 		id = HM_ROW_a1
-		icon = GFX_focus_generic_total_war
+		icon = GFX_focus_generic_whispers
 		prerequisite = {
 			focus = HM_ROW_s2
 		}
 		mutually_exclusive = {
 			focus = HM_ROW_b1
 		}
-		x = 3
+		x = 13
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -212,11 +656,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_ROW_a2
-		icon = GFX_focus_generic_nighttime_bombing
+		icon = GFX_focus_generic_army_attack
 		prerequisite = {
 			focus = HM_ROW_a1
 		}
-		x = 2
+		x = 12
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -232,11 +676,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_ROW_a3
-		icon = GFX_focus_generic_conspiracy
+		icon = GFX_focus_generic_the_giant_wakes
 		prerequisite = {
 			focus = HM_ROW_a2
 		}
-		x = 3
+		x = 13
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -299,14 +743,14 @@ focus_tree = {
 
 	focus = {
 		id = HM_ROW_b1
-		icon = GFX_focus_generic_whispers
+		icon = GFX_focus_generic_the_giant_wakes
 		prerequisite = {
 			focus = HM_ROW_s2
 		}
 		mutually_exclusive = {
 			focus = HM_ROW_a1
 		}
-		x = 1
+		x = 11
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -382,7 +826,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_b1
 		}
-		x = 0
+		x = 10
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -402,7 +846,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_b2
 		}
-		x = 1
+		x = 11
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -479,7 +923,7 @@ focus_tree = {
 			focus = HM_ROW_a3
 			focus = HM_ROW_b3
 		}
-		x = 2
+		x = 12
 		y = 6
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -558,7 +1002,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_union
 		}
-		x = 2
+		x = 12
 		y = 7
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -589,7 +1033,7 @@ focus_tree = {
 	focus = {
 		id = HM_ROW_m1
 		icon = GFX_focus_generic_army_attack
-		x = 7
+		x = 17
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -609,7 +1053,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_m1
 		}
-		x = 9
+		x = 19
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -641,7 +1085,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_m1
 		}
-		x = 7
+		x = 17
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -657,11 +1101,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_ROW_m4
-		icon = GFX_focus_generic_battleship_guns
+		icon = GFX_focus_generic_whispers
 		prerequisite = {
 			focus = HM_ROW_m1
 		}
-		x = 5
+		x = 15
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -737,7 +1181,7 @@ focus_tree = {
 	focus = {
 		id = HM_ROW_n1
 		icon = GFX_focus_generic_expropriate_industrialist
-		x = 11
+		x = 21
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -767,7 +1211,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_n1
 		}
-		x = 12
+		x = 22
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -796,11 +1240,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_ROW_n3
-		icon = GFX_focus_generic_steel_mill
+		icon = GFX_focus_generic_conspiracy
 		prerequisite = {
 			focus = HM_ROW_n2
 		}
-		x = 11
+		x = 21
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -833,7 +1277,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_n3
 		}
-		x = 12
+		x = 22
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -874,7 +1318,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_n4
 		}
-		x = 12
+		x = 22
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -903,6 +1347,38 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 70
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 113
+						}
+					}
+					add_state_claim = 113
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 275
+						}
+					}
+					add_state_claim = 275
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 276
+						}
+					}
+					add_state_claim = 276
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 277
+						}
+					}
+					add_state_claim = 277
 				}
 				if = {
 					limit = {
@@ -939,34 +1415,10 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 113
+							owns_state = 320
 						}
 					}
-					add_state_claim = 113
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 275
-						}
-					}
-					add_state_claim = 275
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 276
-						}
-					}
-					add_state_claim = 276
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 277
-						}
-					}
-					add_state_claim = 277
+					add_state_claim = 320
 				}
 			}
 			custom_effect_tooltip = HM_ROW_goals_S_KS_tt
@@ -1007,7 +1459,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_reg1
 		}
-		x = 12
+		x = 22
 		y = 5
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -1017,6 +1469,50 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = HM_ROW_need_S_KS_tt
 				70 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				113 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				275 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				276 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				277 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -1071,40 +1567,7 @@ focus_tree = {
 						}
 					}
 				}
-				113 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				275 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				276 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				277 = {
+				320 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -1160,7 +1623,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_ROW_reg2
 		}
-		x = 12
+		x = 22
 		y = 6
 		cost = 10
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -1181,6 +1644,696 @@ focus_tree = {
 			}
 			add_political_power = 100
 			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x1a
+		icon = GFX_focus_generic_battleship_guns
+		x = 25
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x1a_idea
+			add_manpower = 5000
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x1b
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_ROW_x1a
+		}
+		x = 26
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x1b_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x1c
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_ROW_x1a
+		}
+		x = 24
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x1c_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_ROW_x1c
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_ROW_x1c
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_ROW_x1c
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_ROW_x1c
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x1d
+		icon = GFX_focus_generic_subjugation
+		prerequisite = {
+			focus = HM_ROW_x1b
+		}
+		prerequisite = {
+			focus = HM_ROW_x1c
+		}
+		x = 25
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x1d_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ROW_template_LivingScarecrows
+					}
+				}
+				set_country_flag = HM_ROW_template_LivingScarecrows
+				division_template = {
+					name = "Living Scarecrows"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Living Scarecrows\" division_template = \"Living Scarecrows\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x2a
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = {
+			focus = HM_ROW_x1d
+		}
+		x = 25
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_ROW_union
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = HM_ROW_x2a_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x2b
+		icon = GFX_focus_generic_pope
+		prerequisite = {
+			focus = HM_ROW_x2a
+		}
+		x = 25
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = HM_ROW_anomalies
+				bonus = 1.0
+				uses = 2
+				category = cat_anomalous
+			}
+			add_ideas = HM_ROW_x2b_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x2c
+		icon = GFX_focus_generic_socialist_science
+		prerequisite = {
+			focus = HM_ROW_x2b
+		}
+		x = 24
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_get_enhancements = yes
+			add_ideas = HM_ROW_x2c_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x2d
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_ROW_x2b
+		}
+		x = 26
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = HM_ROW_x2d_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x6a
+		icon = GFX_focus_generic_population_growth
+		x = 28
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_ROW_union
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_get_creatures = yes
+			add_ideas = HM_ROW_x6a_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ROW_template_LivingScarecrows
+					}
+				}
+				set_country_flag = HM_ROW_template_LivingScarecrows
+				division_template = {
+					name = "Living Scarecrows"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Living Scarecrows\" division_template = \"Living Scarecrows\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x6b
+		icon = GFX_focus_generic_home_defense
+		prerequisite = {
+			focus = HM_ROW_x6a
+		}
+		x = 29
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x6b_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_ROW_x6b
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_ROW_x6b
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_ROW_x6b
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_ROW_x6b
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x6c
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_ROW_x6b
+		}
+		x = 28
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_learn_large = yes
+			HM_get_large = yes
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ROW_template_BlackThreshers
+					}
+				}
+				set_country_flag = HM_ROW_template_BlackThreshers
+				division_template = {
+					name = "Black Threshers"
+					regiments = {
+						large_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						large_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						motorized = {
+							x = 1
+							y = 0
+						}
+						motorized = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						maintenance_company = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Black Threshers\" division_template = \"Black Threshers\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_ROW_x6c_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x6d
+		icon = GFX_focus_generic_subjugation
+		prerequisite = {
+			focus = HM_ROW_x6c
+		}
+		x = 29
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ROW_template_LivingScarecrows
+					}
+				}
+				set_country_flag = HM_ROW_template_LivingScarecrows
+				division_template = {
+					name = "Living Scarecrows"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 0
+							y = 3
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 3
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Living Scarecrows\" division_template = \"Living Scarecrows\" start_experience_factor = 0.2"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_ROW_x6d_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x7a
+		icon = GFX_focus_generic_winter_warfare
+		prerequisite = {
+			focus = HM_ROW_x6d
+		}
+		x = 29
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_ROW_union
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x7a_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x7b
+		icon = GFX_focus_generic_nighttime_bombing
+		prerequisite = {
+			focus = HM_ROW_x7a
+		}
+		x = 29
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x7b_idea
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x7c
+		icon = GFX_focus_generic_military_dictatorship
+		prerequisite = {
+			focus = HM_ROW_x7b
+		}
+		x = 30
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_ROW_x7c_idea
+			army_experience = 40
+		}
+	}
+
+	focus = {
+		id = HM_ROW_x7d
+		icon = GFX_focus_generic_army_attack
+		prerequisite = {
+			focus = HM_ROW_x7b
+		}
+		x = 28
+		y = 6
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_learn_large = yes
+			add_ideas = HM_ROW_x7d_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_ROW_template_BlackThreshers
+					}
+				}
+				set_country_flag = HM_ROW_template_BlackThreshers
+				division_template = {
+					name = "Black Threshers"
+					regiments = {
+						large_anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						large_anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						motorized = {
+							x = 1
+							y = 0
+						}
+						motorized = {
+							x = 1
+							y = 1
+						}
+					}
+					support = {
+						maintenance_company = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Black Threshers\" division_template = \"Black Threshers\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
 		}
 	}
 

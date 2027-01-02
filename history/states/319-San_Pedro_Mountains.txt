@@ -1,0 +1,22 @@
+state={
+	id=319
+	name="STATE_319"
+
+	history={
+		owner = MUM
+		add_core_of = MUM
+		victory_points = { 7247 3 }
+		buildings = {
+			arms_factory = 1
+			industrial_complex = 1
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		7247 7271 
+	}
+	manpower=20000
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

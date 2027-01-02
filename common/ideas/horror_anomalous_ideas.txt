@@ -31,16 +31,6 @@ ideas = {
 				political_power_factor = 0.10
 			}
 		}
-		HM_captured_BNZ_idea = {
-			picture = HM_captured_anomaly
-			allowed = { always = no }
-			allowed_civil_war = { always = yes }
-			removal_cost = -1
-			modifier = {
-				consumer_goods_factor = -0.03
-				monthly_population = 0.10
-			}
-		}
 		HM_captured_BTW_idea = {
 			picture = HM_captured_anomaly
 			allowed = { always = no }
@@ -154,6 +144,36 @@ ideas = {
 			removal_cost = -1
 			modifier = {
 				army_infantry_attack_factor = 0.05
+			}
+		}
+		HM_captured_BSH_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.08
+				enemy_attrition = 0.05
+			}
+		}
+		HM_captured_JBP_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				casualty_trickleback = 0.12
+				army_morale_factor = 0.05
+			}
+		}
+		HM_captured_NIN_idea = {
+			picture = HM_captured_anomaly
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				recon_factor = 0.10
+				special_forces_attack_factor = 0.05
 			}
 		}
 		HM_captured_VLL_idea = {

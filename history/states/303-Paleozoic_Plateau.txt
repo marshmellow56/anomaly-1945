@@ -3,10 +3,12 @@ state={
 	name="STATE_303"
 
 	history={
-		owner = IAG
-		add_core_of = IAG
+		owner = IDR
+		add_core_of = IDR
 		victory_points = { 7089 1 }
 		buildings = {
+			arms_factory = 1
+			industrial_complex = 1
 			infrastructure = 3
 		}
 	}

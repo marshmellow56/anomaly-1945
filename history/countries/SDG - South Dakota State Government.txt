@@ -43,12 +43,30 @@ if = {
 		}
 	}
 }
-add_manpower = 16000
+add_manpower = 28000
 add_equipment_to_stockpile = {
 	type = infantry_equipment_0
-	amount = 400
+	amount = 1050
 	producer = SDG
 }
 # <<< horror start setup
 add_ideas = limited_conscription # start law
-add_ideas = { HM_SDG_problem1 HM_SDG_problem2 } # spirits
+
+# >>> horror SDG people and politics
+set_politics = {
+	ruling_party = monarchy
+	last_election = "1944.11.7"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	monarchy = 64
+	conservative = 18
+	fascism = 9
+	democratic_socialist = 7
+	anomalous = 2
+}
+
+add_ideas = { HM_SDG_prob1_idea HM_SDG_prob2_idea }
+# <<< horror SDG people and politics

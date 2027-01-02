@@ -7,7 +7,6 @@ HM_is_anomalous_nation = {
 		original_tag = BFT
 		original_tag = BHM
 		original_tag = BLM
-		original_tag = BNZ
 		original_tag = BTW
 		original_tag = BWK
 		original_tag = CBR
@@ -43,6 +42,16 @@ HM_is_anomalous_nation = {
 		original_tag = VLL
 		original_tag = MTL
 		original_tag = TCX
+		original_tag = BSH
+		original_tag = SPI
+		original_tag = BEA
+		original_tag = NIX
+		original_tag = JBP
+		original_tag = IDR
+		original_tag = ICM
+		original_tag = SHK
+		original_tag = NIN
+		original_tag = MUM
 	}
 }
 # the Slaughterhouse Clan and the Cult of the Scarlet God learn it through a focus

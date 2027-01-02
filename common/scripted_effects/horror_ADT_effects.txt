@@ -1,0 +1,197 @@
+# Adamites overhaul. Built by kit/build_kit.py
+HM_ADT_take_a = {
+	hidden_effect = {
+		clr_country_flag = HM_ADT_path_b
+		clr_country_flag = HM_ADT_path_c
+		clr_country_flag = HM_ADT_path_d
+		set_country_flag = HM_ADT_path_a
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_b_idea
+		}
+		remove_ideas = HM_ADT_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_c_idea
+		}
+		remove_ideas = HM_ADT_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_d_idea
+		}
+		remove_ideas = HM_ADT_rule_d_idea
+	}
+
+	add_ideas = HM_ADT_rule_a_idea
+	add_popularity = {
+		ideology = fundamentalist
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = fundamentalist
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = fundamentalist
+		long_name = HM_ADT_party_TheChurchofAdamGod
+		name = HM_ADT_party_TheChurchofAdamGod
+	}
+
+}
+
+HM_ADT_take_b = {
+	hidden_effect = {
+		clr_country_flag = HM_ADT_path_a
+		clr_country_flag = HM_ADT_path_c
+		clr_country_flag = HM_ADT_path_d
+		set_country_flag = HM_ADT_path_b
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_a_idea
+		}
+		remove_ideas = HM_ADT_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_c_idea
+		}
+		remove_ideas = HM_ADT_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_d_idea
+		}
+		remove_ideas = HM_ADT_rule_d_idea
+	}
+
+	add_ideas = HM_ADT_rule_b_idea
+	add_popularity = {
+		ideology = libertarian
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = libertarian
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = libertarian
+		long_name = HM_ADT_party_ThePlainAdamites
+		name = HM_ADT_party_ThePlainAdamites
+	}
+
+}
+
+HM_ADT_take_c = {
+	hidden_effect = {
+		clr_country_flag = HM_ADT_path_a
+		clr_country_flag = HM_ADT_path_b
+		clr_country_flag = HM_ADT_path_d
+		set_country_flag = HM_ADT_path_c
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_a_idea
+		}
+		remove_ideas = HM_ADT_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_b_idea
+		}
+		remove_ideas = HM_ADT_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_d_idea
+		}
+		remove_ideas = HM_ADT_rule_d_idea
+	}
+
+	add_ideas = HM_ADT_rule_c_idea
+	add_popularity = {
+		ideology = conservative
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = conservative
+		elections_allowed = yes
+	}
+
+	set_party_name = {
+		ideology = conservative
+		long_name = HM_ADT_party_TheStakesofZion
+		name = HM_ADT_party_TheStakesofZion
+	}
+
+}
+
+HM_ADT_take_d = {
+	hidden_effect = {
+		clr_country_flag = HM_ADT_path_a
+		clr_country_flag = HM_ADT_path_b
+		clr_country_flag = HM_ADT_path_c
+		set_country_flag = HM_ADT_path_d
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_a_idea
+		}
+		remove_ideas = HM_ADT_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_b_idea
+		}
+		remove_ideas = HM_ADT_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_ADT_rule_c_idea
+		}
+		remove_ideas = HM_ADT_rule_c_idea
+	}
+
+	add_ideas = HM_ADT_rule_d_idea
+	add_popularity = {
+		ideology = authoritarian_democracy
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = authoritarian_democracy
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = authoritarian_democracy
+		long_name = HM_ADT_party_TheRiverCountySheriffs
+		name = HM_ADT_party_TheRiverCountySheriffs
+	}
+
+}
+

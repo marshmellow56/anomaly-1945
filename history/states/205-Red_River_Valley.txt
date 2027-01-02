@@ -6,8 +6,8 @@ state={
 	}
 
 	history={
-		owner = BNZ
-		add_core_of = BNZ
+		owner = RRV
+		add_core_of = RRV
 		victory_points = { 6821 5 }
 		buildings = {
 			infrastructure = 2

@@ -508,6 +508,16 @@ HM_capture_research_SLP = {
 	add_tech_bonus = { name = HM_captured_SLP_research bonus = 0.75 uses = 1 category = cat_anomalous }
 }
 
+HM_capture_research_SPI = {
+	add_tech_bonus = { name = HM_captured_SPI_research bonus = 0.75 uses = 1 category = electronics }
+	add_tech_bonus = { name = HM_captured_SPI_research bonus = 0.75 uses = 1 category = industry }
+	add_tech_bonus = { name = HM_captured_SPI_research bonus = 0.75 uses = 1 category = cat_anomalous }
+}
+
+HM_capture_research_MUM = {
+	add_tech_bonus = { name = HM_captured_MUM_research bonus = 0.75 uses = 2 category = cat_anomalous }
+}
+
 HM_capture_research_VMV = {
 	add_tech_bonus = { name = HM_captured_VMV_research bonus = 0.75 uses = 1 category = electronics }
 	add_tech_bonus = { name = HM_captured_VMV_research bonus = 0.75 uses = 2 category = cat_anomalous }

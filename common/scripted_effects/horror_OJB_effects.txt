@@ -6,6 +6,7 @@ HM_OJB_take_a = {
 		clr_country_flag = HM_OJB_path_d
 		clr_country_flag = HM_OJB_path_e
 		clr_country_flag = HM_OJB_path_f
+		clr_country_flag = HM_OJB_path_g
 		set_country_flag = HM_OJB_path_a
 		mark_focus_tree_layout_dirty = yes
 	}
@@ -45,6 +46,13 @@ HM_OJB_take_a = {
 		remove_ideas = HM_OJB_rule_f_idea
 	}
 
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_g_idea
+		}
+		remove_ideas = HM_OJB_rule_g_idea
+	}
+
 	add_ideas = HM_OJB_rule_a_idea
 	add_popularity = {
 		ideology = progressive
@@ -71,6 +79,7 @@ HM_OJB_take_b = {
 		clr_country_flag = HM_OJB_path_d
 		clr_country_flag = HM_OJB_path_e
 		clr_country_flag = HM_OJB_path_f
+		clr_country_flag = HM_OJB_path_g
 		set_country_flag = HM_OJB_path_b
 		mark_focus_tree_layout_dirty = yes
 	}
@@ -110,6 +119,13 @@ HM_OJB_take_b = {
 		remove_ideas = HM_OJB_rule_f_idea
 	}
 
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_g_idea
+		}
+		remove_ideas = HM_OJB_rule_g_idea
+	}
+
 	add_ideas = HM_OJB_rule_b_idea
 	add_popularity = {
 		ideology = conservative
@@ -136,6 +152,7 @@ HM_OJB_take_c = {
 		clr_country_flag = HM_OJB_path_d
 		clr_country_flag = HM_OJB_path_e
 		clr_country_flag = HM_OJB_path_f
+		clr_country_flag = HM_OJB_path_g
 		set_country_flag = HM_OJB_path_c
 		mark_focus_tree_layout_dirty = yes
 	}
@@ -175,6 +192,13 @@ HM_OJB_take_c = {
 		remove_ideas = HM_OJB_rule_f_idea
 	}
 
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_g_idea
+		}
+		remove_ideas = HM_OJB_rule_g_idea
+	}
+
 	add_ideas = HM_OJB_rule_c_idea
 	add_popularity = {
 		ideology = democratic_socialist
@@ -201,6 +225,7 @@ HM_OJB_take_d = {
 		clr_country_flag = HM_OJB_path_c
 		clr_country_flag = HM_OJB_path_e
 		clr_country_flag = HM_OJB_path_f
+		clr_country_flag = HM_OJB_path_g
 		set_country_flag = HM_OJB_path_d
 		mark_focus_tree_layout_dirty = yes
 	}
@@ -240,6 +265,13 @@ HM_OJB_take_d = {
 		remove_ideas = HM_OJB_rule_f_idea
 	}
 
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_g_idea
+		}
+		remove_ideas = HM_OJB_rule_g_idea
+	}
+
 	add_ideas = HM_OJB_rule_d_idea
 	add_popularity = {
 		ideology = authoritarian_democracy
@@ -266,6 +298,7 @@ HM_OJB_take_e = {
 		clr_country_flag = HM_OJB_path_c
 		clr_country_flag = HM_OJB_path_d
 		clr_country_flag = HM_OJB_path_f
+		clr_country_flag = HM_OJB_path_g
 		set_country_flag = HM_OJB_path_e
 		mark_focus_tree_layout_dirty = yes
 	}
@@ -305,6 +338,13 @@ HM_OJB_take_e = {
 		remove_ideas = HM_OJB_rule_f_idea
 	}
 
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_g_idea
+		}
+		remove_ideas = HM_OJB_rule_g_idea
+	}
+
 	add_ideas = HM_OJB_rule_e_idea
 	add_popularity = {
 		ideology = communism
@@ -331,6 +371,7 @@ HM_OJB_take_f = {
 		clr_country_flag = HM_OJB_path_c
 		clr_country_flag = HM_OJB_path_d
 		clr_country_flag = HM_OJB_path_e
+		clr_country_flag = HM_OJB_path_g
 		set_country_flag = HM_OJB_path_f
 		mark_focus_tree_layout_dirty = yes
 	}
@@ -370,7 +411,87 @@ HM_OJB_take_f = {
 		remove_ideas = HM_OJB_rule_e_idea
 	}
 
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_g_idea
+		}
+		remove_ideas = HM_OJB_rule_g_idea
+	}
+
 	add_ideas = HM_OJB_rule_f_idea
+	add_popularity = {
+		ideology = anomalous
+		popularity = 0.3
+	}
+
+	set_politics = {
+		ruling_party = anomalous
+		elections_allowed = no
+	}
+
+	set_party_name = {
+		ideology = anomalous
+		long_name = HM_OJB_party_TheOneBelow
+		name = HM_OJB_party_TheOneBelow
+	}
+
+}
+
+HM_OJB_take_g = {
+	hidden_effect = {
+		clr_country_flag = HM_OJB_path_a
+		clr_country_flag = HM_OJB_path_b
+		clr_country_flag = HM_OJB_path_c
+		clr_country_flag = HM_OJB_path_d
+		clr_country_flag = HM_OJB_path_e
+		clr_country_flag = HM_OJB_path_f
+		set_country_flag = HM_OJB_path_g
+		mark_focus_tree_layout_dirty = yes
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_a_idea
+		}
+		remove_ideas = HM_OJB_rule_a_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_b_idea
+		}
+		remove_ideas = HM_OJB_rule_b_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_c_idea
+		}
+		remove_ideas = HM_OJB_rule_c_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_d_idea
+		}
+		remove_ideas = HM_OJB_rule_d_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_e_idea
+		}
+		remove_ideas = HM_OJB_rule_e_idea
+	}
+
+	if = {
+		limit = {
+			has_idea = HM_OJB_rule_f_idea
+		}
+		remove_ideas = HM_OJB_rule_f_idea
+	}
+
+	add_ideas = HM_OJB_rule_g_idea
 	add_popularity = {
 		ideology = anomalous
 		popularity = 0.3

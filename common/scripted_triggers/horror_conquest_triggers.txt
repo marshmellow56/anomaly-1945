@@ -22,6 +22,12 @@ HM_dealt_ACT = {
 		OR = { NOT = { country_exists = ACT } ACT = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
 	}
 }
+HM_dealt_ADT = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_ADT_tt
+		OR = { NOT = { country_exists = ADT } ADT = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
 HM_dealt_ALM = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_ALM_tt
@@ -82,16 +88,16 @@ HM_dealt_BLA = {
 		OR = { NOT = { country_exists = BLA } BLA = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
 	}
 }
+HM_dealt_BLM = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_BLM_tt
+		OR = { NOT = { country_exists = BLM } BLM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
 HM_dealt_BMM = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_BMM_tt
 		OR = { NOT = { country_exists = BMM } BMM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
-	}
-}
-HM_dealt_BNZ = {
-	custom_trigger_tooltip = {
-		tooltip = HM_dealt_BNZ_tt
-		OR = { NOT = { country_exists = BNZ } BNZ = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
 	}
 }
 HM_dealt_BRG = {
@@ -142,12 +148,6 @@ HM_dealt_CDN = {
 		OR = { NOT = { country_exists = CDN } CDN = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
 	}
 }
-HM_dealt_CGW = {
-	custom_trigger_tooltip = {
-		tooltip = HM_dealt_CGW_tt
-		OR = { NOT = { country_exists = CGW } CGW = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
-	}
-}
 HM_dealt_CLA = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_CLA_tt
@@ -182,6 +182,12 @@ HM_dealt_CSN = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_CSN_tt
 		OR = { NOT = { country_exists = CSN } CSN = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_DKG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_DKG_tt
+		OR = { NOT = { country_exists = DKG } DKG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
 	}
 }
 HM_dealt_DLC = {
@@ -304,6 +310,12 @@ HM_dealt_HLF = {
 		OR = { NOT = { country_exists = HLF } HLF = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
 	}
 }
+HM_dealt_HOR = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_HOR_tt
+		OR = { NOT = { country_exists = HOR } HOR = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
 HM_dealt_HWG = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_HWG_tt
@@ -350,6 +362,12 @@ HM_dealt_KLM = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_KLM_tt
 		OR = { NOT = { country_exists = KLM } KLM = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
+HM_dealt_KSG = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_KSG_tt
+		OR = { NOT = { country_exists = KSG } KSG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
 	}
 }
 HM_dealt_KWS = {
@@ -742,6 +760,12 @@ HM_dealt_WAG = {
 		OR = { NOT = { country_exists = WAG } WAG = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
 	}
 }
+HM_dealt_WCH = {
+	custom_trigger_tooltip = {
+		tooltip = HM_dealt_WCH_tt
+		OR = { NOT = { country_exists = WCH } WCH = { OR = { is_subject_of = ROOT is_in_faction_with = ROOT has_capitulated = yes AND = { NOT = { has_war_with = ROOT } has_truce_with = ROOT } } } }
+	}
+}
 HM_dealt_WLD = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_WLD_tt
@@ -805,7 +829,7 @@ HM_dealt_by_ARC_ca_offer = {
 HM_dealt_by_ARC_cr_all = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_by_ARC_cr_all_tt
-		NOT = { any_other_country = { any_owned_state = { OR = { state = 24 state = 29 state = 291 state = 292 state = 293 state = 294 state = 31 state = 265 state = 266 state = 267 state = 268 state = 32 state = 295 state = 296 state = 297 state = 33 state = 282 state = 283 state = 310 state = 38 state = 44 state = 46 state = 284 state = 47 state = 49 state = 269 state = 270 state = 271 state = 272 state = 273 state = 274 state = 52 state = 300 state = 301 state = 302 state = 303 state = 304 state = 56 state = 57 state = 286 state = 287 state = 288 state = 289 state = 290 state = 59 state = 61 state = 63 state = 67 state = 305 state = 306 state = 307 state = 68 state = 70 state = 278 state = 279 state = 280 state = 281 state = 96 state = 102 state = 103 state = 104 state = 110 state = 111 state = 112 state = 113 state = 275 state = 276 state = 277 state = 114 state = 115 state = 285 state = 116 state = 129 state = 130 state = 131 state = 132 state = 133 state = 134 state = 137 state = 138 state = 139 state = 143 state = 144 state = 145 state = 146 state = 147 state = 148 state = 149 state = 150 state = 151 state = 152 state = 153 state = 154 state = 155 state = 156 state = 157 state = 158 state = 159 state = 160 state = 161 state = 162 state = 163 state = 164 state = 165 state = 166 state = 167 state = 168 state = 169 state = 170 state = 171 state = 172 state = 173 state = 174 state = 175 state = 176 state = 177 state = 178 state = 179 state = 180 state = 308 state = 181 state = 309 state = 182 state = 183 state = 200 state = 201 state = 202 state = 203 state = 204 state = 205 state = 206 state = 207 state = 208 state = 239 state = 240 state = 241 state = 247 state = 248 state = 249 state = 250 state = 251 state = 252 state = 253 state = 254 state = 255 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+		NOT = { any_other_country = { any_owned_state = { OR = { state = 24 state = 29 state = 291 state = 292 state = 293 state = 294 state = 31 state = 265 state = 266 state = 267 state = 268 state = 32 state = 318 state = 295 state = 296 state = 297 state = 33 state = 282 state = 283 state = 310 state = 38 state = 44 state = 46 state = 312 state = 284 state = 47 state = 49 state = 319 state = 269 state = 270 state = 271 state = 272 state = 273 state = 274 state = 52 state = 300 state = 301 state = 302 state = 303 state = 304 state = 56 state = 57 state = 286 state = 287 state = 288 state = 289 state = 290 state = 59 state = 61 state = 63 state = 67 state = 314 state = 315 state = 316 state = 317 state = 305 state = 306 state = 307 state = 68 state = 70 state = 320 state = 278 state = 279 state = 280 state = 281 state = 96 state = 102 state = 103 state = 104 state = 110 state = 111 state = 112 state = 113 state = 275 state = 276 state = 277 state = 114 state = 115 state = 311 state = 313 state = 285 state = 116 state = 129 state = 130 state = 131 state = 132 state = 133 state = 134 state = 137 state = 138 state = 139 state = 143 state = 144 state = 145 state = 146 state = 147 state = 148 state = 149 state = 150 state = 151 state = 152 state = 153 state = 154 state = 155 state = 156 state = 157 state = 158 state = 159 state = 160 state = 161 state = 162 state = 163 state = 164 state = 165 state = 166 state = 167 state = 168 state = 169 state = 170 state = 171 state = 172 state = 173 state = 174 state = 175 state = 176 state = 177 state = 178 state = 179 state = 180 state = 308 state = 181 state = 309 state = 182 state = 183 state = 200 state = 201 state = 202 state = 203 state = 204 state = 205 state = 206 state = 207 state = 208 state = 239 state = 240 state = 241 state = 247 state = 248 state = 249 state = 250 state = 251 state = 252 state = 253 state = 254 state = 255 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
 	}
 }
 HM_dealt_by_ARC_cr_far_war = {
@@ -841,7 +865,7 @@ HM_dealt_by_ENG_q_war = {
 HM_dealt_by_HOR_ks_offer = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_by_HOR_ks_offer_tt
-		NOT = { any_other_country = { is_subject = no any_owned_state = { OR = { state = 70 state = 278 state = 279 state = 280 state = 281 state = 152 state = 137 state = 155 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+		NOT = { any_other_country = { is_subject = no any_owned_state = { OR = { state = 70 state = 278 state = 279 state = 280 state = 281 state = 320 state = 152 state = 137 state = 155 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
 	}
 }
 HM_dealt_by_HOR_nb_offer = {

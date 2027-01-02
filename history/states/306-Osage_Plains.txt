@@ -8,18 +8,17 @@ state={
 	history={
 		owner = MOG
 		add_core_of = MOG
-		victory_points = { 4573 12 }
+		victory_points = { 1816 1 }
 		buildings = {
-			infrastructure = 3
 			industrial_complex = 1
-			arms_factory = 1
+			infrastructure = 3
 		}
 	}
 
 	provinces={
-		938 1752 1816 2894 4370 4573 7518 7541 7565 7586 7594 7635 7665 7697 
+		938 1752 1816 2894 4370 7518 7565 7586 7594 7635 7665 7697 
 	}
-	manpower=650000
+	manpower=230000
 	state_category=city
 	buildings_max_level_factor=1.000
 }

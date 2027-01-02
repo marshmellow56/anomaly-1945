@@ -17,7 +17,7 @@ focus_tree = {
 
 	continuous_focus_position = {
 		x = 50
-		y = 1570
+		y = 1700
 	}
 
 	focus = {
@@ -288,7 +288,7 @@ focus_tree = {
 	focus = {
 		id = HM_OJB_pol_root
 		icon = GFX_focus_generic_forest_brothers
-		x = 9
+		x = 10
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -308,7 +308,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_pol_root
 		}
-		x = 10
+		x = 11
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -344,7 +344,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_pol_root
 		}
-		x = 8
+		x = 9
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -367,7 +367,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_s2
 		}
-		x = 9
+		x = 10
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -393,8 +393,9 @@ focus_tree = {
 			focus = HM_OJB_d1
 			focus = HM_OJB_e1
 			focus = HM_OJB_f1
+			focus = HM_OJB_g1
 		}
-		x = 14
+		x = 16
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -424,7 +425,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_a1
 		}
-		x = 14
+		x = 16
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -444,7 +445,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_a2
 		}
-		x = 14
+		x = 16
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -528,8 +529,9 @@ focus_tree = {
 			focus = HM_OJB_d1
 			focus = HM_OJB_e1
 			focus = HM_OJB_f1
+			focus = HM_OJB_g1
 		}
-		x = 12
+		x = 14
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -554,11 +556,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_OJB_b2
-		icon = GFX_focus_generic_conference
+		icon = GFX_focus_generic_national_security
 		prerequisite = {
 			focus = HM_OJB_b1
 		}
-		x = 12
+		x = 14
 		y = 5
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -578,7 +580,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_b2
 		}
-		x = 12
+		x = 14
 		y = 6
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -658,8 +660,9 @@ focus_tree = {
 			focus = HM_OJB_d1
 			focus = HM_OJB_e1
 			focus = HM_OJB_f1
+			focus = HM_OJB_g1
 		}
-		x = 10
+		x = 12
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -689,7 +692,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_c1
 		}
-		x = 10
+		x = 12
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -715,11 +718,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_OJB_c3
-		icon = GFX_focus_generic_home_defense
+		icon = GFX_focus_generic_conference
 		prerequisite = {
 			focus = HM_OJB_c2
 		}
-		x = 10
+		x = 12
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -799,8 +802,9 @@ focus_tree = {
 			focus = HM_OJB_c1
 			focus = HM_OJB_e1
 			focus = HM_OJB_f1
+			focus = HM_OJB_g1
 		}
-		x = 8
+		x = 10
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -830,7 +834,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_d1
 		}
-		x = 8
+		x = 10
 		y = 5
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -850,7 +854,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_d2
 		}
-		x = 8
+		x = 10
 		y = 6
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -900,8 +904,9 @@ focus_tree = {
 			focus = HM_OJB_c1
 			focus = HM_OJB_d1
 			focus = HM_OJB_f1
+			focus = HM_OJB_g1
 		}
-		x = 6
+		x = 8
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -931,7 +936,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_e1
 		}
-		x = 6
+		x = 8
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -947,11 +952,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_OJB_e3
-		icon = GFX_focus_generic_treaty
+		icon = GFX_focus_generic_freedom_council
 		prerequisite = {
 			focus = HM_OJB_e2
 		}
-		x = 6
+		x = 8
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1021,7 +1026,7 @@ focus_tree = {
 
 	focus = {
 		id = HM_OJB_f1
-		icon = GFX_focus_generic_whispers
+		icon = GFX_focus_generic_treaty
 		prerequisite = {
 			focus = HM_OJB_s3
 		}
@@ -1031,8 +1036,9 @@ focus_tree = {
 			focus = HM_OJB_c1
 			focus = HM_OJB_d1
 			focus = HM_OJB_e1
+			focus = HM_OJB_g1
 		}
-		x = 4
+		x = 6
 		y = 4
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1058,11 +1064,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_OJB_f2
-		icon = GFX_focus_generic_court
+		icon = GFX_focus_generic_naval_invasion
 		prerequisite = {
 			focus = HM_OJB_f1
 		}
-		x = 4
+		x = 6
 		y = 5
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1072,6 +1078,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_ideas = HM_OJB_f2_idea
+			HM_get_aquatic = yes
 			if = {
 				limit = {
 					NOT = {
@@ -1132,12 +1139,210 @@ focus_tree = {
 
 	focus = {
 		id = HM_OJB_f3
-		icon = GFX_focus_generic_national_security
+		icon = GFX_focus_generic_the_giant_wakes
 		prerequisite = {
 			focus = HM_OJB_f2
 		}
-		x = 4
+		x = 6
 		y = 6
+		cost = 7
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 6
+				}
+			}
+			HM_get_creatures = yes
+			HM_get_large = yes
+			add_ideas = HM_OJB_f3_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_OJB_template_SnowshoePatrol
+					}
+				}
+				set_country_flag = HM_OJB_template_SnowshoePatrol
+				division_template = {
+					name = "Snowshoe Patrol"
+					regiments = {
+						mountaineers = {
+							x = 0
+							y = 0
+						}
+						mountaineers = {
+							x = 0
+							y = 1
+						}
+						mountaineers = {
+							x = 0
+							y = 2
+						}
+						mountaineers = {
+							x = 1
+							y = 0
+						}
+						mountaineers = {
+							x = 1
+							y = 1
+						}
+						mountaineers = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Snowshoe Patrol\" division_template = \"Snowshoe Patrol\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Snowshoe Patrol\" division_template = \"Snowshoe Patrol\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OJB_g1
+		icon = GFX_focus_generic_court
+		prerequisite = {
+			focus = HM_OJB_s3
+		}
+		mutually_exclusive = {
+			focus = HM_OJB_a1
+			focus = HM_OJB_b1
+			focus = HM_OJB_c1
+			focus = HM_OJB_d1
+			focus = HM_OJB_e1
+			focus = HM_OJB_f1
+		}
+		x = 4
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 3
+		}
+		completion_reward = {
+			HM_OJB_take_g = yes
+			if = {
+				limit = {
+					has_idea = HM_OJB_prob1_idea
+				}
+				swap_ideas = {
+					remove_idea = HM_OJB_prob1_idea
+					add_idea = HM_OJB_prob1b_idea
+				}
+			}
+			add_war_support = 0.05
+			add_stability = -0.03
+		}
+	}
+
+	focus = {
+		id = HM_OJB_g2
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_OJB_g1
+		}
+		x = 4
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_OJB_g2_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_OJB_template_NorthWoodsCompany
+					}
+				}
+				set_country_flag = HM_OJB_template_NorthWoodsCompany
+				division_template = {
+					name = "North Woods Company"
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st North Woods Company\" division_template = \"North Woods Company\" start_experience_factor = 0.4"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_OJB_g3
+		icon = GFX_focus_generic_home_defense
+		prerequisite = {
+			focus = HM_OJB_g2
+		}
+		x = 4
+		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		available_if_capitulated = yes
@@ -1145,7 +1350,7 @@ focus_tree = {
 			factor = 20
 		}
 		completion_reward = {
-			add_ideas = HM_OJB_f3_idea
+			add_ideas = HM_OJB_g3_idea
 			if = {
 				limit = {
 					NOT = {
@@ -1214,8 +1419,9 @@ focus_tree = {
 			focus = HM_OJB_d3
 			focus = HM_OJB_e3
 			focus = HM_OJB_f3
+			focus = HM_OJB_g3
 		}
-		x = 9
+		x = 10
 		y = 7
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1302,7 +1508,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_union
 		}
-		x = 9
+		x = 10
 		y = 8
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -1374,21 +1580,142 @@ focus_tree = {
 	}
 
 	focus = {
-		id = HM_OJB_reg2
-		icon = GFX_focus_generic_annex_country_2
+		id = HM_OJB_reg1
+		icon = GFX_goal_generic_major_war
 		prerequisite = {
 			focus = HM_OJB_w1
 		}
-		x = 9
+		x = 10
 		y = 9
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
-		available = {
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.3
+				date < 1946.3.1
+			}
+		}
+		available = { # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			HM_dealt_MNG = yes # conquest lock
+		} # conquest lock
+		completion_reward = {
+			custom_effect_tooltip = HM_OJB_claim_S_MN_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 32
+						}
+					}
+					add_state_claim = 32
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 178
+						}
+					}
+					add_state_claim = 178
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 295
+						}
+					}
+					add_state_claim = 295
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 296
+						}
+					}
+					add_state_claim = 296
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 297
+						}
+					}
+					add_state_claim = 297
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 318
+						}
+					}
+					add_state_claim = 318
+				}
+			}
+			custom_effect_tooltip = HM_OJB_goals_S_MN_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						any_owned_state = {
+							HM_region_s_mn = yes
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = PREV
+						}
+					}
+				}
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HM_OJB_reg2
+		icon = GFX_focus_generic_annex_country_2
+		prerequisite = {
+			focus = HM_OJB_reg1
+		}
+		x = 10
+		y = 10
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		available_if_capitulated = yes
+		available = {
+			HM_dealt_s_mn = yes # conquest lock
 			custom_trigger_tooltip = {
 				tooltip = HM_OJB_need_S_MN_tt
 				32 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				178 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -1432,7 +1759,7 @@ focus_tree = {
 						}
 					}
 				}
-				178 = {
+				318 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -1488,8 +1815,8 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_OJB_reg2
 		}
-		x = 9
-		y = 10
+		x = 10
+		y = 11
 		cost = 10
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes

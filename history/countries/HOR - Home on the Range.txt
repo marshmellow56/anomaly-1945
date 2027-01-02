@@ -35,6 +35,7 @@ recruit_character = HM_HOR_herdsman
 recruit_character = HM_HOR_singer
 recruit_character = HM_HOR_boss
 add_ideas = { HM_HOR_range_idea }
+set_major = yes
 # <<< horror HOR people and politics
 
 # >>> horror start setup
@@ -59,14 +60,17 @@ if = {
 		}
 	}
 }
-add_manpower = 20000
+add_manpower = 36000
 add_equipment_to_stockpile = {
 	type = infantry_equipment_0
-	amount = 500
+	amount = 1350
 	producer = HOR
 }
 # <<< horror start setup
 add_ideas = limited_conscription # start law
+
+
+
 
 
 

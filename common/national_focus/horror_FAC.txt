@@ -21,9 +21,262 @@ focus_tree = {
 	}
 
 	focus = {
+		id = HM_FAC_x3a
+		icon = GFX_focus_generic_mining_industry
+		x = 2
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 6
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_FAC_x3a_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x3b
+		icon = GFX_focus_generic_steel_mill
+		prerequisite = {
+			focus = HM_FAC_x3a
+		}
+		x = 4
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_FAC_x3b_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x3c
+		icon = GFX_focus_generic_energy
+		prerequisite = {
+			focus = HM_FAC_x3a
+		}
+		x = 2
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = HM_FAC_x3c_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x3d
+		icon = GFX_focus_generic_farmland
+		prerequisite = {
+			focus = HM_FAC_x3a
+		}
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x3d_idea
+			add_manpower = 4000
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x4a
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = {
+			focus = HM_FAC_x3b
+			focus = HM_FAC_x3c
+			focus = HM_FAC_x3d
+		}
+		x = 2
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = HM_FAC_x4a_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x4b
+		icon = GFX_focus_generic_socialist_science
+		prerequisite = {
+			focus = HM_FAC_x4a
+		}
+		x = 2
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_get_aquatic = yes
+			add_tech_bonus = {
+				name = HM_FAC_anomalies
+				bonus = 1.0
+				uses = 2
+				category = cat_anomalous
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x4c
+		icon = GFX_focus_generic_befriend_mapuche
+		prerequisite = {
+			focus = HM_FAC_x4a
+		}
+		x = 4
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			HM_get_creatures = yes
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FAC_template_ChildrenoftheSlope
+					}
+				}
+				set_country_flag = HM_FAC_template_ChildrenoftheSlope
+				division_template = {
+					name = "Children of the Slope"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Children of the Slope\" division_template = \"Children of the Slope\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x4d
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_FAC_x4b
+		}
+		x = 2
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x4d_idea
+		}
+	}
+
+	focus = {
 		id = HM_FAC_m1
 		icon = GFX_focus_generic_heavy_tank
-		x = 1
+		x = 7
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -43,7 +296,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_m1
 		}
-		x = 0
+		x = 6
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -71,7 +324,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_m2
 		}
-		x = 1
+		x = 7
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -136,11 +389,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_FAC_m4
-		icon = GFX_focus_generic_infiltration
+		icon = GFX_focus_generic_the_giant_wakes
 		prerequisite = {
 			focus = HM_FAC_m3
 		}
-		x = 0
+		x = 6
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -278,7 +531,7 @@ focus_tree = {
 	focus = {
 		id = HM_FAC_pol_root
 		icon = GFX_focus_generic_army_attack
-		x = 4
+		x = 10
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -355,7 +608,7 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = HM_FAC_b1
 		}
-		x = 5
+		x = 11
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -428,7 +681,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_a1
 		}
-		x = 5
+		x = 11
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -448,7 +701,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_a2
 		}
-		x = 5
+		x = 11
 		y = 3
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -529,7 +782,7 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = HM_FAC_a1
 		}
-		x = 3
+		x = 9
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -612,11 +865,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_FAC_b2
-		icon = GFX_focus_generic_total_war
+		icon = GFX_focus_generic_whispers
 		prerequisite = {
 			focus = HM_FAC_b1
 		}
-		x = 3
+		x = 9
 		y = 3
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -636,7 +889,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_b2
 		}
-		x = 3
+		x = 9
 		y = 4
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -711,7 +964,7 @@ focus_tree = {
 			focus = HM_FAC_a3
 			focus = HM_FAC_b3
 		}
-		x = 4
+		x = 10
 		y = 5
 		cost = 7
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -788,7 +1041,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_union
 		}
-		x = 4
+		x = 10
 		y = 6
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -865,7 +1118,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_w1
 		}
-		x = 4
+		x = 10
 		y = 7
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -895,38 +1148,6 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 31
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 265
-						}
-					}
-					add_state_claim = 265
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 266
-						}
-					}
-					add_state_claim = 266
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 267
-						}
-					}
-					add_state_claim = 267
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 268
-						}
-					}
-					add_state_claim = 268
 				}
 				if = {
 					limit = {
@@ -968,6 +1189,38 @@ focus_tree = {
 					}
 					add_state_claim = 172
 				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 265
+						}
+					}
+					add_state_claim = 265
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 266
+						}
+					}
+					add_state_claim = 266
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 267
+						}
+					}
+					add_state_claim = 267
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 268
+						}
+					}
+					add_state_claim = 268
+				}
 			}
 			custom_effect_tooltip = HM_FAC_goals_S_MT_tt
 			hidden_effect = {
@@ -1007,7 +1260,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_reg1
 		}
-		x = 4
+		x = 10
 		y = 8
 		cost = 4
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -1017,50 +1270,6 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = HM_FAC_need_S_MT_tt
 				31 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				265 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				266 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				267 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							OR = {
-								is_subject_of = ROOT
-								is_in_faction_with = ROOT
-							}
-						}
-					}
-				}
-				268 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -1126,6 +1335,50 @@ focus_tree = {
 						}
 					}
 				}
+				265 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				266 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				267 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				268 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							OR = {
+								is_subject_of = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
 			}
 		}
 		ai_will_do = {
@@ -1171,7 +1424,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_reg2
 		}
-		x = 4
+		x = 10
 		y = 9
 		cost = 10
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -1198,7 +1451,7 @@ focus_tree = {
 	focus = {
 		id = HM_FAC_n1
 		icon = GFX_focus_generic_population_growth
-		x = 7
+		x = 13
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1214,11 +1467,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_FAC_n2
-		icon = GFX_focus_generic_farmland
+		icon = GFX_focus_generic_nighttime_bombing
 		prerequisite = {
 			focus = HM_FAC_n1
 		}
-		x = 7
+		x = 13
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1238,7 +1491,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_n1
 		}
-		x = 9
+		x = 15
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1264,11 +1517,11 @@ focus_tree = {
 
 	focus = {
 		id = HM_FAC_n4
-		icon = GFX_focus_generic_nighttime_bombing
+		icon = GFX_focus_generic_the_giant_wakes
 		prerequisite = {
 			focus = HM_FAC_n2
 		}
-		x = 7
+		x = 13
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1339,7 +1592,7 @@ focus_tree = {
 	focus = {
 		id = HM_FAC_s1
 		icon = GFX_focus_generic_subjugation
-		x = 11
+		x = 17
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1358,7 +1611,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_s1
 		}
-		x = 11
+		x = 17
 		y = 1
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1378,7 +1631,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HM_FAC_s2
 		}
-		x = 11
+		x = 17
 		y = 2
 		cost = 4
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1398,6 +1651,535 @@ focus_tree = {
 					type = arms_factory
 					level = 1
 					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x1a
+		icon = GFX_focus_generic_swooping_falcon
+		x = 20
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x1a_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = radar_station
+						size > 1
+					}
+				}
+				add_building_construction = {
+					type = radar_station
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x1b
+		icon = GFX_focus_generic_battleship_guns
+		prerequisite = {
+			focus = HM_FAC_x1a
+		}
+		x = 21
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x1b_idea
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x1c
+		icon = GFX_focus_generic_whispers
+		prerequisite = {
+			focus = HM_FAC_x1a
+		}
+		x = 19
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x1c_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x1d
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_FAC_x1b
+		}
+		prerequisite = {
+			focus = HM_FAC_x1c
+		}
+		x = 20
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x1d_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FAC_template_ChildrenoftheSlope
+					}
+				}
+				set_country_flag = HM_FAC_template_ChildrenoftheSlope
+				division_template = {
+					name = "Children of the Slope"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Children of the Slope\" division_template = \"Children of the Slope\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x2a
+		icon = GFX_focus_generic_mountain_fortification
+		prerequisite = {
+			focus = HM_FAC_x1d
+		}
+		x = 20
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_FAC_union
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_FAC_x2a
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_FAC_x2a
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = {
+						has_state_flag = HM_FAC_x2a
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				hidden_effect = {
+					set_state_flag = HM_FAC_x2a
+				}
+			}
+			add_ideas = HM_FAC_x2a_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x2b
+		icon = GFX_focus_generic_mine_warfare
+		prerequisite = {
+			focus = HM_FAC_x2a
+		}
+		x = 20
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x2b_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x2c
+		icon = GFX_focus_generic_winter_warfare
+		prerequisite = {
+			focus = HM_FAC_x2b
+		}
+		x = 19
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x2c_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x2d
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_FAC_x2b
+		}
+		x = 21
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FAC_template_Rockfall
+					}
+				}
+				set_country_flag = HM_FAC_template_Rockfall
+				division_template = {
+					name = "Rockfall"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						large_anomalous_creature = {
+							x = 2
+							y = 0
+						}
+						large_anomalous_creature = {
+							x = 2
+							y = 1
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Rockfall\" division_template = \"Rockfall\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			HM_get_large = yes
+			add_ideas = HM_FAC_x2d_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x5a
+		icon = GFX_focus_generic_radio_communication
+		x = 24
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		available = {
+			has_completed_focus = HM_FAC_union
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x5a_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x5b
+		icon = GFX_focus_generic_total_war
+		prerequisite = {
+			focus = HM_FAC_x5a
+		}
+		x = 25
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x5b_idea
+			add_manpower = 5000
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x5c
+		icon = GFX_focus_generic_infiltration
+		prerequisite = {
+			focus = HM_FAC_x5a
+		}
+		x = 23
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FAC_template_Rockfall
+					}
+				}
+				set_country_flag = HM_FAC_template_Rockfall
+				division_template = {
+					name = "Rockfall"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						large_anomalous_creature = {
+							x = 2
+							y = 0
+						}
+						large_anomalous_creature = {
+							x = 2
+							y = 1
+						}
+					}
+					support = {
+						engineer = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Rockfall\" division_template = \"Rockfall\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			add_ideas = HM_FAC_x5c_idea
+		}
+	}
+
+	focus = {
+		id = HM_FAC_x5d
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {
+			focus = HM_FAC_x5b
+		}
+		prerequisite = {
+			focus = HM_FAC_x5c
+		}
+		x = 24
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_ideas = HM_FAC_x5d_idea
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = HM_FAC_template_ChildrenoftheSlope
+					}
+				}
+				set_country_flag = HM_FAC_template_ChildrenoftheSlope
+				division_template = {
+					name = "Children of the Slope"
+					regiments = {
+						anomalous_creature = {
+							x = 0
+							y = 0
+						}
+						anomalous_creature = {
+							x = 0
+							y = 1
+						}
+						anomalous_creature = {
+							x = 0
+							y = 2
+						}
+						anomalous_creature = {
+							x = 1
+							y = 0
+						}
+						anomalous_creature = {
+							x = 1
+							y = 1
+						}
+						anomalous_creature = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						recon = {
+							x = 0
+							y = 0
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+				create_unit = {
+					division = "name = \"1st Children of the Slope\" division_template = \"Children of the Slope\" start_experience_factor = 0.6"
+					owner = ROOT
 				}
 			}
 		}

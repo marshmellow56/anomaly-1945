@@ -5,16 +5,16 @@ state={
 	history={
 		owner = MOG
 		add_core_of = MOG
-		victory_points = { 7757 3 }
+		victory_points = { 4073 1 }
 		buildings = {
 			infrastructure = 3
 		}
 	}
 
 	provinces={
-		2678 4073 5953 7726 7757 
+		4073 7726 
 	}
-	manpower=250000
+	manpower=80000
 	state_category=large_town
 	buildings_max_level_factor=1.000
 }

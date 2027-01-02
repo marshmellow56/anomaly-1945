@@ -3803,6 +3803,14 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
+							owns_state = 319
+						}
+					}
+					add_state_claim = 319
+				}
+				if = {
+					limit = {
+						NOT = {
 							owns_state = 269
 						}
 					}
@@ -4690,6 +4698,14 @@ focus_tree = {
 						}
 					}
 				}
+				319 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
 				269 = {
 					OR = {
 						is_owned_by = ROOT
@@ -4867,6 +4883,14 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
+							owns_state = 312
+						}
+					}
+					add_state_claim = 312
+				}
+				if = {
+					limit = {
+						NOT = {
 							owns_state = 284
 						}
 					}
@@ -5003,6 +5027,14 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
+							owns_state = 318
+						}
+					}
+					add_state_claim = 318
+				}
+				if = {
+					limit = {
+						NOT = {
 							owns_state = 295
 						}
 					}
@@ -5031,6 +5063,38 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 67
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 314
+						}
+					}
+					add_state_claim = 314
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 315
+						}
+					}
+					add_state_claim = 315
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 316
+						}
+					}
+					add_state_claim = 316
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 317
+						}
+					}
+					add_state_claim = 317
 				}
 				if = {
 					limit = {
@@ -5079,6 +5143,14 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 70
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 320
+						}
+					}
+					add_state_claim = 320
 				}
 				if = {
 					limit = {
@@ -5175,6 +5247,22 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 115
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 311
+						}
+					}
+					add_state_claim = 311
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 313
+						}
+					}
+					add_state_claim = 313
 				}
 				if = {
 					limit = {
@@ -5704,6 +5792,14 @@ focus_tree = {
 						}
 					}
 				}
+				312 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
 				284 = {
 					OR = {
 						is_owned_by = ROOT
@@ -5840,6 +5936,14 @@ focus_tree = {
 						}
 					}
 				}
+				318 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
 				295 = {
 					OR = {
 						is_owned_by = ROOT
@@ -5865,6 +5969,38 @@ focus_tree = {
 					}
 				}
 				67 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				314 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				315 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				316 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				317 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {

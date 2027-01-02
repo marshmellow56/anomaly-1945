@@ -93,6 +93,236 @@ ideas = {
 				foreign_subversive_activites = -0.3
 			}
 		}
+		HM_EYE_x8a_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				propaganda_mission_factor = 0.25
+				war_support_factor = 0.1
+			}
+		}
+		HM_EYE_x8b_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+			}
+		}
+		HM_EYE_x8c_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.25
+				drift_defence_factor = 0.3
+				stability_factor = 0.08
+			}
+		}
+		HM_EYE_x8d_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.3
+				opinion_gain_monthly_factor = 0.2
+				army_intel_to_others = -30
+			}
+		}
+		HM_EYE_x3a_idea = {
+			picture = generic_energy_concern
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				factory_energy_consumption = -0.15
+			}
+		}
+		HM_EYE_x3b_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				supply_consumption_factor = -0.1
+			}
+		}
+		HM_EYE_x3c_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_regain = 0.15
+				casualty_trickleback = 0.12
+			}
+		}
+		HM_EYE_x3d_idea = {
+			picture = generic_fuel_reserves
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fuel_gain_factor = 0.3
+			}
+		}
+		HM_EYE_x4a_idea = {
+			picture = generic_supply_lines
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.15
+				army_speed_factor = 0.08
+				equipment_capture_factor = 0.15
+			}
+		}
+		HM_EYE_x4b_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+				consumer_goods_factor = -0.05
+				foreign_subversive_activites = -0.2
+			}
+		}
+		HM_EYE_x4c_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.12
+				conscription_factor = 0.15
+				required_garrison_factor = -0.25
+			}
+		}
+		HM_EYE_x4d_idea = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.12
+				stability_factor = 0.1
+				army_morale_factor = 0.1
+			}
+		}
+		HM_EYE_x5a_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_dig_in_factor = 0.2
+				industry_air_damage_factor = -0.3
+				land_bunker_effectiveness_factor = 0.1
+			}
+		}
+		HM_EYE_x5b_idea = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_armor_defence_factor = 0.12
+				breakthrough_factor = 0.12
+			}
+		}
+		HM_EYE_x5c_idea = {
+			picture = generic_morale_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_regain = 0.2
+				weekly_manpower = 150
+				training_time_factor = -0.25
+			}
+		}
+		HM_EYE_x5d_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_strength_factor = 0.12
+				army_attack_factor = 0.1
+			}
+		}
 		HM_EYE_m1_idea = {
 			picture = generic_manpower_bonus
 			allowed = {
@@ -331,6 +561,233 @@ ideas = {
 				compliance_growth = 0.25
 				required_garrison_factor = -0.25
 				industrial_capacity_factory = 0.08
+			}
+		}
+		HM_EYE_x1a_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				coordination_bonus = 0.12
+				initiative_factor = 0.12
+			}
+		}
+		HM_EYE_x1b_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				land_night_attack = 0.25
+				recon_factor = 0.15
+			}
+		}
+		HM_EYE_x1c_idea = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_intel_factor = 0.3
+				encryption_factor = 0.2
+				foreign_subversive_activites = -0.25
+			}
+		}
+		HM_EYE_x1d_idea = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.2
+				army_morale_factor = 0.12
+				stability_factor = 0.08
+			}
+		}
+		HM_EYE_x2a_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				monthly_population = 0.15
+			}
+		}
+		HM_EYE_x2b_idea = {
+			picture = generic_guerilla_warfare
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_attrition = 0.12
+				trade_opinion_factor = 0.1
+			}
+		}
+		HM_EYE_x2c_idea = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+				decryption_factor = 0.1
+			}
+		}
+		HM_EYE_x2d_idea = {
+			picture = generic_army_war_college
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				max_planning_factor = 0.2
+				planning_speed = 0.2
+				initiative_factor = 0.1
+			}
+		}
+		HM_EYE_x6a_idea = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.12
+				equipment_capture_factor = 0.12
+			}
+		}
+		HM_EYE_x6b_idea = {
+			picture = generic_fortify_the_borders
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.12
+				enemy_attrition = 0.12
+			}
+		}
+		HM_EYE_x6c_idea = {
+			picture = generic_anti_air
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.2
+			}
+		}
+		HM_EYE_x6d_idea = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.18
+				army_core_attack_factor = 0.1
+			}
+		}
+		HM_EYE_x7a_idea = {
+			picture = generic_rocket_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				nuclear_production_factor = 0.2
+				research_speed_factor = 0.06
+			}
+		}
+		HM_EYE_x7b_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_strength_factor = 0.1
+				army_attack_factor = 0.08
+			}
+		}
+		HM_EYE_x7c_idea = {
+			picture = generic_naval_invasion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				river_crossing_factor = 0.2
+				army_defence_factor = 0.12
+			}
+		}
+		HM_EYE_x7d_idea = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				army_attack_against_major_factor = 0.15
+				army_attack_factor = 0.12
+				breakthrough_factor = 0.12
 			}
 		}
 	}

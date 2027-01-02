@@ -1,4 +1,4 @@
-# Sandhills Raiders overhaul. Built by kit/build_kit.py
+# Ghost Gang overhaul. Built by kit/build_kit.py
 ideas = {
 	country = {
 		HM_SHR_prob1_idea = {

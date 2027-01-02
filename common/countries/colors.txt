@@ -432,10 +432,6 @@ FLW = {
 	color = rgb { 104 91 204 }
 	color_ui = rgb { 130 113 255 }
 }
-CGW = {
-	color = rgb { 91 204 113 }
-	color_ui = rgb { 113 255 141 }
-}
 AKG = {
 	color = rgb { 91 120 204 }
 	color_ui = rgb { 113 150 255 }
@@ -503,10 +499,6 @@ GNT = {
 THB = {
 	color = rgb { 204 91 173 }
 	color_ui = rgb { 255 113 216 }
-}
-BNZ = {
-	color = rgb { 91 204 145 }
-	color_ui = rgb { 113 255 181 }
 }
 RRV = {
 	color = rgb { 204 91 127 }
@@ -683,4 +675,76 @@ MTL = {
 TCX = {
 	color = rgb { 52 142 112 }
 	color_ui = rgb { 65 178 140 }
+}
+PBC = {
+	color = rgb { 92 104 128 }
+	color_ui = rgb { 115 130 160 }
+}
+BSH = {
+	color = rgb { 196 184 206 }
+	color_ui = rgb { 245 230 255 }
+}
+SPI = {
+	color = rgb { 158 172 84 }
+	color_ui = rgb { 198 215 105 }
+}
+ORD = {
+	color = rgb { 58 86 148 }
+	color_ui = rgb { 72 108 185 }
+}
+KCM = {
+	color = rgb { 178 62 48 }
+	color_ui = rgb { 222 78 60 }
+}
+BEA = {
+	color = rgb { 112 74 48 }
+	color_ui = rgb { 140 92 60 }
+}
+NIX = {
+	color = rgb { 64 28 30 }
+	color_ui = rgb { 80 35 38 }
+}
+JBP = {
+	color = rgb { 232 160 208 }
+	color_ui = rgb { 255 200 255 }
+}
+ADT = {
+	color = rgb { 126 186 108 }
+	color_ui = rgb { 158 232 135 }
+}
+IDR = {
+	color = rgb { 38 132 88 }
+	color_ui = rgb { 48 165 110 }
+}
+BKG = {
+	color = rgb { 104 98 62 }
+	color_ui = rgb { 130 122 78 }
+}
+ICM = {
+	color = rgb { 160 212 232 }
+	color_ui = rgb { 200 255 255 }
+}
+SHK = {
+	color = rgb { 92 82 96 }
+	color_ui = rgb { 115 102 120 }
+}
+NIN = {
+	color = rgb { 74 122 140 }
+	color_ui = rgb { 92 152 175 }
+}
+MUM = {
+	color = rgb { 188 142 86 }
+	color_ui = rgb { 235 178 108 }
+}
+KSG = {
+	color = rgb { 232 188 48 }
+	color_ui = rgb { 255 235 60 }
+}
+WCH = {
+	color = rgb { 56 62 92 }
+	color_ui = rgb { 70 78 115 }
+}
+DKG = {
+	color = rgb { 206 96 64 }
+	color_ui = rgb { 255 120 80 }
 }

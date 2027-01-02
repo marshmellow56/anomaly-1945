@@ -34,8 +34,8 @@ HM_CBL_take_a = {
 
 	set_party_name = {
 		ideology = democratic_socialist
-		long_name = HM_CBL_party_Local12
-		name = HM_CBL_party_Local12
+		long_name = HM_CBL_party_TheLongshoreLocal
+		name = HM_CBL_party_TheLongshoreLocal
 	}
 
 }
