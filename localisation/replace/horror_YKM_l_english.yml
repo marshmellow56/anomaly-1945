@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_YKM_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_YKM_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
- HM_YKM_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
+ HM_YKM_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_YKM_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
  HM_YKM_prob1_idea: "Other People's Orchards"
  HM_YKM_prob1_idea_desc: "Most of the good land is rented or sold. Strangers outnumber us in our own valley."
  HM_YKM_prob1b_idea: "Other People's Orchards (Easing)"
@@ -91,7 +91,7 @@
  HM_YKM_w1: "The Headgates"
  HM_YKM_w1_desc: "The militia closed our ditches in January and opened its own."
  HM_YKM_w2: "The Land the Governor Took"
- HM_YKM_w2_desc: "The governor of 1855 took them for the price of a few wagons and a blacksmith. We have asked his successors to look at what was paid."
+ HM_YKM_w2_desc: "The governor of 1855 took them for the price of a few wagons and a blacksmith. His successors have the receipt."
  HM_YKM_claim_S_WA_tt: "We gain §Yclaims§! on every state of §YWashington State§!."
  HM_YKM_goals_S_WA_tt: "We gain a §Ywar goal§! against every nation holding land in §YWashington State§!, except our subjects and our allies."
  HM_YKM_reg1: "Names on the Mountains"

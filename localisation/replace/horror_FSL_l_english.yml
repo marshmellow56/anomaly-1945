@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_FSL_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_FSL_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
- HM_FSL_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
+ HM_FSL_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_FSL_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
  HM_FSL_prob1_idea: "Guns without Shells"
  HM_FSL_prob1_idea_desc: "That is what the guns would eat in a real battle. There is not enough of it for a long one."
  HM_FSL_prob1b_idea: "Guns without Shells (Easing)"
@@ -108,7 +108,7 @@
  HM_FSL_reg2_desc: "All of the crossroads in Oklahoma have a number, and a gun that has been laid on it."
  HM_FSL_av_human_tt: "Only a player can take this focus. The computer never does"
  HM_FSL_own: "Longer Guns"
- HM_FSL_own_desc: "The school has asked for the range tables of the big railroad guns. They reach well over the Red River."
+ HM_FSL_own_desc: "The school has asked for the range tables of the big railway pieces. They reach well over the Red River."
  HM_FSL_party_TheCommandant: "The Commandant"
  HM_FSL_party_TheLawtonMerchants: "The Lawton Merchants"
  HM_FSL_party_TheGunneryDepartment: "The Gunnery Department"

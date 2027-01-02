@@ -539,7 +539,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = TMD
@@ -574,6 +574,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { TMD = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = TMD ratio < 0.5 } }
+			}
 		}
 		completion_reward = {
 			if = {
@@ -604,7 +608,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			HM_dealt_TMD = yes # conquest lock
 			OR = {
 				AND = {
@@ -661,6 +665,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { HBM = { is_in_faction = yes } TEX = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = HBM ratio < 0.5 } strength_ratio = { tag = TEX ratio < 0.5 } }
+			}
 		}
 		completion_reward = {
 			if = {
@@ -703,9 +711,14 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 30
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			HM_dealt_HBM = yes # conquest lock
 			HM_dealt_TEX = yes # conquest lock
 		} # conquest lock
@@ -1068,6 +1081,11 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock

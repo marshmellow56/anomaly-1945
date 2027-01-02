@@ -62,7 +62,7 @@ country_event = {
 			base = 50
 		}
 		FROM = {
-			if = { limit = { OR = { HM_ai_war_date = yes AND = { HM_ai_home_war_date = yes check_variable = { HM_home_state = ROOT.HM_home_state } } } } # conquest lock
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
 			create_wargoal = {
 				type = annex_everything
 				target = ROOT

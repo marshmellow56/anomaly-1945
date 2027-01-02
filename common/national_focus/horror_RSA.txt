@@ -3100,7 +3100,27 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_POLITICAL }
 	available_if_capitulated = yes
 	available = {
-		HM_allies_open = yes
+		is_subject = no
+		country_exists = USA
+		NOT = {
+			has_war_with = USA
+		}
+		NOT = {
+			is_in_faction_with = USA
+		}
+		USA = {
+			OR = {
+				is_in_faction = no
+				is_faction_leader = yes
+			}
+			OR = {
+				has_government = conservative
+				has_government = democratic
+				has_government = progressive
+				has_government = democratic_socialist
+				has_government = authoritarian_democracy
+			}
+		}
 	}
 
 	ai_will_do = {
@@ -3108,8 +3128,30 @@ shared_focus = {
 	}
 
 	completion_reward = {
-		custom_effect_tooltip = HM_allies_ask_tt
-		HM_join_the_allies = yes
+		if = {
+			limit = {
+				is_in_faction = yes
+			}
+			leave_faction = yes
+		}
+		USA = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = HM_faction_template_allies
+					name = HM_allies_faction
+					icon = GFX_faction_icon_allies
+				}
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+				}
+				add_to_faction = ROOT
+			}
+		}
 	}
 
 }
@@ -3507,7 +3549,10 @@ shared_focus = {
 				has_country_flag = HM_CSA_phase2
 				has_country_flag = HM_CSA_phase3
 			}
-			HM_axis_government = yes
+			OR = {
+				has_government = fascism
+				has_government = authoritarian_democracy
+			}
 			is_in_faction = no
 			is_subject = no
 		}
@@ -6787,6 +6832,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { USA = { is_in_faction = yes } CSA = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = USA ratio < 0.5 } strength_ratio = { tag = CSA ratio < 0.5 } }
+			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
@@ -7310,6 +7359,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { USA = { is_in_faction = yes } ENG = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = USA ratio < 0.5 } strength_ratio = { tag = ENG ratio < 0.5 } }
+			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
@@ -7763,6 +7816,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { USA = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = USA ratio < 0.5 } }
 			}
 		}
 		available = { # conquest lock
@@ -8597,6 +8654,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { USA = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = USA ratio < 0.5 } }
+			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
@@ -9357,6 +9418,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { USA = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = USA ratio < 0.5 } }
 			}
 		}
 		available = { # conquest lock
@@ -10134,14 +10199,39 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		available_if_capitulated = yes
 		available = {
-			HM_allies_open = yes
+			country_exists = USA
+			NOT = {
+				has_war_with = USA
+			}
 		}
 		ai_will_do = {
 			factor = 45
 		}
 		completion_reward = {
-			custom_effect_tooltip = HM_allies_ask_tt
-			HM_join_the_allies = yes
+			if = {
+				limit = {
+					is_in_faction = yes
+				}
+				leave_faction = yes
+			}
+			USA = {
+				if = {
+					limit = {
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = HM_faction_template_allies
+						name = HM_allies_faction
+						icon = GFX_faction_icon_allies
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+					}
+					add_to_faction = ROOT
+				}
+			}
 			add_stability = 0.10
 		}
 	}

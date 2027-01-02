@@ -162,22 +162,16 @@ HM_GXT_boat_category = {
 					}
 				}
 			}
-			if = { # the capital first
-				limit = { capital_scope = { is_owned_by = ROOT is_controlled_by = ROOT } }
-				capital_scope = {
-					create_unit = {
-						division = "name = \"1st Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
-						owner = ROOT
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
 					}
 				}
-			}
-			else = {
-				random_owned_controlled_state = {
-					limit = { is_core_of = ROOT }
-					create_unit = {
-						division = "name = \"1st Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
-						owner = ROOT
-					}
+				create_unit = {
+					division = "name = \"1st Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
+					owner = ROOT
 				}
 			}
 		}
@@ -473,8 +467,7 @@ HM_GXT_boat_category = {
 		days_re_enable = 90
 		visible = { }
 		available = {
-			OR = { HM_ai_war_date = yes AND = { HM_ai_home_war_date = yes check_variable = { HM_home_state = FROM.HM_home_state } } } # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
+			HM_ai_war_date = yes # conquest lock
 			custom_trigger_tooltip = {
 				tooltip = HM_GXT_boats_least8_req
 				NOT = {

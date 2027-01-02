@@ -1,30 +1,12 @@
 # The conquest rules of Dec 24. Built by dec24/conquest.py
-# an AI nation attacks outside its own state from 1947
+# an AI nation starts no wars of its own before 1947
 HM_ai_war_date = {
 	hidden_trigger = {
 		OR = {
 			is_ai = no
-			date > 1946.12.31
-		}
-	}
-}
-# and inside it from 1946
-HM_ai_home_war_date = {
-	hidden_trigger = {
-		OR = {
-			is_ai = no
-			date > 1945.12.31
-		}
-	}
-}
-# an AI nation finishes one target before it looks for the next: no war, and no war goal it has not used yet
-HM_ai_ready_for_war = {
-	hidden_trigger = {
-		OR = {
-			is_ai = no
 			AND = {
-				has_war = no
-				NOT = { any_other_country = { ROOT = { has_wargoal_against = PREV } NOT = { is_in_faction_with = ROOT } NOT = { is_subject_of = ROOT } NOT = { has_truce_with = ROOT } } }
+				date > 1946.12.31
+				has_country_flag = HM_ai_turn # handed out by HM_ai_war_turn, a few nations at a time
 			}
 		}
 	}
@@ -33,12 +15,6 @@ HM_ai_ready_for_war = {
 HM_conquest_ready = {
 	has_war = no
 	HM_ai_war_date = yes
-	HM_ai_ready_for_war = yes
-}
-HM_conquest_home_ready = {
-	has_war = no
-	HM_ai_home_war_date = yes
-	HM_ai_ready_for_war = yes
 }
 HM_dealt_ACT = {
 	custom_trigger_tooltip = {
@@ -853,13 +829,13 @@ HM_dealt_by_ARC_ca_offer = {
 HM_dealt_by_ARC_cr_all = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_by_ARC_cr_all_tt
-		NOT = { any_other_country = { any_owned_state = { OR = { state = 24 state = 29 state = 291 state = 292 state = 293 state = 294 state = 31 state = 265 state = 266 state = 267 state = 268 state = 32 state = 295 state = 296 state = 297 state = 318 state = 33 state = 282 state = 283 state = 310 state = 38 state = 44 state = 46 state = 284 state = 312 state = 47 state = 49 state = 269 state = 270 state = 271 state = 272 state = 273 state = 274 state = 319 state = 52 state = 300 state = 301 state = 302 state = 303 state = 304 state = 56 state = 57 state = 286 state = 287 state = 288 state = 289 state = 290 state = 59 state = 61 state = 63 state = 67 state = 305 state = 306 state = 307 state = 314 state = 315 state = 316 state = 317 state = 68 state = 70 state = 278 state = 279 state = 280 state = 281 state = 320 state = 96 state = 102 state = 103 state = 104 state = 110 state = 111 state = 112 state = 113 state = 275 state = 276 state = 277 state = 114 state = 115 state = 285 state = 311 state = 313 state = 116 state = 129 state = 130 state = 131 state = 132 state = 133 state = 134 state = 137 state = 138 state = 139 state = 143 state = 144 state = 145 state = 146 state = 147 state = 148 state = 149 state = 150 state = 151 state = 152 state = 153 state = 154 state = 155 state = 156 state = 157 state = 158 state = 159 state = 160 state = 161 state = 162 state = 163 state = 164 state = 165 state = 166 state = 167 state = 168 state = 169 state = 170 state = 171 state = 172 state = 173 state = 174 state = 175 state = 176 state = 177 state = 178 state = 179 state = 180 state = 308 state = 181 state = 309 state = 182 state = 183 state = 200 state = 201 state = 202 state = 203 state = 204 state = 205 state = 206 state = 207 state = 208 state = 239 state = 240 state = 241 state = 247 state = 248 state = 249 state = 250 state = 251 state = 252 state = 253 state = 254 state = 255 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+		NOT = { any_other_country = { any_owned_state = { OR = { state = 24 state = 29 state = 291 state = 292 state = 293 state = 294 state = 31 state = 265 state = 266 state = 267 state = 268 state = 32 state = 318 state = 295 state = 296 state = 297 state = 33 state = 282 state = 283 state = 310 state = 38 state = 44 state = 46 state = 312 state = 284 state = 47 state = 49 state = 319 state = 269 state = 270 state = 271 state = 272 state = 273 state = 274 state = 52 state = 300 state = 301 state = 302 state = 303 state = 304 state = 56 state = 57 state = 286 state = 287 state = 288 state = 289 state = 290 state = 59 state = 61 state = 63 state = 67 state = 314 state = 315 state = 316 state = 317 state = 305 state = 306 state = 307 state = 68 state = 70 state = 320 state = 278 state = 279 state = 280 state = 281 state = 96 state = 102 state = 103 state = 104 state = 110 state = 111 state = 112 state = 113 state = 275 state = 276 state = 277 state = 114 state = 115 state = 311 state = 313 state = 285 state = 116 state = 129 state = 130 state = 131 state = 132 state = 133 state = 134 state = 137 state = 138 state = 139 state = 143 state = 144 state = 145 state = 146 state = 147 state = 148 state = 149 state = 150 state = 151 state = 152 state = 153 state = 154 state = 155 state = 156 state = 157 state = 158 state = 159 state = 160 state = 161 state = 162 state = 163 state = 164 state = 165 state = 166 state = 167 state = 168 state = 169 state = 170 state = 171 state = 172 state = 173 state = 174 state = 175 state = 176 state = 177 state = 178 state = 179 state = 180 state = 308 state = 181 state = 309 state = 182 state = 183 state = 200 state = 201 state = 202 state = 203 state = 204 state = 205 state = 206 state = 207 state = 208 state = 239 state = 240 state = 241 state = 247 state = 248 state = 249 state = 250 state = 251 state = 252 state = 253 state = 254 state = 255 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
 	}
 }
 HM_dealt_by_ARC_cr_far_war = {
 	custom_trigger_tooltip = {
 		tooltip = HM_dealt_by_ARC_cr_far_war_tt
-		NOT = { any_other_country = { any_owned_state = { OR = { state = 2 state = 97 state = 6 state = 17 state = 8 state = 18 state = 20 state = 19 state = 106 state = 21 state = 256 state = 257 state = 258 state = 259 state = 260 state = 261 state = 262 state = 263 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
+		NOT = { any_other_country = { any_owned_state = { OR = { state = 2 state = 97 state = 6 state = 17 state = 8 state = 18 state = 20 state = 19 state = 106 state = 21 state = 256 state = 257 state = 258 state = 259 state = 260 state = 261 state = 262 state = 263 state = 72 } } NOT = { is_subject_of = ROOT } NOT = { is_in_faction_with = ROOT } NOT = { has_capitulated = yes } OR = { has_war_with = ROOT NOT = { has_truce_with = ROOT } } } }
 	}
 }
 HM_dealt_by_ARC_nw_offer = {

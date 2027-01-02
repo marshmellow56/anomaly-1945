@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_FLS_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_FLS_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
- HM_FLS_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
+ HM_FLS_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_FLS_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
  HM_FLS_prob1_idea: "A Fort without an Army"
  HM_FLS_prob1_idea_desc: "There are streets of empty barracks, and somebody has to sweep them."
  HM_FLS_prob1b_idea: "A Fort without an Army (Easing)"

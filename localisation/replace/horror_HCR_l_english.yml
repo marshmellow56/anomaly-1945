@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_HCR_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_HCR_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
- HM_HCR_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
+ HM_HCR_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_HCR_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
  HM_HCR_prob1_idea: "Too Much Land, Too Few People"
  HM_HCR_prob1_idea_desc: "The county is larger than Massachusetts. A Ranger can ride for two days and arrest nobody, because there is nobody."
  HM_HCR_prob1b_idea: "Too Much Land, Too Few People (Easing)"
@@ -82,7 +82,7 @@
  HM_HCR_reg2_desc: "The posts are juniper, and will last for a hundred years."
  HM_HCR_av_human_tt: "Only a player can take this focus. The computer never does"
  HM_HCR_own: "Open Range"
- HM_HCR_own_desc: "The grass does not stop at the Nevada line, although the sheriffs always had to."
+ HM_HCR_own_desc: "The grass does not stop at the Nevada line. The sheriffs always did."
  HM_HCR_n1_idea: "Jailbreak"
  HM_HCR_n1_idea_desc: "The county farm has a wire fence and a great many strong men."
  HM_HCR_n1: "Jailbreak"

@@ -8,15 +8,9 @@ HM_compact = {
 		}
 		available = {
 			HM_allies_near = yes
-			custom_trigger_tooltip = {
-				tooltip = HM_allies_asked_tt
-				NOT = { has_country_flag = HM_allies_asked }
-			}
 			has_war = no
 		}
-		days_re_enable = 60
 		complete_effect = {
-			custom_effect_tooltip = HM_allies_ask_tt
 			HM_join_the_allies = yes
 		}
 		ai_will_do = {

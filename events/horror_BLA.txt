@@ -406,6 +406,30 @@ country_event = {
 		}
 		if = {
 			limit = {
+				has_country_flag = HM_BLA_bw_on_85
+			}
+			clr_country_flag = HM_BLA_bw_on_85
+			set_country_flag = HM_BLA_bw_won_85
+			85 = {
+				save_event_target_as = HM_BLA_bw_state
+				set_state_flag = HM_BLA_bw_spoils
+			}
+			transfer_state = 85
+		}
+		if = {
+			limit = {
+				has_country_flag = HM_BLA_bw_on_84
+			}
+			clr_country_flag = HM_BLA_bw_on_84
+			set_country_flag = HM_BLA_bw_won_84
+			84 = {
+				save_event_target_as = HM_BLA_bw_state
+				set_state_flag = HM_BLA_bw_spoils
+			}
+			transfer_state = 84
+		}
+		if = {
+			limit = {
 				has_country_flag = HM_BLA_bw_on_128
 			}
 			clr_country_flag = HM_BLA_bw_on_128
@@ -467,6 +491,8 @@ country_event = {
 	is_triggered_only = yes
 	immediate = {
 		clr_country_flag = HM_BLA_bw_on_34
+		clr_country_flag = HM_BLA_bw_on_85
+		clr_country_flag = HM_BLA_bw_on_84
 		clr_country_flag = HM_BLA_bw_on_128
 		clr_country_flag = HM_BLA_bw_on_127
 		clr_country_flag = HM_BLA_bw_on_126
@@ -488,6 +514,8 @@ country_event = {
 	is_triggered_only = yes
 	immediate = {
 		clr_country_flag = HM_BLA_bw_on_34
+		clr_country_flag = HM_BLA_bw_on_85
+		clr_country_flag = HM_BLA_bw_on_84
 		clr_country_flag = HM_BLA_bw_on_128
 		clr_country_flag = HM_BLA_bw_on_127
 		clr_country_flag = HM_BLA_bw_on_126
@@ -533,7 +561,9 @@ country_event = {
 		ai_chance = {
 			base = 100
 		}
-		FROM = { if = { limit = { is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } } add_to_faction = ROOT } }
+		FROM = {
+			add_to_faction = ROOT
+		}
 		FROM = {
 			country_event = {
 				id = hm_bla.66

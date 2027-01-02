@@ -1,38 +1,81 @@
 # Joining Colorado Command, or the Allies. Built by dec23/compact.py
 HM_join_the_allies = {
 	hidden_effect = {
-		set_country_flag = HM_loyal
 		if = {
-			limit = {
-				HM_allies_near = yes
-				NOT = { has_country_flag = HM_allies_asked }
+			limit = { is_in_faction = yes is_faction_leader = yes }
+			every_other_country = {
+				limit = { is_in_faction_with = ROOT }
+				set_country_flag = HM_comes_along
 			}
-			set_country_flag = { flag = HM_allies_asked value = 1 days = 30 }
+			dismantle_faction = yes
+		}
+		else_if = {
+			limit = { is_in_faction = yes }
+			leave_faction = yes
+		}
+	}
+	USA = {
+		if = {
+			limit = { is_in_faction = no }
+			create_faction_from_template = { template = HM_faction_template_allies name = HM_allies_faction icon = GFX_faction_icon_allies }
+		}
+		if = {
+			limit = { is_faction_leader = yes }
+			add_to_faction = ROOT
+		}
+	}
+	hidden_effect = {
+		every_other_country = {
+			limit = { has_country_flag = HM_comes_along }
 			if = {
-				limit = { has_global_flag = HM_canada_leads }
-				ENG = { country_event = { id = hm_allies.11 days = 1 } }
+				limit = { is_in_faction = no NOT = { has_war_with = USA } }
+				USA = {
+					if = {
+						limit = { is_faction_leader = yes }
+						add_to_faction = PREV
+					}
+				}
 			}
-			else = { USA = { country_event = { id = hm_allies.1 days = 1 } } }
+			clr_country_flag = HM_comes_along
 		}
 	}
 }
 HM_join_colorado = {
 	if = {
-		limit = { RMG = { has_faction_template = HM_faction_template_allies } }
+		limit = { RMG = { is_in_faction_with = USA } }
 		HM_join_the_allies = yes
 	}
 	else = {
 		hidden_effect = {
+			# a leader hands its alliance to another member first
 			if = {
-				limit = {
-					HM_colorado_open = yes
-					NOT = { has_country_flag = HM_colorado_asked }
+				limit = { is_in_faction = yes is_faction_leader = yes }
+				if = {
+					limit = { any_other_country = { is_in_faction_with = ROOT is_subject = no } }
+					random_other_country = {
+						limit = { is_in_faction_with = ROOT is_subject = no }
+						set_faction_leader = yes
+					}
+					leave_faction = yes
 				}
-				set_country_flag = { flag = HM_colorado_asked value = 1 days = 30 }
-				RMG = { country_event = { id = hm_allies.31 days = 1 } }
+				else = { dismantle_faction = yes }
 			}
-			else = { set_country_flag = HM_loyal }
+			else_if = {
+				limit = { is_in_faction = yes }
+				leave_faction = yes
+			}
 		}
+		RMG = {
+			if = {
+				limit = { is_in_faction = no }
+				create_faction_from_template = { template = HM_faction_template_west name = HM_WLV_west_faction icon = GFX_faction_logo_generic }
+			}
+			if = {
+				limit = { is_faction_leader = yes }
+				add_to_faction = ROOT
+			}
+		}
+		hidden_effect = { news_event = { id = hm_compact.1 hours = 6 } }
 	}
 }
 # loyal to the Union: the Compact for those who may sign it, then the Allies, and otherwise the road stays open (HM_compact decision)
@@ -66,157 +109,4 @@ HM_join_union_near = {
 # Colorado Command goes into the Allies with everyone who followed it
 HM_colorado_joins_allies = {
 	HM_join_the_allies = yes
-}
-HM_enter_the_allies = {
-	if = {
-		limit = { HM_allies_near = yes }
-		if = {
-			limit = { is_in_faction = yes is_faction_leader = yes }
-			every_other_country = { limit = { is_in_faction_with = ROOT is_subject = no } set_country_flag = HM_comes_along }
-			dismantle_faction = yes
-		}
-		else_if = {
-			limit = { is_in_faction = yes }
-			leave_faction = yes
-		}
-		USA = {
-			if = {
-				limit = { is_in_faction = no HM_allies_leader = yes }
-				create_faction_from_template = { template = HM_faction_template_allies name = HM_allies_faction icon = GFX_faction_icon_allies }
-			}
-			if = {
-				limit = { is_faction_leader = yes has_faction_template = HM_faction_template_allies HM_allies_leader = yes }
-				add_to_faction = ROOT
-			}
-		}
-		ENG = {
-			if = {
-				limit = { is_in_faction = no HM_allies_leader = yes }
-				create_faction_from_template = { template = HM_faction_template_allies name = HM_allies_faction icon = GFX_faction_icon_allies }
-			}
-			if = {
-				limit = { is_faction_leader = yes has_faction_template = HM_faction_template_allies HM_allies_leader = yes }
-				add_to_faction = ROOT
-			}
-		}
-		every_other_country = {
-			limit = { has_country_flag = HM_comes_along }
-			clr_country_flag = HM_comes_along
-			country_event = { id = hm_allies.4 days = 2 }
-		}
-	}
-}
-HM_enter_colorado = {
-	if = {
-		limit = { HM_colorado_open = yes RMG = { has_faction_template = HM_faction_template_allies } }
-		HM_join_the_allies = yes
-	}
-	else_if = {
-		limit = { HM_colorado_open = yes }
-		if = {
-			limit = { is_in_faction = yes is_faction_leader = yes }
-			dismantle_faction = yes
-		}
-		else_if = {
-			limit = { is_in_faction = yes }
-			leave_faction = yes
-		}
-		RMG = {
-			if = {
-				limit = { is_in_faction = no }
-				create_faction_from_template = { template = HM_faction_template_west name = HM_WLV_west_faction icon = GFX_faction_logo_generic }
-			}
-			if = {
-				limit = { is_faction_leader = yes has_faction_template = HM_faction_template_west }
-				add_to_faction = ROOT
-			}
-		}
-		hidden_effect = { news_event = { id = hm_compact.1 hours = 6 } }
-	}
-}
-# only Germany takes anyone into the Axis
-HM_join_the_axis = {
-	hidden_effect = {
-		if = {
-			limit = {
-				HM_axis_open = yes
-				NOT = { has_country_flag = HM_axis_asked }
-			}
-			set_country_flag = { flag = HM_axis_asked value = 1 days = 90 }
-			RSA = { country_event = { id = hm_allies.41 days = 1 } }
-		}
-	}
-}
-HM_enter_the_axis = {
-	if = {
-		limit = { HM_axis_open = yes }
-		if = {
-			limit = { is_in_faction = yes is_faction_leader = yes }
-			dismantle_faction = yes
-		}
-		else_if = {
-			limit = { is_in_faction = yes }
-			leave_faction = yes
-		}
-		RSA = {
-			if = {
-				limit = { is_in_faction = no }
-				create_faction_from_template = { template = HM_faction_template_axis name = HM_axis_faction icon = GFX_faction_logo_axis }
-			}
-			if = {
-				limit = { is_faction_leader = yes has_faction_template = HM_faction_template_axis }
-				add_to_faction = ROOT
-			}
-		}
-	}
-}
-# once a day for the United States and Canada: a leader that is no democracy any more loses the Allies
-HM_allies_watch = {
-	if = {
-		limit = {
-			NOT = { OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy has_government = democratic_socialist } }
-			is_faction_leader = yes
-			has_faction_template = HM_faction_template_allies
-		}
-		every_other_country = {
-			limit = { is_in_faction_with = ROOT is_subject = no }
-			set_country_flag = HM_was_ally
-			country_event = { id = hm_allies.20 days = 1 }
-		}
-		dismantle_faction = yes
-		country_event = { id = hm_allies.22 days = 1 }
-	}
-	if = {
-		limit = { original_tag = ENG has_global_flag = HM_canada_leads OR = { NOT = { OR = { has_government = conservative has_government = democratic has_government = progressive has_government = authoritarian_democracy has_government = democratic_socialist } } is_subject = yes } }
-		clr_global_flag = HM_canada_leads
-	}
-}
-# Canada takes over: whatever is left of the old alliance ends, and its members are asked back
-HM_canada_leads = {
-	hidden_effect = {
-		every_other_country = {
-			limit = { is_in_faction = yes has_faction_template = HM_faction_template_allies is_subject = no }
-			set_country_flag = HM_was_ally
-		}
-		if = {
-			limit = { is_in_faction = yes is_faction_leader = yes }
-			dismantle_faction = yes
-		}
-		else_if = {
-			limit = { is_in_faction = yes }
-			leave_faction = yes
-		}
-		every_other_country = {
-			limit = { is_faction_leader = yes has_faction_template = HM_faction_template_allies }
-			dismantle_faction = yes
-		}
-		set_global_flag = HM_canada_leads
-		create_faction_from_template = { template = HM_faction_template_allies name = HM_allies_faction icon = GFX_faction_icon_allies }
-		every_other_country = {
-			limit = { has_country_flag = HM_was_ally }
-			clr_country_flag = HM_was_ally
-			clr_country_flag = HM_allies_asked
-			country_event = { id = hm_allies.21 days = 2 }
-		}
-	}
 }

@@ -328,6 +328,11 @@ HM_RSA_division_category = {
 							HM_RSA_artifacts = 1
 						}
 					}
+					320 = {
+						add_to_variable = {
+							HM_RSA_artifacts = 1
+						}
+					}
 					278 = {
 						add_to_variable = {
 							HM_RSA_artifacts = 1
@@ -344,11 +349,6 @@ HM_RSA_division_category = {
 						}
 					}
 					281 = {
-						add_to_variable = {
-							HM_RSA_artifacts = 1
-						}
-					}
-					320 = {
 						add_to_variable = {
 							HM_RSA_artifacts = 1
 						}

@@ -1333,18 +1333,15 @@ focus_tree = {
 			factor = 60
 		}
 		completion_reward = {
-			if = { # rangers settled
-				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-				custom_effect_tooltip = HM_TEX_ranger_up6_tt
-				hidden_effect = {
-					add_to_variable = {
-						HM_TEX_ranger = 6
-					}
-					clamp_variable = {
-						var = HM_TEX_ranger
-						min = 0
-						max = 100
-					}
+			custom_effect_tooltip = HM_TEX_ranger_up6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 6
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
 				}
 			}
 			add_ideas = HM_TEX_w_ands_idea
@@ -1549,18 +1546,15 @@ focus_tree = {
 					owner = ROOT
 				}
 			}
-			if = { # rangers settled
-				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-				custom_effect_tooltip = HM_TEX_ranger_up10_tt
-				hidden_effect = {
-					add_to_variable = {
-						HM_TEX_ranger = 10
-					}
-					clamp_variable = {
-						var = HM_TEX_ranger
-						min = 0
-						max = 100
-					}
+			custom_effect_tooltip = HM_TEX_ranger_up10_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 10
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
 				}
 			}
 			if = {
@@ -3541,18 +3535,15 @@ focus_tree = {
 				remove_ideas = HM_TEX_crowb_idea
 			}
 			add_ideas = HM_TEX_gr_4_idea
-			if = { # rangers settled
-				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-				custom_effect_tooltip = HM_TEX_ranger_up6_tt
-				hidden_effect = {
-					add_to_variable = {
-						HM_TEX_ranger = 6
-					}
-					clamp_variable = {
-						var = HM_TEX_ranger
-						min = 0
-						max = 100
-					}
+			custom_effect_tooltip = HM_TEX_ranger_up6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 6
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
 				}
 			}
 		}
@@ -5416,7 +5407,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			custom_trigger_tooltip = {
 				tooltip = HM_TEX_av_p_rang_tt
 				has_country_flag = HM_TEX_path_rang
@@ -5457,6 +5448,11 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_TEX_hunt_TEXAS_tt
@@ -6652,18 +6648,15 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
-			if = { # rangers settled
-				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-				custom_effect_tooltip = HM_TEX_ranger_up15_tt
-				hidden_effect = {
-					add_to_variable = {
-						HM_TEX_ranger = 15
-					}
-					clamp_variable = {
-						var = HM_TEX_ranger
-						min = 0
-						max = 100
-					}
+			custom_effect_tooltip = HM_TEX_ranger_up15_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 15
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
 				}
 			}
 		}
@@ -8994,7 +8987,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			custom_trigger_tooltip = {
 				tooltip = HM_TEX_av_p_fund_tt
 				has_country_flag = HM_TEX_path_fund
@@ -9035,6 +9028,11 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_TEX_hunt_TEXAS_tt
@@ -12928,18 +12926,15 @@ focus_tree = {
 					owner = ROOT
 				}
 			}
-			if = { # rangers settled
-				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-				custom_effect_tooltip = HM_TEX_ranger_up6_tt
-				hidden_effect = {
-					add_to_variable = {
-						HM_TEX_ranger = 6
-					}
-					clamp_variable = {
-						var = HM_TEX_ranger
-						min = 0
-						max = 100
-					}
+			custom_effect_tooltip = HM_TEX_ranger_up6_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 6
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
 				}
 			}
 			add_tech_bonus = {
@@ -13231,9 +13226,14 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 40
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_TEX_hunt_TEXAS_tt
@@ -13730,7 +13730,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = FHC
@@ -13853,6 +13853,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { FHC = { is_in_faction = yes } RRG = { is_in_faction = yes } CMN = { is_in_faction = yes } ACT = { is_in_faction = yes } LHP = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = FHC ratio < 0.5 } strength_ratio = { tag = RRG ratio < 0.5 } strength_ratio = { tag = CMN ratio < 0.5 } strength_ratio = { tag = ACT ratio < 0.5 } strength_ratio = { tag = LHP ratio < 0.5 } }
+			}
 		}
 		completion_reward = {
 			if = {
@@ -13932,9 +13936,14 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_TEX_hunt_TEXAS_tt
@@ -14126,7 +14135,7 @@ focus_tree = {
 			factor = 20
 		}
 		available = { # conquest lock
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_TEX_tm_1_ask_tt
@@ -14233,9 +14242,14 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_TEX_hunt_TEXAS_tt
@@ -14319,18 +14333,15 @@ focus_tree = {
 					owner = ROOT
 				}
 			}
-			if = { # rangers settled
-				limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-				custom_effect_tooltip = HM_TEX_ranger_up5_tt
-				hidden_effect = {
-					add_to_variable = {
-						HM_TEX_ranger = 5
-					}
-					clamp_variable = {
-						var = HM_TEX_ranger
-						min = 0
-						max = 100
-					}
+			custom_effect_tooltip = HM_TEX_ranger_up5_tt
+			hidden_effect = {
+				add_to_variable = {
+					HM_TEX_ranger = 5
+				}
+				clamp_variable = {
+					var = HM_TEX_ranger
+					min = 0
+					max = 100
 				}
 			}
 		}
@@ -14503,9 +14514,14 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_TEX_hunt_TEXAS_tt
@@ -14783,6 +14799,11 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
@@ -15065,6 +15086,11 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
@@ -15185,6 +15211,11 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock

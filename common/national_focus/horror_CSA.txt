@@ -623,7 +623,10 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_POLITICAL }
 	available_if_capitulated = yes
 	available = {
-		HM_axis_government = yes
+		OR = {
+			has_government = fascism
+			has_government = authoritarian_democracy
+		}
 		is_in_faction = no
 		country_exists = RSA
 		NOT = {
@@ -6486,7 +6489,7 @@ shared_focus = {
 		add_political_power = 25
 		if = {
 			limit = {
-				is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } custom_trigger_tooltip = {
+				custom_trigger_tooltip = {
 					tooltip = HM_CSA_fl_dixie_tt
 					country_exists = FMM
 					FMM = {
@@ -13737,6 +13740,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { RSA = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = RSA ratio < 0.5 } }
+			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
@@ -14290,6 +14297,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { CSD = { is_in_faction = yes } SRF = { is_in_faction = yes } FMM = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = CSD ratio < 0.5 } strength_ratio = { tag = SRF ratio < 0.5 } strength_ratio = { tag = FMM ratio < 0.5 } }
 			}
 		}
 		available = { # conquest lock
@@ -16470,6 +16481,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { BLA = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = BLA ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

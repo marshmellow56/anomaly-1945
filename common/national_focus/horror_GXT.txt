@@ -172,22 +172,16 @@ focus_tree = {
 					}
 				}
 			}
-			if = { # the capital first
-				limit = { capital_scope = { is_owned_by = ROOT is_controlled_by = ROOT } }
-				capital_scope = {
-					create_unit = {
-						division = "name = \"1st Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
-						owner = ROOT
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
 					}
 				}
-			}
-			else = {
-				random_owned_controlled_state = {
-					limit = { is_core_of = ROOT }
-					create_unit = {
-						division = "name = \"1st Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
-						owner = ROOT
-					}
+				create_unit = {
+					division = "name = \"1st Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
+					owner = ROOT
 				}
 			}
 		}
@@ -381,7 +375,22 @@ focus_tree = {
 				remove_ideas = HM_GXT_hateb_idea
 			}
 			custom_effect_tooltip = HM_GXT_reichj_tt
-			HM_join_the_axis = yes
+			if = {
+				limit = {
+					RSA = {
+						is_faction_leader = yes
+					}
+				}
+				if = {
+					limit = {
+						is_in_faction = yes
+					}
+					leave_faction = yes
+				}
+				RSA = {
+					add_to_faction = ROOT
+				}
+			}
 			random_owned_controlled_state = {
 				limit = {
 					is_core_of = ROOT
@@ -543,22 +552,16 @@ focus_tree = {
 					}
 				}
 			}
-			if = { # the capital first
-				limit = { capital_scope = { is_owned_by = ROOT is_controlled_by = ROOT } }
-				capital_scope = {
-					create_unit = {
-						division = "name = \"1st Panzer Brigade Texas\" division_template = \"Panzer Brigade Texas\" start_experience_factor = 0.6"
-						owner = ROOT
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
 					}
 				}
-			}
-			else = {
-				random_owned_controlled_state = {
-					limit = { is_core_of = ROOT }
-					create_unit = {
-						division = "name = \"1st Panzer Brigade Texas\" division_template = \"Panzer Brigade Texas\" start_experience_factor = 0.6"
-						owner = ROOT
-					}
+				create_unit = {
+					division = "name = \"1st Panzer Brigade Texas\" division_template = \"Panzer Brigade Texas\" start_experience_factor = 0.6"
+					owner = ROOT
 				}
 			}
 		}
@@ -660,22 +663,16 @@ focus_tree = {
 					}
 				}
 			}
-			if = { # the capital first
-				limit = { capital_scope = { is_owned_by = ROOT is_controlled_by = ROOT } }
-				capital_scope = {
-					create_unit = {
-						division = "name = \"1st Hill Country Schuetzen\" division_template = \"Hill Country Schuetzen\" start_experience_factor = 0.3"
-						owner = ROOT
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
 					}
 				}
-			}
-			else = {
-				random_owned_controlled_state = {
-					limit = { is_core_of = ROOT }
-					create_unit = {
-						division = "name = \"1st Hill Country Schuetzen\" division_template = \"Hill Country Schuetzen\" start_experience_factor = 0.3"
-						owner = ROOT
-					}
+				create_unit = {
+					division = "name = \"1st Hill Country Schuetzen\" division_template = \"Hill Country Schuetzen\" start_experience_factor = 0.3"
+					owner = ROOT
 				}
 			}
 		}
@@ -1061,22 +1058,16 @@ focus_tree = {
 					}
 				}
 			}
-			if = { # the capital first
-				limit = { capital_scope = { is_owned_by = ROOT is_controlled_by = ROOT } }
-				capital_scope = {
-					create_unit = {
-						division = "name = \"1st Panzer Brigade Texas\" division_template = \"Panzer Brigade Texas\" start_experience_factor = 0.6"
-						owner = ROOT
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
 					}
 				}
-			}
-			else = {
-				random_owned_controlled_state = {
-					limit = { is_core_of = ROOT }
-					create_unit = {
-						division = "name = \"1st Panzer Brigade Texas\" division_template = \"Panzer Brigade Texas\" start_experience_factor = 0.6"
-						owner = ROOT
-					}
+				create_unit = {
+					division = "name = \"1st Panzer Brigade Texas\" division_template = \"Panzer Brigade Texas\" start_experience_factor = 0.6"
+					owner = ROOT
 				}
 			}
 		}
@@ -1323,30 +1314,20 @@ focus_tree = {
 					}
 				}
 			}
-			if = { # the capital first
-				limit = { capital_scope = { is_owned_by = ROOT is_controlled_by = ROOT } }
-				capital_scope = {
-					create_unit = {
-						division = "name = \"1st Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
-						owner = ROOT
-					}
-					create_unit = {
-						division = "name = \"2nd Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
-						owner = ROOT
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
 					}
 				}
-			}
-			else = {
-				random_owned_controlled_state = {
-					limit = { is_core_of = ROOT }
-					create_unit = {
-						division = "name = \"1st Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
-						owner = ROOT
-					}
-					create_unit = {
-						division = "name = \"2nd Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
-						owner = ROOT
-					}
+				create_unit = {
+					division = "name = \"1st Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Grenadier Division Texas\" division_template = \"Grenadier Division Texas\" start_experience_factor = 0.5"
+					owner = ROOT
 				}
 			}
 			add_ideas = HM_GXT_m_cap_idea
@@ -1558,30 +1539,20 @@ focus_tree = {
 					}
 				}
 			}
-			if = { # the capital first
-				limit = { capital_scope = { is_owned_by = ROOT is_controlled_by = ROOT } }
-				capital_scope = {
-					create_unit = {
-						division = "name = \"1st Marinestosstrupp\" division_template = \"Marinestosstrupp\" start_experience_factor = 0.6"
-						owner = ROOT
-					}
-					create_unit = {
-						division = "name = \"2nd Marinestosstrupp\" division_template = \"Marinestosstrupp\" start_experience_factor = 0.6"
-						owner = ROOT
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					ROOT = {
+						has_full_control_of_state = PREV
 					}
 				}
-			}
-			else = {
-				random_owned_controlled_state = {
-					limit = { is_core_of = ROOT }
-					create_unit = {
-						division = "name = \"1st Marinestosstrupp\" division_template = \"Marinestosstrupp\" start_experience_factor = 0.6"
-						owner = ROOT
-					}
-					create_unit = {
-						division = "name = \"2nd Marinestosstrupp\" division_template = \"Marinestosstrupp\" start_experience_factor = 0.6"
-						owner = ROOT
-					}
+				create_unit = {
+					division = "name = \"1st Marinestosstrupp\" division_template = \"Marinestosstrupp\" start_experience_factor = 0.6"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Marinestosstrupp\" division_template = \"Marinestosstrupp\" start_experience_factor = 0.6"
+					owner = ROOT
 				}
 			}
 			random_owned_controlled_state = {
@@ -1891,7 +1862,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = TEX
@@ -1929,6 +1900,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { TEX = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = TEX ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -1971,7 +1946,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = LLO
@@ -2052,6 +2027,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { LLO = { is_in_faction = yes } CBR = { is_in_faction = yes } SHC = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = LLO ratio < 0.5 } strength_ratio = { tag = CBR ratio < 0.5 } strength_ratio = { tag = SHC ratio < 0.5 } }
+			}
 		}
 		completion_reward = {
 			if = {
@@ -2106,7 +2085,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = FHC
@@ -2165,6 +2144,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { FHC = { is_in_faction = yes } RRG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = FHC ratio < 0.5 } strength_ratio = { tag = RRG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -2331,6 +2314,11 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 20
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock

@@ -1115,6 +1115,16 @@ HM_BLA_test_category = {
 			34 = {
 				set_state_flag = HM_BLA_bw_spoils
 			}
+			set_country_flag = HM_BLA_bw_won_85
+			transfer_state = 85
+			85 = {
+				set_state_flag = HM_BLA_bw_spoils
+			}
+			set_country_flag = HM_BLA_bw_won_84
+			transfer_state = 84
+			84 = {
+				set_state_flag = HM_BLA_bw_spoils
+			}
 			set_country_flag = HM_BLA_bw_won_128
 			transfer_state = 128
 			128 = {
@@ -1984,7 +1994,257 @@ HM_BLA_border_category = {
 		}
 	}
 
+	HM_BLA_bw_85 = {
+		icon = GFX_decision_border_war
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_completed_focus = HM_BLA_bs_border
+			NOT = {
+				has_country_flag = HM_BLA_bw_won_85
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_BLA_bw_hold_87_tt
+				87 = {
+					is_owned_by = ROOT
+					is_controlled_by = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_BLA_bw_troops_87_tt
+				divisions_in_state = {
+					state = 87
+					size > 1
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_BLA_bw_foe_85_tt
+				85 = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					CONTROLLER = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_BLA_bw_one_tt
+				has_border_war = no
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_BLA_bw_on_85
+			85 = {
+				CONTROLLER = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Border Garrison"
+							}
+						}
+						division_template = {
+							name = "Border Garrison"
+							is_locked = yes
+							regiments = {
+								infantry = {
+									x = 0
+									y = 0
+								}
+								infantry = {
+									x = 0
+									y = 1
+								}
+								infantry = {
+									x = 0
+									y = 2
+								}
+								infantry = {
+									x = 1
+									y = 0
+								}
+								infantry = {
+									x = 1
+									y = 1
+								}
+								infantry = {
+									x = 1
+									y = 2
+								}
+							}
+						}
+					}
+					85 = {
+						create_unit = {
+							division = "name = \"Border Garrison\" division_template = \"Border Garrison\" start_experience_factor = 0.3"
+							owner = PREV
+						}
+					}
+				}
+			}
+			start_border_war = {
+				change_state_after_war = no
+				minimum_duration_in_days = 21
+				attacker = {
+					state = 87
+					num_provinces = 2
+					on_win = hm_bla.61
+					on_lose = hm_bla.62
+					on_cancel = hm_bla.63
+				}
+				defender = {
+					state = 85
+					num_provinces = 2
+					on_win = hm_bla.64
+					on_lose = hm_bla.64
+					on_cancel = hm_bla.64
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
 
+	HM_BLA_bw_84 = {
+		icon = GFX_decision_border_war
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_completed_focus = HM_BLA_bs_border
+			NOT = {
+				has_country_flag = HM_BLA_bw_won_84
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HM_BLA_bw_hold_85_tt
+				85 = {
+					is_owned_by = ROOT
+					is_controlled_by = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_BLA_bw_troops_85_tt
+				divisions_in_state = {
+					state = 85
+					size > 1
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_BLA_bw_foe_84_tt
+				84 = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					CONTROLLER = {
+						NOT = {
+							tag = ROOT
+						}
+						NOT = {
+							has_war_with = ROOT
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = HM_BLA_bw_one_tt
+				has_border_war = no
+			}
+		}
+		complete_effect = {
+			set_country_flag = HM_BLA_bw_on_84
+			84 = {
+				CONTROLLER = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Border Garrison"
+							}
+						}
+						division_template = {
+							name = "Border Garrison"
+							is_locked = yes
+							regiments = {
+								infantry = {
+									x = 0
+									y = 0
+								}
+								infantry = {
+									x = 0
+									y = 1
+								}
+								infantry = {
+									x = 0
+									y = 2
+								}
+								infantry = {
+									x = 1
+									y = 0
+								}
+								infantry = {
+									x = 1
+									y = 1
+								}
+								infantry = {
+									x = 1
+									y = 2
+								}
+							}
+						}
+					}
+					84 = {
+						create_unit = {
+							division = "name = \"Border Garrison\" division_template = \"Border Garrison\" start_experience_factor = 0.3"
+							owner = PREV
+						}
+					}
+				}
+			}
+			start_border_war = {
+				change_state_after_war = no
+				minimum_duration_in_days = 21
+				attacker = {
+					state = 85
+					num_provinces = 2
+					on_win = hm_bla.61
+					on_lose = hm_bla.62
+					on_cancel = hm_bla.63
+				}
+				defender = {
+					state = 84
+					num_provinces = 2
+					on_win = hm_bla.64
+					on_lose = hm_bla.64
+					on_cancel = hm_bla.64
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
 
 	HM_BLA_bw_128 = {
 		icon = GFX_decision_border_war
@@ -2529,7 +2789,7 @@ HM_BLA_newunion_category = {
 			}
 		}
 		available = {
-			is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } custom_trigger_tooltip = {
+			custom_trigger_tooltip = {
 				tooltip = HM_BLA_fl_csd_tt
 				country_exists = CSD
 				CSD = {
@@ -2578,7 +2838,7 @@ HM_BLA_newunion_category = {
 			}
 		}
 		available = {
-			is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } custom_trigger_tooltip = {
+			custom_trigger_tooltip = {
 				tooltip = HM_BLA_fl_fmm_tt
 				country_exists = FMM
 				FMM = {

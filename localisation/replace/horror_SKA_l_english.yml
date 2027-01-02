@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_SKA_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_SKA_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
- HM_SKA_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
+ HM_SKA_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_SKA_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
  HM_SKA_smell_idea: "The Smell"
  HM_SKA_smell_idea_desc: "It is somewhere between rotten eggs and wet dog, and it carries for half a mile. Visitors turn back at Jasper, and most recruits leave within a week."
  HM_SKA_smellb_idea: "The Smell (Easing)"
@@ -33,7 +33,7 @@
  HM_SKA_p_cap: "You Get Used to It"
  HM_SKA_p_cap_desc: "A family from Jasper has lived beside the camp since March. They say that you get used to it."
  HM_SKA_e_root: "Camps in the Bottoms"
- HM_SKA_e_root_desc: "The sawmill crews left their saws, their boats and a great deal of canned food."
+ HM_SKA_e_root_desc: "The sawmill crews left their saws, their boats and a great deal of tinned food."
  HM_SKA_e_boat_idea: "Flat-Bottomed Boats"
  HM_SKA_e_boat_idea_desc: "A pirogue will float on a heavy dew, and one ape can push six of them."
  HM_SKA_e_boat: "Flat-Bottomed Boats"

@@ -37,28 +37,6 @@ focus_tree = {
 	}
 
 	focus = {
-		id = HM_ENG_al_lead
-		icon = GFX_goal_generic_alliance
-		x = 22
-		y = 0
-		cost = 7
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		available_if_capitulated = yes
-		available = {
-			HM_canada_may_lead = yes
-		}
-		ai_will_do = {
-			factor = 300
-		}
-		completion_reward = {
-			custom_effect_tooltip = HM_ENG_allylead_tt
-			HM_canada_leads = yes
-			add_political_power = 50
-			add_war_support = 0.05
-		}
-	}
-
-	focus = {
 		id = HM_ENG_p_room
 		icon = GFX_focus_generic_improve_the_administration
 		prerequisite = {
@@ -1935,6 +1913,11 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 30
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_ENG_qcwar_tt
@@ -3615,7 +3598,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = FTN
@@ -3653,6 +3636,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { FTN = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = FTN ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -4205,6 +4192,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { WLV = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = WLV ratio < 0.5 } }
+			}
 		}
 		completion_reward = {
 			if = {
@@ -4274,6 +4265,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { SOV = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = SOV ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

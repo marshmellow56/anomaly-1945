@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_MEX_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_MEX_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
- HM_MEX_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
+ HM_MEX_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_MEX_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
  HM_MEX_prob1_idea: "A Broken Mexico"
  HM_MEX_prob1_idea_desc: "The generals, the governors and the dead have each taken a piece of the country. Orders from the National Palace are obeyed as far as Puebla."
  HM_MEX_prob1b_idea: "A Broken Mexico (Easing)"
@@ -99,7 +99,7 @@
  HM_MEX_s3: "The Institute of Social Security"
  HM_MEX_s3_desc: "It opened its first clinics in January of 1944. The unions rioted over the dues, and then sent their children."
  HM_MEX_w1: "The Rebels of the Bajío"
- HM_MEX_w1_desc: "They burned the town archives on the way through, to begin with a clean page. The government in the capital still has copies."
+ HM_MEX_w1_desc: "They burned the town archives on the way through, to begin with a clean page. The government has copies."
  HM_MEX_w2: "The Feast at Mitla"
  HM_MEX_w2_desc: "The road to Oaxaca has been covered with marigolds for two months. The petals do not dry."
  HM_MEX_claim_MEXICO_tt: "We gain §Yclaims§! on every state of §YMexico§!."

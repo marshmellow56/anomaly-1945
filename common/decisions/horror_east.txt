@@ -13,7 +13,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {
@@ -42,7 +41,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {
@@ -71,7 +69,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {
@@ -100,7 +97,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {
@@ -129,7 +125,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {
@@ -158,7 +153,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {
@@ -187,7 +181,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {
@@ -216,7 +209,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {
@@ -245,7 +237,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {
@@ -274,7 +265,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {
@@ -303,7 +293,6 @@ HM_east_category = {
 		}
 		available = {
 			HM_ai_war_date = yes # conquest lock
-			HM_ai_ready_for_war = yes # conquest lock
 			is_subject = no
 		}
 		complete_effect = {

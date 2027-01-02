@@ -576,6 +576,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { SOV = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = SOV ratio < 0.5 } }
+			}
 		}
 		available = { # conquest lock
 			OR = { has_war_with = SOV HM_conquest_ready = yes } # conquest lock
@@ -653,9 +657,10 @@ focus_tree = {
 			factor = 10
 		}
 		completion_reward = {
-			custom_effect_tooltip = HM_allies_ask_tt
-			HM_join_the_allies = yes
 			custom_effect_tooltip = HM_WLV_west_tt
+			hidden_effect = {
+				HM_join_the_allies = yes
+			}
 		}
 	}
 
@@ -1456,6 +1461,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { IPC = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = IPC ratio < 0.5 } }
+			}
 		}
 		completion_reward = {
 			if = {
@@ -1519,6 +1528,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { ENG = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = ENG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -1584,6 +1597,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { WAG = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = WAG ratio < 0.5 } }
+			}
 		}
 		completion_reward = {
 			if = {
@@ -1614,6 +1631,11 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 6
+			modifier = { # region check
+				factor = 0
+				is_major = no
+				num_of_controlled_states < 6
+			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock

@@ -55,7 +55,7 @@
  HM_WLV_wr_end_desc: "The Soviets are beaten or have made their peace. Now the Wolverines must decide what they were fighting for."
  HM_WLV_west_faction: "The Western Compact"
  HM_WLV_coast_tt: "We gain §Ywar goals§! on every nation holding land on the West Coast."
- HM_WLV_west_tt: "If the §YAllies§! have not reached our border yet, we can ask later by decision."
+ HM_WLV_west_tt: "We join the §YAllies§!, led by the §YUnited States§!."
  HM_WLV_p2_west: "Back in the Union"
  HM_WLV_p2_west_desc: "Washington signed Alaska away and never told the people who live there. A new envoy has come to Fairbanks with an apology, and with an offer to join the Allies as equals."
  HM_WLV_p2_guard: "Guns over the Pole"

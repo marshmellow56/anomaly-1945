@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_KSG_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_KSG_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
- HM_KSG_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
+ HM_KSG_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_KSG_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
  HM_KSG_prob1_idea: "The Corn Has Reached the Turnpike"
  HM_KSG_prob1_idea_desc: "It is planted in rows that point at Topeka. In the west people are singing, and no one who goes to ask them to stop has come back."
  HM_KSG_prob1b_idea: "The Corn Has Reached the Turnpike (Easing)"
@@ -139,7 +139,7 @@
  HM_KSG_core_S_KS_tt: "Our subjects in §YKansas§! join the country, and every state we own there becomes a §Ycore§!."
  HM_KSG_need_S_KS_tt: "We, our subjects or our allies hold every part of §YKansas§!"
  HM_KSG_reg2: "Kansas, the Free State"
- HM_KSG_reg2_desc: "It was settled by people who walked here from Massachusetts to vote, and every county has just voted again, for us."
+ HM_KSG_reg2_desc: "It was settled by people who walked here from Massachusetts to vote. Every county has voted again."
  HM_KSG_av_human_tt: "Only a player can take this focus. The computer never does"
  HM_KSG_own: "Beecher's Bibles"
  HM_KSG_own_desc: "That was what they called the rifles, as they were shipped in crates marked as books. The free-staters had sent for them from everywhere. They can be sent back out."

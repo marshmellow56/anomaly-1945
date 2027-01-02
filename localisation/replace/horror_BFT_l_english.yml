@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_BFT_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_BFT_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
- HM_BFT_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
+ HM_BFT_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_BFT_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
  HM_BFT_few_idea: "There Were Never Many"
  HM_BFT_few_idea_desc: "A few families live between the Columbia and the Umpqua. The children take a long time to grow up, and they grow up very large."
  HM_BFT_fewb_idea: "There Were Never Many (Easing)"
@@ -241,7 +241,7 @@
  HM_BFT_f_root_desc: "It is deep, wide and brown, and something lives in it, so the Tall One goes first."
  HM_BFT_goals_MIDWEST_tt: "We gain a §Ywar goal§! against every nation holding land in §Ythe Midwest§!, except our subjects and our allies."
  HM_BFT_f_ohi: "The Grassman of Ohio"
- HM_BFT_f_ohi_desc: "He has been living behind a strip mine and eating out of a school's garbage cans. He cries when he sees the others."
+ HM_BFT_f_ohi_desc: "He has been living behind a strip mine and eating out of a school's dustbins. He cries when he sees the others."
  HM_BFT_goals_SOUTH_tt: "We gain a §Ywar goal§! against every nation holding land in §Ythe South§!, except our subjects and our allies."
  HM_BFT_f_app: "The Yellow Top"
  HM_BFT_f_app_desc: "The Cherokee had a name for the ones in the Smokies, and used to leave them corn."

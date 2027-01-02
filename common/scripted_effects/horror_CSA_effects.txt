@@ -1401,7 +1401,7 @@ HM_CSA_takeover_nazi = {
 			}
 			if = {
 				limit = {
-					is_faction_leader = yes ROOT = { HM_axis_government = yes }
+					is_faction_leader = yes
 				}
 				add_to_faction = ROOT
 			}
@@ -1598,7 +1598,7 @@ HM_CSA_takeover_red = {
 				has_war_with = RSA
 			}
 		}
-		if = { limit = { OR = { HM_ai_war_date = yes AND = { HM_ai_home_war_date = yes check_variable = { HM_home_state = RSA.HM_home_state } } } } # conquest lock
+		if = { limit = { HM_ai_war_date = yes } # conquest lock
 		create_wargoal = {
 			type = annex_everything
 			target = RSA

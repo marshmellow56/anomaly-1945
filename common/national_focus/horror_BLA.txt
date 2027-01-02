@@ -1592,14 +1592,13 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_POLITICAL }
 	available_if_capitulated = yes
 	available = {
-		HM_allies_near = yes
-		custom_trigger_tooltip = { tooltip = HM_usa_leads_tt USA = { HM_allies_leader = yes } }
 		custom_trigger_tooltip = {
 			tooltip = HM_BLA_dem_bla_tt
 			OR = {
 				has_government = conservative
 				has_government = democratic
 				has_government = progressive
+				has_government = democratic_socialist
 			}
 		}
 		country_exists = USA
@@ -1658,14 +1657,13 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_POLITICAL }
 	available_if_capitulated = yes
 	available = {
-		HM_allies_near = yes
-		custom_trigger_tooltip = { tooltip = HM_usa_leads_tt USA = { HM_allies_leader = yes } }
 		custom_trigger_tooltip = {
 			tooltip = HM_BLA_dem_bla_tt
 			OR = {
 				has_government = conservative
 				has_government = democratic
 				has_government = progressive
+				has_government = democratic_socialist
 			}
 		}
 		country_exists = USA
@@ -6116,7 +6114,7 @@ shared_focus = {
 		add_political_power = 25
 		if = {
 			limit = {
-				is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } custom_trigger_tooltip = {
+				custom_trigger_tooltip = {
 					tooltip = HM_BLA_fl_csd_tt
 					country_exists = CSD
 					CSD = {
@@ -6148,7 +6146,7 @@ shared_focus = {
 		}
 		if = {
 			limit = {
-				is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } custom_trigger_tooltip = {
+				custom_trigger_tooltip = {
 					tooltip = HM_BLA_fl_fmm_tt
 					country_exists = FMM
 					FMM = {
@@ -10147,6 +10145,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { CSA = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = CSA ratio < 0.5 } }
+			}
 		}
 		available = { # conquest lock
 			OR = { has_war_with = CSA HM_conquest_ready = yes } # conquest lock
@@ -12095,6 +12097,8 @@ focus_tree = {
 				OR = {
 					AND = {
 						has_country_flag = HM_BLA_bw_won_34
+						has_country_flag = HM_BLA_bw_won_85
+						has_country_flag = HM_BLA_bw_won_84
 						has_country_flag = HM_BLA_bw_won_128
 						has_country_flag = HM_BLA_bw_won_127
 						has_country_flag = HM_BLA_bw_won_126
@@ -12125,6 +12129,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { CSA = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = CSA ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

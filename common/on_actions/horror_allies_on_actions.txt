@@ -1,5 +1,0 @@
-# Built by jan3/allies.py
-on_actions = {
-	on_daily_USA = { effect = { HM_allies_watch = yes } }
-	on_daily_ENG = { effect = { HM_allies_watch = yes } }
-}

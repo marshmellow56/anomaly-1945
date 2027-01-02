@@ -1,6 +1,6 @@
 capital = 72
 
-# no army: Hawaii is wasteland and Japan holds no land
+oob = "horror_JAP"
 
 # Starting tech
 set_technology = {

@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_MBR_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_MBR_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
- HM_MBR_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
+ HM_MBR_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_MBR_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
  HM_MBR_prob1_idea: "The Colonels' Towns"
  HM_MBR_prob1_idea_desc: "Each column took its own towns, and each colonel has kept the keys."
  HM_MBR_prob1b_idea: "The Colonels' Towns (Easing)"
@@ -71,7 +71,7 @@
  HM_MBR_core_COAST_tt: "Our subjects in §Ythe Pacific Coast§! join the country, and every state we own there becomes a §Ycore§!."
  HM_MBR_need_COAST_tt: "We or our subjects hold the heart of §Ythe Pacific Coast§!"
  HM_MBR_sea2: "As Far as Neah Bay"
- HM_MBR_sea2_desc: "There was a Spanish fort there for five months in 1792, with a bakery, and we have rebuilt the oven."
+ HM_MBR_sea2_desc: "There was a Spanish fort there for five months in 1792, with a bakery. The oven has been rebuilt."
  HM_MBR_av_human_tt: "Only a player can take this focus. The computer never does"
  HM_MBR_own: "The Road Home"
  HM_MBR_own_desc: "Some of the riders would like to go south, and some would like to see Nevada."

@@ -295,7 +295,7 @@ focus_tree = {
 		available_if_capitulated = yes
 		will_lead_to_war_with = VDU
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			is_subject = no
 			country_exists = VDU
 		}
@@ -313,6 +313,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { VDU = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = VDU ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -394,7 +398,7 @@ focus_tree = {
 		available_if_capitulated = yes
 		will_lead_to_war_with = RGR
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			is_subject = no
 			country_exists = RGR
 		}
@@ -416,6 +420,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { RGR = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = RGR ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

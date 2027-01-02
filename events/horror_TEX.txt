@@ -153,18 +153,15 @@ country_event = {
 		ai_chance = {
 			base = 35
 		}
-		if = { # rangers settled
-			limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-			custom_effect_tooltip = HM_TEX_ranger_up14_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 14
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
-				}
+		custom_effect_tooltip = HM_TEX_ranger_up14_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 14
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
 			}
 		}
 		add_stability = 0.02
@@ -272,18 +269,15 @@ country_event = {
 		ai_chance = {
 			base = 50
 		}
-		if = { # rangers settled
-			limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-			custom_effect_tooltip = HM_TEX_ranger_up6_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 6
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
-				}
+		custom_effect_tooltip = HM_TEX_ranger_up6_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 6
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
 			}
 		}
 		custom_effect_tooltip = HM_TEX_votes_up6_tt
@@ -402,18 +396,15 @@ country_event = {
 		ai_chance = {
 			base = 45
 		}
-		if = { # rangers settled
-			limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-			custom_effect_tooltip = HM_TEX_ranger_up8_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 8
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
-				}
+		custom_effect_tooltip = HM_TEX_ranger_up8_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 8
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
 			}
 		}
 		add_stability = 0.04
@@ -569,18 +560,15 @@ country_event = {
 				max = 100
 			}
 		}
-		if = { # rangers settled
-			limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-			custom_effect_tooltip = HM_TEX_ranger_up30_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 30
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
-				}
+		custom_effect_tooltip = HM_TEX_ranger_up30_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 30
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
 			}
 		}
 		add_stability = -0.15
@@ -625,18 +613,15 @@ country_event = {
 				max = 100
 			}
 		}
-		if = { # rangers settled
-			limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-			custom_effect_tooltip = HM_TEX_ranger_up30_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 30
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
-				}
+		custom_effect_tooltip = HM_TEX_ranger_up30_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 30
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
 			}
 		}
 		add_stability = -0.15
@@ -679,18 +664,15 @@ country_event = {
 				max = 100
 			}
 		}
-		if = { # rangers settled
-			limit = { NOT = { has_country_flag = HM_TEX_rangers_settled } }
-			custom_effect_tooltip = HM_TEX_ranger_up20_tt
-			hidden_effect = {
-				add_to_variable = {
-					HM_TEX_ranger = 20
-				}
-				clamp_variable = {
-					var = HM_TEX_ranger
-					min = 0
-					max = 100
-				}
+		custom_effect_tooltip = HM_TEX_ranger_up20_tt
+		hidden_effect = {
+			add_to_variable = {
+				HM_TEX_ranger = 20
+			}
+			clamp_variable = {
+				var = HM_TEX_ranger
+				min = 0
+				max = 100
 			}
 		}
 		add_stability = -0.12
@@ -997,7 +979,7 @@ country_event = {
 			base = 45
 		}
 		FROM = {
-			if = { limit = { OR = { HM_ai_war_date = yes AND = { HM_ai_home_war_date = yes check_variable = { HM_home_state = ROOT.HM_home_state } } } } # conquest lock
+			if = { limit = { HM_ai_war_date = yes } # conquest lock
 			create_wargoal = {
 				type = annex_everything
 				target = ROOT
@@ -1030,7 +1012,9 @@ country_event = {
 			}
 			leave_faction = yes
 		}
-		FROM = { if = { limit = { is_faction_leader = yes NOT = { has_faction_template = HM_faction_template_allies } } add_to_faction = ROOT } }
+		FROM = {
+			add_to_faction = ROOT
+		}
 	}
 
 	option = {

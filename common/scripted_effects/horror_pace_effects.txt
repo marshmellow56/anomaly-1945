@@ -1,0 +1,25 @@
+# The computer's wars come a few at a time. Built by dec24/playfix.py
+# every week a nation at peace has a small chance of a turn to attack, as long as fewer than 4 others have one or are attacking someone
+HM_ai_war_turn = {
+	set_temp_variable = { HM_attackers = 0 }
+	every_country = {
+		limit = {
+			is_ai = yes
+			OR = {
+				has_country_flag = HM_ai_turn
+				AND = {
+					has_offensive_war = yes
+					OR = {
+						is_in_faction = no
+						is_faction_leader = yes
+					}
+				}
+			}
+		}
+		add_to_temp_variable = { HM_attackers = 1 }
+	}
+	if = {
+		limit = { check_variable = { HM_attackers < 4 } }
+		set_country_flag = { flag = HM_ai_turn value = 1 days = 180 }
+	}
+}

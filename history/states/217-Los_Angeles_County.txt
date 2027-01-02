@@ -19,7 +19,7 @@ state={
 	}
 
 	provinces={
-		1119 4480 7974 7997 
+		1119 4480 7974 7997 9596 9597 
 	}
 	manpower=340000
 	state_category=town

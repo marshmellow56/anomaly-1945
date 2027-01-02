@@ -291,7 +291,27 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		available_if_capitulated = yes
 		available = {
-			HM_allies_open = yes
+			is_subject = no
+			country_exists = USA
+			NOT = {
+				has_war_with = USA
+			}
+			NOT = {
+				is_in_faction_with = USA
+			}
+			USA = {
+				OR = {
+					is_in_faction = no
+					is_faction_leader = yes
+				}
+				OR = {
+					has_government = conservative
+					has_government = democratic
+					has_government = progressive
+					has_government = democratic_socialist
+					has_government = authoritarian_democracy
+				}
+			}
 			is_in_faction = no
 		}
 		ai_will_do = {
@@ -302,8 +322,31 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			custom_effect_tooltip = HM_allies_ask_tt
-			HM_join_the_allies = yes
+			if = {
+				limit = {
+					is_in_faction = yes
+				}
+				leave_faction = yes
+			}
+			USA = {
+				if = {
+					limit = {
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = HM_faction_template_allies
+						name = HM_allies_faction
+						icon = GFX_faction_icon_allies
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+					}
+					add_to_faction = ROOT
+				}
+			}
+			custom_effect_tooltip = HM_FMM_allies_tt
 			if = { limit = { has_idea = HM_FMM_problem1 } remove_ideas = HM_FMM_problem1 } # spirits
 			if = { limit = { has_idea = HM_FMM_problem1b } remove_ideas = HM_FMM_problem1b } # spirits
 		}
@@ -595,7 +638,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			country_exists = SRF
 			NOT = {
 				has_war_with = SRF
@@ -630,6 +673,10 @@ focus_tree = {
 				is_in_faction = no
 				OR = { SRF = { is_in_faction = yes } }
 			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = SRF ratio < 0.5 } }
+			}
 		}
 		completion_reward = {
 			if = {
@@ -659,7 +706,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_home_ready = yes # conquest lock
+			HM_conquest_ready = yes # conquest lock
 			country_exists = CSD
 			NOT = {
 				has_war_with = CSD
@@ -693,6 +740,10 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { CSD = { is_in_faction = yes } }
+			}
+			modifier = { # strength check
+				factor = 0
+				OR = { strength_ratio = { tag = CSD ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

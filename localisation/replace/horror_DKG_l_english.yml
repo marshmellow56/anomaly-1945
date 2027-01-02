@@ -1,7 +1,7 @@
 ﻿l_english:
  HM_DKG_weaker_tt: "Their army is no more than three quarters as strong as ours"
- HM_DKG_union_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
- HM_DKG_nearunion_tt: "If we are a democracy, though not a democratic socialist one, and the §YAllies§! have reached our border, we ask to join them. If not, we can ask later by decision."
+ HM_DKG_union_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
+ HM_DKG_nearunion_tt: "We join the §YAllies§! if they have reached our border. If not, we can join them later by decision, once they do."
  HM_DKG_prob1_idea: "Two People and a Car"
  HM_DKG_prob1_idea_desc: "It was all that the gang ever had. It has been growing, and nobody in it has been told what to do."
  HM_DKG_prob1b_idea: "Two People and a Car (Easing)"
@@ -39,7 +39,7 @@
  HM_DKG_claim_S_KS_tt: "We gain §Yclaims§! on every state of §YKansas§!."
  HM_DKG_goals_S_KS_tt: "We gain a §Ywar goal§! against every nation holding land in §YKansas§!, except our subjects and our allies."
  HM_DKG_reg1: "Fresh Tires"
- HM_DKG_reg1_desc: "There is a government at Topeka and a syndicate at Wichita, and both of them keep good cars behind bad locks."
+ HM_DKG_reg1_desc: "There is a government at Topeka and a syndicate at Wichita. Each has a good garage."
  HM_DKG_core_S_KS_tt: "Our subjects in §YKansas§! join the country, and every state we own there becomes a §Ycore§!."
  HM_DKG_need_S_KS_tt: "We, our subjects or our allies hold every part of §YKansas§!"
  HM_DKG_reg2: "The Whole State on the Running Board"

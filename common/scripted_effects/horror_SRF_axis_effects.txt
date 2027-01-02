@@ -1,6 +1,9 @@
 # German Florida joins the Axis only after winning Florida. Built by srf_axis.py
 HM_SRF_join_axis = {
-	HM_join_the_axis = yes
+	RSA = {
+		if = { limit = { is_in_faction = no } create_faction_from_template = { template = HM_faction_template_axis name = HM_axis_faction icon = GFX_faction_logo_axis } }
+		if = { limit = { is_faction_leader = yes } add_to_faction = ROOT }
+	}
 }
 
 HM_SRF_axis_weekly = {
