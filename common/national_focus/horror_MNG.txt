@@ -159,13 +159,9 @@ focus_tree = {
 				factor = 0.2
 				has_war = yes
 			}
-			modifier = {
-				factor = 0.3
-				date < 1946.3.1
-			}
 		}
 		available = { # conquest lock
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_MNG_claim_S_MN_tt

@@ -534,7 +534,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = WAG
@@ -590,10 +590,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { WAG = { is_in_faction = yes } FLS = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = WAG ratio < 0.5 } strength_ratio = { tag = FLS ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -636,7 +632,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_FLS = yes # conquest lock
 			HM_dealt_WAG = yes # conquest lock
 			OR = {
@@ -694,10 +690,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { ARC = { is_in_faction = yes } OKB = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = ARC ratio < 0.5 } strength_ratio = { tag = OKB ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -739,7 +731,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_FLS = yes # conquest lock
 			HM_dealt_WAG = yes # conquest lock
 			OR = {
@@ -776,10 +768,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { WLD = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = WLD ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -813,7 +801,7 @@ focus_tree = {
 			factor = 30
 		}
 		available = { # conquest lock
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			if = { limit = { has_completed_focus = HM_HDB_c_arc } HM_dealt_ARC = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_HDB_c_arc } HM_dealt_OKB = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_HDB_c_wil } HM_dealt_WLD = yes } # conquest lock

@@ -1915,7 +1915,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = OKB
@@ -1953,10 +1953,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { OKB = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = OKB ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -1998,7 +1994,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = YVM
@@ -2058,10 +2054,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { YVM = { is_in_faction = yes } YKM = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = YVM ratio < 0.5 } strength_ratio = { tag = YKM ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -2104,7 +2096,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = HDB
@@ -2143,10 +2135,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { HDB = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = HDB ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -2177,7 +2165,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_OKB = yes # conquest lock
 			OR = {
 				AND = {
@@ -2217,10 +2205,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { ARC = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = ARC ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -2251,7 +2235,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_YKM = yes # conquest lock
 			HM_dealt_YVM = yes # conquest lock
 			OR = {
@@ -2313,10 +2297,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { MTN = { is_in_faction = yes } SLP = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = MTN ratio < 0.5 } strength_ratio = { tag = SLP ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -2359,7 +2339,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_HDB = yes # conquest lock
 			OR = {
 				AND = {
@@ -2419,10 +2399,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { WLD = { is_in_faction = yes } FLS = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = WLD ratio < 0.5 } strength_ratio = { tag = FLS ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -2539,11 +2515,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_WAG_goals_COAST_tt
@@ -2687,7 +2658,7 @@ focus_tree = {
 			factor = 30
 		}
 		available = { # conquest lock
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_ARC = yes # conquest lock
 			HM_dealt_MTN = yes # conquest lock
 			HM_dealt_SLP = yes # conquest lock
@@ -3325,66 +3296,10 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 291
-						}
-					}
-					add_state_claim = 291
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 292
-						}
-					}
-					add_state_claim = 292
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 293
-						}
-					}
-					add_state_claim = 293
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 294
-						}
-					}
-					add_state_claim = 294
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 31
 						}
 					}
 					add_state_claim = 31
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 265
-						}
-					}
-					add_state_claim = 265
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 266
-						}
-					}
-					add_state_claim = 266
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 267
-						}
-					}
-					add_state_claim = 267
 				}
 				if = {
 					limit = {
@@ -3401,62 +3316,6 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 49
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 319
-						}
-					}
-					add_state_claim = 319
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 269
-						}
-					}
-					add_state_claim = 269
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 270
-						}
-					}
-					add_state_claim = 270
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 271
-						}
-					}
-					add_state_claim = 271
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 272
-						}
-					}
-					add_state_claim = 272
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 273
-						}
-					}
-					add_state_claim = 273
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 274
-						}
-					}
-					add_state_claim = 274
 				}
 				if = {
 					limit = {
@@ -3481,6 +3340,14 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 134
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 137
+						}
+					}
+					add_state_claim = 137
 				}
 				if = {
 					limit = {
@@ -3533,14 +3400,6 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 172
-						}
-					}
-					add_state_claim = 172
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 173
 						}
 					}
@@ -3561,6 +3420,150 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 175
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 177
+						}
+					}
+					add_state_claim = 177
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 265
+						}
+					}
+					add_state_claim = 265
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 266
+						}
+					}
+					add_state_claim = 266
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 267
+						}
+					}
+					add_state_claim = 267
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 269
+						}
+					}
+					add_state_claim = 269
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 270
+						}
+					}
+					add_state_claim = 270
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 271
+						}
+					}
+					add_state_claim = 271
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 272
+						}
+					}
+					add_state_claim = 272
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 273
+						}
+					}
+					add_state_claim = 273
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 274
+						}
+					}
+					add_state_claim = 274
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 286
+						}
+					}
+					add_state_claim = 286
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 291
+						}
+					}
+					add_state_claim = 291
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 292
+						}
+					}
+					add_state_claim = 292
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 293
+						}
+					}
+					add_state_claim = 293
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 294
+						}
+					}
+					add_state_claim = 294
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 311
+						}
+					}
+					add_state_claim = 311
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 313
+						}
+					}
+					add_state_claim = 313
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 319
+						}
+					}
+					add_state_claim = 319
 				}
 			}
 		}
@@ -3586,11 +3589,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_WAG_goals_CALIF_tt
@@ -3645,11 +3643,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_WAG_goals_MOUNTAIN_tt
@@ -3745,11 +3738,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_WAG_claim_DESERT_tt
@@ -4302,14 +4290,6 @@ focus_tree = {
 						}
 					}
 				}
-				319 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							is_subject_of = ROOT
-						}
-					}
-				}
 				269 = {
 					OR = {
 						is_owned_by = ROOT
@@ -4351,6 +4331,14 @@ focus_tree = {
 					}
 				}
 				274 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				319 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -4436,11 +4424,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_WAG_claim_PLAINS_tt
@@ -4456,50 +4439,10 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 282
-						}
-					}
-					add_state_claim = 282
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 283
-						}
-					}
-					add_state_claim = 283
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 310
-						}
-					}
-					add_state_claim = 310
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 46
 						}
 					}
 					add_state_claim = 46
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 312
-						}
-					}
-					add_state_claim = 312
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 284
-						}
-					}
-					add_state_claim = 284
 				}
 				if = {
 					limit = {
@@ -4516,38 +4459,6 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 286
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 287
-						}
-					}
-					add_state_claim = 287
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 288
-						}
-					}
-					add_state_claim = 288
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 289
-						}
-					}
-					add_state_claim = 289
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 290
-						}
-					}
-					add_state_claim = 290
 				}
 				if = {
 					limit = {
@@ -4580,22 +4491,6 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 52
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 300
-						}
-					}
-					add_state_claim = 300
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 301
-						}
-					}
-					add_state_claim = 301
 				}
 				if = {
 					limit = {
@@ -4640,90 +4535,10 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 295
-						}
-					}
-					add_state_claim = 295
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 296
-						}
-					}
-					add_state_claim = 296
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 297
-						}
-					}
-					add_state_claim = 297
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 67
 						}
 					}
 					add_state_claim = 67
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 314
-						}
-					}
-					add_state_claim = 314
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 315
-						}
-					}
-					add_state_claim = 315
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 316
-						}
-					}
-					add_state_claim = 316
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 317
-						}
-					}
-					add_state_claim = 317
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 305
-						}
-					}
-					add_state_claim = 305
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 306
-						}
-					}
-					add_state_claim = 306
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 307
-						}
-					}
-					add_state_claim = 307
 				}
 				if = {
 					limit = {
@@ -4748,46 +4563,6 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 70
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 320
-						}
-					}
-					add_state_claim = 320
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 278
-						}
-					}
-					add_state_claim = 278
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 279
-						}
-					}
-					add_state_claim = 279
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 280
-						}
-					}
-					add_state_claim = 280
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 281
-						}
-					}
-					add_state_claim = 281
 				}
 				if = {
 					limit = {
@@ -4824,30 +4599,6 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 275
-						}
-					}
-					add_state_claim = 275
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 276
-						}
-					}
-					add_state_claim = 276
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 277
-						}
-					}
-					add_state_claim = 277
-				}
-				if = {
-					limit = {
-						NOT = {
 							owns_state = 115
 						}
 					}
@@ -4868,14 +4619,6 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 313
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 285
-						}
-					}
-					add_state_claim = 285
 				}
 				if = {
 					limit = {
@@ -4908,14 +4651,6 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 133
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 137
-						}
-					}
-					add_state_claim = 137
 				}
 				if = {
 					limit = {
@@ -5024,18 +4759,18 @@ focus_tree = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 176
+							owns_state = 172
 						}
 					}
-					add_state_claim = 176
+					add_state_claim = 172
 				}
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 177
+							owns_state = 176
 						}
 					}
-					add_state_claim = 177
+					add_state_claim = 176
 				}
 				if = {
 					limit = {
@@ -5076,14 +4811,6 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 181
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 309
-						}
-					}
-					add_state_claim = 309
 				}
 				if = {
 					limit = {
@@ -5245,6 +4972,278 @@ focus_tree = {
 					}
 					add_state_claim = 255
 				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 268
+						}
+					}
+					add_state_claim = 268
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 275
+						}
+					}
+					add_state_claim = 275
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 276
+						}
+					}
+					add_state_claim = 276
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 277
+						}
+					}
+					add_state_claim = 277
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 278
+						}
+					}
+					add_state_claim = 278
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 279
+						}
+					}
+					add_state_claim = 279
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 280
+						}
+					}
+					add_state_claim = 280
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 281
+						}
+					}
+					add_state_claim = 281
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 282
+						}
+					}
+					add_state_claim = 282
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 283
+						}
+					}
+					add_state_claim = 283
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 284
+						}
+					}
+					add_state_claim = 284
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 285
+						}
+					}
+					add_state_claim = 285
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 287
+						}
+					}
+					add_state_claim = 287
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 288
+						}
+					}
+					add_state_claim = 288
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 289
+						}
+					}
+					add_state_claim = 289
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 290
+						}
+					}
+					add_state_claim = 290
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 295
+						}
+					}
+					add_state_claim = 295
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 296
+						}
+					}
+					add_state_claim = 296
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 297
+						}
+					}
+					add_state_claim = 297
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 298
+						}
+					}
+					add_state_claim = 298
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 299
+						}
+					}
+					add_state_claim = 299
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 300
+						}
+					}
+					add_state_claim = 300
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 301
+						}
+					}
+					add_state_claim = 301
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 305
+						}
+					}
+					add_state_claim = 305
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 306
+						}
+					}
+					add_state_claim = 306
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 307
+						}
+					}
+					add_state_claim = 307
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 309
+						}
+					}
+					add_state_claim = 309
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 310
+						}
+					}
+					add_state_claim = 310
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 312
+						}
+					}
+					add_state_claim = 312
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 314
+						}
+					}
+					add_state_claim = 314
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 315
+						}
+					}
+					add_state_claim = 315
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 316
+						}
+					}
+					add_state_claim = 316
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 317
+						}
+					}
+					add_state_claim = 317
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 320
+						}
+					}
+					add_state_claim = 320
+				}
 			}
 			custom_effect_tooltip = HM_WAG_goals_PLAINS_tt
 			hidden_effect = {
@@ -5356,7 +5355,7 @@ focus_tree = {
 						}
 					}
 				}
-				312 = {
+				284 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -5364,7 +5363,7 @@ focus_tree = {
 						}
 					}
 				}
-				284 = {
+				312 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -5500,14 +5499,6 @@ focus_tree = {
 						}
 					}
 				}
-				318 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							is_subject_of = ROOT
-						}
-					}
-				}
 				295 = {
 					OR = {
 						is_owned_by = ROOT
@@ -5532,7 +5523,39 @@ focus_tree = {
 						}
 					}
 				}
+				318 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
 				67 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				305 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				306 = {
+					OR = {
+						is_owned_by = ROOT
+						OWNER = {
+							is_subject_of = ROOT
+						}
+					}
+				}
+				307 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -5565,30 +5588,6 @@ focus_tree = {
 					}
 				}
 				317 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							is_subject_of = ROOT
-						}
-					}
-				}
-				305 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							is_subject_of = ROOT
-						}
-					}
-				}
-				306 = {
-					OR = {
-						is_owned_by = ROOT
-						OWNER = {
-							is_subject_of = ROOT
-						}
-					}
-				}
-				307 = {
 					OR = {
 						is_owned_by = ROOT
 						OWNER = {
@@ -5793,6 +5792,38 @@ focus_tree = {
 					}
 					add_state_claim = 107
 				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 302
+						}
+					}
+					add_state_claim = 302
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 303
+						}
+					}
+					add_state_claim = 303
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 304
+						}
+					}
+					add_state_claim = 304
+				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 318
+						}
+					}
+					add_state_claim = 318
+				}
 			}
 			custom_effect_tooltip = HM_WAG_claim_SOUTH_tt
 			hidden_effect = {
@@ -5980,6 +6011,14 @@ focus_tree = {
 					}
 					add_state_claim = 184
 				}
+				if = {
+					limit = {
+						NOT = {
+							owns_state = 308
+						}
+					}
+					add_state_claim = 308
+				}
 			}
 			custom_effect_tooltip = HM_WAG_claim_FLORIDA_tt
 			hidden_effect = {
@@ -6006,126 +6045,6 @@ focus_tree = {
 						}
 					}
 					add_state_claim = 95
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 3
-						}
-					}
-					add_state_claim = 3
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 4
-						}
-					}
-					add_state_claim = 4
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 5
-						}
-					}
-					add_state_claim = 5
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 9
-						}
-					}
-					add_state_claim = 9
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 10
-						}
-					}
-					add_state_claim = 10
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 11
-						}
-					}
-					add_state_claim = 11
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 12
-						}
-					}
-					add_state_claim = 12
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 14
-						}
-					}
-					add_state_claim = 14
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 15
-						}
-					}
-					add_state_claim = 15
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 74
-						}
-					}
-					add_state_claim = 74
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 75
-						}
-					}
-					add_state_claim = 75
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 76
-						}
-					}
-					add_state_claim = 76
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 77
-						}
-					}
-					add_state_claim = 77
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 78
-						}
-					}
-					add_state_claim = 78
-				}
-				if = {
-					limit = {
-						NOT = {
-							owns_state = 79
-						}
-					}
-					add_state_claim = 79
 				}
 			}
 			custom_effect_tooltip = HM_WAG_claim_NORTHEAST_tt
@@ -6322,11 +6241,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_WAG_goals_MIDWEST_tt
@@ -6391,11 +6305,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_WAG_goals_SOUTH_tt
@@ -6496,10 +6405,11 @@ focus_tree = {
 		will_lead_to_war_with = SRF
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
+			modifier = { # alliance check
 				factor = 0
 				is_major = no
-				num_of_controlled_states < 6
+				is_in_faction = no
+				OR = { RSA = { is_in_faction = yes } SRF = { is_in_faction = yes } }
 			}
 		}
 		completion_reward = {
@@ -6691,11 +6601,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_WAG_goals_NORTHEAST_tt

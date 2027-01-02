@@ -524,7 +524,8 @@ HM_ACT_trail_category = {
 		days_re_enable = 90
 		visible = { }
 		available = {
-			HM_ai_war_date = yes # conquest lock
+			OR = { HM_ai_war_date = yes AND = { HM_ai_home_war_date = yes check_variable = { HM_home_state = FROM.HM_home_state } } } # conquest lock
+			HM_ai_ready_for_war = yes # conquest lock
  }
 		complete_effect = {
 			custom_effect_tooltip = HM_ACT_trails_down8_tt

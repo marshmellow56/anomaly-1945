@@ -13740,10 +13740,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { RSA = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = RSA ratio < 0.5 } }
-			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
@@ -14297,10 +14293,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { CSD = { is_in_faction = yes } SRF = { is_in_faction = yes } FMM = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = CSD ratio < 0.5 } strength_ratio = { tag = SRF ratio < 0.5 } strength_ratio = { tag = FMM ratio < 0.5 } }
 			}
 		}
 		available = { # conquest lock
@@ -16481,10 +16473,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { BLA = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = BLA ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

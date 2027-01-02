@@ -1454,7 +1454,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		OR = {
 			AND = {
 				country_exists = CAG
@@ -1521,7 +1521,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		OR = {
 			AND = {
 				country_exists = CLA
@@ -1622,7 +1622,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		OR = {
 			AND = {
 				country_exists = JKS
@@ -1691,7 +1691,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_c_sac } HM_dealt_CAG = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_c_los } HM_dealt_CLA = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_c_los } HM_dealt_MBR = yes } # conquest lock
@@ -1862,7 +1862,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_c_los } HM_dealt_CLA = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_c_los } HM_dealt_MBR = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_c_red } HM_dealt_JKS = yes } # conquest lock
@@ -1965,7 +1965,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_JKS = yes # conquest lock
 		OR = {
 			AND = {
@@ -2648,7 +2648,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		OR = {
 			AND = {
 				country_exists = CLA
@@ -2749,7 +2749,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		OR = {
 			AND = {
 				country_exists = CAG
@@ -2816,7 +2816,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		OR = {
 			AND = {
 				country_exists = JKS
@@ -2884,7 +2884,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_CLA = yes # conquest lock
 			HM_dealt_MBR = yes # conquest lock
 		OR = {
@@ -3054,7 +3054,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_ec_los } HM_dealt_CLA = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_ec_los } HM_dealt_MBR = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_ec_sac } HM_dealt_CAG = yes } # conquest lock
@@ -3157,7 +3157,7 @@ shared_focus = {
 	search_filters = { FOCUS_FILTER_ANNEXATION }
 	available_if_capitulated = yes
 	available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_JKS = yes # conquest lock
 		OR = {
 			AND = {
@@ -12217,7 +12217,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = JKS
@@ -12277,10 +12277,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { JKS = { is_in_faction = yes } BRW = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = JKS ratio < 0.5 } strength_ratio = { tag = BRW ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -12322,7 +12318,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = CAG
@@ -12361,10 +12357,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { CAG = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = CAG ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -12395,7 +12387,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			country_exists = CLA
 			NOT = {
 				has_war_with = CLA
@@ -12538,10 +12530,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { BWK = { is_in_faction = yes } OJV = { is_in_faction = yes } SPT = { is_in_faction = yes } PLV = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = BWK ratio < 0.5 } strength_ratio = { tag = OJV ratio < 0.5 } strength_ratio = { tag = SPT ratio < 0.5 } strength_ratio = { tag = PLV ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -12609,7 +12597,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_kc_3 } HM_dealt_CAG = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_IPC_kc_4 } HM_dealt_CLA = yes } # conquest lock
 			OR = {
@@ -12712,10 +12700,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { SCG = { is_in_faction = yes } KWS = { is_in_faction = yes } LMU = { is_in_faction = yes } MBR = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = SCG ratio < 0.5 } strength_ratio = { tag = KWS ratio < 0.5 } strength_ratio = { tag = LMU ratio < 0.5 } strength_ratio = { tag = MBR ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -13363,10 +13347,11 @@ focus_tree = {
 				factor = 0.2
 				has_war = yes
 			}
-			modifier = { # region check
+			modifier = { # alliance check
 				factor = 0
 				is_major = no
-				num_of_controlled_states < 6
+				is_in_faction = no
+				OR = { WAG = { is_in_faction = yes } ORG = { is_in_faction = yes } ARC = { is_in_faction = yes } }
 			}
 		}
 		completion_reward = {

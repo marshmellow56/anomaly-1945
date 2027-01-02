@@ -344,10 +344,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { WVC = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = WVC ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			army_experience = 10

@@ -1,6 +1,6 @@
 capital = 72
 
-oob = "horror_JAP"
+# no army: Hawaii is wasteland and Japan holds no land
 
 # Starting tech
 set_technology = {

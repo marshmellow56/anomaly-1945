@@ -326,7 +326,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			country_exists = ROW
 			NOT = {
 				has_war_with = ROW
@@ -361,10 +361,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { ROW = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = ROW ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -394,7 +390,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			country_exists = KSG
 			NOT = {
 				has_war_with = KSG
@@ -428,10 +424,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { KSG = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = KSG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -496,10 +488,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { PHR = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = PHR ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -1078,10 +1066,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { NBG = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = NBG ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -1145,10 +1129,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { PVR = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = PVR ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -1471,10 +1451,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { RMG = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = RMG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -3165,7 +3141,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			country_exists = DKG
 			NOT = {
 				has_war_with = DKG
@@ -3200,10 +3176,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { DKG = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = DKG ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -3233,7 +3205,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			country_exists = WCH
 			NOT = {
 				has_war_with = WCH
@@ -3267,10 +3239,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { WCH = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = WCH ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

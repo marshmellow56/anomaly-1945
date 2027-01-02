@@ -2151,28 +2151,6 @@ HM_BLA_sherman_weekly = {
 		if = {
 			limit = {
 				NOT = {
-					has_country_flag = HM_BLA_bw_won_85
-				}
-				85 = {
-					is_owned_by = ROOT
-				}
-			}
-			set_country_flag = HM_BLA_bw_won_85
-		}
-		if = {
-			limit = {
-				NOT = {
-					has_country_flag = HM_BLA_bw_won_84
-				}
-				84 = {
-					is_owned_by = ROOT
-				}
-			}
-			set_country_flag = HM_BLA_bw_won_84
-		}
-		if = {
-			limit = {
-				NOT = {
 					has_country_flag = HM_BLA_bw_won_128
 				}
 				128 = {

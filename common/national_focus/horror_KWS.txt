@@ -295,7 +295,7 @@ focus_tree = {
 		available_if_capitulated = yes
 		will_lead_to_war_with = SPT
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			is_subject = no
 			country_exists = SPT
 		}
@@ -318,10 +318,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { SPT = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = SPT ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			army_experience = 10
@@ -343,7 +339,7 @@ focus_tree = {
 		available_if_capitulated = yes
 		will_lead_to_war_with = CAG
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			is_subject = no
 			country_exists = CAG
 		}
@@ -365,10 +361,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { CAG = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = CAG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

@@ -543,7 +543,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			country_exists = MTN
 			NOT = {
 				has_war_with = MTN
@@ -578,10 +578,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { MTN = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = MTN ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -611,7 +607,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			country_exists = WAG
 			NOT = {
 				has_war_with = WAG
@@ -645,10 +641,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { WAG = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = WAG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -713,10 +705,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { ORG = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = ORG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -1849,10 +1837,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { IPC = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = IPC ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -1917,10 +1901,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { CLA = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = CLA ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -1984,10 +1964,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { CAG = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = CAG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -3655,10 +3631,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { RMG = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = RMG ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -3722,10 +3694,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { DSR = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = DSR ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -3791,10 +3759,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { TEX = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = TEX ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -3837,11 +3801,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_ARC_cr_all_tt
@@ -5347,14 +5306,6 @@ focus_tree = {
 				}
 				add_state_claim = 263
 			}
-			if = {
-				limit = {
-					NOT = {
-						owns_state = 72
-					}
-				}
-				add_state_claim = 72
-			}
 			add_political_power = 25
 		}
 	}
@@ -5379,11 +5330,6 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 0
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = HM_ARC_cr_far_tt
@@ -5419,7 +5365,6 @@ focus_tree = {
 								state = 261
 								state = 262
 								state = 263
-								state = 72
 							}
 						}
 					}
@@ -5506,7 +5451,6 @@ focus_tree = {
 							state = 261
 							state = 262
 							state = 263
-							state = 72
 						}
 					}
 				}
@@ -5624,12 +5568,6 @@ focus_tree = {
 					owns_state = 263
 				}
 				add_state_core = 263
-			}
-			if = {
-				limit = {
-					owns_state = 72
-				}
-				add_state_core = 72
 			}
 			add_stability = 0.05
 			add_war_support = 0.05
@@ -5840,10 +5778,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { LAL = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = LAL ratio < 0.5 } }
 			}
 		}
 		completion_reward = {

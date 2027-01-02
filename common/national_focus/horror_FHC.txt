@@ -3176,7 +3176,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = TEX
@@ -3210,10 +3210,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { TEX = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = TEX ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -3360,7 +3356,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_aust } HM_dealt_TEX = yes } # conquest lock
 			OR = {
 				AND = {
@@ -3421,10 +3417,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { LLO = { is_in_faction = yes } SHC = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = LLO ratio < 0.5 } strength_ratio = { tag = SHC ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -3475,7 +3467,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_weep } HM_dealt_LLO = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_weep } HM_dealt_SHC = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_aust } HM_dealt_TEX = yes } # conquest lock
@@ -3517,10 +3509,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { GXT = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = GXT ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -3556,7 +3544,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_weep } HM_dealt_LLO = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_weep } HM_dealt_SHC = yes } # conquest lock
 			OR = {
@@ -3638,10 +3626,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { TMD = { is_in_faction = yes } ACT = { is_in_faction = yes } SKA = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = TMD ratio < 0.5 } strength_ratio = { tag = ACT ratio < 0.5 } strength_ratio = { tag = SKA ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -3744,7 +3728,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_LLO = yes # conquest lock
 			HM_dealt_SHC = yes # conquest lock
 			OR = {
@@ -3805,10 +3789,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { CBR = { is_in_faction = yes } RRG = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = CBR ratio < 0.5 } strength_ratio = { tag = RRG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -3908,7 +3888,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_gulf } HM_dealt_GXT = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_brus } HM_dealt_CBR = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_brus } HM_dealt_RRG = yes } # conquest lock
@@ -4013,10 +3993,6 @@ focus_tree = {
 				is_in_faction = no
 				OR = { CMN = { is_in_faction = yes } LHP = { is_in_faction = yes } LWM = { is_in_faction = yes } TNN = { is_in_faction = yes } }
 			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = CMN ratio < 0.5 } strength_ratio = { tag = LHP ratio < 0.5 } strength_ratio = { tag = LWM ratio < 0.5 } strength_ratio = { tag = TNN ratio < 0.5 } }
-			}
 		}
 		completion_reward = {
 			if = {
@@ -4088,7 +4064,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_pine } HM_dealt_ACT = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_pine } HM_dealt_SKA = yes } # conquest lock
 			if = { limit = { has_completed_focus = HM_FHC_o_pine } HM_dealt_TMD = yes } # conquest lock
@@ -4131,10 +4107,6 @@ focus_tree = {
 				is_major = no
 				is_in_faction = no
 				OR = { HBM = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = HBM ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -4338,11 +4310,6 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 20
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock

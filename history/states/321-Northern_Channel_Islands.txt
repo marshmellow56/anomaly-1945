@@ -1,0 +1,22 @@
+state={
+	id=321
+	name="STATE_321"
+	impassable = yes
+	force_link_ownership_to = 54
+
+	history={
+		owner = IPC
+		add_core_of = IPC
+		buildings = {
+			infrastructure = 0
+		}
+	}
+
+	provinces={
+		9593 9594 
+	}
+	manpower=0
+	state_category=wasteland
+	buildings_max_level_factor=1.000
+	local_supplies=0.0
+}

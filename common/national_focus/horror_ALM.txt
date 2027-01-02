@@ -1126,7 +1126,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = SHR
@@ -1159,19 +1159,11 @@ focus_tree = {
 				factor = 0.2
 				has_war = yes
 			}
-			modifier = {
-				factor = 0.3
-				date < 1946.3.1
-			}
 			modifier = { # alliance check
 				factor = 0
 				is_major = no
 				is_in_faction = no
 				OR = { SHR = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = SHR ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -1203,7 +1195,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		available_if_capitulated = yes
 		available = {
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			OR = {
 				AND = {
 					country_exists = NBG
@@ -1236,19 +1228,11 @@ focus_tree = {
 				factor = 0.2
 				has_war = yes
 			}
-			modifier = {
-				factor = 0.3
-				date < 1946.3.1
-			}
 			modifier = { # alliance check
 				factor = 0
 				is_major = no
 				is_in_faction = no
 				OR = { NBG = { is_in_faction = yes } }
-			}
-			modifier = { # strength check
-				factor = 0
-				OR = { strength_ratio = { tag = NBG ratio < 0.5 } }
 			}
 		}
 		completion_reward = {
@@ -1288,13 +1272,9 @@ focus_tree = {
 				factor = 0.2
 				has_war = yes
 			}
-			modifier = {
-				factor = 0.3
-				date < 1946.3.1
-			}
 		}
 		available = { # conquest lock
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 			HM_dealt_SHR = yes # conquest lock
 			HM_dealt_NBG = yes # conquest lock
 		} # conquest lock

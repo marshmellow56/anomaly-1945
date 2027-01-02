@@ -1503,14 +1503,9 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 20
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		available = { # conquest lock
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_CMN_hunt_TEXAS_tt
@@ -1558,7 +1553,7 @@ focus_tree = {
 			factor = 20
 		}
 		available = { # conquest lock
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_CMN_oldtex_tt
@@ -1754,14 +1749,9 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 30
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		available = { # conquest lock
-			HM_conquest_ready = yes # conquest lock
+			HM_conquest_home_ready = yes # conquest lock
 		} # conquest lock
 		completion_reward = {
 			custom_effect_tooltip = HM_CMN_claim_TEXAS_tt
@@ -2121,11 +2111,6 @@ focus_tree = {
 		available_if_capitulated = yes
 		ai_will_do = {
 			factor = 20
-			modifier = { # region check
-				factor = 0
-				is_major = no
-				num_of_controlled_states < 6
-			}
 		}
 		available = { # conquest lock
 			HM_conquest_ready = yes # conquest lock
